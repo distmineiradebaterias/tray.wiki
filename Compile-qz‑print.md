@@ -55,6 +55,7 @@
   1. **Compile using trusted-root certificate:**
     1. Create a folder on the desktop called `Code Signing`
     1. Create a text file called `private.properties`<br>
+    Paste the following lines into private.properties:<br>
     ```
     #TRUSTED CERTIFICATE
     compile.on.save=true
