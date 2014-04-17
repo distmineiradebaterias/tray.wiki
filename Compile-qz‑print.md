@@ -37,11 +37,14 @@
   qz-print/qz-print
   ```<br>
   **Note:** If warned about missing platform, please repeat [NetBeans step 3](#netbeans)
+  1. Enable the Output Window: Window, Output
   1. Self-signature:
     1. In Project Explorer, click jssc, click "Clean and Build" icon<br>
     ![image](https://cloud.githubusercontent.com/assets/6345473/2734599/398c4cdc-c656-11e3-813f-a37aff044b71.png)<br>
     ![image](https://cloud.githubusercontent.com/assets/6345473/2734530/65b23f8e-c655-11e3-9454-679203d31e01.png)
-    2. In Project Explorer, Click pdf, click "Clean and Build" icon
-    3. In Project Explorer, Click qz-print, click "Clean and Build" icon
+    1. In Project Explorer, Click pdf, click "Clean and Build" icon
+    1. In Project Explorer, Click qz-print, click "Clean and Build" icon
+    1. For each successful build, you should see a success message:<br>
+    ![image](https://cloud.githubusercontent.com/assets/6345473/2734671/12643a56-c657-11e3-8d79-01a4c80d5194.png)
 
   
