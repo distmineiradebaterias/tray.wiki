@@ -37,12 +37,10 @@
 ###Compile###
   1. Launch NetBeans
   1. Open the following projects (Ctrl click to several at once)<br>
-  ```
-  - qz-print/jssc_xx
-  - qz-print/pdf_xx
-  - qz-print/qz-print
-  ```<br>
   **Note:** If warned about missing platform, please repeat [NetBeans step 3](#netbeans)
+    * qz-print/jssc_xx
+    * qz-print/pdf_xx
+    * qz-print/qz-print<br>
   1. Enable the Output Window: Window, Output
   1. **Compile using self-signed certificate:**
     1. In Project Explorer, click jssc, click "Clean and Build" icon<br>
