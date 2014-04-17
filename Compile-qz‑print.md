@@ -1,8 +1,8 @@
 ##Contents##
   1. [Installing NetBeans](#netbeans)
-  1. [Downloading GitHub Source](#download_the_source)
+  1. [Downloading GitHub Source](#download-the-source)
   1. [Compiling the qz-print plugin](#compile)
-  1. [Changing the Codebase Parameter](#codebase_parameter)
+  1. [Changing the Codebase Parameter](#codebase-parameter)
 
 ###NetBeans###
   1. Download and install the [latest NetBeans](https://netbeans.org/downloads/).<br>
