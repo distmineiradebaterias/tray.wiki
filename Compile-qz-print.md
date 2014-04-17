@@ -8,11 +8,20 @@
 
 ***
 
-###GitHub###
+###Download the source###
   1. Navigate to the [qz-print project page](https://github.com/qzindustries/qz-print)
   1. Change branch (master will always be the latest unstable release)<br>
   ![image](https://cloud.githubusercontent.com/assets/6345473/2734289/6e97290a-c652-11e3-8ed1-b2b39b2be2dc.png)
-
   1. Click "Download ZIP"<br>
   ![image](https://cloud.githubusercontent.com/assets/6345473/2734279/43edba02-c652-11e3-822e-f3b8cd457998.png)
-
+  1. Extract contents to Documents/NetBeansProjects
+  1. Launch NetBeans and open 
+  1. Note, optionally you may use the git command line (requires a compatible git client installed)
+  
+  ```
+  cd %USERPROFILE%
+        // or
+  cd ~
+        // then
+  git clone -b 1.8.0 https://github.com/qzindustries/qz-print.git
+  ```
