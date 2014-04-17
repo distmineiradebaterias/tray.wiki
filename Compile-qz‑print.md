@@ -65,7 +65,7 @@
     javac.debug=true
     javadoc.preview=true
     jnlp.signing.tsaurl=http://tsa.starfieldtech.com
-    jnlp.signing.alias=qz-java-tres
+    jnlp.signing.alias=<INSERT YOUR KEY ALIAS HERE>
     jnlp.signing.keystore=${user.home}/Desktop/Code Signing/<INSERT YOUR TRUSTED KEYSTORE>.ks
     jnlp.signing.keypass=<INSERT YOUR KEYPASS HERE>
     jnlp.signing.storepass=<INSERT YOUR STOREPASS HERE>
