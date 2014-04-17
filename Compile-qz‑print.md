@@ -43,7 +43,7 @@
   ```<br>
   **Note:** If warned about missing platform, please repeat [NetBeans step 3](#netbeans)
   1. Enable the Output Window: Window, Output
-  1. Self-signature:
+  1. **Compile using self-signed certificate:**
     1. In Project Explorer, click jssc, click "Clean and Build" icon<br>
     ![image](https://cloud.githubusercontent.com/assets/6345473/2734599/398c4cdc-c656-11e3-813f-a37aff044b71.png)<br>
     ![image](https://cloud.githubusercontent.com/assets/6345473/2734530/65b23f8e-c655-11e3-9454-679203d31e01.png)<br>
@@ -52,5 +52,27 @@
 
     1. In Project Explorer, Click pdf, click "Clean and Build" icon
     1. In Project Explorer, Click qz-print, click "Clean and Build" icon
-
-  
+  1. **Compile using trusted-root certificate:**
+    1. Create a folder on the desktop called `Code Signing`
+    2. Create a text file called `private.properties`<br>
+    ```
+    #TRUSTED CERTIFICATE
+    compile.on.save=true
+    disable.compile.on.save=false
+    do.depend=false
+    do.jar=true
+    file.reference.javaws.jar=$(user.home}\javaws.jar
+    javac.debug=true
+    javadoc.preview=true
+    jnlp.signing.tsaurl=http://tsa.starfieldtech.com
+    jnlp.signing.alias=qz-java-tres
+    jnlp.signing.keystore=${user.home}/Desktop/Code Signing/<INSERT YOUR TRUSTED KEYSTORE>.ks
+    jnlp.signing.keypass=<INSERT YOUR KEYPASS HERE>
+    jnlp.signing.storepass=<INSERT YOUR STOREPASS HERE>
+    user.properties.file=${user.home}\\AppData\\Roaming\\NetBeans\\8.0\\build.properties
+    ```  
+     1. In Project Explorer, click jssc, click "Clean and Build" icon<br>
+    ![image](https://cloud.githubusercontent.com/assets/6345473/2734599/398c4cdc-c656-11e3-813f-a37aff044b71.png)<br>
+    ![image](https://cloud.githubusercontent.com/assets/6345473/2734530/65b23f8e-c655-11e3-9454-679203d31e01.png)<br>
+    **Note:** For each successful build, you should see a success message:<br>
+    ![image](https://cloud.githubusercontent.com/assets/6345473/2734723/aa5722a6-c657-11e3-8b61-8b7dae18835c.png)
