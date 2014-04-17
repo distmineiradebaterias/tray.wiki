@@ -21,7 +21,6 @@
   1. Click "Download ZIP"<br>
   ![image](https://cloud.githubusercontent.com/assets/6345473/2734279/43edba02-c652-11e3-822e-f3b8cd457998.png)
   1. Extract contents to `Documents/NetBeansProjects` (create folder as needed)
-  1. Launch NetBeans and open 
   1. Note, optionally you may use the git command line (requires a compatible git client installed)
   
   ```
