@@ -35,7 +35,7 @@
   qz-print/jssc_xx
   qz-print/pdf_xx
   qz-print/qz-print
-  ```
+  ```<br>
   **Note:** If warned about missing platform, please repeat NetBeans register JDK 1.5 step above.
   1. Self-signature:
     1. Click jssc, click "Clean and Build" icon<br>
