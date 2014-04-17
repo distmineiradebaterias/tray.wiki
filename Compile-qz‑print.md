@@ -25,3 +25,22 @@
         // then
   git clone -b 1.8.0 https://github.com/qzindustries/qz-print.git
   ```
+
+***
+
+###Compile###
+  1. Launch NetBeans
+  1. Open the following projects (ctrl + click to open all at once)<br>
+  ```
+  qz-print/jssc_xx
+  qz-print/pdf_xx
+  qz-print/qz-print
+  ```
+  **Note:** If warned about missing platform, please repeat NetBeans register JDK 1.5 step above.
+  1. Self-signature:
+    1. Click jssc, click "Clean and Build" icon
+    ![image](https://cloud.githubusercontent.com/assets/6345473/2734530/65b23f8e-c655-11e3-9454-679203d31e01.png)
+    2. Click pdf, click "Clean and Build" icon
+    3. Click qz-print, click "Clean and Build" icon
+
+  
