@@ -39,7 +39,7 @@
   **Note:** If warned about missing platform, please repeat [NetBeans step 3](#netbeans)
   1. Self-signature:
     1. In Project Explorer, click jssc, click "Clean and Build" icon<br>
-    ![image](https://cloud.githubusercontent.com/assets/6345473/2734599/398c4cdc-c656-11e3-813f-a37aff044b71.png)
+    ![image](https://cloud.githubusercontent.com/assets/6345473/2734599/398c4cdc-c656-11e3-813f-a37aff044b71.png)<br>
     ![image](https://cloud.githubusercontent.com/assets/6345473/2734530/65b23f8e-c655-11e3-9454-679203d31e01.png)
     2. In Project Explorer, Click pdf, click "Clean and Build" icon
     3. In Project Explorer, Click qz-print, click "Clean and Build" icon
