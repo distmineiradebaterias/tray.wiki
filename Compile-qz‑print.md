@@ -1,4 +1,4 @@
-##Compile Steps##
+##Contents##
   1. [Install NetBeans](#netbeans)
   1. [Downloading GitHub Source](#download_the_source)
   1. [Compile qz-print](#compile)
