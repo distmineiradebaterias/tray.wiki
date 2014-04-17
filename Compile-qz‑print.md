@@ -1,3 +1,8 @@
+##Compile Steps##
+  1. [Install NetBeans](#netbeans)
+  1. [Downloading GitHub Source](#download_the_source)
+  1. [Compile qz-print](#compile)
+
 ###NetBeans###
   1. Download and install the [latest NetBeans](https://netbeans.org/downloads/).<br>
   **Note:** The basic Java SE version is sufficient.<br>
