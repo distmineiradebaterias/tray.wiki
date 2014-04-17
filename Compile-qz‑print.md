@@ -55,8 +55,8 @@
   1. **Compile using trusted-root certificate:**
     1. Purchase a Code Signing certificate from a Trusted CA.
     1. Create a Java Keystore using an available [online tutorial](http://www.webfarmr.eu/2010/04/import-pkcs12-private-keys-into-jks-keystores-using-java-keytool/).
-    1. Place the keystore in the `Code Signing` folder and 
-    1. Create a folder on the desktop called `Code Signing`
+    1. Create a folder on the desktop called `Code Signing`.
+    1. Place the keystore in the `Code Signing` folder.
     1. Create a text file called `private.properties`<br>
     Paste the following lines into private.properties:<br>
     ```
