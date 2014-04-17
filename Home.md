@@ -1,1 +1,1 @@
-Welcome to the qz-print wiki!
+[View all wiki pages](_pages)
