@@ -81,9 +81,9 @@
 
 ###Codebase Parameter###
   1. Java 7u55  displays a warning if the `Caller-Allowable-Codebase` is set to `*`.
-  1. Using the File Explorer, edit `manifest.mf`
+  1. Using the File Explorer, edit `manifest.mf`<br>
   ![image](https://cloud.githubusercontent.com/assets/6345473/2735260/e036490a-c65d-11e3-992a-37c1d87175da.png)
-  1. Type the names of the allowable domains on the `Caller-Allowable-Codebase` line:
+  1. Type the names of the allowable domains on the `Caller-Allowable-Codebase` line:<br>
   ```
   Caller-Allowable-Codebase: http://qzinstries.com https://github.com 
   ```
