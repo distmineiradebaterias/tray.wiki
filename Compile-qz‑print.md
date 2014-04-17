@@ -30,7 +30,7 @@
 
 ###Compile###
   1. Launch NetBeans
-  1. Open the following projects (ctrl + click to open all at once)<br>
+  1. Open the following projects (Ctrl click to several at once)<br>
   ```
   qz-print/jssc_xx
   qz-print/pdf_xx
