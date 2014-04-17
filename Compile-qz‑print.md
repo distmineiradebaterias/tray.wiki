@@ -54,7 +54,7 @@
     1. In Project Explorer, Click qz-print, click "Clean and Build" icon
   1. **Compile using trusted-root certificate:**
     1. Create a folder on the desktop called `Code Signing`
-    2. Create a text file called `private.properties`<br>
+    1. Create a text file called `private.properties`<br>
     ```
     #TRUSTED CERTIFICATE
     compile.on.save=true
@@ -71,8 +71,8 @@
     jnlp.signing.storepass=<INSERT YOUR STOREPASS HERE>
     user.properties.file=${user.home}\\AppData\\Roaming\\NetBeans\\8.0\\build.properties
     ```  
-     1. In Project Explorer, click jssc, click "Clean and Build" icon<br>
-    ![image](https://cloud.githubusercontent.com/assets/6345473/2734599/398c4cdc-c656-11e3-813f-a37aff044b71.png)<br>
-    ![image](https://cloud.githubusercontent.com/assets/6345473/2734530/65b23f8e-c655-11e3-9454-679203d31e01.png)<br>
-    **Note:** For each successful build, you should see a success message:<br>
-    ![image](https://cloud.githubusercontent.com/assets/6345473/2734723/aa5722a6-c657-11e3-8b61-8b7dae18835c.png)
+    1. Create a Java Keystore using an available [online tutorial](http://www.webfarmr.eu/2010/04/import-pkcs12-private-keys-into-jks-keystores-using-java-keytool/).
+    1. Place the keystore in the `Code Signing` folder and update `private.properties` to reflect the alias, keystore,  keypass, storepass and tsaurl.
+    1. Build each project again and look for success message:<br>
+    ![image](https://cloud.githubusercontent.com/assets/6345473/2735199/1c943f34-c65d-11e3-9095-ca70c9f21f0c.png)
+
