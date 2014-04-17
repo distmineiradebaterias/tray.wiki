@@ -53,6 +53,9 @@
     1. In Project Explorer, Click **pdf**, click "Clean and Build" icon
     1. In Project Explorer, Click **qz-print**, click "Clean and Build" icon
   1. **Compile using trusted-root certificate:**
+    1. Purchase a Code Signing certificate from a Trusted CA.
+    1. Create a Java Keystore using an available [online tutorial](http://www.webfarmr.eu/2010/04/import-pkcs12-private-keys-into-jks-keystores-using-java-keytool/).
+    1. Place the keystore in the `Code Signing` folder and 
     1. Create a folder on the desktop called `Code Signing`
     1. Create a text file called `private.properties`<br>
     Paste the following lines into private.properties:<br>
@@ -72,8 +75,7 @@
     jnlp.signing.storepass=<INSERT YOUR STOREPASS HERE>
     user.properties.file=${user.home}\\AppData\\Roaming\\NetBeans\\8.0\\build.properties
     ```  
-    1. Create a Java Keystore using an available [online tutorial](http://www.webfarmr.eu/2010/04/import-pkcs12-private-keys-into-jks-keystores-using-java-keytool/).
-    1. Place the keystore in the `Code Signing` folder and update `private.properties` to reflect the alias, keystore,  keypass, storepass and tsaurl.
+    1. Update `private.properties` to reflect the alias, keystore,  keypass, storepass and tsaurl of the Java Keystore file.
     1. Build each project again and look for success message:<br>
     ![image](https://cloud.githubusercontent.com/assets/6345473/2735199/1c943f34-c65d-11e3-9095-ca70c9f21f0c.png)
 
