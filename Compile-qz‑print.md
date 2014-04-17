@@ -76,3 +76,19 @@
     1. Build each project again and look for success message:<br>
     ![image](https://cloud.githubusercontent.com/assets/6345473/2735199/1c943f34-c65d-11e3-9095-ca70c9f21f0c.png)
 
+
+***
+
+###Codebase Parameter###
+  1. Java 7u55  displays a warning if the `Caller-Allowable-Codebase` is set to `*`.
+  1. Using the File Explorer, edit `manifest.mf`
+  ![image](https://cloud.githubusercontent.com/assets/6345473/2735260/e036490a-c65d-11e3-992a-37c1d87175da.png)
+  1. Type the names of the allowable domains on the `Caller-Allowable-Codebase` line:
+  ```
+  Caller-Allowable-Codebase: http://qzinstries.com https://github.com 
+  ```
+  1. Save and recompile.
+
+***
+
+Your built library will be located in the project directory in a new directory called `dist`.  Launch `sample.html` to test the newly built version.
