@@ -45,6 +45,7 @@
     1. In Project Explorer, Click pdf, click "Clean and Build" icon
     1. In Project Explorer, Click qz-print, click "Clean and Build" icon
     1. For each successful build, you should see a success message:<br>
-    ![image](https://cloud.githubusercontent.com/assets/6345473/2734671/12643a56-c657-11e3-8d79-01a4c80d5194.png)
+    ![image](https://cloud.githubusercontent.com/assets/6345473/2734723/aa5722a6-c657-11e3-8b61-8b7dae18835c.png)
+
 
   
