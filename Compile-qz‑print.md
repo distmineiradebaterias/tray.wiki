@@ -3,10 +3,10 @@
 <br><br>
 
 
-  1. [Installing NetBeans](#netbeans)
-  1. [Downloading GitHub Source](#download-the-source)
-  1. [Compiling the qz-print plugin](#compile)
-  1. [Changing the Codebase Parameter](#codebase-parameter)
+  * [Installing NetBeans](#netbeans)
+  * [Downloading GitHub Source](#download-the-source)
+  * [Compiling the qz-print plugin](#compile)
+  * [Changing the Codebase Parameter](#codebase-parameter)
 
 
 <br><br>
