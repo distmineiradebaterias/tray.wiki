@@ -6,7 +6,7 @@
   * [Changing the Codebase Parameter](#codebase-parameter)
 
 
-<center>test</center>
+<p style="align:center;">test</p>
 
 ***
 
