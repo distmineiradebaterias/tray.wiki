@@ -3,7 +3,11 @@
   1. [Downloading GitHub Source](#download-the-source)
   1. [Compiling the qz-print plugin](#compile)
   1. [Changing the Codebase Parameter](#codebase-parameter)
+
+
 <br><br>
+
+
 ***
 
 ###NetBeans###
