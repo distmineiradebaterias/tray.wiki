@@ -6,8 +6,6 @@
   * [Changing the Codebase Parameter](#codebase-parameter)
 
 
-<p style="align:center;">test</p>
-
 ***
 
 ###NetBeans###
