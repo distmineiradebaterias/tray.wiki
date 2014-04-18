@@ -5,7 +5,7 @@
   * [Compiling the qz-print plugin](#compile)
   * [Changing the Codebase Parameter](#codebase-parameter)
 
-![untitled](https://cloud.githubusercontent.com/assets/6345473/2742772/3edcc0aa-c709-11e3-9e95-9f54f70a6a76.png)
+<img align="center" src="https://cloud.githubusercontent.com/assets/6345473/2742772/3edcc0aa-c709-11e3-9e95-9f54f70a6a76.png">
 
 ***
 
