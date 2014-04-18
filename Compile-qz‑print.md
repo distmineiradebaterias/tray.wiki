@@ -1,4 +1,8 @@
 ##Contents##
+
+<br><br>
+
+
   1. [Installing NetBeans](#netbeans)
   1. [Downloading GitHub Source](#download-the-source)
   1. [Compiling the qz-print plugin](#compile)
