@@ -20,6 +20,7 @@
 ***
 
 ###Download the source###
+========
   1. Navigate to the [qz-print project page](https://github.com/qzindustries/qz-print)
   1. Change branch<br>
   **Warning:** Master branch will always be the latest unstable release<br>
@@ -40,6 +41,7 @@
 ***
 
 ###Compile###
+========
   1. Launch NetBeans
   1. Open the following projects (Ctrl click to several at once)<br>
     * `qz-print/jssc_xx`
@@ -88,6 +90,7 @@
 ***
 
 ###Codebase Parameter###
+========
   1. Java 7u55  displays a warning if the `Caller-Allowable-Codebase` is set to `*`.
   1. Using the File Explorer, edit `manifest.mf`<br>
   ![image](https://cloud.githubusercontent.com/assets/6345473/2735260/e036490a-c65d-11e3-992a-37c1d87175da.png)
