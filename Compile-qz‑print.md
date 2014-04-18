@@ -7,6 +7,7 @@
 ***
 
 ###NetBeans###
+========
   1. Download and install the [latest NetBeans](https://netbeans.org/downloads/).<br>
   **Note:** The basic Java SE version is sufficient.<br>
   **Note:** Please note there is an [issue compiling with Ubuntu](https://netbeans.org/bugzilla/show_bug.cgi?id=229236).
