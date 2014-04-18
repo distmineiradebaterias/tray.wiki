@@ -5,10 +5,6 @@
   * [Compiling the qz-print plugin](#compile)
   * [Changing the Codebase Parameter](#codebase-parameter)
 
-![](https://cloud.githubusercontent.com/assets/6345473/2742796/a2db54ea-c709-11e3-86ab-2cc8c677767f.png)
-
-
-
 ***
 
 ###NetBeans###
