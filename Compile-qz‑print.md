@@ -1,16 +1,9 @@
 ##Contents##
 
-<br><br>
-
-
   * [Installing NetBeans](#netbeans)
   * [Downloading GitHub Source](#download-the-source)
   * [Compiling the qz-print plugin](#compile)
   * [Changing the Codebase Parameter](#codebase-parameter)
-
-
-<br><br>
-
 
 ***
 
