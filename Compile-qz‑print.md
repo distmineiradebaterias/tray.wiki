@@ -4,6 +4,8 @@
   1. [Compiling the qz-print plugin](#compile)
   1. [Changing the Codebase Parameter](#codebase-parameter)
 
+***
+
 ###NetBeans###
   1. Download and install the [latest NetBeans](https://netbeans.org/downloads/).<br>
   **Note:** The basic Java SE version is sufficient.<br>
