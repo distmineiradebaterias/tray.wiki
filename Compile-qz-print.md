@@ -95,7 +95,7 @@
   ![image](https://cloud.githubusercontent.com/assets/6345473/2735260/e036490a-c65d-11e3-992a-37c1d87175da.png)
   1. Type the names of the allowable domains on the `Caller-Allowable-Codebase` line:<br>
   ```
-  Caller-Allowable-Codebase: http://qzinstries.com https://github.com 
+  Caller-Allowable-Codebase: http://qzindustries.com https://github.com 
   ```
   1. Save and recompile.
 
