@@ -48,7 +48,7 @@
     * `qz-print/qz-print`<br>
   **Note:** If warned about missing platform, please repeat [NetBeans step 3](#netbeans)<br>
   1. Enable the Output Window: Window, Output
-  1. **Compile using self-signed certificate:**
+  1. **Compile using self-signed certificate:** (Default)
     1. In Project Explorer, click **jssc**<br>
     ![image](https://cloud.githubusercontent.com/assets/6345473/2734599/398c4cdc-c656-11e3-813f-a37aff044b71.png)<br>
     2. Click "Clean and Build" icon<br>
@@ -58,7 +58,7 @@
 
     1. In Project Explorer, Click **pdf**, click "Clean and Build" icon
     1. In Project Explorer, Click **qz-print**, click "Clean and Build" icon
-  1. **Compile using trusted-root certificate:**
+  1. **Compile using trusted-root certificate:** (Advanced)
     1. Purchase a Code Signing certificate from a Trusted CA.
     1. Create a Java Keystore using an available [online tutorial](http://www.webfarmr.eu/2010/04/import-pkcs12-private-keys-into-jks-keystores-using-java-keytool/).
     1. Create a folder on the desktop called `Code Signing`.
@@ -95,7 +95,7 @@
   ![image](https://cloud.githubusercontent.com/assets/6345473/2735260/e036490a-c65d-11e3-992a-37c1d87175da.png)
   1. Type the names of the allowable domains on the `Caller-Allowable-Codebase` line:<br>
   ```
-  Caller-Allowable-Codebase: http://qzindustries.com https://github.com 
+  Caller-Allowable-Codebase: *.qzindustries.com *.github.com ...etc
   ```
   1. Save and recompile.
 
