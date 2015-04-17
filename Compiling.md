@@ -4,7 +4,11 @@
  
  1. Install Git
 
- 1. Install ANT via... 
+ 1. Install ANT via:
+ ```bash
+brew update
+brew install ant
+```
 
 
 
