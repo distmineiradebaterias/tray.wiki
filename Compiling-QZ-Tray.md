@@ -1,4 +1,6 @@
-##Apple##
+##Install Dependencies##
+
+###OS X###
 
  1. Install JDK 7 or higher via: http://www.oracle.com/technetwork/java/javase/downloads/
  
@@ -11,6 +13,11 @@ ruby -e "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/master/
 brew install git ant
 ```
 
+###Ubuntu###
+ 1. Install dependencies via:
+ ```bash
+sudo apt-get install git openjdk-7-jdk ant nsis makeself
+```
 
 ## Download source, compile ##
 
