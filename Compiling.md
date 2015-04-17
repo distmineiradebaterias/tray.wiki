@@ -2,6 +2,10 @@
 
  1. Install JDK 7 or higher via: http://www.oracle.com/technetwork/java/javase/downloads/
  
+ 1. Install homebrew via:
+ ```bash
+ruby -e "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/master/install)"
+```
  1. Install dependencies via:
  ```bash
 brew install git ant
