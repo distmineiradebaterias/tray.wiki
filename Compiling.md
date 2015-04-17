@@ -2,11 +2,13 @@
 
  1. Install JDK 7 or higher via: http://www.oracle.com/technetwork/java/javase/downloads/
  
- 1. Install Git
+ 1. Install Git via:
+ ```bash
+brew install git
+```
 
  1. Install ANT via:
  ```bash
-brew update
 brew install ant
 ```
 
