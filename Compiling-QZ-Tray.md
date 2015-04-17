@@ -14,7 +14,7 @@ brew install git ant
 ```
 
 ####Ubuntu####
- * Install dependencies via:
+ 1. Install dependencies via:
  ```bash
 sudo apt-get install git openjdk-7-jdk ant nsis makeself
 ```
