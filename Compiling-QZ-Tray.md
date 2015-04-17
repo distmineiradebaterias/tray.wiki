@@ -19,6 +19,8 @@ brew install git ant
 sudo apt-get install git openjdk-7-jdk ant nsis makeself
 ```
 
+---
+
 ## Download source, compile ##
 
  1. Clone the repository:
