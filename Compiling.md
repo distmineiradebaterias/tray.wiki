@@ -19,4 +19,12 @@ brew install git ant
 git clone -b 1.9 https://github.com/qzind/qz-print
 ```
 
- 1. 
+ 1. Switch to the qz-print directory:
+ ```bash
+cd qz-print/qz-print
+```
+
+ 1. Compile
+ ```
+ ant
+```
