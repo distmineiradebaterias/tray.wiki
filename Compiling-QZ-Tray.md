@@ -25,7 +25,7 @@ sudo apt-get install git openjdk-7-jdk ant nsis makeself
 
  1. Clone the repository:
  ```bash
-git clone -b 1.9 https://github.com/qzind/qz-print
+git clone https://github.com/qzind/qz-print
 ```
 
  1. Switch to the qz-print directory:
