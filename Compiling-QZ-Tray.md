@@ -26,5 +26,10 @@ cd qz-print/qz-print
 
  1. Compile
  ```
- ant
+ant
+```
+
+ 2. Run
+ ```
+java -jar out/dist/socket/qz-tray.jar
 ```
