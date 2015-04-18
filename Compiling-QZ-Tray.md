@@ -45,8 +45,35 @@ cd qz-print/qz-print
 ant
 ```
 
- 2. Run
+ 1. Run
 
  ```
 java -jar out/dist/socket/qz-tray.jar
 ```
+
+---
+
+## Package ##
+
+#### Windows ####
+
+ * Package using NSIS:
+
+ ```cmd
+ant nsis
+```
+
+#### Apple ####
+ * Package using pkgbuild
+
+ ```bash
+ant pkgbuild
+```
+
+#### Linux ####
+ * Package using makeself
+
+ ```bash
+ant makeself
+```
+ 
