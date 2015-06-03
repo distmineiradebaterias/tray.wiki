@@ -13,8 +13,8 @@ Although PostScript is a very universal standard, there are limitations to PostS
 1. PostScript **cannot** eject a cash drawer.
 1. PostScript can have setbacks when printing hundreds of labels (such as alignment on thermal tape).
 
-Most industry printing uses raw printing instead. [What is Raw Printing?](https://github.com/klabarge/qz-tutorials/wiki/What-is-Raw-Printing%3F)
+Most industry printing uses raw printing instead. [What is Raw Printing?](https://github.com/qzind/qz-print/wiki/What-is-Raw-Printing%3F)
 
 For more information on PostScript, please see the Wikipedia article here: http://en.wikipedia.org/wiki/PostScript
 
-If your printer is a thermal printer, barcode printer, card printer, utilized by a Point Of Sales (POS) system, you will want to exhaust the capabilities of your printer by reading [What is Raw Printing?](https://github.com/klabarge/qz-tutorials/wiki/What-is-Raw-Printing%3F) first.
+If your printer is a thermal printer, barcode printer, card printer, utilized by a Point Of Sales (POS) system, you will want to exhaust the capabilities of your printer by reading [What is Raw Printing?](https://github.com/qzind/qz-print/wiki/What-is-Raw-Printing%3F) first.
