@@ -53,4 +53,4 @@ The ``sample.html``provided with qz-print is intended to run from the local file
 1. Uncheck **"Set as Default Printer"**
    _Recommended as to not override default printer settings._
 
-Continue to [TutorialWebApplet](http://www.qzindustries.com/TutorialWebApplet) for printing a test page from Internet Explorer.
+Continue to [Getting Started With qz-print](https://github.com/qzind/qz-print/wiki/Getting-Started-With-qz-print) for printing a test page from Internet Explorer.
