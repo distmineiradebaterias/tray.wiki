@@ -2,7 +2,7 @@
 
 The following code can be used for raw printing only.  If you are unsure what raw printing is, please refer to [What is Raw Printing?](https://github.com/qzind/qz-print/wiki/What-is-Raw-Printing%3F)
 
-* [Sending Raw Commands (Java / php)](#sending-raw-commands-to-the-printer-in-javascript-and-php-raw-printing)
+* [Sending Raw Commands (Java / php)](#sending-raw-commands-to-the-printer-in-javascript-and-php)
 * [Base64 Printing](base64-printing)
 * [Epson/Citizen ESC/P Printing](#epsoncitizen-escp-printing)
 * [Advanced Print Spooling](#advanced-print-spooling)
@@ -10,7 +10,7 @@ The following code can be used for raw printing only.  If you are unsure what ra
 * [File Printing](#file-printing)
 * [XML Printing](#xml-printing)
 
-### Sending Raw Commands to the Printer in JavaScript and php (Raw Printing)
+### Sending Raw Commands to the Printer in JavaScript and php
 
 1. **JavaScript**
 
