@@ -1,6 +1,6 @@
 #**Setting Up A Raw Printer in Windows**
 
-This tutorial is for raw printers _only_. If unsure please see [What is Raw Printing?](http://www.qzindustries.com/WhatIsRawPrinting)
+This tutorial is for raw printers _only_. If unsure please see [What is Raw Printing?](https://github.com/qzind/qz-print/wiki/What-is-Raw-Printing%3F)
 
 ###Background
 These steps will allow a USB, Network, Serial or Parallel attached printer to receive raw commands through Internet Explorer browser on Windows 7. This will also work for any 32-bit or 64-bit browser with a matching Java Runtime. Java is available in 32-bit and 64-bit versions. Make sure to use the correct Java version for your browser.
