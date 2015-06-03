@@ -1,5 +1,7 @@
 #Setting Up A Raw Printer in Ubuntu Linux
 
+This tutorial is for raw printers _only_. If unsure please see [What is Raw Printing?](https://github.com/qzind/qz-print/wiki/What-is-Raw-Printing%3F)
+
 ##Background
 
 These steps will allow a USB or Network attached printer to receive raw commands through the Firefox web browser on Ubuntu Linux.
@@ -83,4 +85,4 @@ You may now print to your printer.
 
    > **Note:** If you receive a message "Printer 'zebra' not found", completely close and restart your web browser so that Java can see the newly added printer.
 
-Continue to [TutorialWebApplet](http://www.qzindustries.com/TutorialWebApplet) for printing a test page from Firefox.
+Continue to [Getting Started With qz-print](https://github.com/qzind/qz-print/wiki/Getting-Started-With-qz-print) for printing a test page from Firefox.
