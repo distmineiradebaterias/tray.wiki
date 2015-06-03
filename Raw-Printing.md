@@ -1,6 +1,6 @@
 #Raw Printing
 
-The following code can be used for raw printing only.  If you are unsure what raw printing is, please refer to [What is Raw Printing?](https://github.com/klabarge/qz-tutorials/wiki/What-is-Raw-Printing%3F)
+The following code can be used for raw printing only.  If you are unsure what raw printing is, please refer to [What is Raw Printing?](https://github.com/qzind/qz-print/wiki/What-is-Raw-Printing%3F)
 
 * [Sending Raw Commands (Java / php)](#sending-raw-commands-to-the-printer-in-javascript-and-php-raw-printing)
 * [Base64 Printing](base64-printing)
@@ -15,7 +15,7 @@ The following code can be used for raw printing only.  If you are unsure what ra
 1. **JavaScript**
 
    1. Insert (or modify) this JavaScript code to send commands to the printer.  This button has already been provided in `sample.html`
-      ```
+      ```js
       function print() {
         // Send characters/raw commands to applet using "append"
         // Hint:  Carriage Return = \r, New Line = \n, Escape Double Quotes= \"
@@ -30,7 +30,7 @@ The following code can be used for raw printing only.  If you are unsure what ra
     > **Note:** The raw commands provided in the sample are not intended for use with your printer, they're provided as an example.
 
    1. Add HTML code for a **Print** button.  This button has already been provided in `sample.html`.
-      ```
+      ```html
         <input type=button onClick="print()" value="Print"><br><br>
       ```
    1. Test `print.html`
@@ -41,7 +41,7 @@ The following code can be used for raw printing only.  If you are unsure what ra
 
   1. If you would rather use php, replace print() function with this code:
   
-   ```
+   ```php
             function print() {
          // Uses the php `"echo"` function in conjunction with qz-print `"append"` function
          // This assumes you have already assigned a value to `"$commands"` with php
@@ -58,7 +58,7 @@ The following code can be used for raw printing only.  If you are unsure what ra
 
 With this function, you can send base64 encoded characters/raw commands to qz using "append64".  This will automatically convert provided base64 encoded text into text/ascii/bytes, etc.
 
-   ```
+   ```js
        function print() {
        qz.append64("SEVMTE8hICBZT1UgQVJFIFJFQURJTkcgQSBERUNPREVE");
        qz.append64("IEJBU0U2NCBNRVNTQUdFIFNFTlQgRlJPTSBKWkVCUkEu");
@@ -74,7 +74,7 @@ With this function, you can send base64 encoded characters/raw commands to qz us
 
 1. Optional CHR() function for easier reading.
 
-  ```
+  ```js
     function chr(i) {
            return String.fromCharCode(i);
     }
@@ -82,7 +82,7 @@ With this function, you can send base64 encoded characters/raw commands to qz us
 
 1. Open cash drawer (usually connected to printer via cable).
 
-  ```
+  ```js
     function openCashDrawer() {
            qz.append(chr(27) + "\x70" + "\x30" + chr(25) + chr(25) + "\r");
            qz.print();
@@ -91,7 +91,7 @@ With this function, you can send base64 encoded characters/raw commands to qz us
 
 1. Cut paper.
 
-  ```
+  ```js
    function cutPaper() {
           qz.append(chr(27) + chr(105));       // cut paper
    }
@@ -99,7 +99,7 @@ With this function, you can send base64 encoded characters/raw commands to qz us
 
 1. Basic font styling.
 
- ```
+ ```js
     function boldAndCenter() {
          qz.append(chr(27) + chr(69) + "\r");  // bold on
          qz.append(chr(27) + "\x61" + "\x31"); // center justify
@@ -112,7 +112,7 @@ With this function, you can send base64 encoded characters/raw commands to qz us
 
 Since version 1.0.6, qz-print has the ability to control spooling to the printer. This feature allows to print in batches of 5, 10, etc. This has advantages due to buffer limitation on certain printer models where submitting 100+ labels randomly stop in the middle of printing. In addition, some programmers have had success with using it for easier reprints.
 
-   ```
+   ```js
     function print() {
 
        // Mark the end of a label, in this case  P1 plus a newline character
@@ -137,7 +137,7 @@ Since version 1.0.6, qz-print has the ability to control spooling to the printer
 
 If special ascii, chr, hex or escape characters need to be printed, use the char code, or the "\x" notation. Note, the "NUL" character, or "\x00" is not supported in JavaScript, so appendHex() is needed.
 
- ```
+ ```js
   function print() {
      // Appends CHR(27) + CHR(29) using `"fromCharCode"` function
      qz.append(String.fromCharCode(27) + String.fromCharCode(29));
@@ -152,7 +152,7 @@ If special ascii, chr, hex or escape characters need to be printed, use the char
 
 ***
 
- ```
+ ```js
    // Force special DOS/Win characters on UNIX/Linux
    qz.setEncoding("cp866");       // or
    qz.setEncoding("cp1252");
@@ -168,7 +168,7 @@ If special ascii, chr, hex or escape characters need to be printed, use the char
 
 ***
 
-```
+```js
  // Submitted via Simon on mailing list jzebra-users@googlegroups.com
  // Print GBP '£' sign using ESC/P
  // First change code page to UK
@@ -183,7 +183,7 @@ If special ascii, chr, hex or escape characters need to be printed, use the char
 
 This feature allows a raw file to be spooled directly to the printer.
 
-```
+```js
  function printFile() {
          if (qz != null) {
             // Using qz-print's "appendFile()" function, a file containg your raw EPL/ZPL
@@ -202,7 +202,7 @@ This feature allows a raw file to be spooled directly to the printer.
 
 Since version 1.0.8, qz-print has the ability to read the contents of an XML file containing Base64 encoded commands and send these commands to the printer. The function requires two parameters, the URL of the XML file and the tagname containing the Base64 encoded text.
 
-```
+```js
    function printXML() {
       // Appends the contents of an XML file from a SOAP response, etc.
       // a valid relative URL or a valid complete URL is required for the XML
@@ -216,4 +216,3 @@ Since version 1.0.8, qz-print has the ability to read the contents of an XML fil
       qz.print();
    }
 ```
-
