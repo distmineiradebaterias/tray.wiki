@@ -67,7 +67,7 @@ qz-print's parameters are set through JavaScript commands.
 
 1. Use html code for a **Detect Printer** button using standard HTML input button.  This button has already been provided in `sample.html`.
 
- ```
+ ```html
  <input type=button onClick="detectPrinter()" value="Detect Printer"><br><br>
  ```
 
