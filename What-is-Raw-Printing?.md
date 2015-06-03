@@ -13,7 +13,7 @@ Raw Printing can be summarized as any text-based printing method.  This may be a
 For most printers, look for a technical specification or guide that refers to ZPL, EPL, ESCP, FGL, CPCL, EPCL.  Note, ZPLII, EPL2, ESC/POS are, for the most part, synonymous with their abbreviated counterparts.   If your printer specification lists *ESC/POS Emulation* or *ZPL Emulation*, then Raw Printing will also work.
 
 ###My web service provides a PDF... Can I print that?
-Yes, but not using Raw Printing.  First, check with your provider if they support one of the raw languages below.  If not, you may need [PostScript Printing](http://www.qzindustries.com/WhatIsPostScriptPrinting)
+Yes, but not using Raw Printing.  First, check with your provider if they support one of the raw languages below.  If not, you may need to read [What is PostScript Printing?](https://github.com/qzind/qz-print/wiki/What-is-PostScript-Printing%3F)
 
 ###Common Raw Printing Languages:
 * ZPL - Zebra Programming Language - *Widely popular in Shipping, Barcoding and Labeling*
@@ -41,4 +41,3 @@ Language not listed?  Unable to determine?  Please email support@qzindustries.co
 
 ##Summary
 Raw Printing is still the overwhelmingly preferred method of printing for thermal printers and is the recommended printing method by QZ Industries -- if supported by your hardware.  For further information, please obtain the Programmer's Guide for your specific printer hardware.
-
