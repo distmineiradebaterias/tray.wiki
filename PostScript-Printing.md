@@ -13,7 +13,7 @@ The following code can be used for PostScript Printing only. If you are unsure w
 
 Since version 1.1.9, qz-print allows printing to a physical file. This is useful for bypassing printer drivers completely and sending raw data to a remote Windows Print Server queue, i.e. \\server\printer. (Thanks André T)
 
-```
+```js
   function printToFile() {
     // Append some data
     qz.append("A37,503,0,1,2,3,N,ABC WIDGET CO\n");
@@ -48,7 +48,7 @@ Since version 1.1.9, qz-print allows printing to a physical file. This is useful
 
 1. Since version 1.3.2, qz-print has the ability to print basic HTML components to a PostScript style printer directly from the browser. (PostScript printers include all major LaserJet, DeskJet, PSC, Home Printers, etc). Mileage may vary across different operating systems. Please file a bug report using ISSUES link above if you encounter issues.
 
-```
+```js
    // Basic HTML Printing
    qz.appendHTML("<html><h1><font color=Red>Hello world!</font></h1>qz-print HTML Printing Demo</html>");
    qz.printHTML();
@@ -88,7 +88,7 @@ Since version 1.1.9, qz-print allows printing PDF files directly to a printer. T
 
  > **Note:** This feature will not work with many raw printing devices, such as Zebra, Epson, Citizen printers. The data is sent in PostScript format, which is more common for LaserJet printers. USE WITH CAUTION!
 
-```
+```js
  function printPDF() {
       // Make sure pdf-renderer.jar is in the "./lib" folder
       // Append the PDF
@@ -107,7 +107,7 @@ Since version 1.1.9, qz-print allows printing PDF files directly to a printer. T
 
 Experimental support for appending printer-specific images by url and/or Base64.
 
-```
+```js
   // *Note 1:  Applet will append special raw markup, i.e. ^GFA, char(27), etc
   // *Note 2:  Image width and image height must be divisible by 8
   // *Note 3:  Newline/Carriage Return must be appended manually
