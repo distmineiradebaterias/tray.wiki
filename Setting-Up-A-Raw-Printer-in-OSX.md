@@ -92,4 +92,4 @@ Safari must be configured to run the Applet in unrestricted mode or you will rec
 
    > **Note:** Some Safari updates have reported the above settings don't work.  If you've recently updated Safari and Java is blocked, change the settings to **"Block"**, then back to **"Allow Always"**.
 
-Continue to [TutorialWebApplet](http://www.qzindustries.com/TutorialWebApplet) for printing a test page from Safari.
+Continue to [Getting Started With qz-print](https://github.com/qzind/qz-print/wiki/Getting-Started-With-qz-print) for printing a test page from Safari.
