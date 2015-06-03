@@ -114,7 +114,7 @@ Depending on what type of printer you have, various functions can be used.
 
 1. **Raw Printing**
 
- The [Raw Printing Guide]https://github.com/qzind/qz-print/wiki/Raw-Printing) goes over how to do the following with a Raw Printer:
+ The [Raw Printing Guide](https://github.com/qzind/qz-print/wiki/Raw-Printing) goes over how to do the following with a Raw Printer:
 
  * Sending Raw Commands (Java / php)
  * Base64 Printing
