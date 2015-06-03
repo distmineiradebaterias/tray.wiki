@@ -53,9 +53,6 @@ Since version 1.1.9, qz-print allows printing to a physical file. This is useful
    qz.appendHTML("<html><h1><font color=Red>Hello world!</font></h1>qz-print HTML Printing Demo</html>");
    qz.printHTML();
 
-
-
-
    // Printing using extra spaces, fixed font, dashes
    var text = "*no-line-break*       Hello from ’qz-print’       *no-line-break*";
 
@@ -65,9 +62,6 @@ Since version 1.1.9, qz-print allows printing to a physical file. This is useful
    qz.appendHTML('<html><table border=1 style="font-size:10pt; font-face:\'Courier New\';"><tr><td>' + text + '</td></tr></table></html>');
 
    qz.printHTML();
-
-
-
 
    // Printing an existing HTML file
    qz.appendHTMLFile("../form.html");
@@ -128,7 +122,6 @@ Experimental support for appending printer-specific images by url and/or Base64.
   while (!qz.isDoneAppending()) {} // wait
   qz.append("\r\n"); 
   
-
   // Epson (ESCP):
   qz.appendImage("image.png", "ESCP");
   while (!qz.isDoneAppending()) {} // wait
