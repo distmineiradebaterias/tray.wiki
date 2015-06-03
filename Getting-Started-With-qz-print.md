@@ -17,13 +17,13 @@ This tutorial assumes you have already successfully completed the following task
 
    > **Note:** If you have QZ Tray installed, you _do NOT_ need to follow these instructions.  QZ Tray "just works."
 
-   * [How to - sample.html](https://github.com/klabarge/qz-tutorials/wiki/How-to---sample.html)
+   * [How to - sample.html](https://github.com/qzind/qz-print/wiki/How-to-sample.html)
 
 1. **Your printer is connected as a raw print queue on your workstation with the name "zebra" (this can be changed later).  Click on the appropriate link below for instructions.**
 
-   * [Setting Up a Raw Printer in Windows](https://github.com/klabarge/qz-tutorials/wiki/Setting-Up-A-Raw-Printer-in-Windows)
-   * [Setting Up a Raw Printer in OSX](https://github.com/klabarge/qz-tutorials/wiki/Setting-Up-A-Raw-Printer-in-OSX)
-   * [Setting Up a Raw Printer in Ubuntu Linux](https://github.com/klabarge/qz-tutorials/wiki/Setting-Up-A-Raw-Printer-in-Ubuntu-Linux)
+   * [Setting Up a Raw Printer in Windows](https://github.com/qzind/qz-print/wiki/Setting-Up-A-Raw-Printer-in-Windows)
+   * [Setting Up a Raw Printer in OSX](https://github.com/qzind/qz-print/wiki/Setting-Up-A-Raw-Printer-in-OSX)
+   * [Setting Up a Raw Printer in Ubuntu Linux](https://github.com/qzind/qz-print/wiki/Setting-Up-A-Raw-Printer-in-Ubuntu-Linux)
 
 
 When these two steps have been completed, please move on to the next part of this tutorial.
@@ -114,7 +114,7 @@ Depending on what type of printer you have, various functions can be used.
 
 1. **Raw Printing**
 
- The [Raw Printing Guide](https://github.com/klabarge/qz-tutorials/wiki/Raw-Printing) goes over how to do the following with a Raw Printer:
+ The [Raw Printing Guide]https://github.com/qzind/qz-print/wiki/Raw-Printing) goes over how to do the following with a Raw Printer:
 
  * Sending Raw Commands (Java / php)
  * Base64 Printing
@@ -126,7 +126,7 @@ Depending on what type of printer you have, various functions can be used.
 
 1. **PostScript Printing**
  
- The [PostScript Printing Guide](https://github.com/klabarge/qz-tutorials/wiki/PostScript-Printing) goes over how to do the following with a PostScript Printer:
+ The [PostScript Printing Guide](https://github.com/qzind/qz-print/wiki/PostScript-Printing) goes over how to do the following with a PostScript Printer:
 
  * Print to a File
  * HTML Printing
@@ -137,4 +137,4 @@ Depending on what type of printer you have, various functions can be used.
 
 ###Serial Communication
 
-1. If you would like to send and receive commands through a serial connection, please read the [Serial Communication](https://github.com/klabarge/qz-tutorials/wiki/Serial-Communication) tutorial.
+1. If you would like to send and receive commands through a serial connection, please read the [Serial Communication](https://github.com/qzind/qz-print/wiki/Serial-Communication) tutorial.
