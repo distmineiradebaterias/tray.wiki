@@ -1,6 +1,6 @@
 #Setting Up A Raw Printer in OSX
 
-This tutorial is for raw printers _only_. If unsure please see [What is Raw Printing?](https://github.com/qzind/qz-print/wiki/What-is-Raw-Printing%3F)
+This tutorial is for raw printers _only_. If unsure please see [What is Raw Printing?](What-is-Raw-Printing%3F)
 
 ##Background
 These steps will allow a USB or Network attached printer to receive raw commands through a Safari web browser on OSX. This will also work for any 64-bit capable browser, such as Firefox that can run Java applets. At the time of writing this, Chrome for OSX is 32-bit only and will not work with Oracle Java 1.7 64-bit runtime.
@@ -92,4 +92,4 @@ Safari must be configured to run the Applet in unrestricted mode or you will rec
 
    > **Note:** Some Safari updates have reported the above settings don't work.  If you've recently updated Safari and Java is blocked, change the settings to **"Block"**, then back to **"Allow Always"**.
 
-Continue to [Getting Started With qz-print](https://github.com/qzind/qz-print/wiki/Getting-Started-With-qz-print) for printing a test page from Safari.
+Continue to [Getting Started With qz-print](Getting-Started-With-qz-print) for printing a test page from Safari.
