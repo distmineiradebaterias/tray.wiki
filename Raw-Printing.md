@@ -1,6 +1,6 @@
 #Raw Printing
 
-The following code can be used for raw printing only.  If you are unsure what raw printing is, please refer to [What is Raw Printing?](https://github.com/qzind/qz-print/wiki/What-is-Raw-Printing%3F)
+The following code can be used for raw printing only.  If you are unsure what raw printing is, please refer to [What is Raw Printing?](What-is-Raw-Printing%3F)
 
 * [Sending Raw Commands (Java / php)](#sending-raw-commands-to-the-printer-in-javascript-and-php)
 * [Base64 Printing](base64-printing)
