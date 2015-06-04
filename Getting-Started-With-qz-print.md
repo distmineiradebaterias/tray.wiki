@@ -17,7 +17,7 @@ This tutorial assumes you have already successfully completed the following task
 
    > **Note:** If you have QZ Tray installed, you _do NOT_ need to follow these instructions.  QZ Tray "just works."
 
-   * [How to - sample.html](https://github.com/qzind/qz-print/wiki/How-to-sample.html)
+   * [How to - sample.html](How-to-sample)
 
 1. **Your printer is connected as a raw print queue on your workstation with the name "zebra" (this can be changed later).  Click on the appropriate link below for instructions.**
 
