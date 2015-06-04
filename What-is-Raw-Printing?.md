@@ -13,7 +13,7 @@ Raw Printing can be summarized as any text-based printing method.  This may be a
 For most printers, look for a technical specification or guide that refers to ZPL, EPL, ESCP, FGL, CPCL, EPCL.  Note, ZPLII, EPL2, ESC/POS are, for the most part, synonymous with their abbreviated counterparts.   If your printer specification lists *ESC/POS Emulation* or *ZPL Emulation*, then Raw Printing will also work.
 
 ###My web service provides a PDF... Can I print that?
-Yes, but not using Raw Printing.  First, check with your provider if they support one of the raw languages below.  If not, you may need to read [What is PostScript Printing?](https://github.com/qzind/qz-print/wiki/What-is-PostScript-Printing%3F)
+Yes, but not using Raw Printing.  First, check with your provider if they support one of the raw languages below.  If not, you may need to read [What is PostScript Printing?](What-is-PostScript-Printing%3F)
 
 ###Common Raw Printing Languages:
 * ZPL - Zebra Programming Language - *Widely popular in Shipping, Barcoding and Labeling*
@@ -36,7 +36,7 @@ Language not listed?  Unable to determine?  Please email support@qzindustries.co
 
 * Hex Printing, CHR Printing - Most Raw Printing Languages require the programmer to send commands using Hexadecimal Codes or ASCII Character codes.  Knowing this in advance and knowing some basic values (i.e. CHR[27] = &H1B = ESC) makes reading the programming guides much easier, especially ESCP guides.
 
-* NUL - The NUL character (i.e CHR[00], &H0, \0, \x00 or \u0000) breaks String values in the JavaScript language.  This is caused due to the way JavaScript internally stores Strings as NUL terminated byte arrays.  This is consistent across all web browsers.  QZ Industries has provided working alternatives.  Please see [Getting Started With qz-print](https://github.com/qzind/qz-print/wiki/Getting-Started-With-qz-print) for more information.
+* NUL - The NUL character (i.e CHR[00], &H0, \0, \x00 or \u0000) breaks String values in the JavaScript language.  This is caused due to the way JavaScript internally stores Strings as NUL terminated byte arrays.  This is consistent across all web browsers.  QZ Industries has provided working alternatives.  Please see [Getting Started With qz-print](Getting-Started-With-qz-print) for more information.
 
 
 ##Summary
