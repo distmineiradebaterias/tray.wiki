@@ -9,10 +9,8 @@ QZ Tray is a desktop version of the QZ Print application.  In anticipation of [c
 ###Installing QZ Tray (Windows)
 
 1. [Install Java 7 or higher](https://java.com/en/download) from Oracle's website.
-1. Download the installer from the link provided by QZ Industries Premium Support
 
- ![image](https://cloud.githubusercontent.com/assets/12505463/7975173/47b8cac4-0a39-11e5-9244-a125f53eda9f.png)
-
+1. Download the appropriate version for your operating system from the [qz website](https://qz.io/download/).
 1. Install, taking the defaults.
 
  ![image](https://cloud.githubusercontent.com/assets/12505463/7975186/6c833c04-0a39-11e5-9ca9-7b9faf3de561.png)
@@ -27,14 +25,15 @@ QZ Tray is a desktop version of the QZ Print application.  In anticipation of [c
 
 ###Running QZ Tray (Windows)
 
-1. QZ Tray should start automatically.
- * If it does not, start QZ Tray via **Start Menu Shortcut**
-
-  ![image](https://cloud.githubusercontent.com/assets/12505463/7975224/00a56a6a-0a3a-11e5-8e59-1d21971a444d.png)
-
-1. If QZ Tray is started correctly, an icon will appear in the **Windows System Tray**.
+1. If QZ Tray is installed correctly, an icon will appear in the **Windows System Tray**.
 
  ![image](https://cloud.githubusercontent.com/assets/12505463/7975243/41239558-0a3a-11e5-8bab-7b8935ebfacc.png)
+
+ > **Note:** The install dialogue box will _not_ close on its own.
+
+ ![image](https://cloud.githubusercontent.com/assets/12505463/7996105/07263c1e-0aeb-11e5-87d0-d8b7ed29fe7d.png)
+
+1. A desktop icon is not created by default.  To create one, right click the QZ Tray icon down in the tray.  Then, go to Advanced > Create Desktop shortcut
 
 ***
 
@@ -97,3 +96,11 @@ QZ Tray is a desktop version of the QZ Print application.  In anticipation of [c
  **Cause:** Some browsers block or warn about the non-secure access of resources when loading a page over HTTPS.
 
  **Resolution:** HTTPS is supported on versions 1.8.92 and higher so as long as it is install via the full Desktop installer, which configures the system for proper wss:// (compatible with HTTPS).
+
+***
+
+###Certificates
+
+1. If you have purchased a product key to generate a certificate,  navigate to https://qz.io/login/
+1. Enter in the product key and click **Sign In**
+
