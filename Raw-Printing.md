@@ -27,7 +27,7 @@ The following code can be used for raw printing only.  If you are unsure what ra
 
    1. Add HTML code for a **Print** button.  This button has already been provided in `sample.html`.
       ```html
-        <input type="button" onclick="print()" value="Print"></input>
+      <input type="button" onclick="print()" value="Print"></input>
       ```
    1. Test `print.html`
       * Load page in web browser and click **"Find Printer"** button.
@@ -85,36 +85,36 @@ With this function, you can send base64 encoded characters/raw commands to qz us
 1. Optional CHR() function for easier reading.
 
    ```js
-     function chr(i) {
-            return String.fromCharCode(i);
-     }
+   function chr(i) {
+      return String.fromCharCode(i);
+   }
    ```
 
 1. Open cash drawer (usually connected to printer via cable).
 
-  ```js
-    function openCashDrawer() {
-           qz.append(chr(27) + "\x70" + "\x30" + chr(25) + chr(25) + "\r");
-           qz.print();
-     }
-  ```
+   ```js
+   function openCashDrawer() {
+      qz.append(chr(27) + "\x70" + "\x30" + chr(25) + chr(25) + "\r");
+      qz.print();
+   }
+   ```
 
 1. Cut paper.
 
-  ```js
+   ```js
    function cutPaper() {
-          qz.append(chr(27) + chr(105));       // cut paper
+      qz.append(chr(27) + chr(105));       // cut paper
    }
-  ```
+   ```
 
 1. Basic font styling.
 
- ```js
-    function boldAndCenter() {
-         qz.append(chr(27) + chr(69) + "\r");  // bold on
-         qz.append(chr(27) + "\x61" + "\x31"); // center justify
-     }
- ```
+   ```js
+   function boldAndCenter() {
+      qz.append(chr(27) + chr(69) + "\r");  // bold on
+      qz.append(chr(27) + "\x61" + "\x31"); // center justify
+   }
+   ```
 
 ***
 
@@ -122,22 +122,22 @@ With this function, you can send base64 encoded characters/raw commands to qz us
 The ability to control spooling to the printer in batches (e.g. 5, 10, etc). This has advantages due to buffer limitation on certain printer models where submitting 100+ labels randomly stop in the middle of printing. In addition, some programmers have had success with using it for easier reprints.
 
    ```js
-    function print() {
+   function print() {
 
-       // Mark the end of a label, in this case  P1 plus a newline character
-       // qz-printknows to look for this and treat this as the end of a "page"
-       // for better control of larger spooled jobs (i.e. 50+ labels)
-       qz.setEndOfDocument("P1\n");
+      // Mark the end of a label, in this case  P1 plus a newline character
+      // qz-printknows to look for this and treat this as the end of a "page"
+      // for better control of larger spooled jobs (i.e. 50+ labels)
+      qz.setEndOfDocument("P1\n");
            
-       // The amount of labels to spool to the printer at a time. When
-       // qz-print counts this many `EndOfDocument`'s, a new print job will 
-       // automatically be spooled to the printer and counting will start
-       // over.
-       qz.setDocumentsPerSpool("10");      
+      // The amount of labels to spool to the printer at a time. When
+      // qz-print counts this many `EndOfDocument`'s, a new print job will 
+      // automatically be spooled to the printer and counting will start
+      // over.
+      qz.setDocumentsPerSpool("10");      
 
-       // Send characters/raw commands to printer
-       qz.print();
-    }
+      // Send characters/raw commands to printer
+      qz.print();
+   }
    ```
 
 ***
