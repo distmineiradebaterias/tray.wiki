@@ -215,7 +215,7 @@ This feature allows a raw file to be spooled directly to the printer.
 
 The ability to read the contents of an XML file containing Base64 encoded commands and send these commands to the printer. The function requires two parameters, the URL of the XML file and the tagname containing the Base64 encoded text.
 
-```js
+   ```js
    function printXML() {
       // Appends the contents of an XML file from a SOAP response, etc.
       // a valid relative URL or a valid complete URL is required for the XML
