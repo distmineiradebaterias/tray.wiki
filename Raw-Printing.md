@@ -10,24 +10,20 @@ The following code can be used for raw printing only.  If you are unsure what ra
 * [File Printing](#file-printing)
 * [XML Printing](#xml-printing)
 
-### Sending Raw Commands to the Printer in JavaScript and php
+### Raw Commands
 
 1. **JavaScript**
 
    1. Insert (or modify) this JavaScript code to send commands to the printer.  This button has already been provided in `sample.html`
       ```js
       function print() {
-        // Send characters/raw commands to applet using "append"
-        // Hint:  Carriage Return = \r, New Line = \n, Escape Double Quotes= \"
-        qz.append("A37,503,0,1,2,3,N,QZ-PRINT TEST PRINT\n");
-
-        // Send characters/raw commands to printer
-        qz.print();
+         qz.append("A37,503,0,1,2,3,N,QZ-PRINT TEST PRINT\n");
+         qz.print();
        }
       ```
   _See also sample.html section_ `print()`.
 
-    > **Note:** The raw commands provided in the sample are not intended for use with your printer, they're provided as an example.
+    > **Note:** The raw commands provided in the sample may not work with your printer.  Please reference your printer's programming guide for more information.
 
    1. Add HTML code for a **Print** button.  This button has already been provided in `sample.html`.
       ```html
@@ -37,20 +33,32 @@ The following code can be used for raw printing only.  If you are unsure what ra
       * Load page in web browser and click **"Find Printer"** button.
       * Click **"Print"** button.
 
-1. **php Printing**
+1. **php**
 
   1. If you would rather use php, replace print() function with this code:
   
+   #####Using echo
    ```php
-            function print() {
-         // Uses the php `"echo"` function in conjunction with qz-print `"append"` function
-         // This assumes you have already assigned a value to `"$commands"` with php
+      ?>
+      function print() {
          qz.append(<?php echo $commands; ?>);
-
-         // Send characters/raw commands to printer
          qz.print();
       }
    ```
+
+   #####Using a dedicated php file
+   ```php
+      ?>
+      function print() {
+         qz.appendFile("http://mydomain/myfile.php");
+      }
+      
+      function qzDoneAppending() {
+         qz.print();
+      }
+   ```
+
+   
 
 ***
 
@@ -60,11 +68,10 @@ With this function, you can send base64 encoded characters/raw commands to qz us
 
    ```js
        function print() {
-       qz.append64("SEVMTE8hICBZT1UgQVJFIFJFQURJTkcgQSBERUNPREVE");
-       qz.append64("IEJBU0U2NCBNRVNTQUdFIFNFTlQgRlJPTSBKWkVCUkEu");
+          qz.append64("SEVMTE8hICBZT1UgQVJFIFJFQURJTkcgQSBERUNPREVE");
+          qz.append64("IEJBU0U2NCBNRVNTQUdFIFNFTlQgRlJPTSBKWkVCUkEu");
 
-       // Send characters/raw commands to printer
-       qz.print();
+          qz.print();
       }
    ```
 
