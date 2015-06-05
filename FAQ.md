@@ -10,7 +10,7 @@
 
  **Web Browser:** Internet Explorer, Chrome, Firefox
 
- **Java Version:** 
+ **Java Version:** 1.7 or higher
 
 ###How much does qz-tray cost?
  * The cost of a certificate for qz-tray is $312 annually.  The certificate is valid for one year and must be repurchased.
