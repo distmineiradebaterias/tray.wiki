@@ -5,7 +5,7 @@ Since version 1.6.0, You can send and receive data using the jSSC plugin (requir
    // List serial ports
    qz.findPorts();
 
-   function jzebraDoneFindingPorts() {
+   function qzDoneFindingPorts() {
       var ports = qz.getPorts().split(",");
       for (p in ports) {
          alert(ports[p]);
@@ -16,7 +16,7 @@ Since version 1.6.0, You can send and receive data using the jSSC plugin (requir
    // Open a serial port
    qz.openPort("COM1"); //Can be dev/ttyS0, /dev/ttyUSB0, depending on platform
       
-   function jzebraDoneOpeningPort(portName) {
+   function qzDoneOpeningPort(portName) {
       alert("Port [" + portName +  "] is open!");
    }
 
@@ -35,7 +35,7 @@ Since version 1.6.0, You can send and receive data using the jSSC plugin (requir
       
       
    // Retrieve serial response (automatically called)
-   function jzebraSerialReturned(portName, data) {
+   function qzSerialReturned(portName, data) {
       alert("Port [" + portName + "] returned data:\n\t" + data);
    }
       
@@ -43,5 +43,5 @@ Since version 1.6.0, You can send and receive data using the jSSC plugin (requir
    // Close a serial port
    qz.closePort("COM1"); //Can be dev/ttyS0, /dev/ttyUSB0, depending on platform
       
-   function jzebraDoneClosingPort(portName) {
+   function qzDoneClosingPort(portName) {
       alert("Port [" + portName +  "] is open!");
