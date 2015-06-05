@@ -45,3 +45,4 @@ Since version 1.6.0, You can send and receive data using the jSSC plugin (requir
       
    function qzDoneClosingPort(portName) {
       alert("Port [" + portName +  "] is open!");
+   }
