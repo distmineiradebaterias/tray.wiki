@@ -19,4 +19,4 @@
  * Yes, installation of a new version will succeed even if an older version is present and or running.
 
 ###Does qz-tray support SSL?
- * Yes, qz-tray currently supports SSL in Chrome, Internet Explorer, and Firefox.  Mac and Linux browsers are currently being tested.
+ * Yes, qz-tray currently supports SSL in Chrome, Internet Explorer, and Firefox on Windows, Mac and Ubuntu
