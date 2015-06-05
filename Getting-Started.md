@@ -42,20 +42,17 @@ qz-print's parameters are set through JavaScript commands.
 
 1. Insert (or modify) the JavaScript code to search for a printer named "zebra".  The printer name can be anything you wish (ie. "Epson", "Citizen", "Generic", "BOCA", etc.).
 
-    ```javascript 
-	function findPrinter(name) {
-			// Searches for locally installed printer with specified name
-			qz.findPrinter(p.value);
+   ```javascript 
+   function findPrinter(name) {
+      qz.findPrinter(p.value);
       }
 
-                // Automatically gets called when "qz.findPrinter()" is finished.
-		function qzDoneFinding() {
-			var printer = qz.getPrinter();
+   function qzDoneFinding() {
+      var printer = qz.getPrinter();
 			
-			// Alert the printer name to user
-			alert(printer !== null ? 'Printer found: "' + printer + 
-				'" after searching for "' + p.value + '"' : 'Printer "' + 
-				p.value + '" not found.');
+      alert(printer !== null ? 'Printer found: "' + printer + 
+      '" after searching for "' + p.value + '"' : 'Printer "' + 
+      p.value + '" not found.');
 		}
     ```
     * See also `sample.html` section `findPrinter()`
@@ -75,33 +72,6 @@ qz-print's parameters are set through JavaScript commands.
     In the image below, "XPS" was searched and successfully detected by the script.
 
      ![image](https://cloud.githubusercontent.com/assets/12505463/7828598/803863a0-0403-11e5-8c79-fce9284beb70.png)
-
- **Java Console Output:**
-
-    ```
-     CacheEntry[file:/C:/Users/Kyle/Desktop/qz/qz-print/dist/qz-print_jnlp.jnlp]: updateAvailable=false,lastModified=Thu Aug 07 14:17:14 EDT 2014,length=1938
-CacheEntry[file:/C:/Users/Kyle/Desktop/qz/qz-print/dist/qz-print.jar]: updateAvailable=false,lastModified=Thu Aug 07 14:17:13 EDT 2014,length=111770
-May 27, 2015 12:20:42 AM qz.LogIt log
-INFO: QZ-PRINT 1.8.7
-May 27, 2015 12:20:42 AM qz.LogIt log
-INFO: ===== JAVASCRIPT LISTENER THREAD STARTED =====
-May 27, 2015 12:20:42 AM qz.LogIt log
-INFO: Successfully called JavaScript function
-    setTimeout(qzReady(), 0)
-May 27, 2015 12:21:02 AM qz.LogIt log
-INFO: ===== SEARCHING FOR PRINTER =====
-May 27, 2015 12:21:03 AM qz.LogIt log
-INFO: Found 8 attached printers.
-May 27, 2015 12:21:03 AM qz.LogIt log
-INFO: Printer specified: \Qxps\E
-May 27, 2015 12:21:03 AM qz.LogIt log
-INFO: Printer name match: Microsoft XPS Document Writer
-May 27, 2015 12:21:03 AM qz.LogIt log
-INFO: Using best match: Microsoft XPS Document Writer
-May 27, 2015 12:21:03 AM qz.LogIt log
-INFO: Successfully called JavaScript function
-    setTimeout(qzDoneFinding(), 0)
-```
 
 ***
 
