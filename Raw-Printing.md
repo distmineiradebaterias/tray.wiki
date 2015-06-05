@@ -149,7 +149,7 @@ The ability to control spooling to the printer in batches (e.g. 5, 10, etc). Thi
 
 ###Special Characters
 
-If special ascii, chr, hex or escape characters need to be printed, use the char code, or the "\x" notation. Note, the "NUL" character, or "\x00" is not supported in JavaScript, so appendHex() is needed.
+If special ASCII, CHR, hex or escape characters need to be printed, use the char code, or the `\x` notation. Note, the `NUL`character (i.e. `\x00`) is not supported in JavaScript, so `appendHex(...)` is needed.
 
  ```js
   function print() {
