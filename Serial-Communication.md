@@ -1,7 +1,7 @@
 ###Serial Communication
 Since version 1.6.0, You can send and receive data using the jSSC plugin (requires /dist/lib/jssc_qz.jar).
 
-```js
+   ```js
    // List serial ports
    qz.findPorts();
 
