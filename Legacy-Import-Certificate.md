@@ -1,4 +1,4 @@
-#How to - sample.html
+#Importing the free certificate
 
 This tutorial will demonstrate how to import the certificate that is given with the qz applet into Java, and how to properly load the applet within the browser. These steps will allow the sample.html page to properly display.
 
