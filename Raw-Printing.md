@@ -15,12 +15,12 @@ The following code can be used for raw printing only.  If you are unsure what ra
 1. **JavaScript**
 
    1. Insert (or modify) this JavaScript code to send commands to the printer.  This button has already been provided in `sample.html`
-      ```js
-      function print() {
-         qz.append("A37,503,0,1,2,3,N,QZ-PRINT TEST PRINT\n");
-         qz.print();
-       }
-      ```
+   ```js
+   function print() {
+      qz.append("A37,503,0,1,2,3,N,QZ-PRINT TEST PRINT\n");
+      qz.print();
+   }
+   ```
   _See also sample.html section_ `print()`.
 
     > **Note:** The raw commands provided in the sample may not work with your printer.  Please reference your printer's programming guide for more information.
