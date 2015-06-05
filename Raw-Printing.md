@@ -27,7 +27,7 @@ The following code can be used for raw printing only.  If you are unsure what ra
 
    1. Add HTML code for a **Print** button.  This button has already been provided in `sample.html`.
       ```html
-        <input type=button onClick="print()" value="Print"><br><br>
+        <input type="button" onclick="print()" value="Print"></input>
       ```
    1. Test `print.html`
       * Load page in web browser and click **"Find Printer"** button.
