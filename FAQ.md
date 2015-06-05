@@ -13,7 +13,7 @@
  **Java Version:** 
 
 ###How much does qz-tray cost?
- * The cost of a certificate for qz-tray is $300 annually.  The certificate is valid for one year and must be repurchased.
+ * The cost of a certificate for qz-tray is $312 annually.  The certificate is valid for one year and must be repurchased.
 
 ###Can a new version be installed on top of an old version?
  * Yes, installation of a new version will succeed even if an older version is present and or running.
