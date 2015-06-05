@@ -26,9 +26,9 @@ The following code can be used for raw printing only.  If you are unsure what ra
     > **Note:** The raw commands provided in the sample may not work with your printer.  Please reference your printer's programming guide for more information.
 
    1. Add HTML code for a **Print** button.  This button has already been provided in `sample.html`.
-      ```html
-      <input type="button" onclick="print()" value="Print"></input>
-      ```
+   ```html
+   <input type="button" onclick="print()" value="Print"></input>
+   ```
    1. Test `print.html`
       * Load page in web browser and click **"Find Printer"** button.
       * Click **"Print"** button.
@@ -131,7 +131,6 @@ The ability to control spooling to the printer in batches (e.g. 5, 10, etc). Thi
       */
       qz.setEndOfDocument("P1\n");
            
-      
       /*
       The amount of labels to spool to the printer at a time. When
       qz-print counts this many `EndOfDocument`'s, a new print job will 
@@ -151,8 +150,8 @@ The ability to control spooling to the printer in batches (e.g. 5, 10, etc). Thi
 
 If special ASCII, CHR, hex or escape characters need to be printed, use the char code, or the `\x` notation. Note, the `NUL`character (i.e. `\x00`) is not supported in JavaScript, so `appendHex(...)` is needed.
 
- ```js
-  function print() {
+   ```js
+   function print() {
      // Appends CHR(27) + CHR(29) using `"fromCharCode"` function
      qz.append(String.fromCharCode(27) + String.fromCharCode(29));
 
@@ -161,12 +160,12 @@ If special ASCII, CHR, hex or escape characters need to be printed, use the char
 
      // Send characters/raw commands to printer
      qz.print();
-      }
- ```
+   }
+   ```
 
 ***
 
- ```js
+   ```js
    // Force special DOS/Win characters on UNIX/Linux
    qz.setEncoding("cp866");       // or
    qz.setEncoding("cp1252");
@@ -178,18 +177,18 @@ If special ASCII, CHR, hex or escape characters need to be printed, use the char
    // Force MS/DOS Western Europe  (i.e. "Maçã")
    qz.setEncoding("850");
 
- ```
+   ```
 
 ***
 
-```js
- // Submitted via Simon on mailing list jzebra-users@googlegroups.com
- // Print GBP '£' sign using ESC/P
- // First change code page to UK
- qz.appendHex("x1Bx52x03");
- // Then just use '#' where you want your E
- qz.append("#5.00");
-```
+   ```js
+   // Submitted via Simon on mailing list jzebra-users@googlegroups.com
+   // Print GBP '£' sign using ESC/P
+   // First change code page to UK
+   qz.appendHex("x1Bx52x03");
+   // Then just use '#' where you want your E
+   qz.append("#5.00");
+   ```
 
 ***
 
@@ -197,15 +196,15 @@ If special ASCII, CHR, hex or escape characters need to be printed, use the char
 
 This feature allows a raw file to be spooled directly to the printer.
 
-```js
- function printFile() {
-         if (qz != null) {
-            // Using qz-print's "appendFile()" function, a file containg your raw EPL/ZPL
-            // can be sent directly to the printer
-            // Example: 
-            //     qz.appendFile("http://yoursite/zpllabel.txt"); // ...etc
-            qz.appendFile(window.location.href + "/../zpl.txt");
-            qz.print();
+   ```js
+   function printFile() {
+      if (qz != null) {
+      /* Using qz-print's "appendFile()" function, a file containg your raw EPL/ZPL
+         can be sent directly to the printer
+         Example: 
+         qz.appendFile("http://yoursite/zpllabel.txt"); // ...etc */
+         qz.appendFile(window.location.href + "/../zpl.txt");
+         qz.print();
          }
    }
 ```
