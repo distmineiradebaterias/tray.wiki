@@ -39,16 +39,19 @@ The following code can be used for raw printing only.  If you are unsure what ra
   
    #####Using echo
    ```php
-      ?>
+   <?php ?>
+   <script>
       function print() {
          qz.append(<?php echo $commands; ?>);
          qz.print();
       }
+   </script>
    ```
 
    #####Using a dedicated php file
    ```php
-      ?>
+   <?php ?>
+   <script>
       function print() {
          qz.appendFile("http://mydomain/myfile.php");
       }
@@ -56,6 +59,7 @@ The following code can be used for raw printing only.  If you are unsure what ra
       function qzDoneAppending() {
          qz.print();
       }
+   </script>
    ```
 
    
@@ -67,12 +71,11 @@ The following code can be used for raw printing only.  If you are unsure what ra
 With this function, you can send base64 encoded characters/raw commands to qz using "append64".  This will automatically convert provided base64 encoded text into text/ascii/bytes, etc.
 
    ```js
-       function print() {
-          qz.append64("SEVMTE8hICBZT1UgQVJFIFJFQURJTkcgQSBERUNPREVE");
-          qz.append64("IEJBU0U2NCBNRVNTQUdFIFNFTlQgRlJPTSBKWkVCUkEu");
-
-          qz.print();
-      }
+   function print() {
+      qz.append64("SEVMTE8hICBZT1UgQVJFIFJFQURJTkcgQSBERUNPREVE");
+      qz.append64("IEJBU0U2NCBNRVNTQUdFIFNFTlQgRlJPTSBKWkVCUkEu");
+      qz.print();
+   }
    ```
 
 ***
@@ -81,11 +84,11 @@ With this function, you can send base64 encoded characters/raw commands to qz us
 
 1. Optional CHR() function for easier reading.
 
-  ```js
-    function chr(i) {
-           return String.fromCharCode(i);
-    }
-  ```
+   ```js
+     function chr(i) {
+            return String.fromCharCode(i);
+     }
+   ```
 
 1. Open cash drawer (usually connected to printer via cable).
 
