@@ -73,4 +73,4 @@ If you see the certificate Tres Finocchario you have successfully imported the c
 
     ![image](https://cloud.githubusercontent.com/assets/12505463/7927402/4f9a8788-08ad-11e5-9828-5fc31d112014.png)
 
-That's it.  At this point, the applet is properly running in your browser and you are ready to move on to [Getting Started with qz print](Getting-Started-With-qz-print), which demonstrates the code behind qz-print.
+That's it.  At this point, the applet is properly running in your browser and you are ready to move on to [Getting Started with QZ Print](Getting-Started), which demonstrates the code behind qz-print.
