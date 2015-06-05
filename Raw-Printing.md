@@ -4,7 +4,7 @@ The following code can be used for raw printing only.  If you are unsure what ra
 
 * [Sending Raw Commands (Java / php)](#sending-raw-commands-to-the-printer-in-javascript-and-php)
 * [Base64 Printing](base64-printing)
-* [Epson/Citizen ESC/P Printing](#epsoncitizen-escp-printing)
+* [ESC/P Printing](#escp-printing)
 * [Advanced Print Spooling](#advanced-print-spooling)
 * [Special Characters](#special-characters)
 * [File Printing](#file-printing)
