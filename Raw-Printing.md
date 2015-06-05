@@ -6,7 +6,7 @@ The following code can be used for raw printing only.  If you are unsure what ra
 * [Base64 Printing](base64-printing)
 * [Epson/Citizen ESC/P Printing](#epsoncitizen-escp-printing)
 * [Advanced Print Spooling](#advanced-print-spooling)
-* [Print Special Characters](#printing-special-characters)
+* [Special Characters](#special-characters)
 * [File Printing](#file-printing)
 * [XML Printing](#xml-printing)
 
@@ -147,7 +147,7 @@ The ability to control spooling to the printer in batches (e.g. 5, 10, etc). Thi
 
 ***
 
-###Printing Special Characters
+###Special Characters
 
 If special ascii, chr, hex or escape characters need to be printed, use the char code, or the "\x" notation. Note, the "NUL" character, or "\x00" is not supported in JavaScript, so appendHex() is needed.
 
