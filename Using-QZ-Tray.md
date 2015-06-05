@@ -1,7 +1,5 @@
 #Using QZ Tray
 
-_QZ Tray is still being tested.  It is offered in beta form only, and on a per-request basis._
-
 ###Background
 
 QZ Tray is a desktop version of the QZ Print application.  In anticipation of [changes in Google Chrome](http://blog.chromium.org/2014/11/the-final-countdown-for-npapi.html) (dropping support of NPAPI), the QZ Print plugin now offers desktop support via the QZ Tray desktop application beta.
