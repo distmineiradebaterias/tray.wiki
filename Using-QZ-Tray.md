@@ -104,3 +104,11 @@ QZ Tray is a desktop version of the QZ Print application.  In anticipation of [c
 1. If you have purchased a product key to generate a certificate,  navigate to https://qz.io/login/
 1. Enter in the product key and click **Sign In**
 
+ > **Note:** Make sure there are no blank spaces before or after the product key.
+
+1. Once signed in, you are given two options.  Select QZ Tray.
+
+ ![image](https://cloud.githubusercontent.com/assets/12505463/7996882/6ba55a32-0af3-11e5-9250-68177aeae6b0.png)
+
+
+
