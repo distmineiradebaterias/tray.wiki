@@ -80,8 +80,8 @@ With this function, you can send base64 encoded characters/raw commands to qz us
 
 ***
 
-###Epson/Citizen ESC/P Printing
-
+###ESC/P Printing
+####Epson, Citizen, Star, Bixolon
 1. Optional CHR() function for easier reading.
 
    ```js
