@@ -12,14 +12,11 @@ Since version 1.6.0, You can send and receive data using the jSSC plugin (requir
       }
    }
 
- 
-   // Open a serial port
    qz.openPort("COM1"); //Can be dev/ttyS0, /dev/ttyUSB0, depending on platform
       
    function qzDoneOpeningPort(portName) {
       alert("Port [" + portName +  "] is open!");
    }
-
 
    // Send serial data
    // Beggining and ending patterns that signify port has responded
@@ -39,8 +36,6 @@ Since version 1.6.0, You can send and receive data using the jSSC plugin (requir
       alert("Port [" + portName + "] returned data:\n\t" + data);
    }
       
-       
-   // Close a serial port
    qz.closePort("COM1"); //Can be dev/ttyS0, /dev/ttyUSB0, depending on platform
       
    function qzDoneClosingPort(portName) {
