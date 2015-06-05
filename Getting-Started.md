@@ -8,18 +8,15 @@ This is possible by using JavaScript to talk to Java through the "Applet" interf
 
 This tutorial assumes you have already successfully completed the following tasks:
 
-1. **qz-print is installed / extracted and is working properly in the web browser.  If this is not the case, please navigate to one of the following and install qz print.**
+1. QZ Tray is installed and is working properly in the web browser
 
-   * [Free Version](http://www.qzindustries.com/download)
-   * [Premium Version](http://www.qzindustries.com/BuyNow)
+   * [Download QZ Tray](https://qz.io/download)
 
-  If you are having trouble getting qz-print to load properly, follow the tutorial below:
+   Legacy Users:  If you are not using QZ Tray and having trouble getting qz-print to load properly, follow the tutorial below:
 
-   > **Note:** If you have QZ Tray installed, you _do NOT_ need to follow these instructions.  QZ Tray "just works."
+   * [Legacy Import Certificate](Legacy-Import-Certificate)
 
-   * [How to - sample.html](How-to-sample.html)
-
-1. **Your printer is connected as a raw print queue on your workstation with the name "zebra" (this can be changed later).  Click on the appropriate link below for instructions.**
+1. Your printer is connected as a raw print queue on your workstation with the name "zebra" (this can be changed later).  Click on the appropriate link below for instructions.
 
    * [Setting Up a Raw Printer in Windows](Setting-Up-A-Raw-Printer-in-Windows)
    * [Setting Up a Raw Printer in OSX](Setting-Up-A-Raw-Printer-in-OSX)
