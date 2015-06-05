@@ -1,3 +1,5 @@
+See also [README.md](../blob/1.9/README.md)
+
 ##Install Dependencies##
 
 ####OS X####
