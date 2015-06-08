@@ -1,11 +1,7 @@
 ##Install Dependencies
 
-###Objective
-  * Install dependencies necessary for compiling QZ Tray on
-    * [Windows](#Windows)
-    * [Mac](#Mac)
-    * [Ubuntu](#Ubuntu)
-  * Access the source code repository using git
+###Objectives
+This tutorial is for installing the dependencies necessary for compiling QZ Tray on [Windows](#Windows), [Mac](#Mac) (Homebrew) or [Ubuntu](#Ubuntu) and [accessing the source code repository](#clone-source-code) using git.
 
 ---
 
