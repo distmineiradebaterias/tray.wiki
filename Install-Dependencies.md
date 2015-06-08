@@ -1,5 +1,5 @@
 ##Objective
-This tutorial is for installing the dependencies necessary for compiling QZ Tray on **[Windows](#Windows)**, **[Mac](#Mac)** or **[Ubuntu](#Ubuntu)** and **[accessing the source code repository](#Clone-Source-Code)** using git.
+This tutorial is for installing the dependencies necessary for compiling QZ Tray on **[Windows](#Windows)**, **[Mac](#Mac)** or **[Ubuntu](#Ubuntu)** and **[accessing the source code repository](#Clone-Source-Code)** using git.  To compile, see separate [compiling](Compiling) tutorial.
 
 ##Install Dependencies
 
@@ -59,3 +59,8 @@ git clone -b 1.9 https://github.com/qzind/qz-print
 
  > **Note:** This will clone the source code for the `1.9` branch of the software.
 
+---
+
+##Compile
+
+ 1.  See separate [compiling](Compiling) tutorial.
