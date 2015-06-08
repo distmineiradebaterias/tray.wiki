@@ -1,9 +1,9 @@
-#Objective
+##Objective
 This tutorial is for installing the dependencies necessary for compiling QZ Tray on **[Windows](#Windows)**, **[Mac](#Mac)** or **[Ubuntu](#Ubuntu)** and **[accessing the source code repository](#clone-source-code)** using git.
 
-#Install Dependencies
+##Install Dependencies
 
-##Windows
+####Windows
  1. Install **JDK 7** or higher:
 
    http://www.oracle.com/technetwork/java/javase/downloads/
@@ -20,9 +20,9 @@ This tutorial is for installing the dependencies necessary for compiling QZ Tray
 
    https://git-scm.com/download/win
 
----
 
-##Mac
+
+####Mac
 
  1. Install **JDK 7** or higher via: http://www.oracle.com/technetwork/java/javase/downloads/
  
@@ -37,9 +37,9 @@ ruby -e "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/master/
 brew install git ant
 ```
 
----
 
-##Ubuntu
+
+####Ubuntu
 
  1. Install **all dependencies** (jdk, ant, nsis, makeself) via:
 
@@ -49,7 +49,7 @@ sudo apt-get install git openjdk-7-jdk ant nsis makeself
 
 ---
 
-#Clone Source Code
+##Clone Source Code
 
  1. Clone the repository:
 
