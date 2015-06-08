@@ -116,6 +116,12 @@ QZ Tray is a desktop version of the QZ Print application.  In anticipation of [c
 
     ![image](https://cloud.githubusercontent.com/assets/12505463/8027251/4893ef74-0d62-11e5-82e7-eb9f091e714a.png)
 
+1. After a few seconds a new field will appear at the bottom of the page.  Download the public key, private key, and certificate.
 
+    ![image](https://cloud.githubusercontent.com/assets/12505463/8027846/bb5af560-0d6d-11e5-97ff-5b94756fcde4.png)
+
+ * **Private Key:** Needed for signing messages.  This allows silent printing.
+ * **Public Key:** Not needed for printing, but is used to request new certificates.
+ * **Certificate:** Used on page load for silent printing.
 
 
