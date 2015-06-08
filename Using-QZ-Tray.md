@@ -31,7 +31,7 @@ QZ Tray is a desktop version of the QZ Print application.  In anticipation of [c
 
  ![image](https://cloud.githubusercontent.com/assets/12505463/7996105/07263c1e-0aeb-11e5-87d0-d8b7ed29fe7d.png)
 
-1. A desktop icon is not created by default.  To create one, right click the QZ Tray icon down in the tray.  Then, go to Advanced > Create Desktop shortcut
+1. A desktop icon is not created by default.  To create one, right click the QZ Tray icon down in the tray.  Then, go to **Advanced > Create Desktop shortcut**
 
 ***
 
