@@ -108,5 +108,14 @@ QZ Tray is a desktop version of the QZ Print application.  In anticipation of [c
 
  ![image](https://cloud.githubusercontent.com/assets/12505463/7996882/6ba55a32-0af3-11e5-9250-68177aeae6b0.png)
 
+1. At the next screen you have the ability to generate a CSR (Certificate Signing Request) and a public/private key pair.
+
+ You may already have a CSR and/or a public/private key pair.  If that is the case, you can upload both of these at this screen.
+
+1. Fill in the required fields and hit **Submit request**
+
+    ![image](https://cloud.githubusercontent.com/assets/12505463/8027251/4893ef74-0d62-11e5-82e7-eb9f091e714a.png)
+
+
 
 
