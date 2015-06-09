@@ -25,6 +25,8 @@ To compile, see separate [compiling](Compiling) tutorial.
 
 
 ####Mac
+ 
+ 1. Install command line tools for OS X (installation methods vary)
 
  1. Install **JDK 7** or higher via: http://www.oracle.com/technetwork/java/javase/downloads/
  
