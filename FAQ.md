@@ -14,13 +14,14 @@
 
  * **Operating System**
 
-   | Operating System  | Minimum Version             |
-   | ------------------|-----------------------------|
-   | Apple OS X        | OS X 10.7 "Lion" or higher  |
-   | Microsoft Windows | Windows XP or higher*       |
-   | Linux             | Ubuntu 12.04 or higher      |
+   | Operating System  | Minimum Version                |
+   | ------------------|--------------------------------|
+   | Apple OS X        | OS X 10.7 Lion or higher*      |
+   | Microsoft Windows | Windows XP or higher*         |
+   | Linux             | Ubuntu 12.04 Precise or higher |
 
-   *Windows XP requires manual certificate installation, prompted at install time.
+   \*Safari 5.1.7 is bundled with Lion but is not supported.  Alternate browser required.
+   \*Windows XP requires manual certificate installation; Will prompt at install time.
 
  * **Web Browser**
 
