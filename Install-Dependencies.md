@@ -26,24 +26,24 @@ To compile, see separate [compiling](Compiling) tutorial.
 
 ####Mac
 
- 1. Install XCode through the App Store (or manually if needed)
  1. Install **JDK 7** or higher via: http://www.oracle.com/technetwork/java/javase/downloads/
  
  1. Install **homebrew** via:
 
  ```bash
-ruby -e "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/master/install)"
-```
- 1. Install **git, ant** dependencies via:
+ ruby -e "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/master/install)"
+ ```
+
+ 1. Install **ant** dependencies via:
 
  ```bash
-# Install command line tools
-sudo xcode-select --install
-sudo xcodebuild -license
+ # Install ant
+ brew install ant
+ ```
 
-# Install git and ant
-brew install git ant
-```
+ 1. Install **git**:
+
+   https://git-scm.com/download/mac
 
 
 
