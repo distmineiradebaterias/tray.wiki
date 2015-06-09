@@ -21,7 +21,7 @@
    | Linux             | Ubuntu 12.04 Precise or higher |
 
    \*Safari 5.1.7 is bundled with Lion but is not supported.  Alternate browser required.
-   \*Windows XP requires manual certificate installation; Will prompt at install time.
+   \*Windows XP requires manual certificate installation. Will prompt at install time.
 
  * **Web Browser**
 
