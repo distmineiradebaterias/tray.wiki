@@ -26,7 +26,7 @@
 
    | Web Browser       | Minimum Version             |
    |-------------------|-----------------------------|
-   | Safari            | Safari 7 or higher*         |
+   | Safari            | Safari 6.0.3 or higher      |
    | Firefox           | Firefox 31 or higher*       |
    | Chrome            | Chrome 31 or higher         |
    | Internet Explorer | IE 10 or higher*            |
