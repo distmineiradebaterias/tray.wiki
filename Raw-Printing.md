@@ -66,6 +66,10 @@ The following code can be used for raw printing only.  If you are unsure what ra
 
 ***
 
+###ZPL printing
+
+[ZPL sample commands](https://gist.github.com/tresf/453ab510f13a08de1560)
+
 ###Base64 printing
 
 With this function, you can send base64 encoded characters/raw commands to qz using "append64".  This will automatically convert provided base64 encoded text into text/ascii/bytes, etc.
