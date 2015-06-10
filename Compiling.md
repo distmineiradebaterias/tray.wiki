@@ -4,7 +4,7 @@
 
  2. Pull in the latest source code
  ```bash
- cd qz-print/qz-print
+ cd qz-print
  git pull
  ```
  
