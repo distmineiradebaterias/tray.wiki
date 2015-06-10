@@ -29,8 +29,7 @@ QZ Print allows printing to a physical file. This is useful for bypassing printe
 
 1. QZ Print can print advanced HTML components by rendering an HTML component to an image using the html2canvas jQuery plugin (bundled in the /dist/js folder).
 
-   ```
-   // HTML
+   ```html
    <body id="content" bgcolor="#FFF380"> ... 
    <canvas id="hidden_screenshot" style="display:none;" /> ...
 
