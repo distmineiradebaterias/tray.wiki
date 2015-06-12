@@ -2,7 +2,9 @@
 
 This is a tutorial for web developers to add a web applet to your page capable of sending raw commands to your printer.  This is common for Barcodes, Thermal Printing, Point-Of-Sales (POS), and other commercial/industry purposes.
 
-This is possible by using JavaScript to talk to Java through the "Applet" interface that is provided by all major web browsers.
+This is possible by using JavaScript to talk to QZ using websockets which is provided by all major web browsers.
+
+> **Note:** Legacy version of the software used the Java Applet technology which as since been disabled in Google Chrome.  These legacy versions are still supported, but won't work in Chrome after September 2015.  More details here:  https://qz.io/qztray/
 
 ##Preliminary Steps
 
