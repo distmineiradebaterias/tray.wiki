@@ -47,15 +47,15 @@ qz-print's parameters are set through JavaScript commands.
    ```javascript 
    function findPrinter(name) {
       qz.findPrinter(p.value);
-      }
+   }
 
    function qzDoneFinding() {
-      var printer = qz.getPrinter();
-			
-      alert(printer !== null ? 'Printer found: "' + printer + 
-      '" after searching for "' + p.value + '"' : 'Printer "' + 
-      p.value + '" not found.');
-		}
+      if (qz.getPrinter()) {
+         alert("Printer " + qz.getPrinter() + " found.");
+      } else {
+         alert("Printer not found.");
+      }
+    }
     ```
     * See also `sample.html` section `findPrinter()`
 
