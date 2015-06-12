@@ -4,7 +4,7 @@ This is a tutorial for web developers to add a plugin to your web page capable o
 
 This is possible by using JavaScript to talk to the QZ Tray or QZ Print software using techniques supported provided by all major web browsers and all major Desktop operating systems.
 
-> **Note:** Legacy version of the software used the Java Applet technology which as since been disabled in Google Chrome.  These legacy versions are still supported, but won't work in Chrome after September 2015 due to the removal of NPAPI from the Google Chrome we browser.  More details about this change are here:  https://qz.io/qztray/
+> **Note:** Legacy version of the software used the Java Applet technology which has since been disabled in Google Chrome.  These legacy versions are still supported, but won't work in Chrome after September 2015 due to the removal of NPAPI from the Google Chrome we browser.  More details about this change are here:  https://qz.io/qztray/
 
 ##Preliminary Steps
 
