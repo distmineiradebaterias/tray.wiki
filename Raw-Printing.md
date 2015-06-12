@@ -3,7 +3,7 @@
 The following code can be used for raw printing only.  If you are unsure what raw printing is, please refer to [What is Raw Printing?](What-is-Raw-Printing%3F)
 
 * [Sending Raw Commands (Java / php)](#sending-raw-commands-to-the-printer-in-javascript-and-php)
-* [Base64 Printing](base64-printing)
+* [Base64 Printing](#base64-printing)
 * [ESC/P Printing](#escp-printing)
 * [Advanced Print Spooling](#advanced-print-spooling)
 * [Special Characters](#special-characters)
