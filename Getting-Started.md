@@ -53,13 +53,13 @@ qz-print's parameters are set through JavaScript commands.
       if (qz.getPrinter()) {
          alert("Printer " + qz.getPrinter() + " found.");
       } else {
-         alert("Printer not found.");
+         alert("Printer foobar not found.");
       }
     }
     ```
     * See also `sample.html` section `findPrinter()`
 
-     > **Note:** To select another printer, you can also choose it by index using `applet.setPrinter(index);`
+     > **Note:** To select another printer, you can also choose it by index using `qz.setPrinter(index);`
 
 1. Use html code for a **Detect Printer** button using standard HTML input button.  This button has already been provided in `sample.html`.
 
