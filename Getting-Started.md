@@ -46,7 +46,7 @@ qz-print's parameters are set through JavaScript commands.
 
    ```javascript 
    function findPrinter(name) {
-      qz.findPrinter(p.value);
+      qz.findPrinter("foobar");
    }
 
    function qzDoneFinding() {
