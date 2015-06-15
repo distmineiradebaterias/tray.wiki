@@ -129,7 +129,52 @@ If you have purchased a premium version of QZ Print, you can follow the steps be
 
 ###Technical Signing Details
 The following steps assume that you have obtained an Intermediate Signing Certificate from QZ Industries, LLC.  The Certificate Signing Request is based off of a private key that you or your organization will be using to sign the messages.
- * This request MAY be created from a known-trusted certificate.    ***-- OR --***
- * This request MAY be a cert created and used solely for the purposes of printing.    ***-- BUT --***
+ * This request *MAY* be created from a known-trusted certificate.  ***-- OR --***
+ * This request *MAY* be a cert created and used solely for the purposes of printing.  ***-- BUT --***
  * It ***MUST*** have the minimum identifiable information that X509 PKI requires.  This usually includes Country, State/Province, City, Business Name, Requestor, FQDN
  * It ***MUST*** be used for all signed messages to the software.
+
+1. **Supply the software with the public certificate (intermediate certificate).**
+ * A new `getCertificate(...)` function has been added to QZ Tray to allow the quick whitelisting of *REQUEST* communication from a trusted host to the QZ Tray application.
+
+ * A sample certificate chain is provided with the demo, labeled as "localhost".  This will display a trusted message on load of the page.
+
+  > **Note:** This certificate will **NOT REMOVE WARNINGS FOR *SEND* ** communication.  *SEND* communication is only allowed when messages are signed using the same private key used to generate the CSR.
+
+ * Replace the "localhost" certificate chain with the public certificate provided by QZ Industries, LLC.
+
+   ```js
+      callback("-----BEGIN CERTIFICATE-----" + \n
+
+      "MIIFEjCCA/qgAwIBAgICEAAwDQYJKoZIhvcN" + \n ...
+   ```
+
+ * This certificate can be provided directly via JavaScript, or alternately, a separate AJAX call.
+
+   ```js
+      function getCertificate(callback) {
+       $.ajax({
+           method: 'GET',
+           url: 'assets/auth/public-key.txt',
+           success: callback // Data returned from ajax call should be the site certificate
+       });
+   ```
+
+1. **Sign the  privileged SEND communication so that the software knows they derived from a trusted source.**
+
+ * This is done to safeguard against unknown sites accessing your native resources.
+
+ * First, request and obtain a public certificate chain from QZ Industries, LLC using a standard Certificate Signing Request (CSR).
+
+ * Use the new 'signRequest(...)' function that has been added to the software to prevent anonymous printing.
+
+  > **Note:** This is a security measure to ensure the identity of websites can be verified by the software.
+
+ * A server-side signing method must be used in combination with the AJAX call.  This signing will happen with your company's private key.
+
+  > **Note:** DO NOT send private keys to QZ Industries, only CSRs.
+
+ * A signing example is provide with the software, please see sign-message.php (.cs, .py, etc)
+
+ * Trusted websites with a valid public key chain pair and properly configured 'signRequest(...)' AJAX function will automatically print to QZ Tray. Untrusted websites will continue to show a warning dialog
+
