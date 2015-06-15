@@ -98,8 +98,11 @@ QZ Tray is a desktop version of the QZ Print application.  In anticipation of [c
 ***
 
 ###Certificates
+If you have purchased a premium version of QZ Print, you can follow the steps below for trusted-signing.  Trusted-signing will suppress the print warnings.
 
-1. If you have purchased a product key to generate a certificate,  navigate to https://qz.io/login/
+ ![image](https://cloud.githubusercontent.com/assets/12505463/8151249/1a16ce4a-12d6-11e5-821e-052513345e71.png)
+
+1. Navigate to https://qz.io/login/
 1. Enter in the product key and click **Sign In**
 
  > **Note:** Make sure there are no blank spaces before or after the product key.
@@ -124,4 +127,9 @@ QZ Tray is a desktop version of the QZ Print application.  In anticipation of [c
  * **Public Key:** Not needed for printing, but is used to request new certificates.
  * **Certificate:** Used on page load for silent printing.
 
-
+###Technical Signing Details
+The following steps assume that you have obtained an Intermediate Signing Certificate from QZ Industries, LLC.  The Certificate Signing Request is based off of a private key that you or your organization will be using to sign the messages.
+ * This request MAY be created from a known-trusted certificate.    ***-- OR --***
+ * This request MAY be a cert created and used solely for the purposes of printing.    ***-- BUT --***
+ * It ***MUST*** have the minimum identifiable information that X509 PKI requires.  This usually includes Country, State/Province, City, Business Name, Requestor, FQDN
+ * It ***MUST*** be used for all signed messages to the software.
