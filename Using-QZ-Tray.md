@@ -4,10 +4,11 @@
 
 QZ Tray is a desktop version of the QZ Print application.  In anticipation of [changes in Google Chrome](http://blog.chromium.org/2014/11/the-final-countdown-for-npapi.html) (dropping support of NPAPI), the QZ Print plugin now offers desktop support via the QZ Tray desktop application beta.
 
- * [Running/Testing QZ Tray](#running-qz-tray-windows)
- * [Purchasing/Generating Certificates](#certificates)
+This tutorial goes over installing, running, and testing QZ Tray.  Navigate to one of the following links if you already have QZ Tray installed and working with the `sample.html` page.
+
+ * [Purchasing/Generating Certificates](generating-certificates)
  * [Technical Signing Details](technical-signing-details)
- * [Troubleshooting QZ Tray](#troubleshooting-qz-tray)
+ * [Troubleshooting QZ Tray](troubleshooting-qz-tray)
 
 ###Installing QZ Tray (Windows)
 
@@ -69,35 +70,3 @@ QZ Tray is a desktop version of the QZ Print application.  In anticipation of [c
  > **Note:** For security reasons, all print requests must be digitally signed.  If they are not, a warning will appear on each print.  For silent printing, a new signing method must be used.  This is further explained in **"Signing Messages"** section below.
 
  ![image](https://cloud.githubusercontent.com/assets/12505463/7975362/8fbfe292-0a3b-11e5-8f52-4f127a496954.png)
-
-***
-
-###Troubleshooting QZ Tray
-
-1. **Error:**
-
- **"Could not find the main class: qz.ws.PrintWebSocketServer.  Program will exit."**
-
- _--OR--_
-
- **"Exception in thread "main" java.lang.UnsupportedClassVersionError: org/eclipse/jetty/server/Handler : Unsupported major.minor version 51.0"**
-
-  ![image](https://cloud.githubusercontent.com/assets/12505463/7976168/9a6aac68-0a45-11e5-9f0b-96c8e3ac61af.png)
-
- **Cause:** Java 7 or higher is missing from the system.  Java 7 or higher is _required_ to run QZ Tray
-
- **Resolution:** Install Java 7 or higher from the [Oracle website](https://java.com/en/download/).
-
-1. **Error:** 
-
-  **The page was loaded over HTTPS, but ran insecure content from 'ws://localhost:8181': this content should also be loaded over HTTPS (wss://).**
-
-  _--OR--_
-
- **Failed to construct 'WebSocket': An insecure WebSocket connection may not be initiated from a page loaded over HTTPS.**
-
- **Cause:** Some browsers block or warn about the non-secure access of resources when loading a page over HTTPS.
-
- **Resolution:** HTTPS is supported on versions 1.8.92 and higher so as long as it is install via the full Desktop installer, which configures the system for proper wss:// (compatible with HTTPS).
-
-***
