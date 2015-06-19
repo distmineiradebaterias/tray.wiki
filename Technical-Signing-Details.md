@@ -1,6 +1,6 @@
 #Technical Signing Details
 
-The following steps assume that you have obtained an Intermediate Signing Certificate from QZ Industries, LLC.  The Certificate Signing Request is based off of a private key that you or your organization will be using to sign the messages.
+The following steps assume that you have obtained an Intermediate Signing Certificate from QZ Industries, LLC.  If you are unsure how to do this, visit [Generating Certificates](Generating-Certificates). The Certificate Signing Request is based off of a private key that you or your organization will be using to sign the messages.
  * This request *MAY* be created from a known-trusted certificate.  ***-- OR --***
  * This request *MAY* be a cert created and used solely for the purposes of printing.  ***-- BUT --***
  * It ***MUST*** have the minimum identifiable information that [X509 PKI](https://en.wikipedia.org/wiki/X.509#Sample_X.509_certificates) requires.  This usually includes Country, State/Province, City, Business Name, Requestor, FQDN
