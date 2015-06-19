@@ -4,6 +4,11 @@
 
 QZ Tray is a desktop version of the QZ Print application.  In anticipation of [changes in Google Chrome](http://blog.chromium.org/2014/11/the-final-countdown-for-npapi.html) (dropping support of NPAPI), the QZ Print plugin now offers desktop support via the QZ Tray desktop application beta.
 
+ * [Running/Testing QZ Tray](#running-qz-tray-windows)
+ * [Purchasing/Generating Certificates](#certificates)
+ * [Technical Signing Details](technical-signing-details)
+ * [Troubleshooting QZ Tray](#troubleshooting-qz-tray)
+
 ###Installing QZ Tray (Windows)
 
 1. [Install Java 7 or higher](https://java.com/en/download) from Oracle's website.
@@ -195,4 +200,3 @@ The following steps assume that you have obtained an Intermediate Signing Certif
   * A signing example is provide with the software, please see sign-message.php (.cs, .py, etc)
 
   * Trusted websites with a valid public key chain pair and properly configured 'signRequest(...)' AJAX function will automatically print to QZ Tray. Untrusted websites will continue to show a warning dialog
-
