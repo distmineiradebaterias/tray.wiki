@@ -3,7 +3,7 @@
 The following steps assume that you have obtained an Intermediate Signing Certificate from QZ Industries, LLC.  The Certificate Signing Request is based off of a private key that you or your organization will be using to sign the messages.
  * This request *MAY* be created from a known-trusted certificate.  ***-- OR --***
  * This request *MAY* be a cert created and used solely for the purposes of printing.  ***-- BUT --***
- * It ***MUST*** have the minimum identifiable information that X509 PKI requires.  This usually includes Country, State/Province, City, Business Name, Requestor, FQDN
+ * It ***MUST*** have the minimum identifiable information that [X509 PKI](https://en.wikipedia.org/wiki/X.509#Sample_X.509_certificates) requires.  This usually includes Country, State/Province, City, Business Name, Requestor, FQDN
  * It ***MUST*** be used for all signed messages to the software.
 
 ###Supplying the Software with the Public Certificate (Intermediate Certificate)
@@ -19,7 +19,7 @@ A sample certificate chain is provided with the demo, labeled as "localhost".  T
       function getCertificate(callback) {
       $.ajax({
            method: 'GET',
-           url: 'assets/auth/public-key.txt',
+           url: 'assets/auth/public-key.txt', //edit this line to match the address of your public key
            async: false,
            success: callback // Data returned from ajax call should be the site certificate
        });
@@ -37,13 +37,13 @@ A new `signRequest(...)` function that has been added to the software to prevent
   
     $.ajax({
         method: 'GET',
-        url: '/secure/url/for/sign-message.php?request=' + toSign,
+        url: '/secure/url/for/sign-message.php?request=' + toSign, //edit this line
         async: false,
         success: callback // Data returned from ajax call should be the signature
     });
     
     //Send unsigned messages to socket - users will then have to Allow/Deny each print request
-    //callback();
+    callback(); //comment out this line
    }
    ```
 
@@ -81,3 +81,16 @@ This can be done in a number of ways.  In this example we are going to edit the 
    exit(1);
    ?>
    ```
+1. If these changes have been done correctly, you will be able to suppress this dialog box:
+
+ ![image](https://cloud.githubusercontent.com/assets/12505463/8151249/1a16ce4a-12d6-11e5-821e-052513345e71.png)
+
+ This will no longer come from an untrusted source. 
+
+ ![image](https://cloud.githubusercontent.com/assets/12505463/8245927/d6e8da60-1603-11e5-9f7b-27f6650b5d5f.png)
+
+ The new certificate should look similar to this (trusted, valid, and has a fingerprint):
+
+ ![image](https://cloud.githubusercontent.com/assets/12505463/8245953/312f15c0-1604-11e5-8f24-d65a5b4d2119.png)
+
+
