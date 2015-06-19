@@ -27,3 +27,5 @@ If you have purchased a premium version of QZ Print, you can follow the steps be
  * **Private Key:** Needed for signing messages.  This allows silent printing.
  * **Public Key:** Not needed for printing, but is used to request new certificates.
  * **Certificate:** Used on page load for silent printing.
+
+1. Now at that you have these keys, navigate to [Technical Signing Details](technical-signing-details) for instructions on how to securely sign messages.
