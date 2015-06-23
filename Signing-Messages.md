@@ -1,10 +1,14 @@
-#Technical Signing Details
+#Signing Messages
+The following steps assume that you have obtained an Intermediate Signing Certificate from QZ Industries, LLC. The Certificate Signing Request is based off of a private key that you or your organization will be using to sign the messages. If you are unsure how to do this, learn how to generate an Intermediate Signing Certificate [here](Generate-Certificate).
 
-The following steps assume that you have obtained an Intermediate Signing Certificate from QZ Industries, LLC.  If you are unsure how to do this, visit [Generating Certificates](Generating-Certificates). The Certificate Signing Request is based off of a private key that you or your organization will be using to sign the messages.
  * This request *MAY* be created from a known-trusted certificate.  ***-- OR --***
  * This request *MAY* be a cert created and used solely for the purposes of printing.  ***-- BUT --***
  * It ***MUST*** have the minimum identifiable information that [X509 PKI](https://en.wikipedia.org/wiki/X.509#Sample_X.509_certificates) requires.  This usually includes Country, State/Province, City, Business Name, Requestor, FQDN
  * It ***MUST*** be used for all signed messages to the software.
+
+  > *A certificate request may be done at a later time if you wish to set the technical signing first.* Signing samples can be found in demo/assets/signing.  A private key is also provided.
+
+  > **The samples provided with the software WILL NOT suppress the print warnings.**
 
 ###Supplying the Software with the Public Certificate (Intermediate Certificate)
 
@@ -51,9 +55,11 @@ A new `signRequest(...)` function that has been added to the software to prevent
 
 A server-side signing method must be used in combination with the AJAX call.  This signing will happen with your company's private key. 
 
+ > **Note:** This private key MUST be 2048-bit
+
 Trusted websites with a valid public key chain pair and properly configured `signRequest(...)` AJAX function will automatically print to QZ Tray. Untrusted websites will continue to show a warning dialog
 
-This can be done in a number of ways.  In this example we are going to edit the `sign-message.php` file that is provided with the software (demo\assets\signing\sign-message.php).
+This can be done in a number of ways.  In this example we go over how to accomplish this in php by editing the `sign-message.php` file that is provided with the software (demo\assets\signing\sign-message.php).
 
 1. Change the line `$KEY = 'private-key.pem';` to match the name of your private key
  * `$PASS = ' '` is not needed if the private key file is not password protected.  
@@ -61,6 +67,9 @@ This can be done in a number of ways.  In this example we are going to edit the 
 
    ```php
    <?php
+   // #########################################################
+   // #                     PHP Signing                       #
+   // #########################################################
    // Sample key.  Replace with one used for CSR generation
    $KEY = 'private-key.pem';
    $PASS = 'S3cur3P@ssw0rd';
