@@ -14,13 +14,19 @@ If you have purchased a premium version of QZ Print, you can follow the steps be
 
 1. At the next screen you have the ability to generate a CSR (Certificate Signing Request) and a public/private key pair.
 
- You may already have a CSR and/or a public/private key pair.  If that is the case, you can upload both of these at this screen.
+ You may already have a CSR and/or a public/private key pair.  If that is the case, you can upload either of these at this screen.
+
+ If you do not upload anything, a public key, private key, and a certificate will be generated.
 
 1. Fill in the required fields and hit **Submit request**
 
     ![image](https://cloud.githubusercontent.com/assets/12505463/8027251/4893ef74-0d62-11e5-82e7-eb9f091e714a.png)
 
 1. After a few seconds a new field will appear at the bottom of the page.  Download the public key, private key, and certificate.
+
+ > **Note:** All three downloads will not be available if you provided QZ with a CSR or a public/private key pair.  The public key chain will *always* be provided by QZ.  
+
+ > This key chain will be used by QZ Tray to verify the authenticity of signed messages and to suppress the print warnings.
 
     ![image](https://cloud.githubusercontent.com/assets/12505463/8027846/bb5af560-0d6d-11e5-97ff-5b94756fcde4.png)
 
