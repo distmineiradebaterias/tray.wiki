@@ -34,4 +34,4 @@ If you have purchased a premium version of QZ Print, you can follow the steps be
  * **Public Key:** _(qztray_rsa.pub)_ Not needed for printing, but is used to request new certificates.
  * **Certificate:** _(qztray-cert.x509)_ Used on page load for silent printing.
 
-1. Now at that you have these keys, navigate to [Technical Signing Details](technical-signing-details) for instructions on how to securely sign messages.
+1. Now at that you have these keys, navigate to [Signing Messages](signing-messages) for instructions on how to securely sign messages.
