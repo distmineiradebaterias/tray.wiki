@@ -7,7 +7,7 @@ QZ Tray is a desktop version of the QZ Print application.  In anticipation of [c
 This tutorial goes over installing, running, and testing QZ Tray.  Navigate to one of the following links if you already have QZ Tray installed and working with the `sample.html` page.
 
  * [Purchasing/Generating Certificates](generating-certificates)
- * [Technical Signing Details](technical-signing-details)
+ * [Technical Signing Details](signing-messages)
  * [Troubleshooting QZ Tray](troubleshooting-qz-tray)
 
 ###Installing QZ Tray (Windows)
@@ -65,6 +65,6 @@ This tutorial goes over installing, running, and testing QZ Tray.  Navigate to o
 
 1. Test a print button: 
 
- > **Note:** For security reasons, all print requests must be digitally signed.  If they are not, a warning will appear on each print.  For silent printing, a new signing method must be used.  This is further explained in the [Technical Signing Details](technical-signing-details) page.
+ > **Note:** For security reasons, all print requests must be digitally signed.  If they are not, a warning will appear on each print.  For silent printing, a new signing method must be used.  This is further explained in the [Technical Signing Details](signing-messages) page.
 
  ![image](https://cloud.githubusercontent.com/assets/12505463/7975362/8fbfe292-0a3b-11e5-8f52-4f127a496954.png)
