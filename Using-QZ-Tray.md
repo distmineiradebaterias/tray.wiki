@@ -55,8 +55,6 @@ This tutorial goes over installing, running, and testing QZ Tray.  Navigate to o
 
 1. When prompted to allow access, click **Allow**
 
- > **Note:** This dialog is often hidden behind the browser window.  Click the Tray Icon to bring it to the forefront.  Hitting refresh will prevent proper loading per bug #11
-
  ![image](https://cloud.githubusercontent.com/assets/12505463/7975320/15e12ed6-0a3b-11e5-87bc-2697b01ba6c3.png)
 
 1. Click **Allow** to allow the web page to interact with QZ Tray.  The page should turn from yellow to gray.
