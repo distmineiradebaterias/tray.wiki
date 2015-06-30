@@ -37,6 +37,12 @@
 ###How much does QZ Tray cost?
  * QZ Tray is free.  Organizations wishing to print silently are required to purchase a certificate from QZ Industries, LLC.  Pricing options can be found on QZ's homepage at https://qz.io.
 
+###What does the premium version of QZ Tray offer?
+ * The premium version of QZ Tray provides you the ability to generate a certificate to print silently.  Without this certificate, you will be given a warning on *each* print that an untrusted website is requesting to access local resources.  This certificate is valid for one year and must be renewed to continue silent printing.  Additionally, there are *no* client or user limitations; this certificate is valid for as many client/users as you need.
+
+ * The purchase of the premium version also provides technical support for one year.  The Technical Support Team of QZ Industries, LLC will work diligently to help you integrate QZ Tray into your environment.  All questions are promised to be answered as fast as possible (usually well within a 24-hour period).
+
+
 ###Can a new version be installed on top of an old version?
  * Yes, installation of a new version will succeed even if an older version is present and/or running.
 
