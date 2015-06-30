@@ -54,8 +54,15 @@ To compile, see separate [compiling](Compiling) tutorial.
  1. Install **all dependencies** (jdk, ant, nsis, makeself) via:
 
  ```bash
-sudo apt-get install git openjdk-7-jdk ant nsis makeself
-```
+ sudo apt-get install git openjdk-7-jdk ant nsis makeself
+ ```
+
+####Fedora
+ 1. Install **all dependencies** (jdk, ant, nsis, makeself) via:
+
+ ```
+ sudo yum install git java-1.?.0-openjdk-devel ant nsis makeself
+ ```
 
 ---
 
