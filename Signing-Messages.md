@@ -31,7 +31,7 @@ A sample certificate chain is provided with the demo, labeled as "localhost".  T
 
 ###Signing the Privileged SEND Communication
 
-A new `signRequest(...)` function that has been added to the software to prevent anonymous printing. This is a security measure to ensure the identity of websites can be verified by the software.
+A new `signRequest(...)` function has been added to the software to prevent anonymous printing. This is a security measure to ensure the identity of websites can be verified by the software.
 
 1. Change the `url` line to match the address of your php file.
 1. Comment out the line `callback();`
