@@ -1,8 +1,14 @@
 #QZ Print vs. QZ Tray
 
-When you install QZ Tray, one of the first things you will notice is that QZ Tray is a desktop application.  The main benefit to running as a desktop application is that QZ Tray does not rely on the NPAPI plugin to work. Google Chrome is disabling NPAPI in September of 2016, which will render QZ Print unusable with Chrome.  The fact that QZ Tray is a desktop application is one major difference between QZ Print and QZ Tray.
+##New Functions
 
-##The Code Difference
+| Function             | Purpose | Mandatory?             |
+|:--------------------------:|:-------:|:----------------------:|
+|[`getCertificate()`](#)     |         | :white_check_mark:     |
+|[`signRequest()`](#)        |         | :white_check_mark:     |
+|[`qzSocketError(event)`](#) |         | :x:                    |
+|[`qzSocketClose(event)`](#) |         | :x:                    |
+|[`qzNoConnection()`](#)     |         | :x:                    |
 
 Code-wise, there are two new functions that have been added to QZ Tray to provide silent printing.  These two new functions are `getCertificate` and `signRequest`. 
 
