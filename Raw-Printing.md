@@ -243,28 +243,26 @@ The ability to read the contents of an XML file containing Base64 encoded comman
    // *Note 3:  Newline/Carriage Return must be appended manually
    // *Note 4:  Images should be strictly black and white
 
-   // Zebra (EPL):
+   // Zebra (EPL):   WARNING:  Asynchronous, see qzDoneAppending() below.
    qz.appendImage("image.png", "EPL");
-   while (!qz.isDoneAppending()) {} // wait
-   qz.append("\r\n");          
 
-   // Zebra (ZPLII):
-   qz.appendImage("image.png", "ZPLII");
-   while (!qz.isDoneAppending()) {} // wait
-   qz.append("\r\n");  
+   // Zebra (ZPLII): WARNING:  Asynchronous, see qzDoneAppending() below.
+   qz.appendImage("image.png", "ZPLII");  
 
-   // Zebra (CPCL):
+   // Zebra (CPCL):  WARNING:  Asynchronous, see qzDoneAppending() below.
    qz.appendImage("image.png", "CPCL");
-   while (!qz.isDoneAppending()) {} // wait
-   qz.append("\r\n"); 
   
-   // Epson (ESCP):
+   // Epson (ESCP):  WARNING:  Asynchronous, see qzDoneAppending() below.
    qz.appendImage("image.png", "ESCP");
-   while (!qz.isDoneAppending()) {} // wait
-   qz.append("\r\n");
 
-   // Base64
+   // Base64         WARNING:  Asynchronous, see qzDoneAppending() below.
    qz.appendImage("data:image/png;base64,AAAAAAAAA...", "ZPLII");
-   qz.append("\n");
+
+   // Fired automatically when appendImage() is called
+   function qzDoneAppending() {
+       // The remaining data (end of label, etc)
+       qz.append("\r\n");
+       qz.append( ... );
+   }
    ```
    
