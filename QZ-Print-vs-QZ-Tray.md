@@ -16,7 +16,7 @@ Below you will find the two new functions as they appear in the `sample.html` th
 #getCertificate
 The certificate can be provided through an $.ajax function, or can be pasted directly into the page (this is a public certificate). The certificate is only for the initial load.  
 
-1. `getCertificate` AJAX method
+1. **AJAX method**
 
    ```js
    function getCertificate(callback) {
@@ -28,7 +28,7 @@ The certificate can be provided through an $.ajax function, or can be pasted dir
    });
    ```
 
-2. `getCertificate` Non-AJAX method
+2. **Non-AJAX method**
 
  Below is just a small sample of a what the public and intermediate key would look like.
    ```js
