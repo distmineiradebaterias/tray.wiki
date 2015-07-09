@@ -8,7 +8,7 @@
 |[`signRequest()`](#signrequest) | :white_check_mark:| Gets private key from server to sign send traffic for trusted signing/silent printing|
 |[`qzSocketError(event)`](#) | :x: |                        |
 |[`qzSocketClose(event)`](#) | :x: |                        |
-|[`qzNoConnection()`](#) | :x: |                        | 
+|[`qzNoConnection()`](#) | :x: | Calls function to fall back on QZ Print (applet version) if QZ Tray not running| 
 
 
 Below you will find the two new functions as they appear in the `sample.html` that is provided with the QZ Tray software. If you would like information on how to use our Premium Support (portal) to generate the intermediate certificate and public/private keys, please visit [Generate Certificate](generate-certificate).  If you would like a detailed guide on how to use the two new functions, along with a server-side signing method, please visit [Signing Messages](signing-messages).
