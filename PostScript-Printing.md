@@ -101,35 +101,6 @@ QZ Print allows printing PDF files directly to a printer. This functionality is 
 Experimental support for appending printer-specific images by url and/or Base64.
 
    ```js
-   // *Note 1:  Applet will append special raw markup, i.e. ^GFA, char(27), etc
-   // *Note 2:  Image width and image height must be divisible by 8
-   // *Note 3:  Newline/Carriage Return must be appended manually
-   // *Note 4:  Images should be strictly black and white
-
-   // Zebra (EPL):
-   qz.appendImage("image.png", "EPL");
-   while (!qz.isDoneAppending()) {} // wait
-   qz.append("\r\n");          
-
-   // Zebra (ZPLII):
-   qz.appendImage("image.png", "ZPLII");
-   while (!qz.isDoneAppending()) {} // wait
-   qz.append("\r\n");  
-
-   // Zebra (CPCL):
-   qz.appendImage("image.png", "CPCL");
-   while (!qz.isDoneAppending()) {} // wait
-   qz.append("\r\n"); 
-  
-   // Epson (ESCP):
-   qz.appendImage("image.png", "ESCP");
-   while (!qz.isDoneAppending()) {} // wait
-   qz.append("\r\n");
-
-   // Base64
-   qz.appendImage("data:image/png;base64,AAAAAAAAA...", "ZPLII");
-   qz.append("\n");
-
    // DeskJet/LaserJet, etc (don't mix with raw devices)
    // Paper size/orientation since version 1.4.5
    qz.setPaperSize("210mm", "297mm");  // A4
