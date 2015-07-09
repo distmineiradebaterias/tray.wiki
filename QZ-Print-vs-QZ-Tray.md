@@ -2,23 +2,18 @@
 
 ##New Functions
 
-| Function             | Purpose | Mandatory?             |
-|:--------------------------:|:-------:|:----------------------:|
-|[`getCertificate()`](#)     |         | :white_check_mark:     |
-|[`signRequest()`](#)        |         | :white_check_mark:     |
-|[`qzSocketError(event)`](#) |         | :x:                    |
-|[`qzSocketClose(event)`](#) |         | :x:                    |
-|[`qzNoConnection()`](#)     |         | :x:                    |
+| Function                   | Mandatory?         | Purpose                |
+|:--------------------------:|:------------------:|:----------------------:|
+|[`getCertificate()`](#getCertificate) | :white_check_mark: | Gets public certificate to display trusted message on load of page|
+|[`signRequest()`](#signRequest) | :white_check_mark:| Gets private key from server to sign send traffic for trusted signing/silent printing|
+|[`qzSocketError(event)`](#) | :x: |                        |
+|[`qzSocketClose(event)`](#) | :x: |                        |
+|[`qzNoConnection()`](#) | :x: |                        | 
 
-Code-wise, there are two new functions that have been added to QZ Tray to provide silent printing.  These two new functions are `getCertificate` and `signRequest`. 
-
- * `getCertificate` is used to grab your intermediate certificate (public certificate) to display a trusted message on load of the page.
-
- * `signRequest` is used to grab your private key from a webserver to sign send information.  When properly signed, print warnings can be suppressed.
 
 Below you will find the two new functions as they appear in the `sample.html` that is provided with the QZ Tray software. If you would like information on how to use our Premium Support (portal) to generate the intermediate certificate and public/private keys, please visit [Generate Certificate](generate-certificate).  If you would like a detailed guide on how to use the two new functions, along with a server-side signing method, please visit [Signing Messages](signing-messages).
 
-###Providing the Certificate
+#getCertificate
 The certificate can be provided through an $.ajax function, or can be pasted directly into the page (this is a public certificate). The certificate is only for the initial load.  
 
 1. `getCertificate` AJAX method
@@ -42,7 +37,7 @@ The certificate can be provided through an $.ajax function, or can be pasted dir
            "MIIFAzCCAuugAwIBAgICEAIwDQYJKoZIhvcNAQEFBQAwgZgxCzAJBgNVBAYTAlVT\n" +
    ```
 
-###Signing Messages
+#signRequest
 
 1. 
 
