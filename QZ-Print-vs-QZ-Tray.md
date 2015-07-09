@@ -4,8 +4,8 @@
 
 | Function                   | Mandatory?         | Purpose                |
 |:--------------------------:|:------------------:|:----------------------:|
-|[`getCertificate()`](#getCertificate) | :white_check_mark: | Gets public certificate to display trusted message on load of page|
-|[`signRequest()`](#signRequest) | :white_check_mark:| Gets private key from server to sign send traffic for trusted signing/silent printing|
+|[`getCertificate()`](#getcertificate) | :white_check_mark: | Gets public certificate to display trusted message on load of page|
+|[`signRequest()`](#signrequest) | :white_check_mark:| Gets private key from server to sign send traffic for trusted signing/silent printing|
 |[`qzSocketError(event)`](#) | :x: |                        |
 |[`qzSocketClose(event)`](#) | :x: |                        |
 |[`qzNoConnection()`](#) | :x: |                        | 
