@@ -126,7 +126,7 @@ With this function, you can send base64 encoded characters/raw commands to qz us
 The ability to control spooling to the printer in batches (e.g. 5, 10, etc). This has advantages due to buffer limitation on certain printer models where submitting 100+ labels randomly stop in the middle of printing. In addition, some programmers have had success with using it for easier reprints.
 
  * `qz.setEndOfDocument("P1\n");` **:** Mark the end of a label, in this case  P1 plus a newline character
-      qz-printknows to look for this and treat this as the end of a "page"
+      qz-print knows to look for this and treat this as the end of a "page"
       for better control of larger spooled jobs (i.e. 50+ labels)
 
 * `qz.setDocumentsPerSpool("10");` **:** The amount of labels to spool to the printer at a time. When
