@@ -1,5 +1,9 @@
 #QZ Print vs. QZ Tray
 
+Below you will find the five new functions as they appear in the `sample.html` that is provided with the QZ Tray software. 
+ * Information on how to use our Premium Support (portal) to generate the intermediate certificate and public/private keys can be found [here](generate-certificate).  
+ * A detailed guide on how to sign messages to achieve silent printing can be found [here](signing-messages).
+
 ##New Functions
 
 | Function                   | Mandatory?         | Purpose                |
@@ -9,9 +13,6 @@
 |[`qzSocketError(event)`](#qzsocketerror) | :x: |                        |
 |[`qzSocketClose(event)`](#qzsocketclose) | :x: |                        |
 |[`qzNoConnection()`](#qznoconnection) | :x: | Calls function to fall back on QZ Print (applet version) if QZ Tray not running| 
-
-
-Below you will find the two new functions as they appear in the `sample.html` that is provided with the QZ Tray software. If you would like information on how to use our Premium Support (portal) to generate the intermediate certificate and public/private keys, please visit [Generate Certificate](generate-certificate).  If you would like a detailed guide on how to use the two new functions, along with a server-side signing method, please visit [Signing Messages](signing-messages).
 
 ##getCertificate
 The certificate can be provided through an $.ajax function, or can be pasted directly into the page (this is a public certificate). The certificate is only for the initial load.  
