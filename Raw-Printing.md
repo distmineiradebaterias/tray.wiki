@@ -125,22 +125,18 @@ With this function, you can send base64 encoded characters/raw commands to qz us
 ###Advanced Print Spooling
 The ability to control spooling to the printer in batches (e.g. 5, 10, etc). This has advantages due to buffer limitation on certain printer models where submitting 100+ labels randomly stop in the middle of printing. In addition, some programmers have had success with using it for easier reprints.
 
-   ```js
-   function print() {
-
-      /*
-      Mark the end of a label, in this case  P1 plus a newline character
+ * `qz.setEndOfDocument("P1\n");` **:** Mark the end of a label, in this case  P1 plus a newline character
       qz-printknows to look for this and treat this as the end of a "page"
       for better control of larger spooled jobs (i.e. 50+ labels)
-      */
-      qz.setEndOfDocument("P1\n");
-           
-      /*
-      The amount of labels to spool to the printer at a time. When
+
+* `qz.setDocumentsPerSpool("10");` **:** The amount of labels to spool to the printer at a time. When
       qz-print counts this many `EndOfDocument`'s, a new print job will 
       automatically be spooled to the printer and counting will start
       over.
-      */
+
+   ```js
+   function print() {
+      qz.setEndOfDocument("P1\n");
       qz.setDocumentsPerSpool("10");      
 
       // Send characters/raw commands to printer
@@ -200,18 +196,22 @@ If special ASCII, CHR, hex or escape characters need to be printed, use the char
 
 This feature allows a raw file to be spooled directly to the printer.
 
+* Using qz-print's `appendFile()` function, a file containg your raw EPL/ZPL can be sent directly to the printer.
+
+ * **Example:**
+
+    ```
+    qz.appendFile("http://yoursite/zpllabel.txt"); // ...etc */
+    ```
+
    ```js
    function printFile() {
       if (qz != null) {
-      /* Using qz-print's "appendFile()" function, a file containg your raw EPL/ZPL
-         can be sent directly to the printer
-         Example: 
-         qz.appendFile("http://yoursite/zpllabel.txt"); // ...etc */
          qz.appendFile(window.location.href + "/../zpl.txt");
          qz.print();
          }
    }
-```
+   ```
 
 ***
 
@@ -219,30 +219,39 @@ This feature allows a raw file to be spooled directly to the printer.
 
 The ability to read the contents of an XML file containing Base64 encoded commands and send these commands to the printer. The function requires two parameters, the URL of the XML file and the tagname containing the Base64 encoded text.
 
+* Appends the contents of an XML file from a SOAP response, etc.
+
+* a valid relative URL or a valid complete URL is required for the XML file.
+
+* The second parameter must be a valid XML tag/node containing base64 encoded data.
+   * **i.e.** `<node_1>aGVsbG8gd29ybGQ=</node_1>`
+ * **Example:**
+
+   ```
+   qz.appendXML("http://yoursite.com/zpl.xml", "node_1"); 
+   qz.appendXML("C:\\zpl.xml", "v7:Image");
+   ```
+
    ```js
    function printXML() {
-      // Appends the contents of an XML file from a SOAP response, etc.
-      // a valid relative URL or a valid complete URL is required for the XML
-      // file.  The second parameter must be a valid XML tag/node containing
-      // base64 encoded data, i.e. <node_1>aGVsbG8gd29ybGQ=</node_1>
-      // Example:
-      //     qz.appendXML("http://yoursite.com/zpl.xml", "node_1");
-      qz.appendXML("C:\\zpl.xml", "v7:Image");
-
       // Send characters/raw commands to printer
       qz.print();
    }
-```
+   ```
 
 ***
 
 ###Image Printing
-   ```js
-   // *Note 1:  Applet will append special raw markup, i.e. ^GFA, char(27), etc
-   // *Note 2:  Image width and image height must be divisible by 8
-   // *Note 3:  Newline/Carriage Return must be appended manually
-   // *Note 4:  Images should be strictly black and white
 
+* Applet will append special raw markup, i.e. ^GFA, char(27), etc
+
+* Image width and image height must be divisible by 8
+
+* Newline/Carriage Return must be appended manually
+* Images should be strictly black and white
+
+
+   ```js
    // Zebra (EPL):   WARNING:  Asynchronous, see qzDoneAppending() below.
    qz.appendImage("image.png", "EPL");
 
