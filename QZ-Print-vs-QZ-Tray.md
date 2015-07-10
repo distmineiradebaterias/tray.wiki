@@ -6,14 +6,14 @@
 |:--------------------------:|:------------------:|:----------------------:|
 |[`getCertificate()`](#getcertificate) | :white_check_mark: | Gets public certificate to display trusted message on load of page|
 |[`signRequest()`](#signrequest) | :white_check_mark:| Gets private key from server to sign send traffic for trusted signing/silent printing|
-|[`qzSocketError(event)`](#) | :x: |                        |
-|[`qzSocketClose(event)`](#) | :x: |                        |
-|[`qzNoConnection()`](#) | :x: | Calls function to fall back on QZ Print (applet version) if QZ Tray not running| 
+|[`qzSocketError(event)`](#qzsocketerror) | :x: |                        |
+|[`qzSocketClose(event)`](#qzsocketclose) | :x: |                        |
+|[`qzNoConnection()`](#qznoconnection) | :x: | Calls function to fall back on QZ Print (applet version) if QZ Tray not running| 
 
 
 Below you will find the two new functions as they appear in the `sample.html` that is provided with the QZ Tray software. If you would like information on how to use our Premium Support (portal) to generate the intermediate certificate and public/private keys, please visit [Generate Certificate](generate-certificate).  If you would like a detailed guide on how to use the two new functions, along with a server-side signing method, please visit [Signing Messages](signing-messages).
 
-#getCertificate
+##getCertificate
 The certificate can be provided through an $.ajax function, or can be pasted directly into the page (this is a public certificate). The certificate is only for the initial load.  
 
 1. **AJAX method**
@@ -37,7 +37,7 @@ The certificate can be provided through an $.ajax function, or can be pasted dir
            "MIIFAzCCAuugAwIBAgICEAIwDQYJKoZIhvcNAQEFBQAwgZgxCzAJBgNVBAYTAlVT\n" +
    ```
 
-#signRequest
+##signRequest
 
 1. 
 
@@ -50,3 +50,55 @@ The certificate can be provided through an $.ajax function, or can be pasted dir
            success: callback // Data returned from ajax call should be the signature
   });
   ```
+
+***
+
+##qzSocketError
+
+   ```js
+   function qzSocketError(event) {
+       document.getElementById("qz-status").style.background = "#F5A9A9";
+       console.log('Error:');
+       console.log(event);
+
+       alert("Connection had an error:\n"+ event.reason);
+   }
+   ```
+
+***
+
+##qzSocketClose
+
+   ```js
+   function qzSocketClose(event) {
+       document.getElementById("qz-status").style.background = "#A0A0A0";
+       console.log('Close:');
+       console.log(event);
+
+       alert("Connection was closed:\n"+ event.reason);
+   }
+   ```
+
+***
+
+##qzNoConnection
+
+   ```js
+   function qzNoConnection() {
+       alert("Unable to connect to QZ, is it running?");
+
+       //run deploy applet After page load
+       var content = '';
+       var oldWrite = document.write;
+       document.write = function(text) {
+           content += text;
+       };
+       deployQZApplet();
+
+       var newElem = document.createElement('del');
+       newElem.innerHTML = content;
+
+       document.write = oldWrite;
+       document.body.appendChild(newElem);
+   }
+   ```
