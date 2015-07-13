@@ -1,6 +1,6 @@
 #Setting Up A Raw Printer in Ubuntu Linux
 
-This tutorial is for raw printers _only_. If unsure please see [What is Raw Printing?](What-is-Raw-Printing%3F)
+This tutorial is for raw printers _only_. If unsure please see [What is Raw Printing?](what-is-raw-printing)
 
 ##Background
 
@@ -85,4 +85,4 @@ You may now print to your printer.
 
    > **Note:** If you receive a message "Printer 'zebra' not found", completely close and restart your web browser so that Java can see the newly added printer.
 
-Continue to the [Getting Started](Getting-Started) tutorial for printing a test page from Firefox.
+Continue to the [Getting Started](getting-started) tutorial for printing a test page from Firefox.
