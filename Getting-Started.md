@@ -20,9 +20,9 @@ This tutorial assumes you have already successfully completed the following task
 
 1. Your printer is connected as a raw print queue on your workstation with the name "zebra" (this can be changed later).  Click on the appropriate link below for instructions.
 
-   * [Setting Up a Raw Printer in Windows](Setting-Up-A-Raw-Printer-in-Windows)
-   * [Setting Up a Raw Printer in OSX](Setting-Up-A-Raw-Printer-in-OSX)
-   * [Setting Up a Raw Printer in Ubuntu Linux](Setting-Up-A-Raw-Printer-in-Ubuntu-Linux)
+   * [Setting Up a Raw Printer in Windows](setting-up-a-raw-printer-in-windows)
+   * [Setting Up a Raw Printer in OSX](setting-up-a-raw-printer-in-osx)
+   * [Setting Up a Raw Printer in Ubuntu Linux](setting-up-a-raw-printer-in-ubuntu-linux)
 
 
 When these two steps have been completed, please move on to the next part of this tutorial.
