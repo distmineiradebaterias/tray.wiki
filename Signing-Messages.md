@@ -1,5 +1,5 @@
 #Signing Messages
-The following steps assume that you have obtained an Intermediate Signing Certificate from QZ Industries, LLC. The Certificate Signing Request is based off of a private key that you or your organization will be using to sign the messages. If you are unsure how to do this, learn how to generate an Intermediate Signing Certificate [here](Generate-Certificate).
+The following steps assume that you have obtained an Intermediate Signing Certificate from QZ Industries, LLC. The Certificate Signing Request is based off of a private key that you or your organization will be using to sign the messages. If you are unsure how to do this, learn how to generate an Intermediate Signing Certificate [here](generate-certificate).
 
  * This request *MAY* be created from a known-trusted certificate.  ***-- OR --***
  * This request *MAY* be a cert created and used solely for the purposes of printing.  ***-- BUT --***
