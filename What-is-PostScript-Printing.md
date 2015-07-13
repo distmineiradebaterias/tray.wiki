@@ -17,4 +17,4 @@ Most industry printing uses raw printing instead. [What is Raw Printing?](what-i
 
 For more information on PostScript, please see the Wikipedia article here: http://en.wikipedia.org/wiki/PostScript
 
-If your printer is a thermal printer, barcode printer, card printer, utilized by a Point Of Sales (POS) system, you will want to exhaust the capabilities of your printer by reading [What is Raw Printing?](What-is-Raw-Printing%3F) first.
+If your printer is a thermal printer, barcode printer, card printer, utilized by a Point Of Sales (POS) system, you will want to exhaust the capabilities of your printer by reading [What is Raw Printing?](what-is-raw-printing) first.
