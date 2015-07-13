@@ -16,7 +16,7 @@ This tutorial assumes you have already successfully completed the following task
 
    Legacy Users:  If you are not using QZ Tray and having trouble getting qz-print to load properly, follow the tutorial below:
 
-   * [Legacy Import Certificate](Legacy-Import-Certificate)
+   * [Legacy Import Certificate](legacy-import-certificate)
 
 1. Your printer is connected as a raw print queue on your workstation with the name "zebra" (this can be changed later).  Click on the appropriate link below for instructions.
 
@@ -83,7 +83,7 @@ Depending on what type of printer you have, various functions can be used.
 
 1. **Raw Printing**
 
- The [Raw Printing Guide](Raw-Printing) goes over how to do the following with a Raw Printer:
+ The [Raw Printing Guide](raw-printing) goes over how to do the following with a Raw Printer:
 
  * Sending Raw Commands (Java / php)
  * Base64 Printing
@@ -95,7 +95,7 @@ Depending on what type of printer you have, various functions can be used.
 
 1. **PostScript Printing**
  
- The [PostScript Printing Guide](PostScript-Printing) goes over how to do the following with a PostScript Printer:
+ The [PostScript Printing Guide](postScript-printing) goes over how to do the following with a PostScript Printer:
 
  * Print to a File
  * HTML Printing
@@ -106,4 +106,4 @@ Depending on what type of printer you have, various functions can be used.
 
 ###Serial Communication
 
-1. If you would like to send and receive commands through a serial connection, please read the [Serial Communication](Serial-Communication) tutorial.
+1. If you would like to send and receive commands through a serial connection, please read the [Serial Communication](serial-communication) tutorial.
