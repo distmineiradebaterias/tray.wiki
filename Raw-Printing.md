@@ -125,18 +125,17 @@ With this function, you can send base64 encoded characters/raw commands to qz us
 ###Advanced Print Spooling
 The ability to control spooling to the printer in batches (e.g. 5, 10, etc). This has advantages due to buffer limitation on certain printer models where submitting 100+ labels randomly stop in the middle of printing. In addition, some programmers have had success with using it for easier reprints.
 
- * `qz.setEndOfDocument("P1\n");` **:** Mark the end of a label, in this case  P1 plus a newline character
-      qz-print knows to look for this and treat this as the end of a "page"
-      for better control of larger spooled jobs (i.e. 50+ labels)
+ * `qz.setEndOfDocument("...");` **:** Mark the end of a label, in the case of EPL, `P1\n`.  qz knows to look for the end of a label and treat this as the end of a "page" for better control of larger spooled jobs (i.e. 50+ labels).
 
 * `qz.setDocumentsPerSpool("10");` **:** The amount of labels to spool to the printer at a time. When
-      qz-print counts this many `EndOfDocument`'s, a new print job will 
+      qz counts this many `EndOfDocument`'s, a new print job will 
       automatically be spooled to the printer and counting will start
       over.
 
    ```js
    function print() {
-      qz.setEndOfDocument("P1\n");
+      qz.setEndOfDocument("P1\n");    // EPL
+      // qz.setEndOfDocument("^XZ\n");   // ZPL
       qz.setDocumentsPerSpool("10");      
 
       // Send characters/raw commands to printer
