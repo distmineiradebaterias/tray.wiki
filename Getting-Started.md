@@ -37,6 +37,25 @@ If Java is installed and working properly with the browser, the page display sho
 
 We will be looking at the ``sample.html`` file provided with the qz-print download.  This file provides many sample buttons and features.
 
+### Detecting readiness
+
+ 1. Upon load, the function `qzReady` will be called automatically.
+
+ ```javascript 
+   function qzReady() {
+      if (!qz) {
+        document['qz'] = document.getElmementById('qz');  // Legacy Applet Usage
+      }
+      
+      try {
+        qz.getVersion(); // Validate communication
+        alert("Working!");
+      } catch (err) {
+        alert("Not working! " + err);
+      }
+   }
+ ```
+
 ### Finding the printer
 This sample function can be used for both Raw and PostScript Printing.
 
