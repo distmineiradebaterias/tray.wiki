@@ -14,6 +14,25 @@ Below you will find the five new functions as they appear in the `sample.html` t
 |[`qzSocketClose(event)`](#qzsocketclose) | :x: |                        |
 |[`qzNoConnection()`](#qznoconnection) | :x: | Calls function to fall back on QZ Print (applet version) if QZ Tray not running| 
 
+##qz-websocket.js
+
+ 1. There's a new script, `qz-websocket.js` used for communication between the JavaScript API and the desktop application.
+
+   ```html
+   <script type="text/javascript" src="js/qz-websocket.js"></script>
+   ```
+
+
+ 1. The function `deployQZ` is still used, but has been re-purposed to deploy a WebSocket wrapper object.
+ 1. To deploy the qz object using websockets, call `deployQZ` directly
+   ```
+   deployQZ();   // sets up the global "qz" object, calls qzReady() when finished
+   ```
+
+ > **Note:** For backward compatibility with mixed environments, we have provided a fallback function `deployQZApplet`.  This is not required for QZ Tray and is offered as a fallback mechanism for customers still using the NPAPI method.
+
+
+
 ##getCertificate
 The certificate can be provided through an $.ajax function, or can be pasted directly into the page (this is a public certificate). The certificate is only for the initial load.  
 
