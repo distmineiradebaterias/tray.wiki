@@ -24,7 +24,7 @@ Below you will find the five new functions as they appear in the `sample.html` t
 
 
  1. The function `deployQZ` is still used, but has been re-purposed to deploy a WebSocket wrapper object.
- 1. To deploy the qz object using websockets, call `deployQZ` directly
+ 1. To deploy the `qz` object using WebSockets, call `deployQZ` directly
    ```
    deployQZ();   // sets up the global "qz" object, calls qzReady() when finished
    ```
