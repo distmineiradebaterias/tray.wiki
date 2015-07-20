@@ -82,15 +82,21 @@ QZ Print allows printing PDF files directly to a printer. This functionality is 
  > **Note:** This feature will not work with many raw printing devices, such as Zebra, Epson, Citizen printers. The data is sent in PostScript format, which is more common for LaserJet printers. USE WITH CAUTION!
 
    ```js
-   function printPDF() {
-      // Make sure pdf-renderer.jar is in the "./lib" folder
-      // Append the PDF
-      qz.appendPDF(window.location.href + "/../sample.pdf");
+   // Make sure pdf-renderer.jar is in the "./lib" folder
+   // Append the PDF
+   qz.appendPDF(window.location.href + "/../sample.pdf");
 
+   function qzDoneAppending() {
       // Very important for PDFs, use "printPS()" instead of "print()"
       qz.printPS();
    }
-```
+   ```
+
+###Base64 PDF Printing
+   ```js
+   // Must start with "data:application/pdf;base64,XXXXXXXXXX"
+   qz.appendPDF("data:application/pdf;base64,dGVzdA[...]==");
+   ```
 
 ***CUPS/Linux PDF Printing:*** Please note, there is a bug preventing margins from working properly on some versions of CUPS: http://bugs.sun.com/bugdatabase/view_bug.do?bug_id=6726691
 
