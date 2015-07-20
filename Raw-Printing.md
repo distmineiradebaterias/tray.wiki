@@ -252,7 +252,7 @@ The ability to read the contents of an XML file containing Base64 encoded comman
 
    ```js
    // Zebra (EPL):   WARNING:  Asynchronous, see qzDoneAppending() below.
-   qz.appendImage("image.png", "EPL");
+   qz.appendImage("image.png", "EPL", 150, 300);    // location x = 150, y = 300
 
    // Zebra (ZPLII): WARNING:  Asynchronous, see qzDoneAppending() below.
    qz.appendImage("image.png", "ZPLII");  
@@ -261,7 +261,7 @@ The ability to read the contents of an XML file containing Base64 encoded comman
    qz.appendImage("image.png", "CPCL");
   
    // Epson (ESCP):  WARNING:  Asynchronous, see qzDoneAppending() below.
-   qz.appendImage("image.png", "ESCP");
+   qz.appendImage("image.png", "ESCP", "single");   // "single" or "double" sets Epson pixel density
 
    // Base64         WARNING:  Asynchronous, see qzDoneAppending() below.
    qz.appendImage("data:image/png;base64,AAAAAAAAA...", "ZPLII");
