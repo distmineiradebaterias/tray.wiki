@@ -96,6 +96,11 @@ QZ Print allows printing PDF files directly to a printer. This functionality is 
    ```js
    // Must start with "data:application/pdf;base64,XXXXXXXXXX"
    qz.appendPDF("data:application/pdf;base64,dGVzdA[...]==");
+
+   function qzDoneAppending() {
+      // Very important for PDFs, use "printPS()" instead of "print()"
+      qz.printPS();
+   }
    ```
 
 ***CUPS/Linux PDF Printing:*** Please note, there is a bug preventing margins from working properly on some versions of CUPS: http://bugs.sun.com/bugdatabase/view_bug.do?bug_id=6726691
