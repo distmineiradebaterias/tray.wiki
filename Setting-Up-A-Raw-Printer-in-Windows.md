@@ -1,6 +1,6 @@
 This tutorial is for raw printers _only_. If unsure please see [What is Raw Printing?](What-is-Raw-Printing%3F)
 
-###Background
+#Background
 These steps will allow a USB, Network, Serial or Parallel attached printer to receive raw commands through Internet Explorer browser on Windows 7. This will also work for any 32-bit or 64-bit browser with a matching Java Runtime. Java is available in 32-bit and 64-bit versions. Make sure to use the correct Java version for your browser.
 
 The ``sample.html``provided with qz-print is intended to run from the local file system, however Safari and Firefox will not run the applet unless it is hosted from a web server.  If you are using one of these browsers, [XAMPP](https://www.apachefriends.org/index.html) is recommended, which will run a portable web server on your Windows Desktop. Installing and configuring XAMPP is outside the scope of this tutorial.  (IIS and IIS Express will also work.  Some versions of IIS need a [workaround](https://cloud.githubusercontent.com/assets/12505463/7741155/c1bf26e2-ff49-11e4-87cb-a21498b19d65.png) for JNLP to be detected.)
