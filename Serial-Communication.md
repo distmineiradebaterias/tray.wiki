@@ -1,4 +1,3 @@
-###Serial Communication
 Since version 1.6.0, You can send and receive serial port data using the jSSC plugin.
 > **Note:** Serial support requires `jssc.jar`, which is bundled with both QZ Print and QZ Tray.
 
