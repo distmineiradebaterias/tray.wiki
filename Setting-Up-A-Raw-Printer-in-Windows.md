@@ -1,5 +1,3 @@
-#**Setting Up A Raw Printer in Windows**
-
 This tutorial is for raw printers _only_. If unsure please see [What is Raw Printing?](What-is-Raw-Printing%3F)
 
 ###Background
