@@ -1,4 +1,3 @@
-###Certificates
 If you have purchased a premium version of QZ Print, you can follow the steps below for trusted-signing.  Trusted-signing will suppress the print warnings.
 
  ![image](https://cloud.githubusercontent.com/assets/12505463/8151249/1a16ce4a-12d6-11e5-821e-052513345e71.png)
