@@ -1,5 +1,3 @@
-###Troubleshooting QZ Tray
-
 1. **Error:**
 
  **"Could not find the main class: qz.ws.PrintWebSocketServer.  Program will exit."**
