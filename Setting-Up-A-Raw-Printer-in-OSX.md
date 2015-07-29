@@ -1,5 +1,3 @@
-#Setting Up A Raw Printer in OSX
-
 This tutorial is for raw printers _only_. If unsure please see [What is Raw Printing?](what-is-raw-printing)
 
 ##Background
