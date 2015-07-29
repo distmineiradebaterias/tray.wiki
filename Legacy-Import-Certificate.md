@@ -1,5 +1,3 @@
-#Importing the free certificate
-
 This tutorial will demonstrate how to import the certificate that is supplied with the free version of qz-print into Java, and how to properly load the applet within the browser. These steps will allow the sample.html page to properly display.
 
 * [Step 1 - Extracting the Zip File](#extracting-the-zip-file)
