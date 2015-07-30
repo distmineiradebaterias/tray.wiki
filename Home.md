@@ -19,5 +19,5 @@
   * [OSX](setting-up-a-raw-printer-in-osx)
 * Compiling
   * [Install Dependencies](install-dependencies)
-  * [Compile (QZ Tray)](compiling
+  * [Compile (QZ Tray)](compiling)
   * [Legacy Compile (QZ Print)](legacy-compile)
