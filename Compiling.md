@@ -22,7 +22,7 @@
 
    * `Class not found: javac1.8`
       * Cause:  This is an ant + JDK8 bug
-      * Solution: Add the paraeter `-Dbuild.compiler=javac1.7` to your ant command
+      * Solution: Add the parameter `-Dbuild.compiler=javac1.7` to your ant command
    * `Could not find appropriate signing identity for "P5DMU6659X"`
       * Cause: An apple-certified private key is expected during package time
       * Solution: Remove the line `--sign PMDMU6659X` from `ant/apple/apple-packager.sh.in`
