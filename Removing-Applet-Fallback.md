@@ -1,12 +1,12 @@
 By default, the QZ Tray `sample.html` is designed to fallback on QZ Print (the legacy applet version) if the plugin is found in the browser.  This code can be easily removed to get rid of this feature if you find it unnecessary.
 
-1. **Remove the `deployJava` reference.**
+1. Remove the `deployJava` reference.
 
    ```js
       <script type="text/javascript" src="js/3rdparty/deployJava.js"></script>
    ```
 
-1. **Remove the `window["deployQZ"]` line and comments.**
+1. Remove the `window["deployQZ"]` line and comments.
 
    ```js
       /**
@@ -15,7 +15,7 @@ By default, the QZ Tray `sample.html` is designed to fallback on QZ Print (the l
      window["deployQZ"] = typeof(deployQZ) == "function" ? deployQZ : deployQZApplet;
    ```
 
-1. **Remove the `deployQZApplet()` function.**
+1. Remove the `deployQZApplet()` function.
 
    ```js
       function deployQZApplet() {
@@ -35,7 +35,7 @@ By default, the QZ Tray `sample.html` is designed to fallback on QZ Print (the l
    }
    ```
 
-1. **Remove the `qzNoConnection` body.**
+1. Remove the `qzNoConnection` body.
 
    ```js
       //run deploy applet After page load
