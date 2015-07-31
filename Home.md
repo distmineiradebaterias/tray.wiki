@@ -4,6 +4,7 @@
   * [Using QZ Tray](using-qz-tray)
   * [Generate Certificate](generate-certificate)
   * [Signing Messages](signing-messages)
+  * [Removing Applet Fallback](removing-applet-fallback)
 * QZ Print
   * [Getting Started](getting-started)
   * [Legacy-Import-Certificate](legacy-import-certificate)
