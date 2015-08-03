@@ -110,6 +110,7 @@ Depending on what type of printer you have, various functions can be used.
  * File Printing
  * XML Printing
 
+
 1. **PostScript Printing**
  
  The [PostScript Printing Guide](postScript-printing) goes over how to do the following with a PostScript Printer:
