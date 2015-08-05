@@ -7,7 +7,7 @@ Below you will find the five new functions as they appear in the `sample.html` t
 | Function                   | Mandatory?         | Purpose                |
 |:--------------------------:|:------------------:|:----------------------:|
 |[`getCertificate()`](#getcertificate) | :white_check_mark: | Gets public certificate to display trusted message on load of page|
-|[`signRequest()`](#signrequest) | :white_check_mark:| Gets private key from server to sign send traffic for trusted signing/silent printing|
+|[`signRequest()`](#signrequest) | :white_check_mark:| Gets private key from server to sign print requests (suppresses print warnings) |
 |[`qzSocketError(event)`](#qzsocketerror) | :x: |                        |
 |[`qzSocketClose(event)`](#qzsocketclose) | :x: |                        |
 |[`qzNoConnection()`](#qznoconnection) | :x: | Calls function to fall back on QZ Print (applet version) if QZ Tray not running| 
