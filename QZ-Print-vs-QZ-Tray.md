@@ -7,7 +7,7 @@ Below you will find the five new functions as they appear in the `sample.html` t
 | Function                   | Mandatory?         | Purpose                |
 |:--------------------------:|:------------------:|:----------------------:|
 |[`getCertificate()`](#getcertificate) | :white_check_mark: | Gets public certificate to display trusted message on load of page|
-|[`signRequest()`](#signrequest) | :white_check_mark:| Gets private key from server to sign print requests (suppresses print warnings) |
+|[`signRequest()`](#signrequest) | :white_check_mark:| Calls a custom server-side signing function. See usage below. |
 |[`qzSocketError(event)`](#qzsocketerror) | :x: |                        |
 |[`qzSocketClose(event)`](#qzsocketclose) | :x: |                        |
 |[`qzNoConnection()`](#qznoconnection) | :x: | Calls function to fall back on QZ Print (applet version) if QZ Tray not running| 
@@ -57,7 +57,16 @@ The certificate can be provided through an $.ajax function, or can be pasted dir
 
 ##signRequest
 
-1. 
+1. This function is responsible for calling a custom script that performs the server-side signing.  The signing can be done in a variety of different languages. Several examples are provided with the software here: `QZ Tray\demo\assets\signing`
+
+ * [PHP](https://github.com/qzind/qz-print/blob/1.9/assets/signing/sign-message.php)
+ * [Ruby](https://github.com/qzind/qz-print/blob/1.9/assets/signing/sign-message.rb)
+ * [Python](https://github.com/qzind/qz-print/blob/1.9/assets/signing/sign-message.py)
+ * [JavaScript](https://github.com/qzind/qz-print/blob/1.9/assets/signing/sign-message.js)
+ * [C#](https://github.com/qzind/qz-print/blob/1.9/assets/signing/sign-message.cs)
+ * [JSL](https://github.com/qzind/qz-print/blob/1.9/assets/signing/sign-message.jsl)
+ * [Java](https://github.com/qzind/qz-print/blob/1.9/assets/signing/sign-message.java)
+ * [ASP](https://github.com/qzind/qz-print/blob/1.9/assets/signing/sign-message.asp)
 
    ```js
    function signRequest(toSign, callback) {
