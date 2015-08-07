@@ -286,7 +286,7 @@ The ability to read the contents of an XML file containing Base64 encoded comman
 ####Win32 Device Namespace
    Some hardware devices -- such as the Bematech Pole Display (previously known as Logic Controls) -- can be installed as a device namespace using the USB driver, e.g. `\\.\LCLD9\`.  This allows Java to bypass the HID interface and send data directly to the device.
 
-   > **Note:** If Java displays `The handle is invalid`, put something after the last backslash.
+   > **Note:** If Java displays `The handle is invalid`, put something after the last backslash, such as `dummy`
 
    ```javascript
    qz.append("\r\nPlease visit qz.io\r\n");
