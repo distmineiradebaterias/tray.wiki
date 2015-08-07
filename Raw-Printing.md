@@ -7,6 +7,7 @@ The following code can be used for raw printing only.  If you are unsure what ra
 * [Special Characters](#special-characters)
 * [File Printing](#file-printing)
 * [XML Printing](#xml-printing)
+* [XML Printing](#filesystem-printing)
 
 ### Raw Commands
 
@@ -274,7 +275,7 @@ The ability to read the contents of an XML file containing Base64 encoded comman
    
 ***
 
-###Print to filesystem
+###Filesystem Printing
 ####Print to local filesystem
 
    ```javascript
