@@ -9,6 +9,15 @@ The following steps assume that you have obtained an Intermediate Signing Certif
 
   > **The samples provided with the software WILL NOT suppress the print warnings.**
 
+###Steps
+1. Generate an Intermediate Certificate (Public Certificate).  Instructions on this can be found [here](generate-certificate).
+1. Edit function `getCertificate()` to use your Public Certificate.
+1. Edit function `signRequest()` to use your server-side signing method.
+1. Edit `sign-message.php` to sign print requests with your private key.
+
+
+***
+
 ###Supplying the Software with the Public Certificate (Intermediate Certificate)
 
 A new `getCertificate(...)` function has been added to QZ Tray to allow the quick whitelisting of *REQUEST* communication from a trusted host to the QZ Tray application.
