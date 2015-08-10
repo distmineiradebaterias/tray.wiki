@@ -1,4 +1,4 @@
-The following steps assume that you have obtained an Intermediate Signing Certificate from QZ Industries, LLC. The Certificate Signing Request is based off of a private key that you or your organization will be using to sign the messages. If you are unsure how to do this, learn how to generate an Intermediate Signing Certificate [here](generate-certificate).
+The following steps assume that you have obtained an Intermediate Signing Certificate from QZ Industries, LLC. The certificate signing request is based off of a private key that you or your organization will be using to sign the messages. If you are unsure how to do this, learn how to generate an intermediate signing certificate (public certificate) [here](generate-certificate).
 
  * This request *MAY* be created from a known-trusted certificate.  ***-- OR --***
  * This request *MAY* be a cert created and used solely for the purposes of printing.  ***-- BUT --***
@@ -11,9 +11,11 @@ The following steps assume that you have obtained an Intermediate Signing Certif
 
 ###Steps
 1. Generate an Intermediate Certificate (Public Certificate).  Instructions on this can be found [here](generate-certificate).
-1. Edit function `getCertificate()` to use your Public Certificate.
+1. Edit function `getCertificate()` to use your public certificate.
 1. Edit function `signRequest()` to use your server-side signing method.
-1. Edit `sign-message.php` to sign print requests with your private key.
+1. Edit `sign-message.php` to sign print requests with your private key.  Note that there are many other languages that can be used.  Examples can be find in `demo\assets\signing` in the QZ Tray file location.
+
+  > **Note:** Your public key is not needed for signing.  Store your public key securely as you will need it for generating a new public certificate when it expires.
 
 
 ***
