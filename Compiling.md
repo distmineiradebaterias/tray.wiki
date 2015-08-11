@@ -1,4 +1,4 @@
- 1. First, install dependencies (`jdk`, `git`, `ant`, `nsis`) per [Install Dependencies](Install Dependencies)
+ 1. First, install dependencies (`jdk`, `git`, `ant`, `nsis`) per [Install Dependencies](install-dependencies)
 
  2. Pull in the latest source code
  ```bash
