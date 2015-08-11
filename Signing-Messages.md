@@ -1,13 +1,15 @@
-The following steps assume that you have obtained an Intermediate Signing Certificate from QZ Industries, LLC. The certificate signing request is based off of a private key that you or your organization will be using to sign the messages. If you are unsure how to do this, learn how to generate an intermediate signing certificate (public certificate) [here](generate-certificate).
+This guide illustrates how to properly sign print requests, which will result in silent printing.  The certificate signing request is based off of a private key that you or your organization will be using to sign the messages. If you are unsure how to do this, learn how to generate an intermediate signing certificate (public certificate) [here](generate-certificate).
 
- * This request *MAY* be created from a known-trusted certificate.  ***-- OR --***
- * This request *MAY* be a cert created and used solely for the purposes of printing.  ***-- BUT --***
- * It ***MUST*** have the minimum identifiable information that [X509 PKI](https://en.wikipedia.org/wiki/X.509#Sample_X.509_certificates) requires.  This usually includes Country, State/Province, City, Business Name, Requestor, FQDN
- * It ***MUST*** be used for all signed messages to the software.
+|Certificate Requirements|
+|----------------------------------------------------------------------------------|
+| This request *MAY* be created from a known-trusted certificate.  ***-- OR --***|
+| This request *MAY* be a cert created and used solely for the purposes of printing.  ***-- BUT --***|
+| It ***MUST*** have the minimum identifiable information that [X509 PKI](https://en.wikipedia.org/wiki/X.509#Sample_X.509_certificates) requires.  This usually includes Country, State/Province, City, Business Name, Requestor, FQDN|
+| It ***MUST*** be used for all signed messages to the software.|
 
-  > *A certificate request may be done at a later time if you wish to set the technical signing first.* Signing samples can be found in demo/assets/signing.  A private key is also provided.
-
-  > **The samples provided with the software WILL NOT suppress the print warnings.**
+* A certificate request may be done at a later time if you wish to set the technical signing first.
+* Signing samples can be found in `demo/assets/signing`.  A private key is also provided.
+* The samples provided with the software will **NOT** suppress the print warnings.
 
 ###Steps
 1. [Generate a Public Certificate](generate-certificate).
