@@ -11,16 +11,16 @@ The following steps assume that you have obtained an Intermediate Signing Certif
 
 ###Steps
 1. Generate an Intermediate Certificate (Public Certificate).  Instructions on this can be found [here](generate-certificate).
-1. Edit function `getCertificate()` to use your public certificate.
-1. Edit function `signRequest()` to use your server-side signing method.
-1. Edit `sign-message.php` to sign print requests with your private key.  Note that there are many other languages that can be used.  Examples can be find in `demo\assets\signing` in the QZ Tray file location.
+1. [Edit function `getCertificate()`](supplying-qz-with-the-public-certificate) to use your public certificate.
+1. [Edit function `signRequest()`](signing-the-privileged-send-communication) to use your server-side signing method.
+1. [Edit `sign-message.php`](server-side-signing-method) to sign print requests with your private key.  Note that there are many other languages that can be used.  Examples can be find in `demo\assets\signing` in the QZ Tray file location.
 
   > **Note:** Your public key is not needed for signing.  Store your public key securely as you will need it for generating a new public certificate when it expires.
 
 
 ***
 
-###Supplying the Software with the Public Certificate (Intermediate Certificate)
+###Supplying QZ with the Public Certificate
 
 A new `getCertificate(...)` function has been added to QZ Tray to allow the quick whitelisting of *REQUEST* communication from a trusted host to the QZ Tray application.
 
