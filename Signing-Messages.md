@@ -19,7 +19,7 @@ This guide illustrates how to properly sign print requests, which will result in
 1. [Edit `sign-message.php`](server-side-signing-method) to sign print requests with your private key.  
 Examples in other languages can be find in `demo\assets\signing` of QZ Tray.
 
- *  **Note:** Your public key is not needed for signing.  Store your public key securely as you will need it for generating a new public certificate when it expires.
+ *  **Note:** *Your public key is not needed for signing.  Store your public key securely as you will need it for generating a new public certificate when it expires.*
 
 
 ***
@@ -46,6 +46,8 @@ A sample certificate chain is provided with the demo, labeled as "localhost".  T
 ###Signing the Privileged SEND Communication
 
 A new `signRequest(...)` function has been added to the software to prevent anonymous printing. This is a security measure to ensure the identity of websites can be verified by the software.
+ * **Note:** *Print jobs are sent to the server as GET (limited to 8190 bytes) and if the print job is larger than a URI can fit, then it should be POSTED (no size limit)*
+
 
 1. Change the `url` line to match the address of your php file.
 1. Comment out the line `callback();`
@@ -64,7 +66,6 @@ A new `signRequest(...)` function has been added to the software to prevent anon
     callback(); //comment out this line
    }
    ```
- * **Note:** Print jobs are sent to the server as GET (limited to 8190 bytes) and if the print job is larger than a URI can fit, then it should be POSTED (no size limit)
 
 ###Server-side Signing Method
 
