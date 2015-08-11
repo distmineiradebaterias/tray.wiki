@@ -46,7 +46,7 @@ A sample certificate chain is provided with the demo, labeled as "localhost".  T
 ###Signing the Privileged SEND Communication
 
 A new `signRequest(...)` function has been added to the software to prevent anonymous printing. This is a security measure to ensure the identity of websites can be verified by the software.
- * **Note:** *Print jobs are sent to the server as GET (limited to 8190 bytes) and if the print job is larger than a URI can fit, then it should be POSTED (no size limit)*
+ * **Note:** *Print jobs are sent to the server as GET and if the print job is larger than a URI can fit, then it should be POSTED (generally has no size limit)*
 
 
 1. Change the `url` line to match the address of your php file.
