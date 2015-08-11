@@ -1,24 +1,26 @@
  1. First, install dependencies (`jdk`, `git`, `ant`, `nsis`) per [Install Dependencies](install-dependencies)
 
- 2. Pull in the latest source code
+ 1. Clone the source code per [Clone Source Code](install-dependencies#clone-source-code)
+
+ 1. Pull in the latest source code
  ```bash
  cd qz-print
  git pull
  ```
  
- 2. Compile
+ 1. Compile
  ```bash
  ant
  ```
  
- 3. Package
+ 1. Package
  ```bash
  ant nsis       # <-- Windows installer
  ant pkgbuild   # <-- Apple installer
  ant makeself   # <-- Linux installer
  ```
  
- 4. Troubleshooting
+ 1. Troubleshooting
 
    * `Class not found: javac1.8`
       * Cause:  This is an ant + JDK8 bug
@@ -32,40 +34,40 @@
 ##IntelliJ
  
  1. Download and install JDK 1.7 or higher from [oracle.com/technetwork](http://www.oracle.com/technetwork/java/javase/downloads/)
- 2. Download and install IntelliJ from https://www.jetbrains.com/idea/
- 3. Launch IntelliJ
- 4. When prompted, click **Check out from Version Control (GitHub)**
+ 1. Download and install IntelliJ from https://www.jetbrains.com/idea/
+ 1. Launch IntelliJ
+ 1. When prompted, click **Check out from Version Control (GitHub)**
  
    **Host:** `github.com`<br>
    **Auth type:** `password`<br>
    **Login:** `<github username>`<br>
    **Password:** `<github password>`<br>
 
- 5. Clone Repository
+ 1. Clone Repository
  
    **Git Repository URL:** `https://github.com/qzind/qz-print`<br>
    **Parent Directory:** `<leave default, usually "C:\Users\username\IdeaProjects">`<br>
    **Directory Name:** `<leave default, "qz-print">`<br>
    Note, if the Parent Directory doesn't exist, create it.
 
- 6. Open the project
- 7. Switch to project view using `ALT + 1`
- 8. Click **File, Project Structure**
+ 1. Open the project
+ 1. Switch to project view using `ALT + 1`
+ 1. Click **File, Project Structure**
    * Verify Project SDK is correct.  This must be 1.7 or higher.
    * If `<No SDK>`, click New, JDK and browse to the appropriate install location, e.g. `C:\Program Files\Java\jdk1.7.0_XX`
- 9. Keeping the Project Struture Window open. Navigate to **Modules, Dependencies Tab**
+ 1. Keeping the Project Struture Window open. Navigate to **Modules, Dependencies Tab**
    * If `plugin.jar` shows an error, remove it and re-add it:
      * Click plugin.jar, Click `-` to remove
      * Click `+` to add, JARs or Directories
      * Browse to the SDK location, e.g. `C:\Program Files\Java\jdk1.7.0_XX\jre\lib\plugin.jar`
      * Make sure `plugin.jar` is at the top of the Dependencies listing, use arrows if needed, OK
- 10. From the Project Explorer, Navigate to
+ 1. From the Project Explorer, Navigate to
    * `qz-print`, `src`, `qz`, `ws`, `PrintWebSocketServer`
    * Right Click, Run
    * On Windows, a firewall prompt may appear, click Run
- 11. Exit PrintWebSocketServer by locating it in the System Tray, Right Click, Exit
+ 1. Exit PrintWebSocketServer by locating it in the System Tray, Right Click, Exit
    * Alternately, you can click **Stop** within IntelliJ from bottom left "Run" tab
- 12. To enable HTTPS support in IntelliJ
+ 1. To enable HTTPS support in IntelliJ
    * Create a 2048 bit RSA java keystore with an alias `qz-tray`
      * See also [self-sign.properties#L20](https://github.com/qzind/qz-print/blob/1.9/qz-print/ant/self-sign.properties#L20)
    * Create a properties file with the following lines in it:
