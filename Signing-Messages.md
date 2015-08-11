@@ -64,6 +64,7 @@ A new `signRequest(...)` function has been added to the software to prevent anon
     callback(); //comment out this line
    }
    ```
+ * **Note:** Print jobs are sent to the server as GET (limited to 8190 bytes) and if the print job is larger than a URI can fit, then it should be POSTED (no size limit)
 
 ###Server-side Signing Method
 
