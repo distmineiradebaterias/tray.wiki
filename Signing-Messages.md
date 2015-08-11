@@ -10,7 +10,7 @@ The following steps assume that you have obtained an Intermediate Signing Certif
   > **The samples provided with the software WILL NOT suppress the print warnings.**
 
 ###Steps
-1. Generate an Intermediate Certificate (Public Certificate).  Instructions on this can be found [here](generate-certificate).
+1. [Generate a Public Certificate](generate-certificate).
 1. [Edit function `getCertificate()`](supplying-qz-with-the-public-certificate) to use your public certificate.
 1. [Edit function `signRequest()`](signing-the-privileged-send-communication) to use your server-side signing method.
 1. [Edit `sign-message.php`](server-side-signing-method) to sign print requests with your private key.  Note that there are many other languages that can be used.  Examples can be find in `demo\assets\signing` in the QZ Tray file location.
