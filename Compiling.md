@@ -19,6 +19,8 @@
  ant pkgbuild   # <-- Apple installer
  ant makeself   # <-- Linux installer
  ```
+
+ > **Note:**  The installer will be placed in `./out/qz-tray-x.x.x.x`, (i.e. `.exe`, `.run`, `.pkg`)
  
  1. Troubleshooting
 
