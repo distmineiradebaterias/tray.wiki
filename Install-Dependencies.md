@@ -12,7 +12,12 @@ To compile, see separate [compiling](Compiling) tutorial.
 
    https://ant.apache.org/bindownload.cgi
  1. Setup **environment variables** `JAVA_HOME`, `PATH`, etc:
-
+  * Assume Ant is installed in `c:\ant\`. The following sets up the environment:
+   ```
+    set ANT_HOME=c:\ant
+    set JAVA_HOME=c:\jdk1.7.0_51
+    set PATH=%PATH%;%ANT_HOME%\bin
+   ```
    http://ant.apache.org/manual/install.html#setup
  1. Install **NSIS 3.0+**:
 
