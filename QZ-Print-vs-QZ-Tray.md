@@ -1,5 +1,5 @@
 Below you will find the five new functions as they appear in the `sample.html` that is provided with the QZ Tray software. 
- * Information on how to use our Premium Support (portal) to generate the intermediate certificate and public/private keys can be found [here](generate-certificate).  
+ * Information on how to use our Premium Support [portal](https://qz.io/login/) to generate the intermediate certificate and public/private keys can be found [here](generate-certificate).  
  * A detailed guide on how to sign messages to achieve silent printing can be found [here](signing-messages).
 
 ##New Functions
