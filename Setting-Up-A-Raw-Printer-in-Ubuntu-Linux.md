@@ -73,6 +73,8 @@ If you experience issues getting the applet to load, running a [small LAMP serve
 
     ![image](https://cloud.githubusercontent.com/assets/12505463/7791063/32841444-0267-11e5-9bd6-edb0bf938ab7.png)
 
+    > **Note:** Some print drivers, such as Zebra ZDesigner or CUPS Zebra driver have dual-mode drivers capable of accepting Raw commands as well as PostScript commands.  If Raw printing works with the vendor supplied driver, chose that over the Generic/Raw driver.
+
 1. **Printer Name:** (ie: zebra)
 
    **Description:** Raw Zebra Printer
