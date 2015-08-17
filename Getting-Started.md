@@ -33,7 +33,17 @@ If Java is installed and working properly with the browser, the page display sho
 
 ![image](https://cloud.githubusercontent.com/assets/12505463/7827562/dc6398fa-03f6-11e5-85f1-2e46de0cd8f8.png)
 
-We will be looking at the ``sample.html`` file provided with the qz-print download.  This file provides many sample buttons and features.
+We will be looking at the ``sample.html`` file provided with the download.  This file provides many sample buttons and features.
+
+> **Note:** To locate `sample.html`, navigate to the `demo` folder.
+>   1.  Launch QZ Tray
+>   1.  Advanced
+>   1.  Open File Location
+>   1.  Demo
+>   1.  Alternately, navigate directly to it via:
+>    * Windows: `%PROGRAMFILES%\QZ Tray\demo`
+>    * Mac: `/Applications/QZ Tray/demo`
+>    * Linux:  `/opt/qz-tray/demo`
 
 ### Detecting readiness
 
