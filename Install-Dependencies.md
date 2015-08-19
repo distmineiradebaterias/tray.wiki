@@ -78,7 +78,7 @@ To compile, see separate [compiling](Compiling) tutorial.
 git clone -b 1.9 https://github.com/qzind/qz-print
 ```
 
- > **Note:** This will clone the source code for the `1.9` branch of the software.
+ > **Note:** This will clone the source code for the `1.9` branch of the software.  To clone an experimental branch, you would need to specify that branch name i.e. `-b 1.9-pdfbox`
 
 ---
 
