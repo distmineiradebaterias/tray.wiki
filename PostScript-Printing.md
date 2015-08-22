@@ -7,22 +7,6 @@ The following code can be used for PostScript Printing only. If you are unsure w
 
 ***
 
-###Print to File
-
-QZ Print allows printing to a physical file. This is useful for bypassing printer drivers completely and sending raw data to a remote Windows Print Server queue, i.e. \\server\printer.
-
-  ```js
-  function printToFile() {
-    // Append some data
-    qz.append("A37,503,0,1,2,3,N,ABC WIDGET CO\n");
-
-    // Note, the doubly escaped forward slashes!
-    qz.printToFile("\\\\server\\printer")
- }
-```
-
-***
-
 ###HTML Printing
 
 1. QZ Print can print advanced HTML components by rendering an HTML component to an image using the html2canvas jQuery plugin (bundled in the /dist/js folder).
