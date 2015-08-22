@@ -1,6 +1,5 @@
 The following code can be used for PostScript Printing only. If you are unsure what PostScript Printing is, please refer to [What is PostScript Printing?](What-is-PostScript-Printing%3F)
 
-* [Print to a File](#print-to-file)
 * [HTML Printing](#html-printing)
 * [PDF Printing](#pdf-printing)
 * [Printing Images](#printing-images)
