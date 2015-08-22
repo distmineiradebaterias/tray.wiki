@@ -117,7 +117,7 @@ Experimental support for appending printer-specific images by url and/or Base64.
    qz.setAutoSize(true);               // Preserve proportions
    qz.setOrientation("landscape");     // Default is "portrait"
    qz.appendImage("image.png");        // Append our image.  Note: Wait for this to finish, or implement   "jzebraDoneAppending()"
-   qz.print();
+   qz.printPS();
    ```
 
 ***
