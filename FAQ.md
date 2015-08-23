@@ -48,3 +48,31 @@
 
 ###Does QZ Tray support HTTPS (SSL)?
  * Yes, QZ Tray currently supports web pages hosted with 2048-bit SSL encryption using a just-in-time certificate installation method (all OSs require the certificate to be installed and trusted locally by your PC). Questions or concerns about the certificate installation can be directed at https://qz.io/support.
+
+###How do I debug QZ Tray?
+ * The recommended approach for getting verbose output from QZ Tray is to launch QZ Tray from command line.  This will expose the Java Console with detailed information about debug messages and exceptions including full backtrace of where a particular exception occurred.
+
+   **Basic syntax**
+
+   ```bash
+   java -jar qz-tray.jar
+   ```
+
+   **Windows**
+
+   ```cmd
+   java -jar "%PROGRAMFILES%\QZ Tray\qz-tray.jar"
+   ```
+
+   **Mac OS X**
+
+   ```bash
+   /Applications/QZ\ Tray.app/Contents/MacOS/QZ\ Tray
+   ```
+
+   **Linux/Other**
+
+   ```bash
+   java -jar /opt/qz-tray/qz-tray.jar
+   ```
+   
