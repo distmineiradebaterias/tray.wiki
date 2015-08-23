@@ -64,7 +64,7 @@ The certificate can be provided through an $.ajax function, or can be pasted dir
  * [Python](https://github.com/qzind/qz-print/blob/1.9/assets/signing/sign-message.py)
  * [JavaScript](https://github.com/qzind/qz-print/blob/1.9/assets/signing/sign-message.js)
  * [C#](https://github.com/qzind/qz-print/blob/1.9/assets/signing/sign-message.cs)
- * [JSL](https://github.com/qzind/qz-print/blob/1.9/assets/signing/sign-message.jsl)
+ * [J#](https://github.com/qzind/qz-print/blob/1.9/assets/signing/sign-message.jsl)
  * [Java](https://github.com/qzind/qz-print/blob/1.9/assets/signing/sign-message.java)
  * [ASP](https://github.com/qzind/qz-print/blob/1.9/assets/signing/sign-message.asp)
 
