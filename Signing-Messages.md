@@ -70,7 +70,7 @@ A server-side signing method must be used in combination with the AJAX call.  Th
 
 Trusted websites with a valid public key chain pair and a properly configured `signRequest(...)` AJAX function will automatically print to QZ Tray. Untrusted websites will continue to show a warning dialog.
 
-In this example we go over how to accomplish this in php by editing the `sign-message.php` file that is provided with the software (`demo\assets\signing\sign-message.php`). Examples in other languages can be found [here](https://github.com/qzind/qz-print/tree/1.9/assets/signing)
+In this example we go over how to accomplish this in php by editing the `sign-message.php` file that is provided with the software (`demo\assets\signing\sign-message.php`). Examples in other languages can be found [here](https://github.com/qzind/qz-print/tree/1.9/assets/signing).
 
 1. Change the line `$KEY = 'private-key.pem';` to match the name of your private key
  * `$PASS = ' '` is not needed if the private key file is not password protected.  
