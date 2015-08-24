@@ -10,6 +10,7 @@
   * [Legacy-Import-Certificate](legacy-import-certificate)
 * Code Examples
   * [Signing Messages](signing-messages)
+  * [Removing Applet Fallback](removing-applet-fallback)
   * [Detecting Readiness](getting-started#detecting-readiness)
   * [Finding Printers](getting-started#finding-the-printer)
   * [Raw Printing](raw-printing)
