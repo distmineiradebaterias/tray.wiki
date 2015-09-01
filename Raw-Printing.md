@@ -203,11 +203,10 @@ This feature allows a raw file to be spooled directly to the printer.
     ```
 
    ```js
-   function printFile() {
-      if (qz != null) {
-         qz.appendFile(window.location.href + "/../zpl.txt");
+   qz.appendFile(window.location.href + "/../zpl.txt");
+
+   function qzDoneAppending() {
          qz.print();
-         }
    }
    ```
 
