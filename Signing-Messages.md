@@ -74,7 +74,7 @@ In this example we go over how to accomplish this in php by editing the `sign-me
 
 1. Change the line `$KEY = 'private-key.pem';` to match the name of your private key
  * `$PASS = ' '` is not needed if the private key file is not password protected.  
- * Make sure to delete this out of the line `$privateKey = openssl_get_privatekey(file_get_contents($KEY), $PASS);` if not password protected.
+ * Make sure to delete `$PASS` out of the line `$privateKey = openssl_get_privatekey(file_get_contents($KEY), $PASS);` if not password protected.
 
    ```php
    <?php
@@ -83,10 +83,11 @@ In this example we go over how to accomplish this in php by editing the `sign-me
    // #########################################################
    // Sample key.  Replace with one used for CSR generation
    $KEY = 'private-key.pem';
-   $PASS = 'S3cur3P@ssw0rd';
+   $PASS = 'S3cur3P@ssw0rd'; //Comment out/delete if the private key is not password protected
 
   $req = $_GET['request'];
-   $privateKey = openssl_get_privatekey(file_get_contents($KEY), $PASS);
+   $privateKey = openssl_get_privatekey(file_get_contents($KEY), $PASS); //use syntax below if file is not password protected
+ //$privateKey = openssl_get_privatekey(file_get_contents($KEY));
 
    $signature = null;
    openssl_sign($req, $signature, $privateKey);
