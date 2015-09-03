@@ -10,7 +10,7 @@ This tutorial goes over installing, running, and testing QZ Tray.  Navigate to o
 
 1. [Install Java 7 or higher](https://java.com/en/download) from Oracle's website.
 
-1. Download the appropriate version for your operating system from the [qz website](https://qz.io/download/).
+1. Download the appropriate version of QZ Tray for your operating system from the [qz website](https://qz.io/download/).
 1. Install, taking the defaults.
 
  ![image](https://cloud.githubusercontent.com/assets/12505463/7975186/6c833c04-0a39-11e5-9ca9-7b9faf3de561.png)
