@@ -1,6 +1,6 @@
 ###Objective
 
-This guide will show you how to properly use your Intermediate (Trusted) Certificate and your private key to achieve silent printing.  If you are unsure how to do this, learn how to generate an intermediate signing certificate (public certificate) [here](generate-certificate).
+This guide will show you how to properly use your Intermediate (Trusted) Certificate and your private key to achieve silent printing.  If you are unsure how to do this, learn how to generate an Intermediate Signing Certificate [here](generate-certificate).
 
 * A certificate request may be done at a later time if you wish to set the technical signing first.
 * Signing samples can be found in `demo/assets/signing`.  A sample private key is also provided.
