@@ -31,7 +31,7 @@ If you have purchased a premium version of QZ Print, you can follow the steps be
 
  * **Private Key:** `private-key.pem` Needed for signing messages.  This allows silent printing.
  * **Public Key:** `public-key.txt` Not needed for printing, but is used to request new certificates.
- * **Certificate:** `digital-certificate.txt` Used on page load for silent printing.
+ * **Intermediate Certificate (Trusted Certificate):** `digital-certificate.txt` Used on page load for silent printing.
 
 For security reasons, it is advised to store your private key in a secure location.  Your private key should *never* be given out to anybody.  If your private key is leaked, someone with malicious intents will be able to sign traffic on your behalf.
 
