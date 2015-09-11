@@ -12,7 +12,7 @@ The certificates _must_ be extracted from their zip file before they can be impo
 
 1. Open up the file
 
-1. Unzip the file `qz-free certs.zip` by extracting it to a desired location.  In this example, we are extracting the files to the same directory.
+1. Unzip the file [`qz-free certs.zip`](https://github.com/qzind/qz-print/releases/download/v1.9.0/qz-free.certs.zip) by extracting it to a desired location.  In this example, we are extracting the files to the same directory.
 
     ![image](https://cloud.githubusercontent.com/assets/12505463/7731534/16f6308e-feef-11e4-8bc8-36ce333ba13c.png)
 
