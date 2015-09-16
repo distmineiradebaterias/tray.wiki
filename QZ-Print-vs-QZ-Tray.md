@@ -57,16 +57,7 @@ The certificate can be provided through an $.ajax function, or can be pasted dir
 
 ##signRequest
 
-1. This function is responsible for calling a custom script that performs the server-side signing.  The signing can be done in a variety of different languages. Several examples are provided with the software here: `QZ Tray\demo\assets\signing`
-
- * [PHP](https://github.com/qzind/qz-print/blob/1.9/assets/signing/sign-message.php)
- * [Ruby](https://github.com/qzind/qz-print/blob/1.9/assets/signing/sign-message.rb)
- * [Python](https://github.com/qzind/qz-print/blob/1.9/assets/signing/sign-message.py)
- * [JavaScript](https://github.com/qzind/qz-print/blob/1.9/assets/signing/sign-message.js)
- * [C#](https://github.com/qzind/qz-print/blob/1.9/assets/signing/sign-message.cs)
- * [J#](https://github.com/qzind/qz-print/blob/1.9/assets/signing/sign-message.jsl)
- * [Java](https://github.com/qzind/qz-print/blob/1.9/assets/signing/sign-message.java)
- * [ASP](https://github.com/qzind/qz-print/blob/1.9/assets/signing/sign-message.asp)
+1. This function is responsible for calling a custom script that performs the server-side signing.  The signing can be done in a variety of different languages. Several examples are provided with the software in `QZ Tray\demo\assets\signing`.  You can also [click here](https://github.com/qzind/qz-print/tree/1.9/assets/signing) for a growing list of examples including these languages: Ruby, Python, JavaScript, C#, J#, Java, ASP and VB.NET
 
    ```js
    function signRequest(toSign, callback) {
