@@ -25,7 +25,7 @@ This tutorial goes over installing, running, and testing QZ Tray.  Navigate to o
 
 ###Running QZ Tray (Windows)
 
-1. If QZ Tray is installed correctly, an icon will appear in the **Windows System Tray**.
+1. If QZ Tray is installed correctly, an icon will appear in the **System Tray**.
 
  ![image](https://cloud.githubusercontent.com/assets/12505463/7975243/41239558-0a3a-11e5-8bab-7b8935ebfacc.png)
 
