@@ -12,3 +12,12 @@
 
  ![image](https://cloud.githubusercontent.com/assets/12505463/10432629/67113084-70da-11e5-982d-1a0611d0a9cd.png)
 
+1. You will be emailed and assigned a new product key.  Any remaining days on your previous certificate will roll into the renewal.
+
+1. Log in here https://qz.io/login/ using your newly assigned product key.
+
+ ![image](https://cloud.githubusercontent.com/assets/12505463/10434539/223b1ed0-70e8-11e5-96df-3f634cf4851c.png)
+
+1. Select QZ Tray
+ 
+ ![image](https://cloud.githubusercontent.com/assets/12505463/7996882/6ba55a32-0af3-11e5-9250-68177aeae6b0.png)
