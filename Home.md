@@ -3,6 +3,7 @@
   * [Getting Started](getting-started)
   * [Using QZ Tray](using-qz-tray)
   * [Generate Certificate](generate-certificate)
+  * [Certificate Renewal](certificate-renewal)
   * [Signing Messages](signing-messages)
   * [Removing Applet Fallback](removing-applet-fallback)
 * QZ Print
