@@ -12,12 +12,37 @@
 
  ![image](https://cloud.githubusercontent.com/assets/12505463/10432629/67113084-70da-11e5-982d-1a0611d0a9cd.png)
 
-1. You will be emailed and assigned a new product key.  Any remaining days on your previous certificate will roll into the renewal.
+1. You will be emailed and assigned a new product key.  Any remaining days on your previous certificate will roll into the renewal
 
-1. Log in here https://qz.io/login/ using your newly assigned product key.
+1. Log in here https://qz.io/login/ using your newly assigned product key
 
  ![image](https://cloud.githubusercontent.com/assets/12505463/10434539/223b1ed0-70e8-11e5-96df-3f634cf4851c.png)
 
 1. Select QZ Tray
  
  ![image](https://cloud.githubusercontent.com/assets/12505463/7996882/6ba55a32-0af3-11e5-9250-68177aeae6b0.png)
+
+1. If you want to continue to use the same private key:
+
+ * Make sure to check "I already have a public/private key pair that I want to use for signing." 
+
+ * Then, paste the contents of your `public-key.txt` in the field.
+
+ If you do not mind using a new private key:
+
+  * Check "I don't have a key pair yet. Please generate one for me."
+
+ ![image](https://cloud.githubusercontent.com/assets/12505463/10441516/cb957aa0-7117-11e5-8c25-7816dff7d616.png)
+
+1. Fill out the required information, then hit **Submit request**
+
+ ![image](https://cloud.githubusercontent.com/assets/12505463/10441682/aee3d936-7119-11e5-9df0-caffa3f251e9.png)
+
+1. After a few seconds a new field will appear at the bottom of the page.  Download the public key, private key, and certificate
+
+ ![image](https://cloud.githubusercontent.com/assets/12505463/8027846/bb5af560-0d6d-11e5-97ff-5b94756fcde4.png)
+
+
+
+
+
