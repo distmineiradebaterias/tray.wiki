@@ -36,7 +36,7 @@
 
 1. Fill out the required information, then hit **Submit request**
 
- ![image](https://cloud.githubusercontent.com/assets/12505463/10441682/aee3d936-7119-11e5-9df0-caffa3f251e9.png)
+ ![image](https://cloud.githubusercontent.com/assets/12505463/10441878/ae64a65a-711b-11e5-8a82-d8a52c030d1e.png)
 
 1. After a few seconds a new field will appear at the bottom of the page.  Download the public key, private key, and certificate
 
