@@ -59,8 +59,6 @@
 
   **Note:** This technique will vary depending on the server-side language being used.
 
-Java, .NET, Node will all have different methods for doing the same thing.
-
 ###How do I debug QZ Tray?
  * The recommended approach for getting verbose output from QZ Tray is to launch QZ Tray from command line.  This will expose the Java Console with detailed information about debug messages and exceptions including full backtrace of where a particular exception occurred.
 
