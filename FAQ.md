@@ -49,6 +49,18 @@
 ###Does QZ Tray support HTTPS (SSL)?
  * Yes, QZ Tray currently supports web pages hosted with 2048-bit SSL encryption using a just-in-time certificate installation method (all OSs require the certificate to be installed and trusted locally by your PC). Questions or concerns about the certificate installation can be directed at https://qz.io/support.
 
+###Invalid JSON
+ * If the browser console says `Invalid JSON`, try changing your HTTP headers in the sign-message example to use `text/plain` instead of `application/json`.  In PHP, this is done via:
+
+   ```diff
+   - header('Content-Type: application/json');
+   + header('Content-Type: text/plain');
+   ```
+
+  **Note:** This technique will vary depending on the server-side language being used.
+
+Java, .NET, Node will all have different methods for doing the same thing.
+
 ###How do I debug QZ Tray?
  * The recommended approach for getting verbose output from QZ Tray is to launch QZ Tray from command line.  This will expose the Java Console with detailed information about debug messages and exceptions including full backtrace of where a particular exception occurred.
 
