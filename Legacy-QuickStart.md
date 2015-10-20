@@ -4,7 +4,7 @@ QZ Print ships with a [`sample.html`](https://github.com/qzind/qz-print/blob/1.9
 
 The [`sample.html`](https://github.com/qzind/qz-print/blob/1.9/sample.html) page is a beefy 1164 lines of code.  In this tutorial, we will shrink the code down to under 100 lines.  This will illustrate the code that is essential to properly load QZ Tray in the browser.
 
- > **Note:** If you are using QZ Tray (desktop version), please look at [Quick Start QZ Tray](quick-start-qz-tray) instead.
+ > **Note:** If you are using QZ Tray (desktop version), please look at [QuickStart](quickstart) instead.
 
 ##The Code
 
@@ -41,48 +41,10 @@ The [`sample.html`](https://github.com/qzind/qz-print/blob/1.9/sample.html) page
       }
    ```
 
-1. The following three functions are also necessary for QZ Print.  `qzDonePrinting()` must be called after each print request, as the software can only handle one at a time.  If this is not done, they will race ahead of each other and cause printing issues.
+1. The `qzDonePrinting()` function is also necessary for QZ Print.  `qzDonePrinting()` must be called after each print request, as the software can only handle one at a time.  If this is not done, they will race ahead of each other and cause printing issues.
 
-   ```js
-      /**
-       * Returns whether or not the applet is not ready to print.
-       * Displays an alert if not ready.
-       */
-      function notReady() {
-          // If applet is not loaded, display an error
-          if (!isLoaded()) {
-              return true;
-          }
-          // If a printer hasn't been selected, display a message.
-          else if (!qz.getPrinter()) {
-              alert('Please select a printer first by using the "Detect Printer" button.');
-              return true;
-          }
-          return false;
-      }
-   ```
-   ```js
-      /**
-       * Returns is the applet is not loaded properly
-       */
-      function isLoaded() {
-          if (!qz) {
-              alert('Error:\n\n\tPrint plugin is NOT loaded!');
-              return false;
-          } else {
-              try {
-                  if (!qz.isActive()) {
-                      alert('Error:\n\n\tPrint plugin is loaded but NOT active!');
-                      return false;
-                  }
-              } catch (err) {
-                  alert('Error:\n\n\tPrint plugin is NOT loaded properly!');
-                  return false;
-              }
-          }
-          return true;
-       }
-   ```
+ `qzDonePrinting` is automatically called after `qz.print()`, `qz.printPS()`, `qz.printHTML()`, and `qz.printToFile()` are finished.
+  
    ```js
       /**
        * Automatically gets called when "qz.print()" is finished.
