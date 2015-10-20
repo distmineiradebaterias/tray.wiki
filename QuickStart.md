@@ -61,50 +61,10 @@ The [`sample.html`](https://github.com/qzind/qz-print/blob/1.9/sample.html) page
       }
    ```
 
-1. The following three functions are also necessary for QZ Tray.  `qzDonePrinting()` must be called after each print request, as the software can only handle one at a time.  If this is not done, they will race ahead of each other and cause printing issues.
+1. The following function is also necessary for QZ Tray.  `qzDonePrinting()` must be called after each print request, as the software can only handle one at a time.  If this is not done, they will race ahead of each other and cause printing issues.
 
- As stated in the comments, `qzDonePrinting` is automatically called when `qz.print()` is finished.
+ `qzDonePrinting` is automatically called after `qz.print()`, `qz.printPS()`, `qz.printHTML()`, and `qz.printToFile()` are finished.
 
-   ```js
-      /**
-       * Returns whether or not the applet is not ready to print.
-       * Displays an alert if not ready.
-       */
-      function notReady() {
-          // If applet is not loaded, display an error
-          if (!isLoaded()) {
-              return true;
-          }
-          // If a printer hasn't been selected, display a message.
-          else if (!qz.getPrinter()) {
-              alert('Please select a printer first by using the "Detect Printer" button.');
-              return true;
-          }
-          return false;
-      }
-   ```
-   ```js
-      /**
-       * Returns is the applet is not loaded properly
-       */
-      function isLoaded() {
-          if (!qz) {
-              alert('Error:\n\n\tPrint plugin is NOT loaded!');
-              return false;
-          } else {
-             try {
-                  if (!qz.isActive()) {
-                      alert('Error:\n\n\tPrint plugin is loaded but NOT active!');
-                      return false;
-                  }
-              } catch (err) {
-                  alert('Error:\n\n\tPrint plugin is NOT loaded properly!');
-                  return false;
-              }
-          }
-          return true;
-      }
-   ```
    ```js
       /**
        * Automatically gets called when "qz.print()" is finished.
