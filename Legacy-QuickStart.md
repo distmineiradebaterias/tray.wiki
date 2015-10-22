@@ -76,7 +76,7 @@ The [`sample.html`](https://github.com/qzind/qz-print/blob/1.9/sample.html) page
       *    window['qzDoneFinding'] = function() { alert(qz.getPrinters()); };
       ***************************************************************************/
      function findPrinters() {
-         // if (isLoaded()) {
+         
              // Searches for a locally installed printer with a bogus name
              qz.findPrinter('\\{bogus_printer\\}');
 
@@ -89,7 +89,6 @@ The [`sample.html`](https://github.com/qzind/qz-print/blob/1.9/sample.html) page
                  // Remove reference to this function
                  window['qzDoneFinding'] = null;
              };
-        // }
      }
 
      </script>
