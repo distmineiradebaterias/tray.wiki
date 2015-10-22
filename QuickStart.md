@@ -88,6 +88,8 @@ The [`sample.html`](https://github.com/qzind/qz-print/blob/1.9/sample.html) page
 
   > **Note:** You may have to use the [non-AJAX method](https://github.com/qzind/qz-print/blob/1.9/sample.html#L50) in the `getCertificate()` function for testing purposes.
 
+  > **Note:** The line `if (isLoaded()) {` and the appropriate end `}` has been commented out since the function `isLoaded` does not exist in this minimalist page
+
    ```js
    /***************************************************************************
    * Prototype function for listing all printers attached to the system
@@ -96,7 +98,7 @@ The [`sample.html`](https://github.com/qzind/qz-print/blob/1.9/sample.html) page
    *    window['qzDoneFinding'] = function() { alert(qz.getPrinters()); };
    ***************************************************************************/
   function findPrinters() {
-      if (isLoaded()) {
+   // if (isLoaded()) {
           // Searches for a locally installed printer with a bogus name
           qz.findPrinter('\\{bogus_printer\\}');
 
@@ -109,7 +111,7 @@ The [`sample.html`](https://github.com/qzind/qz-print/blob/1.9/sample.html) page
               // Remove reference to this function
               window['qzDoneFinding'] = null;
           };
-      }
+   // }
   }
 
   </script>
