@@ -110,7 +110,7 @@ The [`sample.html`](https://github.com/qzind/qz-print/blob/1.9/sample.html) page
 
   </script>
   </head>
-          <input type="button" onClick="findPrinters()" value="List All Printers"><br />
+          <input type="button" onClick="findPrinters()" value="List All Printers">
   </body>
 
   </html>
