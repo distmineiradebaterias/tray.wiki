@@ -80,8 +80,9 @@ The [`sample.html`](https://github.com/qzind/qz-print/blob/1.9/sample.html) page
 
      // Automatically gets called when "qz.findPrinter()" is finished.
      function qzDoneFinding() {
-		var printers = qz.getPrinters().replace(/,/g, '\n');
-		alert(printers);
+             // Get the CSV listing of attached printers
+             var printers = qz.getPrinters().replace(/,/g, '\n');
+             alert(printers);
      }
 
      </script>
