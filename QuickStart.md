@@ -93,20 +93,17 @@ The [`sample.html`](https://github.com/qzind/qz-print/blob/1.9/sample.html) page
    *    qz.findPrinter('\\{dummy_text\\}');
    *    window['qzDoneFinding'] = function() { alert(qz.getPrinters()); };
    ***************************************************************************/
-  function findPrinters() {
+   function findPrinters() {
           // Searches for a locally installed printer with a bogus name
           qz.findPrinter('\\{bogus_printer\\}');
+   }
 
-          // Automatically gets called when "qz.findPrinter()" is finished.
-          window['qzDoneFinding'] = function() {
-              // Get the CSV listing of attached printers
-              var printers = qz.getPrinters().replace(/,/g, '\n');
-              alert(printers);
-
-              // Remove reference to this function
-              window['qzDoneFinding'] = null;
-          };
-  }
+   // Automatically gets called when "qz.findPrinter()" is finished.
+   function qzDoneFinding() {
+          // Get the CSV listing of attached printers
+          var printers = qz.getPrinters().replace(/,/g, '\n');
+          alert(printers);
+   }
 
   </script>
   </head>
