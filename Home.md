@@ -2,13 +2,15 @@
 * QZ Tray
   * [Getting Started](getting-started)
   * [Using QZ Tray](using-qz-tray)
+  * [QuickStart](quickstart)
   * [Generate Certificate](generate-certificate)
   * [Certificate Renewal](certificate-renewal)
   * [Signing Messages](signing-messages)
   * [Removing Applet Fallback](removing-applet-fallback)
 * QZ Print
   * [Getting Started](getting-started)
-  * [Legacy-Import-Certificate](legacy-import-certificate)
+  * [Legacy QuickStart](legacy-quickstart)
+  * [Legacy Import Certificate](legacy-import-certificate)
 * Code Examples
   * [Signing Messages](signing-messages)
   * [Removing Applet Fallback](removing-applet-fallback)
