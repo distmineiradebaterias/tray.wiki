@@ -66,8 +66,6 @@ The [`sample.html`](https://github.com/qzind/qz-print/blob/1.9/sample.html) page
 
   If you want to test to see if QZ Print is properly working, add this function (along with the above code) to a webpage.  This should properly list all of your printers.
 
- >**Note:** The line `if (isLoaded()) {` and the appropriate end `}` has been commented out since the function `isLoaded` does not exist in this minimalist page
-
    ```js
       /***************************************************************************
       * Prototype function for listing all printers attached to the system
@@ -76,19 +74,14 @@ The [`sample.html`](https://github.com/qzind/qz-print/blob/1.9/sample.html) page
       *    window['qzDoneFinding'] = function() { alert(qz.getPrinters()); };
       ***************************************************************************/
      function findPrinters() {
-         
              // Searches for a locally installed printer with a bogus name
              qz.findPrinter('\\{bogus_printer\\}');
+      }
 
-             // Automatically gets called when "qz.findPrinter()" is finished.
-             window['qzDoneFinding'] = function() {
-                 // Get the CSV listing of attached printers
-                 var printers = qz.getPrinters().replace(/,/g, '\n');
-                 alert(printers);
-
-                 // Remove reference to this function
-                 window['qzDoneFinding'] = null;
-             };
+     // Automatically gets called when "qz.findPrinter()" is finished.
+     function qzDoneFinding() {
+		var printers = qz.getPrinters().replace(/,/g, '\n');
+		alert(printers);
      }
 
      </script>
