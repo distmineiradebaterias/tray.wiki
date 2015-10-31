@@ -52,7 +52,7 @@ The sample.html provided with QZ Print is intended to run from the local file sy
 
     ![image](https://cloud.githubusercontent.com/assets/12505463/7791423/09da169a-026e-11e5-87c3-aafbd01604f7.png)
 
-    > **Note:** Some print drivers, such as Zebra ZDesigner or CUPS Zebra driver have dual-mode drivers capable of accepting Raw commands as well as PostScript commands.  If Raw printing works with the vendor supplied driver, chose that over the Generic/Raw driver.
+    > **Note:** Some print drivers, such as Zebra ZDesigner or CUPS Zebra driver have dual-mode drivers capable of accepting Raw commands as well as PostScript commands.  If Raw printing works with the vendor supplied driver, choose that over the Generic/Raw driver.
 
 1. Starting Banner: **None**
 
