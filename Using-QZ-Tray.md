@@ -19,6 +19,7 @@ This tutorial goes over installing, running, and testing QZ Tray.  Navigate to o
  * Currently, in order for HTTPS to work with Firefox, QZ Tray must be installed (or reinstalled) **AFTER** Firefox.
  * The certificate installation is performed when Firefox is opened, so closing all running versions of Firefox is required for HTTPS support.
   * **Mac** users will need to fully quit Firefox via Command (⌘) + Q.
+  * **PortableFirefox** users will have to follow special instructions via the [PortableFirefox Support](portablefirefox-support) page.
  * These steps are required for Windows, Linux and Mac versions of QZ Tray.
 
 ***
