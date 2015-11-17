@@ -18,6 +18,7 @@ If you have purchased a premium version of QZ Print, you can follow the steps be
  If you do not upload anything, a public key, private key, and a certificate will be generated.
 
 1. Fill in the required fields and hit **Submit request**
+ > **NOTE:** Currently, you cannot generate the certificate/keys in either IE11 or Safari. Please use either Chrome, Firefox, or Microsoft Edge.
 
     ![image](https://cloud.githubusercontent.com/assets/12505463/8027251/4893ef74-0d62-11e5-82e7-eb9f091e714a.png)
 
