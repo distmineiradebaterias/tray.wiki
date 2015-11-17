@@ -28,11 +28,11 @@
    | Web Browser       | Minimum Version             |
    |-------------------|-----------------------------|
    | Safari            | Safari 6.0.3 or higher      |
-   | Firefox           | Firefox 31 or higher*       |
+   | Firefox           | Firefox 31 or higher        |
    | Chrome            | Chrome 31 or higher         |
-   | Internet Explorer | IE 10 or higher*            |
-   
-   *Confirmation needed
+   | Internet Explorer | IE 10 or higher             |
+   | Microsoft Edge    | --
+
 
 ###How much does QZ Tray cost?
  * QZ Tray is free.  Organizations wishing to print silently are required to purchase a certificate from QZ Industries, LLC.  Pricing options can be found on QZ's homepage at https://qz.io.
