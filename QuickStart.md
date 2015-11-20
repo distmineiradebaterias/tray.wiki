@@ -43,6 +43,7 @@ The [`sample.html`](https://github.com/qzind/qz-print/blob/1.9/sample.html) page
               async: false,
               success: callback // Data returned from ajax call should be the site certificate
           });
+      }
    ```
    ```js
       function signRequest(toSign, callback) {
@@ -80,7 +81,6 @@ The [`sample.html`](https://github.com/qzind/qz-print/blob/1.9/sample.html) page
           // Alert success message
           alert('Successfully sent print data to "' + qz.getPrinter() + '" queue.');
         }
-      }
    ```
 
 1. That's it!  The rest of the code in the `sample.html` is either not needed for QZ Tray (used for QZ Print), a prototype function for printing, or HTML5.
