@@ -8,7 +8,7 @@ This guide will show you how to properly use your Intermediate (Trusted) Certifi
 
 ###Steps
 1. [Generate an Intermediate Certificate (`digital-certificate.txt`)](generate-certificate).
-1. [Edit function `getCertificate()`](supplying-qz-with-the-intermediate-trusted-certificate) to use your Intermediate Certificate.
+1. [Edit function `getCertificate()`](#supplying-qz-with-the-intermediate-trusted-certificate) to use your Intermediate Certificate.
 1. [Edit function `signRequest()`](signing-the-privileged-send-communication) to use your server-side signing method.
 1. [Edit `sign-message.php`](server-side-signing-method) to sign print requests with your private key.  
 Examples in other languages can be find in `demo\assets\signing` of QZ Tray.
