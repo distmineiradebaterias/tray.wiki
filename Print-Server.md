@@ -31,11 +31,14 @@
    > **Note:** If you require Firefox HTTPS support, Firefox needs to be installed prior to this step.
 
    ###Windows
+  * Open a command prompt as an administrator
+
    ```cmd
    REM Regenerate the certificate
    cd "%PROGRAMFILES%\QZ Tray\"
    cscript auth\windows-keygen.js . install "foo.bar"
    ```
+  ![image](https://cloud.githubusercontent.com/assets/12505463/11433576/d5bae20c-948c-11e5-97a7-c6135c7728ef.png)
 
    ###Linux
    ```bash
