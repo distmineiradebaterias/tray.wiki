@@ -23,15 +23,15 @@
 
 
 
-##Steps
- 1. Install QZ Tray via the desktop installer
+##Server Steps
+ 1. Install QZ Tray via the desktop installer (and make sure it is running)
  2. Re-run the certificate generation (`"foo.bar"` is the hostname or IP address that QZ Tray will run on)
 
    > **Note:**  This will re-generate the `qz-tray.properties`, `qz-tray.crt` and `qz-tray.jks`
    > **Note:** If you require Firefox HTTPS support, Firefox needs to be installed prior to this step.
 
    ###Windows
-  * Open a command prompt as an administrator
+   Open a command prompt as an administrator and run the following commands:
 
    ```cmd
    REM Regenerate the certificate
@@ -55,9 +55,8 @@
    sudo /Applications/QZ\ Tray.app/auth/firefox/firefox-cert.sh install "foo.bar"
    ```
 
- 3. Copy the following files from the QZ Tray installation directory
-   * `qz-tray.properties`, `qz-tray.crt` and `qz-tray.jks`
-   > **Note:*** Linux stores these files in `/opt/qz-tray/`
+ 3. Copy `qz-tray.crt` from the server QZ Tray installation directory to the client
+   > **Note:*** Linux stores this in `/opt/qz-tray/`
 
  4. Optionally, if Firefox support is needed, copy the following files from the Firefox installation directory:
    * `defaults/pref/firefox-prefs.js`
@@ -65,12 +64,33 @@
 
    > **Note:** If unsure of the location of these files on your system install QZ Tray on a test system and search for them by name.  They are both created by QZ Tray and can safely be overwritten.
 
-**Testing `###### FIXME ######`**
+##Client Steps
 
- 1. Copy `demo` folder from QZ Tray to a separate test PC.
- 2. Edit `sample.html`, change `deployQZ()` to `deployQZ("foo.bar")` where "foo.bar" is the hostname or IP address which is running QZ Tray.
- 2. Install `qz-tray.crt` into Trusted Root Certificates (this process will vary depending on platform)
- 3. Open Google Chrome
- 4. Right Click, Inspect Element on the sample page
- 5. Click the Console tab
- 6. Verify the secure websocket connection to 8181 succeeds.
+ 1. Copy the `demo` folder and the `qz-tray.crt` (located in `QZ Tray\auth`) from QZ Tray to the client.
+ 1. Edit `sample.html` change `deployQZ()` to `deployQZ("foo.bar")` 
+
+   > "foo.bar" is the hostname or IP address which is running QZ Tray.
+
+ 1. Install `qz-tray.crt` into Trusted Root Certificates
+
+  ###Windows 
+  * Double click `qz-tray.crt`
+  * Click Install Certificate
+  * Local Machine, Next
+  * Choose "Trust Root Certificate Authorities" and hit Next 
+
+    ![image](https://cloud.githubusercontent.com/assets/12505463/11509674/7eb86174-982d-11e5-9519-27ec456cc02c.png)
+  * Click Finish.  If successful, the following screen will appear:
+
+    ![image](https://cloud.githubusercontent.com/assets/12505463/11509765/0ef39b78-982e-11e5-9f68-39425a1624b0.png)
+
+  ###Linux
+
+  ###Mac
+
+1. Open Google Chrome
+1. Right Click, Inspect Element on the sample page
+1. Click the Console tab
+1. Verify the secure websocket connection to 8181 succeeds.
+
+   ![image](https://cloud.githubusercontent.com/assets/12505463/11510017/78b437ba-982f-11e5-904a-b2f7779ccb8a.png)
