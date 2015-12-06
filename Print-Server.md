@@ -29,6 +29,8 @@ For secure websockets support (HTTPS), QZ Tray generates a certificate for `loca
 
    > **Note:** If you require Firefox HTTPS support, Firefox needs to be installed prior to this step.
 
+ 1. After generating the new certificate, restart QZ Tray
+
   ###Windows
   Open a command prompt as an administrator and run the following commands:
 
