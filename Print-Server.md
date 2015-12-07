@@ -126,4 +126,6 @@ By default, the `deployQZ` function is bound to `localhost`.  To override this, 
 1. Click the Console tab
 1. Verify the secure websocket connection to 8181 succeeds.
 
+ > **Note:** If HTTPS still fails, or you are experiencing long timeouts before a connection is made, a firewall may be blocking the connection.  Try disabling the firewall, or allowing the port on the server.
+
    ![image](https://cloud.githubusercontent.com/assets/12505463/11510017/78b437ba-982f-11e5-904a-b2f7779ccb8a.png)
