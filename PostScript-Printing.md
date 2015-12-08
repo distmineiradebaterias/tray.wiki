@@ -47,9 +47,9 @@ The following code can be used for PostScript Printing only. If you are unsure w
    qz.appendHTMLFile("../form.html");
 
    // Wait for append to finish
-   while (!qz.isDoneAppending()) { // wait }
-
-   qz.printHTML();
+   function qzDoneAppending() {
+       qz.printHTML();
+   }
 ```
 
  > **Linux HTML Printing:** There is a bug preventing margins from working properly on Linux: http://bugs.sun.com/bugdatabase/view_bug.do?bug_id=6726691
