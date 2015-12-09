@@ -1,17 +1,20 @@
-How to roll out QZ Tray in a corporate environment.
+#Objective
+Perform a silent, unattended or slipstream installation of QZ Tray, such as in a corporate environment.
+
+#Steps
 
 ##Windows
 
-We use NSIS (Nullsoft Scriptable Installer System) for Windows
+We use [NSIS](http://nsis.sourceforge.net/Docs/Chapter3.html) (Nullsoft Scriptable Installer System) for Windows.
 
  * Silent install:
    ```cmd
    qz-tray-1.9.4.exe /S
    ```
 
- * Install to a non-standard location
+ * Install silently to a non-standard location
    ```cmd
-   qz-tray-1.9.4.exe /D="C:\Program Files\QZ Tray"
+   qz-tray-1.9.4.exe /S /D="C:\Program Files\QZ Tray"
    ```
 
 ##Linux
