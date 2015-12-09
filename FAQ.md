@@ -31,7 +31,7 @@
    | Firefox           | Firefox 31 or higher        |
    | Chrome            | Chrome 31 or higher         |
    | Internet Explorer | IE 10 or higher             |
-   | Microsoft Edge    | 20.X or higher              |
+   | Microsoft Edge    | 20.x or higher              |
 
 
 ###How much does QZ Tray cost?
