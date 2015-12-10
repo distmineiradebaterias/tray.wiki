@@ -7,6 +7,9 @@
   * [Certificate Renewal](certificate-renewal)
   * [Signing Messages](signing-messages)
   * [Removing Applet Fallback](removing-applet-fallback)
+    * Advanced Deployment
+      * [Print Server Deployment](print-server)
+      * [Unattended Deployment](deployment)
 * QZ Print
   * [Getting Started](getting-started)
   * [Legacy QuickStart](legacy-quickstart)
