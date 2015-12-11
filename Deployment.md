@@ -19,6 +19,7 @@ We use [NSIS](http://nsis.sourceforge.net/Docs/Chapter3.html) (Nullsoft Scriptab
 
 ##Linux
 
+We use [Makeself](http://stephanepeter.com/makeself/) for Linux.
  * Install silently to the default location
 
    ```bash
@@ -27,7 +28,7 @@ We use [NSIS](http://nsis.sourceforge.net/Docs/Chapter3.html) (Nullsoft Scriptab
 
 ##Mac
 
-We can use the `installer` command on Mac to silently install QZ Tray via the command line.  On the command line, type: `man installer` for more examples.
+We can use the `installer` command on Mac to silently install QZ Tray via the command line.  Type [(or click here): `man installer`](https://developer.apple.com/library/mac/documentation/Darwin/Reference/ManPages/man8/installer.8.html) on the command line for more examples.
 
 * Install silently to the default location
   ```bash
