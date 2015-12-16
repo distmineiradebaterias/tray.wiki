@@ -2,8 +2,13 @@ QZ Tray is a desktop version of the QZ Print application.  In anticipation of [c
 
 This tutorial goes over installing, running, and testing QZ Tray.  Navigate to one of the following links if you already have QZ Tray installed and working with the `sample.html` page.
 
+**Certificate Tutorials**
+
  * [Purchasing/Generating Certificates](generate-certificate)
  * [Renewing a Certificate](certificate-renewal)
+
+**Code Examples**
+
  * [Bare-bones QZ Tray Example](quickstart)
  * [Technical Signing Details](signing-messages)
 
