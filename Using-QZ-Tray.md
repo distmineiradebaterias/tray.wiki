@@ -50,19 +50,31 @@ This tutorial goes over installing, running, and testing QZ Tray.  Navigate to o
 
  ![image](https://cloud.githubusercontent.com/assets/12505463/7975257/68ed9e76-0a3a-11e5-9bf3-7b63d276b334.png)
 
-1. Open **sample.html** from the demo folder.
+1. Open `sample.html` from the demo folder.  By default, this is located in `C:\Program Files\QZ Tray\demo` on Windows.
 
- ![image](https://cloud.githubusercontent.com/assets/12505463/7975272/9c36bb64-0a3a-11e5-9cdb-07285c64b848.png)
+###QZ Tray 1.9
 
- ![image](https://cloud.githubusercontent.com/assets/12505463/7975291/bd91a152-0a3a-11e5-9d5e-7e5a38a145cc.png)
+If you are using QZ Tray 2.0, your `sample.html` page will look like this.
 
 1. When prompted to allow access, click **Allow**
 
  ![image](https://cloud.githubusercontent.com/assets/12505463/7975320/15e12ed6-0a3b-11e5-87bc-2697b01ba6c3.png)
 
-1. Click **Allow** to allow the web page to interact with QZ Tray.  The page should turn from yellow to gray.
+1. The page should now turn from yellow to gray.
 
  ![image](https://cloud.githubusercontent.com/assets/12505463/7975339/50fa40a2-0a3b-11e5-93f2-f5ae54b04bfa.png)
+
+###QZ Tray 2.0
+
+If you are using QZ Tray 2.0, your `sample.html` page will look like this.
+
+1. When prompted to allow access, click **Allow**
+
+   ![image](https://cloud.githubusercontent.com/assets/12505463/12044980/cd61feba-ae68-11e5-9eea-683187243a1e.png)
+
+1. If the page loaded properly, you will see **"QZ Tray v0"** change to the version of QZ Tray 2.0 you have installed.
+   
+   ![image](https://cloud.githubusercontent.com/assets/12505463/12045077/91a85638-ae6a-11e5-9c88-54ed9a002a0e.png)
 
 1. Click **Detect Printer**
 
@@ -70,4 +82,12 @@ This tutorial goes over installing, running, and testing QZ Tray.  Navigate to o
 
  > **Note:** For security reasons, all print requests must be digitally signed.  If they are not, a warning will appear on each print.  For silent printing, a new signing method must be used.  This is further explained in the [Technical Signing Details](signing-messages) page.
 
+###QZ Tray 1.9
+
  ![image](https://cloud.githubusercontent.com/assets/12505463/7975362/8fbfe292-0a3b-11e5-8f52-4f127a496954.png)
+
+###QZ Tray 2.0
+
+ ![image](https://cloud.githubusercontent.com/assets/12505463/12045104/f8c8e396-ae6a-11e5-8224-0e566648a47e.png)
+
+ 
