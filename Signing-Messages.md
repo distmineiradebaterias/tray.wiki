@@ -1,3 +1,10 @@
+###Compatibility
+
+| Product           | Version      | Supported      |
+| ------------------|--------------|----------------| 
+| QZ Tray           | 1.9          | :white_check_mark: Per [Roadmap](Roadmap) |
+| QZ Print           | 1.9          | N/A |
+
 ###Objective
 
 This guide will show you how to properly use your Intermediate (Trusted) Certificate and your private key to achieve silent printing.  If you are unsure how to do this, learn how to generate an Intermediate Signing Certificate [here](generate-certificate).
@@ -114,4 +121,3 @@ In this example we go over how to accomplish this in php by editing the `sign-me
  The new certificate should look similar to this (trusted, valid, and has a fingerprint):
 
  ![image](https://cloud.githubusercontent.com/assets/12505463/8245953/312f15c0-1604-11e5-8f24-d65a5b4d2119.png)
-
