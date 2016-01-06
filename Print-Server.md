@@ -34,7 +34,7 @@ For secure websockets support (HTTPS), QZ Tray generates a certificate for `loca
  1. ***Restart QZ Tray.  This must be done every time you regenerate a certificate.***
 
   ###Windows
-  Open a command prompt as an administrator and run the following commands:
+  Open a command prompt **as an administrator** and run the following commands:
 
   ```cmd
   REM Regenerate the certificate
