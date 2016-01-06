@@ -9,9 +9,11 @@ The sample.html provided with QZ Print is intended to run from the local file sy
 
 ##Steps
 
-1. Visit http://java.com/verify/ to confirm Java is installed and running properly.
+1. Legacy Applet Version ***ONLY***
+ * Visit http://java.com/verify/ to confirm Java is installed and running properly.
 
-1. **Optional:** Enable the Java Console from **System Preferences > Java > Advanced > Java Console > Show Console** _(This is highly recommended for web developers.)_
+ * **Optional:** Enable the Java Console from **System Preferences > Java > Advanced > Java Console > Show Console** _(This is highly recommended for web developers.)_
+
 
 1. Open a Terminal window: **⌘(Option)+space > Terminal > Enter**
 
@@ -25,6 +27,7 @@ The sample.html provided with QZ Print is intended to run from the local file sy
 
 1. If you see your USB raw printer in the listing, ***DO NOT*** select it.
 1. Click **AppSocket/HP JetDirect > Continue**
+
     ![image](https://cloud.githubusercontent.com/assets/12505463/7791289/a4763718-026b-11e5-9d44-63e2774b7b88.png)
 
 1. You will be prompted for a port.
@@ -48,7 +51,7 @@ The sample.html provided with QZ Print is intended to run from the local file sy
 
 1. Leave the **"Share This Printer"** box unchecked and hit **Continue.**
 
-1. Make: **Raw > Continue**
+1. Make: **Raw > Continue > Add Printer**
 
     ![image](https://cloud.githubusercontent.com/assets/12505463/7791423/09da169a-026e-11e5-87c3-aafbd01604f7.png)
 
