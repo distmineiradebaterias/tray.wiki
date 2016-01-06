@@ -18,7 +18,7 @@ This guide will show you how to properly use your Intermediate (Trusted) Certifi
 1. [Edit function `getCertificate()`](#supplying-qz-with-the-intermediate-trusted-certificate) to use your Intermediate Certificate.
 1. [Edit function `signRequest()`](#signing-the-privileged-send-communication) to use your server-side signing method.
 1. [Edit `sign-message.php`](#server-side-signing-method) to sign print requests with your private key.  
-Examples in other languages can be find in `demo\assets\signing` of QZ Tray.
+Examples in other languages can be find in `demo/assets/signing` of QZ Tray.
 
 *  **Note:** *Your public key is not needed for signing.  Store your public key securely as you will need it for generating a new Intermediate Certificate when it expires.*
 
@@ -78,7 +78,7 @@ A server-side signing method must be used in combination with the AJAX call.  Th
 
 Trusted websites with a valid public key chain pair and a properly configured `signRequest(...)` AJAX function will automatically print to QZ Tray. Untrusted websites will continue to show a warning dialog.
 
-In this example we go over how to accomplish this in php by editing the `sign-message.php` file that is provided with the software (`demo\assets\signing\sign-message.php`). Examples in other languages including: Ruby, Python, JavaScript, C#, J#, Java, ASP and VB [can be found here](https://github.com/qzind/qz-print/tree/1.9/assets/signing).
+In this example we go over how to accomplish this in php by editing the `sign-message.php` file that is provided with the software (`demo/assets/signing/sign-message.php`). Examples in other languages including: Ruby, Python, JavaScript, C#, J#, Java, ASP and VB [can be found here](https://github.com/qzind/qz-print/tree/1.9/assets/signing).
 
 1. Change the line `$KEY = 'private-key.pem';` to match the name of your private key
  * `$PASS = ' '` is not needed if the private key file is not password protected.  
