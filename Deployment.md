@@ -9,12 +9,13 @@ We use [NSIS](http://nsis.sourceforge.net/Docs/Chapter3.html) (Nullsoft Scriptab
 
  * Install silently to the default location (run Command Prompt as Administrator)
    ```bat
-   qz-tray-1.9.4.exe /S
+   start /wait "" qz-tray-1.9.4.exe /S
    ```
 
  * Install silently to a non-standard location (run Command Prompt as Administrator)
+   > **Note:**  This is currently broken, `/D` is ignored.  See [`#132`](https://github.com/qzind/qz-print/issues/132) for more information.
    ```bat
-   qz-tray-1.9.x.exe /S /D="C:\Program Files\QZ Tray"
+   start /wait "" qz-tray-1.9.x.exe /S /D=C:\Program Files\QZ Tray
    ```
 
 ##Linux
