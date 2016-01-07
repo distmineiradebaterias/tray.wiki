@@ -7,13 +7,13 @@ Perform a silent, unattended or slipstream installation of QZ Tray, such as in a
 
 We use [NSIS](http://nsis.sourceforge.net/Docs/Chapter3.html) (Nullsoft Scriptable Installer System) for Windows.
 
- * Install silently to the default location
-   ```cmd
+ * Install silently to the default location (run Command Prompt as Administrator)
+   ```bat
    qz-tray-1.9.4.exe /S
    ```
 
- * Install silently to a non-standard location
-   ```cmd
+ * Install silently to a non-standard location (run Command Prompt as Administrator)
+   ```bat
    qz-tray-1.9.x.exe /S /D="C:\Program Files\QZ Tray"
    ```
 
