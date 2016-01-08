@@ -4,12 +4,19 @@ This tutorial is for raw printers _only_. If unsure please see [What is Raw Prin
 
 These steps will allow a USB or Network attached printer to receive raw commands through the Firefox web browser on Ubuntu Linux.
 
+**Applies to applet version only**
+
 The sample.html provided with qz print is intended to run from the local file system, however newer Firefox versions may not run the applet unless it is hosted from a web server.  
 If you experience issues getting the applet to load, running a [small LAMP server](https://help.ubuntu.com/community/ApacheMySQLPHP) is recommended. This will run a portable web server on your Ubuntu Desktop.  Installing and configuring LAMP is outside the scope of this tutorial.
 
 ****
 
 ##Steps
+
+###QZ Print Steps
+
+Only perform the following steps if you are using QZ Print (applet version).  These steps are not needed for QZ Tray.
+
 1. Visit http://www.javatester.org/version.html to confirm Java is installed and running properly.
  * If Java is not installed, install **OpenJDK Java 7 Runtime** using the **Ubuntu Software Center** (or [click here] (http://apt.ubuntu.com/p/openjdk-7-jre)).
 
@@ -26,6 +33,8 @@ If you experience issues getting the applet to load, running a [small LAMP serve
    In Ubuntu, open a **new terminal > Firefox > Enter**
 
     ![image](https://cloud.githubusercontent.com/assets/12505463/7784987/b1c9a760-0149-11e5-9d97-3e39f5fbe732.png)
+
+***
 
 1. Open **System Settings > Printers**
 
