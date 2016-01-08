@@ -6,6 +6,7 @@ To compile, see separate [compiling](Compiling) tutorial.
 
 ####Windows
  1. Install **JDK 7** or higher:
+  > **Note:** JDK 8 is required for HTML printing in QZ Tray 2.0
 
    http://www.oracle.com/technetwork/java/javase/downloads/
  1. Download and extract **Apache Ant**:
@@ -33,7 +34,8 @@ To compile, see separate [compiling](Compiling) tutorial.
  1. Install command line tools for OS X (installation methods vary)
 
  1. Install **JDK 7** or higher via: http://www.oracle.com/technetwork/java/javase/downloads/
- 
+  > **Note:** JDK 8 is required for HTML printing in QZ Tray 2.0 
+
  1. Install **homebrew** via:
 
  ```bash
@@ -74,10 +76,15 @@ To compile, see separate [compiling](Compiling) tutorial.
 
  1. Clone the repository:
 
+ * QZ Tray 1.9
  ```bash
-git clone -b 1.9 https://github.com/qzind/qz-print
-```
+ git clone -b 1.9 https://github.com/qzind/qz-print
+ ```
 
+ * QZ Tray 1.9
+ ```bash
+ git clone -b 1.9 https://github.com/qzind/qz-print
+ ```
  > **Note:** This will clone the source code for the `1.9` branch of the software.  To clone an experimental branch, you would need to specify that branch name i.e. `-b 1.9-pdfbox`
 
 ---
