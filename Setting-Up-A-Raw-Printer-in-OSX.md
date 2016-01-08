@@ -3,6 +3,8 @@ This tutorial is for raw printers _only_. If unsure please see [What is Raw Prin
 ##Background
 These steps will allow a USB or Network attached printer to receive raw commands through a Safari web browser on OSX. This will also work for any 64-bit capable browser, such as Firefox that can run Java applets. At the time of writing this, Chrome for OSX is 32-bit only and will not work with Oracle Java 1.7 64-bit runtime.
 
+**Applies to applet version only:**
+
 The sample.html provided with QZ Print is intended to run from the local file system, however Safari and Firefox will not run the applet unless it is hosted from a web server. [MAMP](https://www.mamp.info/en/) is recommended for this, which will run a portable web server on your Mac Desktop. Installing and configuring MAMP is outside the scope of this tutorial.
 
 ***
@@ -83,6 +85,8 @@ The sample.html provided with QZ Print is intended to run from the local file sy
 ***
 
 ##Safari Settings
+
+This set of instructions is only relevant to QZ Print, and does not pertain to QZ Tray 1.9 or QZ Tray 2.0
 
 Safari must be configured to run the Applet in unrestricted mode or you will receive the following error:
 
