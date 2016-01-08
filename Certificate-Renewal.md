@@ -2,11 +2,11 @@
 
 1. Select **ADD TO CART**
 
- ![image](https://cloud.githubusercontent.com/assets/12505463/10432562/dcf86ade-70d9-11e5-9dc1-8425a635ed11.png)
+ ![image](https://cloud.githubusercontent.com/assets/12505463/12189611/595ee574-b58d-11e5-9a9a-108f31075acb.png)
 
 1. Enter in the desired years you wish to purchase and select **PROCEED TO CHECKOUT**
 
- ![image](https://cloud.githubusercontent.com/assets/12505463/10432590/2152fee2-70da-11e5-84a3-c1c852d5dba1.png)
+ ![image](https://cloud.githubusercontent.com/assets/12505463/12189751/da8233a8-b58e-11e5-8d97-b7b01019bad8.png)
 
 1. Towards to bottom of the page, there will be a section to add in your current product key.  After putting in your product key, along with all of the other required information, select **CHECKOUT**
 
