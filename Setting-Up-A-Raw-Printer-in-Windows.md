@@ -13,18 +13,10 @@ The `sample.html` provided with qz-print is intended to run from the local file 
 
 #Steps
 
-###QZ Print (Applet Version) Only
+1. Legacy Applet Version ***ONLY***
+ * Visit http://java.com/verify/ to confirm Java is installed and running properly.
 
-The following two steps are specific to the legacy applet version only.  If you are using QZ Tray 1.9 or QZ Tray 2.0, please skip these steps.
-
-1. http://java.com/verify/ to confirm Java is installed and running properly.
-1. Enable the Java Console from **Control Panel > Search > Java > Advanced > Java Console > Show Console**
-
-    ![image](https://cloud.githubusercontent.com/assets/12505463/7741378/115f3186-ff4c-11e4-802e-49bb13811bcd.png)
-
-    _This is highly recommended for web developers._
-
-***
+ * **Optional:** Enable the Java Console from **System Preferences > Java > Advanced > Java Console > Show Console** _(This is highly recommended for web developers.)_
 
 The following steps can be followed for both QZ Print and QZ Tray.
 
