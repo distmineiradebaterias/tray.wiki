@@ -1,11 +1,3 @@
-###Compatibility
-
-| Product           | Version      | Supported                                 |
-| ------------------|--------------|-------------------------------------------|
-| QZ Tray           | 2.0          | :white_check_mark: Per [Roadmap](Roadmap) |
-| QZ Tray           | 1.9          | :white_check_mark: Per [Roadmap](Roadmap)    |
-| QZ Print          | 1.9          | :white_check_mark: Per [Roadmap](Roadmap)    |
-
 This tutorial is for raw printers _only_. If unsure please see [What is Raw Printing?](What-is-Raw-Printing)
 
 #Background
@@ -21,9 +13,10 @@ The `sample.html` provided with qz-print is intended to run from the local file 
 
 #Steps
 
+###QZ Print (Applet Version) Only
+
 The following two steps are specific to the legacy applet version only.  If you are using QZ Tray 1.9 or QZ Tray 2.0, please skip these steps.
 
-###QZ-Print (Applet Version) Only
 1. http://java.com/verify/ to confirm Java is installed and running properly.
 1. Enable the Java Console from **Control Panel > Search > Java > Advanced > Java Console > Show Console**
 
@@ -32,6 +25,8 @@ The following two steps are specific to the legacy applet version only.  If you 
     _This is highly recommended for web developers._
 
 ***
+
+The following steps can be followed for both QZ Print and QZ Tray.
 
 1. Open **Control Panel > View Devices and Printers > Add Printer.**  
  >    **Note:** _On Windows 8 use "Advanced Printer Setup"_
