@@ -62,7 +62,8 @@ To compile, see separate [compiling](Compiling) tutorial.
  ```bash
  sudo apt-get install git openjdk-7-jdk ant nsis makeself
  ```
-
+  > **Note:** JDK 8 is required for HTML printing in QZ Tray 2.0
+ 
 ####Fedora
  1. Install **all dependencies** (jdk, ant, nsis, makeself) via:
 
@@ -81,10 +82,11 @@ To compile, see separate [compiling](Compiling) tutorial.
  git clone -b 1.9 https://github.com/qzind/qz-print
  ```
 
- * QZ Tray 1.9
+ * QZ Tray 2.0
  ```bash
- git clone -b 1.9 https://github.com/qzind/qz-print
+ git clone -b 2.0 https://github.com/qzind/qz-print
  ```
+
  > **Note:** This will clone the source code for the `1.9` branch of the software.  To clone an experimental branch, you would need to specify that branch name i.e. `-b 1.9-pdfbox`
 
 ---
