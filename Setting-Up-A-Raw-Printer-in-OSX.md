@@ -7,6 +7,7 @@ These steps will allow a USB or Network attached printer to receive raw commands
 
 The sample.html provided with QZ Print is intended to run from the local file system, however Safari and Firefox will not run the applet unless it is hosted from a web server. [MAMP](https://www.mamp.info/en/) is recommended for this, which will run a portable web server on your Mac Desktop. Installing and configuring MAMP is outside the scope of this tutorial.
 
+
 ***
 
 ##Steps
@@ -49,10 +50,7 @@ The sample.html provided with QZ Print is intended to run from the local file sy
 
 1. Enter an appropriate Name, Description, and Location for your printer.
 
-   **There is a [bug](https://github.com/qzind/qz-print/issues/131) in CUPS that currently effects Mac OSX El Capitan**
-   * The short of this [bug](https://github.com/qzind/qz-print/issues/131) is that printer searches are unreliable. Printers attached to the system either fail to be found, or are found using a completely different search item than the printer name
-
-   * The current work around for this bug is to make the _Printer Name_, _Printer Description_, and the _Class Description_ the **same**.
+   > **Note:** If you encounter issues searching for your printer, please see [#131](https://github.com/qzind/qz-print/issues/131/)
 
     ![image](https://cloud.githubusercontent.com/assets/12505463/7791393/7752a8be-026d-11e5-8577-674349ba5968.png)
 
@@ -81,7 +79,7 @@ The sample.html provided with QZ Print is intended to run from the local file sy
 
 1. Enter an appropriate Name, Description, and Location for your class. It _must_ differ from the raw printer name chosen previously.
 
- > **Note:** Mac OSX El Capitan users will have to make the _Printer Class_ the same as the _Printer Name_ and the _Printer Description_ per [bug #131](https://github.com/qzind/qz-print/issues/131)
+ > **Note:** If you encounter issues searching for your printer, please see [#131](https://github.com/qzind/qz-print/issues/131/)
 
 1. in **Members**, select the **raw printer name** chosen previously **> Add Class**
 
