@@ -35,8 +35,5 @@ Language not listed?  Unable to determine?  Please email support@qzindustries.co
 
 * Hex Printing, CHR Printing - Most Raw Printing Languages require the programmer to send commands using Hexadecimal Codes or ASCII Character codes.  Knowing this in advance and knowing some basic values (i.e. CHR[27] = &H1B = ESC) makes reading the programming guides much easier, especially ESCP guides.
 
-* NUL - The NUL character (i.e CHR[00], &H0, \0, \x00 or \u0000) breaks String values in the JavaScript language.  This is caused due to the way JavaScript internally stores Strings as NUL terminated byte arrays.  This is consistent across all web browsers.  QZ Industries has provided working alternatives.  Please see [Getting Started With QZ Print](getting-started) for more information.
-
-
 ##Summary
 Raw Printing is still the overwhelmingly preferred method of printing for thermal printers and is the recommended printing method by QZ Industries -- if supported by your hardware.  For further information, please obtain the Programmer's Guide for your specific printer hardware.
