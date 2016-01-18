@@ -1,6 +1,10 @@
+### Compatibility
+
+* :white_check_mark: 2.0 | :white_check_mark:  1.9 | [...](Roadmap)
+
 This tutorial is for raw printers _only_. If unsure please see [What is Raw Printing?](what-is-raw-printing)
 
-##Background
+### Background
 
 These steps will allow a USB or Network attached printer to receive raw commands through the Firefox web browser on Ubuntu Linux.
 
@@ -11,9 +15,9 @@ If you experience issues getting the applet to load, running a [small LAMP serve
 
 ****
 
-##Steps
+### Steps
 
-###QZ Print Steps
+#### QZ Print Steps
 
 Only perform the following steps if you are using QZ Print (applet version).  These steps are not needed for QZ Tray.
 
@@ -43,7 +47,7 @@ Only perform the following steps if you are using QZ Print (applet version).  Th
 1. Click **+Add**
 1. Set up the printer/port settings:
 
-   ###For USB Printer:
+   #### For USB Printer:
    **Devices:** Enter URI
 
    **Enter Device URI:** usb://Zebra/LP2844 (example)
@@ -52,7 +56,7 @@ Only perform the following steps if you are using QZ Print (applet version).  Th
 
      > **Note:** You don't need the "? location=1a200000" information.
 
-   ###For Network Printer:
+   #### For Network Printer:
    **Devices:** AppSocket/HP JetDirect
 
    **Host:** 192.168.254.254 (example)
@@ -61,7 +65,7 @@ Only perform the following steps if you are using QZ Print (applet version).  Th
 
    The Host IP address may be configured to use a different address, which is outside of the scope of this tutorial.  If AppSocket is not listed, close and relaunch the Wizard and it should appear.
 
-   ###For Serial Printer
+   #### For Serial Printer
    **Devices:** Enter URI
 
    **Enter Device URI:** serial:/dev/ttyS0 (or serial:/dev/ttyUSB0, etc)
