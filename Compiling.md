@@ -1,3 +1,8 @@
+### Compatibility
+* :white_check_mark: 2.0 | :white_check_mark: 1.9 | [...](Roadmap)
+
+### Steps
+
  1. First, install dependencies (`jdk`, `git`, `ant`, `nsis`) per [Install Dependencies](install-dependencies)
 
  1. Clone the source code per [Clone Source Code](install-dependencies#clone-source-code)
@@ -33,7 +38,7 @@
 
 ========
  
-##IntelliJ
+### IntelliJ
  
  1. Download and install JDK 1.7 or higher from [oracle.com/technetwork](http://www.oracle.com/technetwork/java/javase/downloads/)
  1. Download and install IntelliJ from https://www.jetbrains.com/idea/
