@@ -1,8 +1,14 @@
+### Compatibility
+
+* :no_entry: 2.0 | :white_check_mark:  1.9 | [...](Roadmap)
+
+### Background
+
 Below you will find the five new functions as they appear in the `sample.html` that is provided with the QZ Tray software. 
  * Information on how to use our Premium Support [portal](https://qz.io/login/) to generate the intermediate certificate and public/private keys can be found [here](generate-certificate).  
  * A detailed guide on how to sign messages to achieve silent printing can be found [here](signing-messages).
 
-##New Functions
+### New Functions
 
 | Function                   | Mandatory?         | Purpose                |
 |:--------------------------:|:------------------:|:----------------------:|
@@ -31,7 +37,7 @@ Below you will find the five new functions as they appear in the `sample.html` t
 
 
 
-##getCertificate
+### getCertificate
 The certificate can be provided through an $.ajax function, or can be pasted directly into the page (this is a public certificate). The certificate is only for the initial load.  
 
 1. **AJAX method**
@@ -55,7 +61,7 @@ The certificate can be provided through an $.ajax function, or can be pasted dir
            "MIIFAzCCAuugAwIBAgICEAIwDQYJKoZIhvcNAQEFBQAwgZgxCzAJBgNVBAYTAlVT\n" +
    ```
 
-##signRequest
+### signRequest
 
 1. This function is responsible for calling a custom script that performs the server-side signing.  The signing can be done in a variety of different languages. Several examples are provided with the software in `QZ Tray\demo\assets\signing`.  You can also [click here](https://github.com/qzind/qz-print/tree/1.9/assets/signing) for a growing list of examples including these languages: Ruby, Python, JavaScript, C#, J#, Java, ASP and VB.NET
 
@@ -71,7 +77,7 @@ The certificate can be provided through an $.ajax function, or can be pasted dir
 
 ***
 
-##qzSocketError
+### qzSocketError
 
    ```js
    function qzSocketError(event) {
@@ -85,7 +91,7 @@ The certificate can be provided through an $.ajax function, or can be pasted dir
 
 ***
 
-##qzSocketClose
+### qzSocketClose
 
    ```js
    function qzSocketClose(event) {
@@ -99,7 +105,7 @@ The certificate can be provided through an $.ajax function, or can be pasted dir
 
 ***
 
-##qzNoConnection
+### qzNoConnection
 
    ```js
    function qzNoConnection() {
