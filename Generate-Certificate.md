@@ -1,3 +1,8 @@
+### Compatibility
+* :white_check_mark: 2.0 | :white_check_mark: 1.9 | [...](Roadmap)
+
+### Steps
+
 If you have purchased a premium version of QZ Print, you can follow the steps below for trusted-signing.  Trusted-signing will suppress the print warnings.
 
  ![image](https://cloud.githubusercontent.com/assets/12505463/8151249/1a16ce4a-12d6-11e5-821e-052513345e71.png)
@@ -33,6 +38,8 @@ If you have purchased a premium version of QZ Print, you can follow the steps be
  * **Private Key:** `private-key.pem` Needed for signing messages.  This allows silent printing.
  * **Public Key:** `public-key.txt` Not needed for printing, but is used to request new certificates.
  * **Intermediate Certificate (Trusted Certificate):** `digital-certificate.txt` Used on page load for silent printing.
+
+### Important
 
 For security reasons, it is advised to store your private key in a secure location.  Your private key should *never* be given out to anybody.  If your private key is leaked, someone with malicious intents will be able to sign traffic on your behalf.
 
