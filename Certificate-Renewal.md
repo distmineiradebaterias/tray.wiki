@@ -1,3 +1,9 @@
+### Compatibility 
+
+* :white_check_mark: 2.0 | :white_check_mark: 1.9 | [...](Roadmap)
+
+### Steps
+
 1. Navigate to http://buy.qz.io/
 
 1. Select **ADD TO CART**
