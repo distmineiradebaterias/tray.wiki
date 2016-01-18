@@ -1,12 +1,27 @@
-This tutorial is for installing the dependencies necessary for compiling QZ Tray (as well as QZ Print) on **[Windows](#windows)**, **[Mac](#mac)** or **[Ubuntu](#ubuntu)** and **[accessing the source code repository](#clone-source-code)** using git.
+### Compatibility
 
-To compile, see separate [compiling](Compiling) tutorial.
+* :white_check_mark: 2.0 | :white_check_mark: 1.9 | [...](Roadmap)
 
-##Install Dependencies
+### JDK
+ * QZ Tray 2.0
+  * :warning: JDK8 + [JavaFX](docs.oracle.com/javafx/) is required for high-resolution (>72 dpi) HTML printing.
+  * :warning: By default, JavaFX is **NOT** included in OpenJDK
+    * :bulb: Older Ubuntu versions can get Oracle JDK8 + JavaFX here: http://www.webupd8.org/2012/09/install-oracle-java-8-in-ubuntu-via-ppa.html
 
-####Windows
- 1. Install **JDK 7** or higher:
-  > **Note:** JDK 8 is required for HTML printing in QZ Tray 2.0
+ * QZ Tray 1.9
+  * JDK7 is sufficient for building QZ Tray/QZ Print 1.9
+
+### Contents
+
+ * [Windows](#windows)
+ * [Mac](#mac)
+ * [Ubuntu](#ubuntu)
+ * [Fedora](#fedora)
+ * [Cloning Source Code](#clone-source-code)
+ * [Compiling](Compiling)
+
+### Windows
+ 1. Install [:warning:](#background)**JDK 7** or higher:
 
    http://www.oracle.com/technetwork/java/javase/downloads/
  1. Download and extract **Apache Ant**:
@@ -29,12 +44,11 @@ To compile, see separate [compiling](Compiling) tutorial.
 
 
 
-####Mac
+### Mac
  
  1. Install command line tools for OS X (installation methods vary)
 
- 1. Install **JDK 7** or higher via: http://www.oracle.com/technetwork/java/javase/downloads/
-  > **Note:** JDK 8 is required for HTML printing in QZ Tray 2.0 
+ 1. Install [:warning:](#background)**JDK 7** or higher via: http://www.oracle.com/technetwork/java/javase/downloads/
 
  1. Install **homebrew** via:
 
@@ -55,17 +69,16 @@ To compile, see separate [compiling](Compiling) tutorial.
 
 
 
-####Ubuntu
+### Ubuntu
 
- 1. Install **all dependencies** (jdk, ant, nsis, makeself) via:
+ 1. Install **all dependencies** ([:warning:](#background)jdk7, ant, nsis, makeself) via:
 
  ```bash
  sudo apt-get install git openjdk-7-jdk ant nsis makeself
  ```
-  > **Note:** JDK 8 is required for HTML printing in QZ Tray 2.0
  
-####Fedora
- 1. Install **all dependencies** (jdk, ant, nsis, makeself) via:
+### Fedora
+ 1. Install **all dependencies** ([:warning:](#background)jdk, ant, nsis, makeself) via:
 
  ```
  sudo yum install git java-1.?.0-openjdk-devel ant nsis makeself
@@ -73,7 +86,7 @@ To compile, see separate [compiling](Compiling) tutorial.
 
 ---
 
-##Clone Source Code
+### Clone Source Code
 
  1. Clone the repository:
 
@@ -82,15 +95,17 @@ To compile, see separate [compiling](Compiling) tutorial.
  git clone -b 1.9 https://github.com/qzind/qz-print
  ```
 
+ > **Note:** This will clone the source code for the `1.9` branch of the software.  To clone an experimental branch, you would need to specify that branch name i.e. `-b 1.9-pdfbox`
+
  * QZ Tray 2.0
  ```bash
  git clone -b 2.0 https://github.com/qzind/qz-print
  ```
 
- > **Note:** This will clone the source code for the `1.9` branch of the software.  To clone an experimental branch, you would need to specify that branch name i.e. `-b 1.9-pdfbox`
+ > **Note:** This will clone the source code for the `2.0` branch of the software.  To clone an experimental branch, you would need to specify that branch name i.e. `-b 2.0-foobar`
 
 ---
 
-##Compile
+### Compile
 
  1.  See separate [compiling](Compiling) tutorial.
