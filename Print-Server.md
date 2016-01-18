@@ -1,8 +1,7 @@
 #Print Server Configuration
 
-##Prerequisites
- * QZ Tray 1.9.5 or higher
-
+## Compatibility
+* :white_check_mark: 2.0 | :white_check_mark: 1.9 | [...](Roadmap)
 
 ##Objective
  * Run QZ Tray as a dedicated service, useful for machines that cannot have QZ Tray installed (such as a Terminal Services/Citrix environment and mobile devices).
