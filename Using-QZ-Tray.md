@@ -1,3 +1,9 @@
+### Compatibility
+
+* :white_check_mark: 2.0 | :white_check_mark: 1.9 | [...](Roadmap)
+
+### Background
+
 QZ Tray is a desktop version of the QZ Print application.  In anticipation of [changes in Google Chrome](http://blog.chromium.org/2014/11/the-final-countdown-for-npapi.html) (dropping support of NPAPI), the QZ Print plugin now offers desktop support via the QZ Tray desktop application.
 
 This tutorial goes over installing, running, and testing QZ Tray.  Navigate to one of the following links if you already have QZ Tray installed and working with the `sample.html` page.
