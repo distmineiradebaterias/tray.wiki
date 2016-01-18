@@ -1,8 +1,8 @@
 * [FAQ](faq)
 * QZ Tray
-  * [Getting Started](1.9-getting-started)
+  * [Getting Started](getting-started)
   * [Using QZ Tray](using-qz-tray)
-  * [QuickStart](quickstart)
+  * [QuickStart](1.9-quickstart)
   * [Generate Certificate](generate-certificate)
   * [Certificate Renewal](certificate-renewal)
   * [Signing Messages](signing-messages)
