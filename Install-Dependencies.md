@@ -21,7 +21,7 @@
  * [Compiling](Compiling)
 
 ### Windows
- 1. Install [:warning:](#background)**JDK 7** or higher:
+ 1. Install [:warning:](#jdk)**JDK 7** or higher:
 
    http://www.oracle.com/technetwork/java/javase/downloads/
  1. Download and extract **Apache Ant**:
@@ -48,7 +48,7 @@
  
  1. Install command line tools for OS X (installation methods vary)
 
- 1. Install [:warning:](#background)**JDK 7** or higher via: http://www.oracle.com/technetwork/java/javase/downloads/
+ 1. Install [:warning:](#jdk)**JDK 7** or higher via: http://www.oracle.com/technetwork/java/javase/downloads/
 
  1. Install **homebrew** via:
 
@@ -71,14 +71,14 @@
 
 ### Ubuntu
 
- 1. Install **all dependencies** ([:warning:](#background)jdk7, ant, nsis, makeself) via:
+ 1. Install **all dependencies** ([:warning:](#jdk)jdk7, ant, nsis, makeself) via:
 
  ```bash
  sudo apt-get install git openjdk-7-jdk ant nsis makeself
  ```
  
 ### Fedora
- 1. Install **all dependencies** ([:warning:](#background)jdk, ant, nsis, makeself) via:
+ 1. Install **all dependencies** ([:warning:](#jdk)jdk, ant, nsis, makeself) via:
 
  ```
  sudo yum install git java-1.?.0-openjdk-devel ant nsis makeself
