@@ -18,7 +18,7 @@
   * [Removing Applet Fallback](removing-applet-fallback)
   * [Detecting Readiness](getting-started#detecting-readiness)
   * [Finding Printers](getting-started#finding-the-printer)
-  * [Raw Printing](raw-printing)
+  * [Raw Printing](1.9-raw-printing)
   * [PostScript Printing](postscript-printing)
   * [Serial Communication](serial-communication)
 * Configure Raw Printer
