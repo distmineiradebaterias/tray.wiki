@@ -1,3 +1,9 @@
+### Compatibility
+
+* :no_entry: 2.0 | :white_check_mark:  1.9 | [...](Roadmap)
+
+### Background
+
 Invented in the 80s for LaserJet "PostScript" is a universal print format invented for Desktop Publishing and is still widely used by most LaserJet, InkJet, DeskJet styler printers. 
 
 ![image](https://cloud.githubusercontent.com/assets/12505463/7904301/b257385c-07c3-11e5-9cd7-f836d77d8bde.png)
