@@ -1,6 +1,6 @@
 * [FAQ](faq)
 * QZ Tray
-  * [Getting Started](getting-started)
+  * [Getting Started](1.9-getting-started)
   * [Using QZ Tray](using-qz-tray)
   * [QuickStart](quickstart)
   * [Generate Certificate](generate-certificate)
