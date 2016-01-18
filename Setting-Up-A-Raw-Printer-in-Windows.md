@@ -1,6 +1,10 @@
+### Compatibility
+
+* :white_check_mark: 2.0 | :white_check_mark:  1.9 | [...](Roadmap)
+
 This tutorial is for raw printers _only_. If unsure please see [What is Raw Printing?](What-is-Raw-Printing)
 
-#Background
+### Background
 These steps will allow a USB, Network, Serial or Parallel attached printer to receive raw commands through Internet Explorer browser on Windows 7. This will also work for any 32-bit or 64-bit browser with a matching Java Runtime. Java is available in 32-bit and 64-bit versions. Make sure to use the correct Java version for your browser.
 
 **Applies to applet version only:**
@@ -11,7 +15,7 @@ The `sample.html` provided with qz-print is intended to run from the local file 
 
 ***
 
-#Steps
+### Steps
 
 1. Legacy Applet Version ***ONLY***
  * Visit http://java.com/verify/ to confirm Java is installed and running properly.
@@ -26,16 +30,16 @@ The following steps can be followed for both QZ Print and QZ Tray.
     ![image](https://cloud.githubusercontent.com/assets/12505463/7741529/bdc20d3a-ff4d-11e4-9a2e-15acd60f02d9.png)
 
 1. Click "**Add a local printer**." Ignore the USB message.
-###For Network Printer:
+#### For Network Printer:
    * Click **Create New Port > Standard TCP/IP Port > Next.**
    * Enter the IP address and uncheck **"Query the Printer..."**
 
      ***DO NOT*** click "Add a Wireless, Bluetooth or Network Printer."  Always use the local port option for        Network Printers.
 
-  ###For Serial or Parallel Printer (COM or LPT):
+  #### For Serial or Parallel Printer (COM or LPT):
    * Click **Use Existing Port.**  Then, Select the appropriate COM or LPT port.
 
-  ###For USB Printer:
+  #### For USB Printer:
    * Click **Use Existing Port.** Find the matching USB00x port that was installed with the device driver.
 
    * If unsure of the port, cancel the Wizard. Right Click the **USB Printer > Printer Properties > Port**. 
