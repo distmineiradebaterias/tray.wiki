@@ -1,3 +1,8 @@
+### Compatibility
+* :no_entry:  2.0 | :white_check_mark: 1.9 | [...](Roadmap)
+
+### Contents
+
 The following code can be used for raw printing only.  If you are unsure what raw printing is, please refer to [What is Raw Printing?](what-is-raw-printing)
 
 * [Sending Raw Commands (Java / php)](#sending-raw-commands-to-the-printer-in-javascript-and-php)
