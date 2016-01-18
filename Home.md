@@ -5,7 +5,7 @@
   * [QuickStart](1.9-quickstart)
   * [Generate Certificate](generate-certificate)
   * [Certificate Renewal](certificate-renewal)
-  * [Signing Messages](signing-messages)
+  * [Signing Messages](1.9-signing-messages)
   * [Removing Applet Fallback](removing-applet-fallback)
   * [Print Server Deployment](print-server)
   * [Unattended Deployment](deployment)
