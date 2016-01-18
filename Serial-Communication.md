@@ -1,3 +1,9 @@
+### Compatibility
+
+* :no_entry: 2.0 | :white_check_mark: 1.9 | [...](Roadmap)
+
+### Steps
+
 Since version 1.6.0, You can send and receive serial port data using the jSSC plugin.
 > **Note:** Serial support requires `jssc.jar`, which is bundled with both QZ Print and QZ Tray.
 > **Note:** Some Linux versions require `dialout` group membership via `sudo adduser $USER dialout`.  Reboot required.
