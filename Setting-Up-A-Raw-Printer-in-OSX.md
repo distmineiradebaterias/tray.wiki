@@ -1,6 +1,10 @@
+### Compatibility
+
+* :white_check_mark: 2.0 | :white_check_mark: 1.9 | [...](Roadmap)
+
 This tutorial is for raw printers _only_. If unsure please see [What is Raw Printing?](what-is-raw-printing)
 
-##Background
+### Background
 These steps will allow a USB or Network attached printer to receive raw commands through a Safari web browser on OSX. This will also work for any 64-bit capable browser, such as Firefox that can run Java applets. At the time of writing this, Chrome for OSX is 32-bit only and will not work with Oracle Java 1.7 64-bit runtime.
 
 **Applies to applet version only:**
@@ -10,7 +14,7 @@ The sample.html provided with QZ Print is intended to run from the local file sy
 
 ***
 
-##Steps
+### Steps
 
 1. Legacy Applet Version ***ONLY***
  * Visit http://java.com/verify/ to confirm Java is installed and running properly.
@@ -34,7 +38,7 @@ The sample.html provided with QZ Print is intended to run from the local file sy
     ![image](https://cloud.githubusercontent.com/assets/12505463/7791289/a4763718-026b-11e5-9d44-63e2774b7b88.png)
 
 1. You will be prompted for a port.
-   ###For USB Printers
+   #### For USB Printers
       * Type: (example) ``usb://Zebra/LP2844``
       * Get this port by issuing the command: 
         ``lpinfo -v |grep``
@@ -44,7 +48,7 @@ The sample.html provided with QZ Print is intended to run from the local file sy
         ![image](https://cloud.githubusercontent.com/assets/12505463/7791376/38a8db06-026d-11e5-8dec-9b6753190430.png)
 
 
-   ###For Network Printers
+   #### For Network Printers
       * Type: (example) ``socket://192.168.254.254:9100``
       * The IP address may be configured to use a different address, which is outside the scope of this tutorial.
 
@@ -72,7 +76,7 @@ The sample.html provided with QZ Print is intended to run from the local file sy
 
 ***
 
-##Adding a Printer Class
+### Adding a Printer Class
 1. From the CUPS web interface, click **Adminstration > Add Class**
 
     ![image](https://cloud.githubusercontent.com/assets/12505463/7791451/934a7f32-026e-11e5-9b06-9105c4af423d.png)
@@ -89,7 +93,7 @@ The sample.html provided with QZ Print is intended to run from the local file sy
 
 ***
 
-##Safari Settings
+### Safari Settings
 
 This set of instructions is only relevant to QZ Print, and does not pertain to QZ Tray 1.9 or QZ Tray 2.0
 
