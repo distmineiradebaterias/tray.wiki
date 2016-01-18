@@ -1,3 +1,8 @@
+### Compatibility
+* :no_entry:  2.0 | :white_check_mark: 1.9 | [...](Roadmap)
+
+### Background
+
 This is a tutorial for web developers to add a plugin to your web page capable of sending raw commands to your printer.  This is common for Barcodes, Thermal Printing, Point-Of-Sales (POS), and other commercial/industry purposes.
 
 This is possible by using JavaScript to talk to the QZ Tray or QZ Print software using techniques supported provided by all major web browsers and all major Desktop operating systems.
