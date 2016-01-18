@@ -1,4 +1,9 @@
-#What is the minimal code needed for QZ Print?
+### Compatibility
+* :no_entry:  2.0 | :white_check_mark: 1.9 | [...](Roadmap)
+
+### Steps
+
+### What is the minimal code needed for QZ Print?
 
 QZ Print ships with a [`sample.html`](https://github.com/qzind/qz-print/blob/1.9/sample.html) page, which is an API for using the software.  While this page may be great for testing out the software, it may have unnecessary code for your environment.
 
@@ -6,7 +11,7 @@ The [`sample.html`](https://github.com/qzind/qz-print/blob/1.9/sample.html) page
 
  > **Note:** If you are using QZ Tray (desktop version), please look at [QuickStart](quickstart) instead.
 
-##The Code
+### The Code
 
 1. There are several JavaScript files that are provided with QZ Print.  The `deployJava.js` is needed for the applet to be deployed.
 
