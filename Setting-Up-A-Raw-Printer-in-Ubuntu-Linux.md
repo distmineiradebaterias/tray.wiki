@@ -15,9 +15,7 @@ If you experience issues getting the applet to load, running a [small LAMP serve
 
 ****
 
-### Steps
-
-#### QZ Print Steps
+### Preliminary Steps (Legacy Applet Only)
 
 Only perform the following steps if you are using QZ Print (applet version).  These steps are not needed for QZ Tray.
 
@@ -39,6 +37,8 @@ Only perform the following steps if you are using QZ Print (applet version).  Th
     ![image](https://cloud.githubusercontent.com/assets/12505463/7784987/b1c9a760-0149-11e5-9d97-3e39f5fbe732.png)
 
 ***
+
+### Steps
 
 1. Open **System Settings > Printers**
 
