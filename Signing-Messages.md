@@ -1,11 +1,8 @@
-###Compatibility
+### Compatibility
 
-| Product           | Version      | Supported      |
-| ------------------|--------------|----------------| 
-| QZ Tray           | 1.9          | :white_check_mark: Per [Roadmap](Roadmap) |
-| QZ Print           | 1.9          | N/A |
+* :no_entry:  2.0 | :white_check_mark:  1.9 | [...](Roadmap)
 
-###Objective
+### Objective
 
 This guide will show you how to properly use your Intermediate (Trusted) Certificate and your private key to achieve silent printing.  If you are unsure how to do this, learn how to generate an Intermediate Signing Certificate [here](generate-certificate).
 
@@ -13,7 +10,7 @@ This guide will show you how to properly use your Intermediate (Trusted) Certifi
 * Signing samples can be found in `demo/assets/signing`.  A sample private key is also provided.
 * The samples provided with the software will **NOT** suppress the print warnings.
 
-###Steps
+### Steps
 1. [Generate an Intermediate Certificate (`digital-certificate.txt`)](generate-certificate).
 1. [Edit function `getCertificate()`](#supplying-qz-with-the-intermediate-trusted-certificate) to use your Intermediate Certificate.
 1. [Edit function `signRequest()`](#signing-the-privileged-send-communication) to use your server-side signing method.
@@ -25,7 +22,7 @@ Examples in other languages can be find in `demo/assets/signing` of QZ Tray.
 
 ***
 
-###Supplying QZ with the Intermediate (Trusted) Certificate
+### Supplying QZ with the Intermediate (Trusted) Certificate
 
 A new `getCertificate(...)` function has been added to QZ Tray to allow the quick whitelisting of *REQUEST* communication from a trusted host to the QZ Tray application.
 
@@ -44,7 +41,7 @@ A sample certificate chain is provided with the demo, labeled as "localhost".  T
        });
    ```
 
-###Signing the Privileged SEND Communication
+### Signing the Privileged SEND Communication
 
 A new `signRequest(...)` function has been added to the software to prevent anonymous printing. This is a security measure to ensure the identity of websites can be verified by the software.
  * **Note:** *Print jobs are sent to the server as `GET` and if the print job is larger than a URI can fit, then it should be `POST`-ed (generally has no size limit)*
@@ -69,7 +66,7 @@ A new `signRequest(...)` function has been added to the software to prevent anon
    }
    ```
 
-###Server-side Signing Method
+### Server-side Signing Method
 
 A server-side signing method must be used in combination with the AJAX call.  This signing will happen with your company's private key. 
 
