@@ -1,4 +1,8 @@
-#What is the minimal code needed for QZ Tray?
+### Compatibility
+
+* :no_entry:  2.0 | :white_check_mark:  1.9 | [...](Roadmap)
+
+###What is the minimal code needed for QZ Tray?
 
 QZ Tray ships with a [`sample.html`](https://github.com/qzind/qz-print/blob/1.9/sample.html) page, our API for using the software.  While this page may be great for testing out the software, it may have unnecessary code for your environment.
 
@@ -6,7 +10,7 @@ The [`sample.html`](https://github.com/qzind/qz-print/blob/1.9/sample.html) page
 
  > **Note:** If you are using QZ Print (applet version), please look at [Legacy QuickStart](legacy-quickstart) instead.
 
-##The Code
+###The Code
 
 1. In the `demo` folder of QZ Tray (`QZ Tray\demo\js`) there are several JavaScript files.  Two of these are essential for QZ Tray.
   * `jquery-1.10.2.js` is needed for the jQuery library
