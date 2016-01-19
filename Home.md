@@ -19,7 +19,7 @@
   * [Detecting Readiness](getting-started#detecting-readiness)
   * [Finding Printers](getting-started#finding-the-printer)
   * [Raw Printing](1.9-raw-printing)
-  * [PostScript Printing](postscript-printing)
+  * [PostScript Printing](1.9-postscript-printing)
   * [Serial Communication](serial-communication)
 * Configure Raw Printer
   * [Windows](setting-up-a-raw-printer-in-windows)
