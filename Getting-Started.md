@@ -1,5 +1,5 @@
 ### :warning: This page has been moved :warning:
 
-* For QZ Tray 2.0 please navigate [here](2.0-quickstart)
+* For QZ Tray 2.0 please navigate [here](2.0-getting-started)
 
 * For QZ Tray 1.9 please navigate [here](1.9-getting-started)
