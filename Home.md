@@ -20,7 +20,7 @@
   * [Finding Printers](getting-started#finding-the-printer)
   * [Raw Printing](1.9-raw-printing)
   * [PostScript Printing](1.9-postscript-printing)
-  * [Serial Communication](serial-communication)
+  * [Serial Communication](1.9-serial-communication)
 * Configure Raw Printer
   * [Windows](setting-up-a-raw-printer-in-windows)
   * [Ubuntu Linux](setting-up-a-raw-printer-in-ubuntu-linux)
