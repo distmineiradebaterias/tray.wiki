@@ -28,4 +28,4 @@
 * Compiling
   * [Install Dependencies](install-dependencies)
   * [Compile (QZ Tray)](compiling)
-  * [Legacy Compile (QZ Print)](legacy-compile)
+  * [Legacy Compile (QZ Print)](1.8-compile)
