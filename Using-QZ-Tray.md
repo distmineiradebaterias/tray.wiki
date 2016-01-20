@@ -4,7 +4,7 @@
 
 ### Objective
 
-This guide instructs how to properly download and install QZ Tray so that HTTPS is supported in all browsers on all operating systems.  Currently Firefox is the only browser that requires any [additional steps](firefox-steps).
+This guide instructs how to properly download and install QZ Tray so that HTTPS is supported in all browsers on all operating systems.  Currently Firefox is the only browser that requires any [additional steps](#firefox-steps).
 
 The screenshots may look different depending on your operating system and the version of QZ Tray you are running, but the steps in this article should be nearly identical.
 
@@ -44,7 +44,7 @@ The screenshots may look different depending on your operating system and the ve
 
  * To verify that the connection was established over HTTPS, **right click > Inspect element** on the webpage and look in the console (at the top).  
 
- * Ports 8181, 8282, 83883, and 8484 are HTTPS connections.  Ports 8182, 8283, 8384, and 8485 are HTTP connections.
+ * Ports 8181, 8282, 8383, and 8484 are HTTPS connections.  Ports 8182, 8283, 8384, and 8485 are HTTP connections.
 
    ![image](https://cloud.githubusercontent.com/assets/12505463/12439975/ce510dfa-bf04-11e5-8f0f-96b08ff65787.png)
 
