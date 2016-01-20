@@ -2,98 +2,66 @@
 
 * :white_check_mark: 2.0 | :white_check_mark: 1.9 | [...](Roadmap)
 
-### Background
+### Objective
 
-QZ Tray is a desktop version of the QZ Print application.  In anticipation of [changes in Google Chrome](http://blog.chromium.org/2014/11/the-final-countdown-for-npapi.html) (dropping support of NPAPI), the QZ Print plugin now offers desktop support via the QZ Tray desktop application.
+This guide instructs how to properly download and install QZ Tray so that HTTPS is supported in all browsers on all operating systems.  Currently Firefox is the only browser that requires any [additional steps](firefox-steps).
 
-This tutorial goes over installing, running, and testing QZ Tray.  Navigate to one of the following links if you already have QZ Tray installed and working with the `sample.html` page.
+The screenshots may look different depending on your operating system and the version of QZ Tray you are running, but the steps in this article should be nearly identical.
 
-**Certificate Tutorials**
-
- * [Purchasing/Generating Certificates](generate-certificate)
- * [Renewing a Certificate](certificate-renewal)
-
-**Code Examples**
-
- * [Bare-bones QZ Tray Example](quickstart)
- * [Technical Signing Details](signing-messages)
-
-###Installing QZ Tray (Windows)
+###Installing QZ Tray
 
 1. [Install Java 7 or higher](https://java.com/en/download) from Oracle's website.
 
 1. Download the appropriate version of QZ Tray for your operating system from the [qz website](https://qz.io/download/).
+
+   ![image](https://cloud.githubusercontent.com/assets/12505463/12436736/f14e8bf8-bee5-11e5-8671-ecdd5779f42d.png)
+
 1. Install, taking the defaults.
 
- ![image](https://cloud.githubusercontent.com/assets/12505463/7975186/6c833c04-0a39-11e5-9ca9-7b9faf3de561.png)
+   ![image](https://cloud.githubusercontent.com/assets/12505463/12439612/6549546a-bf00-11e5-88f9-6066867ec87e.png)
 
-> **Note** to **Firefox** users:
+### Firefox steps
+
+   The following steps are required for Windows, Linux and Mac to gain HTTPS support in Firefox.
+
  * Currently, in order for HTTPS to work with Firefox, QZ Tray must be installed (or reinstalled) **AFTER** Firefox.
  * The certificate installation is performed when Firefox is opened, so closing all running versions of Firefox is required for HTTPS support.
   * **Mac** users will need to fully quit Firefox via Command (⌘) + Q.
-  * **PortableFirefox** users will have to follow special instructions via the [PortableFirefox Support](portablefirefox-support) page.
- * These steps are required for Windows, Linux and Mac versions of QZ Tray.
+  * **PortableFirefox** users will have to follow special instructions via the [PortableFirefox Support](portablefirefox-support) page
 
-***
-
-###Running QZ Tray (Windows)
-
-1. If QZ Tray is installed correctly, an icon will appear in the **System Tray**.
-
- ![image](https://cloud.githubusercontent.com/assets/12505463/7975243/41239558-0a3a-11e5-8bab-7b8935ebfacc.png)
-
- > **Note:** The install dialogue box will _not_ close on its own.
-
- ![image](https://cloud.githubusercontent.com/assets/12505463/7996105/07263c1e-0aeb-11e5-87d0-d8b7ed29fe7d.png)
-
-1. A desktop icon is not created by default.  To create one, right click the QZ Tray icon down in the tray.  Then, go to **Advanced > Create Desktop shortcut**
-
-***
-
-###Testing QZ Tray
+### Testing QZ Tray
 
 1. Open install folder via **Tray Icon > Advanced > Open File Location**
 
- ![image](https://cloud.githubusercontent.com/assets/12505463/7975257/68ed9e76-0a3a-11e5-9bf3-7b63d276b334.png)
-
 1. Open `sample.html` from the demo folder.  By default, this is located in `C:\Program Files\QZ Tray\demo` on Windows.
-
-###QZ Tray 1.9
-
-If you are using QZ Tray 2.0, your `sample.html` page will look like this.
+ * To test accessing this from a webserver, navigate to https://demo.qz.io
 
 1. When prompted to allow access, click **Allow**
 
- ![image](https://cloud.githubusercontent.com/assets/12505463/7975320/15e12ed6-0a3b-11e5-87bc-2697b01ba6c3.png)
+   ![image](https://cloud.githubusercontent.com/assets/12505463/12439890/f4db630e-bf03-11e5-9616-21996611d4c9.png)
 
-1. The page should now turn from yellow to gray.
+1. If the page is loaded properly, you will now be able to use the buttons provided in the `sample.html` file.
 
- ![image](https://cloud.githubusercontent.com/assets/12505463/7975339/50fa40a2-0a3b-11e5-93f2-f5ae54b04bfa.png)
+ * To verify that the connection was established over HTTPS, **right click > Inspect element** on the webpage and look in the console (at the top).  
 
-###QZ Tray 2.0
+ * Ports 8181, 8282, 83883, and 8484 are HTTPS connections.  Ports 8182, 8283, 8384, and 8485 are HTTP connections.
 
-If you are using QZ Tray 2.0, your `sample.html` page will look like this.
+   ![image](https://cloud.githubusercontent.com/assets/12505463/12439975/ce510dfa-bf04-11e5-8f0f-96b08ff65787.png)
 
-1. When prompted to allow access, click **Allow**
 
-   ![image](https://cloud.githubusercontent.com/assets/12505463/12044980/cd61feba-ae68-11e5-9eea-683187243a1e.png)
+### What next?
 
-1. If the page loaded properly, you will see **"QZ Tray v0"** change to the version of QZ Tray 2.0 you have installed.
-   
-   ![image](https://cloud.githubusercontent.com/assets/12505463/12045077/91a85638-ae6a-11e5-9c88-54ed9a002a0e.png)
+Now that QZ Tray is properly running, you can start integrating the code into your environment!
 
-1. Click **Detect Printer**
+1. Learn how to sign your messages to suppress all dialogue warnings:
+ * [Signing messages in QZ Tray 2.0](2.0-Signing-Messages)
+ * [Signing messages in QZ Tray 1.9](1.9-Signing-Messages)
 
-1. Test a print button: 
+1. Learn the minimal code needed to print from your browser to your printer:
+ * [Bare-bone example in QZ Tray 2.0](2.0-getting-started)
+ * [Bare-bone example in QZ Tray 1.9](1.9-quickstart)
 
- > **Note:** For security reasons, all print requests must be digitally signed.  If they are not, a warning will appear on each print.  For silent printing, a new signing method must be used.  This is further explained in the [Technical Signing Details](signing-messages) page.
-
-###QZ Tray 1.9
-
- ![image](https://cloud.githubusercontent.com/assets/12505463/7975362/8fbfe292-0a3b-11e5-8f52-4f127a496954.png)
-
-###QZ Tray 2.0
-
- ![image](https://cloud.githubusercontent.com/assets/12505463/12045104/f8c8e396-ae6a-11e5-8224-0e566648a47e.png)
+1. Learn how to run QZ Tray as a dedicated service (print server):
+ * [Create a print server in QZ Tray 2.0 / 1.9](print-server)
 
  
