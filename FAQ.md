@@ -3,7 +3,7 @@
 * :white_check_mark: 2.0 | :white_check_mark: 1.9 | [...](Roadmap)
 
 ### What is the difference between QZ Print and QZ Tray?
- * **QZ Tray** uses [websockets](http://en.wikipedia.org/wiki/WebSocket) to communicate to the browser without the use of [NPAPI](http://en.wikipedia.org/wiki/NPAPI).  On the contrary, in order for **QZ Print** (formerly "jzebra") to work, NPAPI **must** be enabled in the web browser.  This is a concern because Google (Chrome) has [disabled NPAPI in Chrome 32 and higher](https://www.chromium.org/developers/npapi-deprecation).  NPAPI can be [re-enabled](https://java.com/en/download/faq/chrome.xml#npapichrome), but this ability will be blocked permanently in September 2015.
+ * **QZ Tray** uses [websockets](http://en.wikipedia.org/wiki/WebSocket) to communicate to the browser without the use of [NPAPI](http://en.wikipedia.org/wiki/NPAPI).  On the contrary, in order for **QZ Print** (formerly "jzebra") to work, NPAPI **must** be enabled in the web browser.  This is a concern because Google (Chrome) has [disabled NPAPI in Chrome 32 and higher](https://www.chromium.org/developers/npapi-deprecation).  NPAPI was permanently blocked in Chrome in September 2015.  NPAPI will be permanently blocked in Firefox in [January 2017](https://blog.mozilla.org/futurereleases/2015/10/08/npapi-plugins-in-firefox/).
 
  * For API changes, see [QZ Print vs QZ Tray](qz-print-vs-qz-tray).
 
