@@ -10,7 +10,7 @@
   * [Print Server Deployment](print-server)
   * [Unattended Deployment](deployment)
 * QZ Print
-  * [Getting Started](getting-started)
+  * [Getting Started](1.9-getting-started)
   * [1.8 QuickStart](1.8-quickstart)
   * [Import Certificate](1.8-import-certificate)
 * Code Examples
