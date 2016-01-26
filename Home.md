@@ -11,7 +11,7 @@
   * [Unattended Deployment](deployment)
 * QZ Print
   * [Getting Started](getting-started)
-  * [Legacy QuickStart](1.8-quickstart)
+  * [1.8 QuickStart](1.8-quickstart)
   * [Import Certificate](1.8-import-certificate)
 * Code Examples
   * [Signing Messages](signing-messages)
