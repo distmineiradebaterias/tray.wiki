@@ -11,7 +11,7 @@
   * 1.9 Code Examples
     * [1.9 Getting Started](1.9-getting-started)
     * [1.9 Signing Messages](1.9-signing-messages)
-    * [1.9 QuickStart](1.9-quick-start)
+    * [1.9 QuickStart](1.9-quickstart)
     * [1.9 PostScript Printing](1.9-postscript-printing)
     * [1.9 Raw Printing](1.9-raw-printing)
     * [1.9 Removing Applet Fallback](1.9-removing-applet-fallback)
