@@ -60,4 +60,6 @@ The following steps can be followed for both QZ Print and QZ Tray.
 1. Uncheck **"Set as Default Printer"**
    _Recommended as to not override default printer settings._
 
-Continue to the [Getting Started](Getting-Started) tutorial for printing a test page from Internet Explorer.
+To learn how to print from a webpage continue to:
+ * QZ Tray 2.0 [2.0 Getting Started](2.0-Getting-Started)
+ * QZ Tray 2.0 [2.0 Getting Started](2.0-Getting-Started)
