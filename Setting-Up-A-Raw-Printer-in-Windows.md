@@ -49,9 +49,11 @@ These steps will allow a USB, Network, Serial or Parallel attached printer to re
 1. Uncheck **"Set as Default Printer"**
    _Recommended as to not override default printer settings._
 
+***
+
 To learn how to print from a webpage continue to:
- * QZ Tray 2.0 [2.0 Getting Started](2.0-Getting-Started)
- * QZ Tray 2.0 [2.0 Getting Started](2.0-Getting-Started)
+ * [2.0 Getting Started](2.0-Getting-Started)
+ * [1.9 Getting Started](1.9-Getting-Started)
 
 ***
 
