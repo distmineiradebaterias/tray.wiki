@@ -88,7 +88,7 @@ These steps will allow a USB or Network attached printer to receive raw commands
 
 **Applies to applet version only**
 
-This set of instructions is only relevant to QZ Print, and does not pertain to QZ Tray 1.9 or QZ Tray 2.0
+The below instructions are only relevant to QZ Print, and does not pertain to QZ Tray 1.9 or QZ Tray 2.0
 
 The sample.html provided with QZ Print is intended to run from the local file system, however Safari and Firefox will not run the applet unless it is hosted from a web server. [MAMP](https://www.mamp.info/en/) is recommended for this, which will run a portable web server on your Mac Desktop. Installing and configuring MAMP is outside the scope of this tutorial.
 
