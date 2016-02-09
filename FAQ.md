@@ -92,7 +92,7 @@
    
 ### How do I debug WebSockets?
 
-By default, QZ Tray suppresses verbose websocket information from the console to reduce chatter, however this information can be useful for debugging/troubleshooting connectivity issues.
+By default, QZ Tray suppresses verbose websocket information from the console, however occasionally this information may be useful for debugging/troubleshooting connectivity issues.
 
 #### Debugging WebSockets in 2.0
 
