@@ -94,7 +94,7 @@
 
 #### Debugging WebSockets in 2.0
 
-   * **2.0 Only** - Using the [`qz.api.setDebug(...)`](https://qz.io/api/qz.api#.setDebug) API option, verbose connection details will logged to the browser's terminal.
+   * **2.0 Only** - Using the [`qz.api.setDebug(...)`](https://qz.io/api/qz.api#.setDebug) API option, verbose connection details will logged to the browser's console.
 
    ```javascript
    qz.api.setDebug(true);
@@ -102,7 +102,7 @@
 
 #### Debugging WebSockets in 1.9
 
-   * **1.9 Only** - Using the [`deployQZ(...)`](https://github.com/qzind/qz-print/blob/1.9/js/qz-websocket.js#L50) API option, verbose connection details will logged to the browser's terminal.
+   * **1.9 Only** - Using the [`deployQZ(...)`](https://github.com/qzind/qz-print/blob/1.9/js/qz-websocket.js#L50) API option, verbose connection details will logged to the browser's console.
 
    ```javascript
    deployQZ(null, true);  // usage: deployQZ(hostname, debug);
