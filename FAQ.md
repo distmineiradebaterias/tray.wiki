@@ -92,6 +92,8 @@
    
 ### How do I debug WebSockets?
 
+By default, QZ Tray suppresses verbose websocket information from the console to reduce chatter, however this information can be useful for debugging/troubleshooting connectivity issues.
+
 #### Debugging WebSockets in 2.0
 
    * **2.0 Only** - Using the [`qz.api.setDebug(...)`](https://qz.io/api/qz.api#.setDebug) API option, verbose connection details will logged to the browser's console.
