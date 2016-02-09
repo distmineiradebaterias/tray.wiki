@@ -61,7 +61,7 @@ To learn how to print from a webpage continue to:
 
 **Applies to applet version only:**
 
-The below instructions are only relevant to QZ Print, and does not pertain to QZ Tray 1.9 or QZ Tray 2.0
+The below instructions are only relevant to QZ Print, and do not pertain to QZ Tray 1.9 or QZ Tray 2.0
 
 These instructions will also work for any 32-bit or 64-bit browser with a matching Java Runetime. Java is available in 32-bit and 64-bit versions. Make sure to use the correct Java version for your browser.
 
