@@ -67,7 +67,7 @@ These steps will allow a USB, Network, Serial or Parallel attached printer to re
 
 ***
 
-### Adding a Printer Class
+### Optional - Adding a Printer Class
 1. From the CUPS web interface, click **Adminstration > Add Class**
 
     ![image](https://cloud.githubusercontent.com/assets/12505463/7791451/934a7f32-026e-11e5-9b06-9105c4af423d.png)
@@ -81,6 +81,10 @@ These steps will allow a USB, Network, Serial or Parallel attached printer to re
 1. in **System Preferences > Print & Scan**, your new printer class will be listed.  You may use this to monitor print jobs.
 
     ![image](https://cloud.githubusercontent.com/assets/12505463/7791506/5b336a18-026f-11e5-8a3e-49027fb240c4.png)
+
+***
+
+Continue to the [Getting Started](getting-started) tutorial for steps printing a test page.
 
 ***
 
@@ -106,5 +110,3 @@ Safari must be configured to run the Applet in unrestricted mode or you will rec
 1. Alternatively, you may run Java in **"Unsafe Mode"**, which will have the same effect.
 
    > **Note:** Some Safari updates have reported the above settings don't work.  If you've recently updated Safari and Java is blocked, change the settings to **"Block"**, then back to **"Allow Always"**.
-
-Continue to the [Getting Started](getting-started) tutorial for printing a test page from Safari.
