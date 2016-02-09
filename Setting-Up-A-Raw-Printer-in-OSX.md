@@ -15,7 +15,9 @@ These steps will allow a USB or Network attached printer to receive raw commands
 
 1. Enable CUPS web interface by entering this into the Terminal:
 
-   ``sudo cupsctl WebInterface=yes``
+   ```bash
+   sudo cupsctl WebInterface=yes
+   ```
 
 1. Load Safari to the CUPS web interface http://localhost:631 and click the **Administration** tab > **Add Printer**
 
