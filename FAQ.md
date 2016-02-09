@@ -99,7 +99,7 @@ By default, QZ Tray suppresses verbose websocket information from the console, h
    * **2.0 Only** - Using the [`qz.api.setDebug(...)`](https://qz.io/api/qz.api#.setDebug) API option, verbose connection details will logged to the browser's console.
 
    ```javascript
-   qz.api.setDebug(true);
+   qz.api.setDebug(true);  // must be called prior to calling qz.websocket.connect()
    ```
 
 #### Debugging WebSockets in 1.9
