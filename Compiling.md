@@ -3,7 +3,7 @@
 
 ### Steps
 
- 1. First, install dependencies (`jdk`, `git`, `ant`, `nsis`) per [Install Dependencies](install-dependencies)
+ 1. First, install dependencies (`jdk`, `git`, `ant`, `nsis/makeself`) per [Install Dependencies](install-dependencies)
 
  1. Clone the source code per [Clone Source Code](install-dependencies#clone-source-code)
 
