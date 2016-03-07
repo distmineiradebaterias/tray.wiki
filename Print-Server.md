@@ -110,40 +110,42 @@ Firefox does not allow self-signed certificates to be imported directly, instead
 
 
 ##Connect to QZ Tray
-By default, the `deployQZ();` and `qz.websocket.connect();` functions are bound to `localhost`.  To override this, in 1.9 replace all calls to `deployQZ` in your code with `deployQZ("foo.bar");`. In 2.0, replace all calls to `qz.websocket.connect();` to `qz.websocket.connect({host: "foo.bar"});`.  
+By default, the `deployQZ();` and `qz.websocket.connect();` functions are bound to `localhost`.  To override this:
+* In 2.0, replace all calls to `qz.websocket.connect();` to `qz.websocket.connect({host: "foo.bar"});`
+* In 1.9, replace all calls to `deployQZ` in your code with `deployQZ("foo.bar");`   
 
 `foo.bar` is the hostname or the IP address of the server.
 
 1. Edit `sample.html`
 
- ###1.9
+ ###2.0
+
+  * Edit the `startConnection();` function with `qz.websocket.connect({host: "foo.bar"});`
+ 
+  ```js
+  //remove config
+  function startConnection() {
+    if (!qz.websocket.isActive()) {
+        updateState('Waiting', 'default');
+           
+       //remove config and add host: "foo.bar"
+       qz.websocket.connect({host: "foo.bar"}).then(function() {
+           updateState('Active', 'success');
+           findVersion();
+        }).catch(handleConnectionError);
+    } else {
+        displayMessage('An active connection with QZ already exists.', 'alert-warning');
+    }
+  }
+  ```
+
+  ###1.9
   * Change `deployQZ()` to `deployQZ("foo.bar")`
  
    ```js
    //deployQZ();
    deployQZ("192.168.1.2");
    ```
-
- ### 2.0
-
-  * Edit the `startConnection();` function with `qz.websocket.connect({host: "foo.bar"});`
- 
-  ```js
-     //remove config
-     function startConnection() {
-       if (!qz.websocket.isActive()) {
-           updateState('Waiting', 'default');
-           
-          //remove config and add host: "foo.bar"
-           qz.websocket.connect({host: "foo.bar"}).then(function() {
-               updateState('Active', 'success');
-               findVersion();
-           }).catch(handleConnectionError);
-       } else {
-           displayMessage('An active connection with QZ already exists.', 'alert-warning');
-       }
-   }
-  ```
 
 ##Verify Secure Connection
 1. Open `sample.html` in Google Chrome
