@@ -13,7 +13,7 @@ The steps will be the same for each platform, however, the way you regenerate th
 1. [Re-run the certificate generation](#remove-localhost-bindings)
 1. [Move certificates/files to the client](#copy-files-to-client)
 1. [Install `qz-tray.crt` on the client](#certificate-installation)
-1. [Edit `deployQZ();`](#deploy-qz)
+1. [Connect to QZ Tray](#connect-to-qz-tray)
 1. [Verify secure connection](#verify-secure-connection)
 
 ##Install QZ Tray
@@ -92,6 +92,10 @@ Certificate installation varies between browsers and platforms.  Distributing a 
 
   ###Linux
   ###Mac
+  * Double click `qz-tray.crt`
+  * Choose System, Add
+
+    ![image](https://cloud.githubusercontent.com/assets/12505463/13585469/f727f34c-e489-11e5-8342-6d9e6ae71996.png)
 1.  Import Firefox certificates
 Firefox does not allow self-signed certificates to be imported directly, instead a manual import process is needed.
 
@@ -104,24 +108,42 @@ Firefox does not allow self-signed certificates to be imported directly, instead
 
 * Again, these may be located in `C:\Program Files (x86)\Mozilla Firefox\`
 
-##Deploy QZ
-By default, the `deployQZ` function is bound to `localhost`.  To override this, replace all calls to `deployQZ` in your code with `deployQZ("foo.bar");`, where "foo.bar" is the hostname or IP address which QZ Tray is running on.
 
- 1. Edit `sample.html` change `deployQZ()` to `deployQZ("foo.bar")` 
+##Connect to QZ Tray
+By default, the `deployQZ();` and `qz.websocket.connect();` functions are bound to `localhost`.  To override this, in 1.9 replace all calls to `deployQZ` in your code with `deployQZ("foo.bar");`. In 2.0, replace all calls to `qz.websocket.connect();` to `qz.websocket.connect({host: "foo.bar"});`.  
 
-   > "foo.bar" is the hostname or IP address which is running QZ Tray.
+`foo.bar` is the hostname or the IP address of the server.
 
- ```js
- /**
- * Deploy tray version of QZ, or
- * Optionally used to deploy multiple versions of the applet for mixed
- * environments.  Oracle uses document.write(), which puts the applet at the
- * top of the page, bumping all HTML content down.
- */
+1. Edit `sample.html`
 
- //deployQZ();
+ ###1.9
+  * Change `deployQZ()` to `deployQZ("foo.bar")`
+ 
+   ```js
+   //deployQZ();
    deployQZ("192.168.1.2");
- ```
+   ```
+
+ ### 2.0
+
+  * Edit the `startConnection();` function with `qz.websocket.connect({host: "foo.bar"});`
+ 
+  ```js
+     //remove config
+     function startConnection() {
+       if (!qz.websocket.isActive()) {
+           updateState('Waiting', 'default');
+           
+          //remove config and add host: "foo.bar"
+           qz.websocket.connect({host: "foo.bar"}).then(function() {
+               updateState('Active', 'success');
+               findVersion();
+           }).catch(handleConnectionError);
+       } else {
+           displayMessage('An active connection with QZ already exists.', 'alert-warning');
+       }
+   }
+  ```
 
 ##Verify Secure Connection
 1. Open `sample.html` in Google Chrome
