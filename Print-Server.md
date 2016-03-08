@@ -110,37 +110,22 @@ Firefox does not allow self-signed certificates to be imported directly, instead
 
 
 ##Connect to QZ Tray
-By default, the `deployQZ();` and `qz.websocket.connect();` functions are bound to `localhost`.  To override this:
-* In 2.0, replace all calls to `qz.websocket.connect();` to `qz.websocket.connect({host: "foo.bar"});`
-* In 1.9, replace all calls to `deployQZ` in your code with `deployQZ("foo.bar");`   
+By default, the `deployQZ();` and `qz.websocket.connect();` functions are bound to `localhost`.  This can be overridden.   
 
-`foo.bar` is the hostname or the IP address of the server.
+ > **Note:**`foo.bar` is the hostname or the IP address of the server.
 
-1. Edit `sample.html`
+###2.0
 
- ###2.0
-
-  * Edit the `startConnection();` function with `qz.websocket.connect({host: "foo.bar"});`
+ * Replace all calls to `qz.websocket.connect();` with `qz.websocket.connect({host: "foo.bar"});`
  
   ```js
-  //remove config
-  function startConnection() {
-    if (!qz.websocket.isActive()) {
-        updateState('Waiting', 'default');
-           
-       //remove config and add host: "foo.bar"
-       qz.websocket.connect({host: "foo.bar"}).then(function() {
-           updateState('Active', 'success');
-           findVersion();
-        }).catch(handleConnectionError);
-    } else {
-        displayMessage('An active connection with QZ already exists.', 'alert-warning');
-    }
-  }
+  //qz.websocket.connect();
+  qz.websocket.connect({host: "192.168.1.2"});
   ```
 
-  ###1.9
-  * Change `deployQZ()` to `deployQZ("foo.bar")`
+###1.9
+
+ * Replace all calls to `deployQZ` with `deployQZ("foo.bar");` 
  
    ```js
    //deployQZ();
