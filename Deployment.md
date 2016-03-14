@@ -35,11 +35,13 @@ We can use the `installer` command on Mac to silently install QZ Tray via the co
 
 * Install silently to the default location
   ```bash
-  sudo installer -pkg qz-tray-1.9.x.pkg -target /
+  sudo installer -pkg qz-tray-2.x.x.pkg -target /
   ```
 
 * Install silently to a non-standard location
+  > **Note:**  Use at your own risk; Non-standard install locations are currently not supported.
+
   ```bash
-  sudo installer -pkg qz-tray-1.9.x.pkg -target /Applications/QZ Tray/
+  sudo installer -pkg qz-tray-2.x.x.pkg -target /Alternate/Volume
   ```
 
