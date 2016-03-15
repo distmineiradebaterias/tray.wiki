@@ -23,4 +23,3 @@
 * Compiling
   * [Install Dependencies](install-dependencies)
   * [Compile (QZ Tray)](compiling)
-  * [1.8 Compile (QZ Print)](1.8-compile)
