@@ -87,28 +87,3 @@ These steps will allow a USB, Network, Serial or Parallel attached printer to re
 To learn how to print from a webpage continue to:
  * [2.0 Getting Started](2.0-Getting-Started)
  * [1.9 Getting Started](1.9-Getting-Started)
-
-***
-
-### Legacy Applet Version
-
-**Applies to applet version only**
-
-The below instructions are only relevant to QZ Print, and do not pertain to QZ Tray 1.9 or QZ Tray 2.0
-
-The sample.html provided with QZ Print is intended to run from the local file system, however Safari and Firefox will not run the applet unless it is hosted from a web server. [MAMP](https://www.mamp.info/en/) is recommended for this, which will run a portable web server on your Mac Desktop. Installing and configuring MAMP is outside the scope of this tutorial.
-
- * Visit http://java.com/verify/ to confirm Java is installed and running properly.
-
- * **Optional:** Enable the Java Console from **System Preferences > Java > Advanced > Java Console > Show Console** _(This is highly recommended for web developers.)_
-
-Safari must be configured to run the Applet in unrestricted mode or you will receive the following error:
-
-    "Cannot run program /usr/bin/lpr: error=1, Operation not permitted"
-
-1. Go to **Safari > Preferences > Security > Manage Website Settings**
-
-1. Select site to allow qz-print, and set it to **Allow Always**.
-1. Alternatively, you may run Java in **"Unsafe Mode"**, which will have the same effect.
-
-   > **Note:** Some Safari updates have reported the above settings don't work.  If you've recently updated Safari and Java is blocked, change the settings to **"Block"**, then back to **"Allow Always"**.
