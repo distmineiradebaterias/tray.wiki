@@ -90,19 +90,12 @@
 
  1. Clone the repository:
 
- * QZ Tray 1.9
+ * QZ Tray
  ```bash
- git clone -b 1.9 https://github.com/qzind/qz-print
+ git clone https://github.com/qzind/tray
  ```
 
- > **Note:** This will clone the source code for the `1.9` branch of the software.  To clone an experimental branch, you would need to specify that branch name i.e. `-b 1.9-pdfbox`
-
- * QZ Tray 2.0
- ```bash
- git clone -b 2.0 https://github.com/qzind/qz-print
- ```
-
- > **Note:** This will clone the source code for the `2.0` branch of the software.  To clone an experimental branch, you would need to specify that branch name i.e. `-b 2.0-foobar`
+ > **Note:** This will clone the source code for the default branch of the software.  To clone a non-default branch, you would need to specify that branch name i.e. `-b foo`
 
 ---
 
