@@ -86,4 +86,3 @@ These steps will allow a USB, Network, Serial or Parallel attached printer to re
 
 To learn how to print from a webpage continue to:
  * [2.0 Getting Started](2.0-Getting-Started)
- * [1.9 Getting Started](1.9-Getting-Started)
