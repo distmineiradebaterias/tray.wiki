@@ -9,7 +9,7 @@
 
  1. Pull in the latest source code
  ```bash
- cd qz-print
+ cd tray
  git pull
  ```
  
@@ -52,9 +52,9 @@
 
  1. Clone Repository
  
-   **Git Repository URL:** `https://github.com/qzind/qz-print`<br>
+   **Git Repository URL:** `https://github.com/qzind/tray`<br>
    **Parent Directory:** `<leave default, usually "C:\Users\username\IdeaProjects">`<br>
-   **Directory Name:** `<leave default, "qz-print">`<br>
+   **Directory Name:** `<leave default, "tray">`<br>
    Note, if the Parent Directory doesn't exist, create it.
 
  1. Open the project
@@ -69,14 +69,14 @@
      * Browse to the SDK location, e.g. `C:\Program Files\Java\jdk1.7.0_XX\jre\lib\plugin.jar`
      * Make sure `plugin.jar` is at the top of the Dependencies listing, use arrows if needed, OK
  1. From the Project Explorer, Navigate to
-   * `qz-print`, `src`, `qz`, `ws`, `PrintWebSocketServer`
+   * `tray`, `src`, `qz`, `ws`, `PrintWebSocketServer`
    * Right Click, Run
    * On Windows, a firewall prompt may appear, click Run
  1. Exit PrintWebSocketServer by locating it in the System Tray, Right Click, Exit
    * Alternately, you can click **Stop** within IntelliJ from bottom left "Run" tab
  1. To enable HTTPS support in IntelliJ
    * Create a 2048 bit RSA java keystore with an alias `qz-tray`
-     * See also [self-sign.properties#L20](https://github.com/qzind/qz-print/blob/1.9/qz-print/ant/self-sign.properties#L20)
+     * See also [self-sign.properties#L21](https://github.com/qzind/tray/blob/2.0/ant/self-sign.properties#L21)
    * Create a properties file with the following lines in it:
  
      ```properties
