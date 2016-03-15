@@ -6,7 +6,7 @@
 
 ### Steps
 
-If you have purchased a premium version of QZ Print, you can follow the steps below for trusted-signing.  Trusted-signing will suppress the print warnings.
+If you have purchased a Premium Support Package for QZ Tray, you can follow the steps below for trusted-signing.  Trusted-signing will suppress the print warnings.
 
  ![image](https://cloud.githubusercontent.com/assets/12505463/8151249/1a16ce4a-12d6-11e5-821e-052513345e71.png)
 
@@ -26,7 +26,7 @@ If you have purchased a premium version of QZ Print, you can follow the steps be
  If you do not upload anything, a public key, private key, and a certificate will be generated.
 
 1. Fill in the required fields and hit **Submit request**
- > **NOTE:** Currently, you cannot generate the certificate/keys in either IE11 or Safari. Please use either Chrome, Firefox, or Microsoft Edge.
+ > **NOTE:** Currently, you cannot generate the certificate/keys in Safari. Please use IE11, Chrome, Firefox, or Microsoft Edge.
 
     ![image](https://cloud.githubusercontent.com/assets/12505463/8027251/4893ef74-0d62-11e5-82e7-eb9f091e714a.png)
 
