@@ -74,7 +74,7 @@
    * On Windows, a firewall prompt may appear, click Run
  1. Exit PrintWebSocketServer by locating it in the System Tray, Right Click, Exit
    * Alternately, you can click **Stop** within IntelliJ from bottom left "Run" tab
- 1. To enable HTTPS support in IntelliJ
+ 1. **Optional** to enable HTTPS support in IntelliJ
    * Create a 2048 bit RSA java keystore with an alias `qz-tray`
      * See also [self-sign.properties#L21](https://github.com/qzind/tray/blob/2.0/ant/self-sign.properties#L21)
    * Create a properties file with the following lines in it:
