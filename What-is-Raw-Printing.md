@@ -31,15 +31,15 @@ Yes, but not using Raw Printing.  First, check with your provider if they suppor
 Language not listed?  Unable to determine?  Please email support@qz.io.
 
 ###Common Terminology
-* DOS Printing - DOS had the capabilities of writing a Raw/Text file directly to a printer using BASIC or output redirection. (i.e. echo file1 > LPT1). Raw Printing is the equivalent of this. Many programming guides are still written for BASIC programmers despite the language fading in the 1980s.
+* DOS Printing - DOS had the capabilities of writing a Raw/Text file directly to a printer using BASIC or output redirection. (e.g `echo file1 > LPT1`). Raw Printing is the equivalent of this. Many programming guides are still written for BASIC programmers despite the language fading in the 1980s.
 
  > **Note:**  Most DOS functionality has been preserved in modern Windows Operating Systems via the Command Interpreter, cmd.
 
-* UNIX LPR Printing - UNIX and Linux have the capabilities of writing a Raw/Text file directly to a printer using LPR or LPD (i.e. lpr -o raw).   Raw Printing is the equivalent of this.
+* UNIX LPR Printing - UNIX and Linux have the capabilities of writing a Raw/Text file directly to a printer using LPR or LPD (e.g `lpr -o raw ...`).   Raw Printing is the equivalent of this.
 
 * Line Printing - A simplified version of Raw/Text printing that generally only accepts lines of text without support for any special commands.
 
-* Hex Printing, CHR Printing - Most Raw Printing Languages require the programmer to send commands using Hexadecimal Codes or ASCII Character codes.  Knowing this in advance and knowing some basic values (i.e. CHR[27] = &H1B = ESC) makes reading the programming guides much easier, especially ESCP guides.
+* Hex Printing, CHR Printing - Most Raw Printing Languages require the programmer to send commands using Hexadecimal Codes or ASCII Character codes.  Knowing this in advance and knowing some basic values (e.g. `CHR[27] = &H1B = ESC`) makes reading the programming guides much easier, especially ESCP guides.
 
 ##Summary
 Raw Printing is still the overwhelmingly preferred method of printing for thermal printers and is the recommended printing method by QZ Industries -- if supported by your hardware.  For further information, please obtain the Programmer's Guide for your specific printer hardware.
