@@ -28,7 +28,7 @@ Yes, but not using Raw Printing.  First, check with your provider if they suppor
 * CPCL - Comtec Printer Control Language - *Popular with Mobile Printing*
 * EPCL - Eltron Privilege Command Language - *Popular for Magnetic Card Printing*
 
-Language not listed?  Unable to determine?  Please email support@qzindustries.com.
+Language not listed?  Unable to determine?  Please email support@qz.io.
 
 ###Common Terminology
 * DOS Printing - DOS had the capabilities of writing a Raw/Text file directly to a printer using BASIC or output redirection. (i.e. echo file1 > LPT1). Raw Printing is the equivalent of this. Many programming guides are still written for BASIC programmers despite the language fading in the 1980s.
