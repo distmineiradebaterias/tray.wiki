@@ -5,7 +5,7 @@
 This tutorial is for raw printers _only_. If unsure please see [What is Raw Printing?](what-is-raw-printing)
 
 ### Background
-These steps will allow a USB, Network, Serial or Parallel attached printer to receive raw commands through a [WebSocket capable](FAQ#web-browsers) web browser on Ubuntu Linux.
+These steps will allow a USB, Network, Serial or Parallel attached printer to receive raw commands through Java on Ubuntu Linux.
 
 ### Steps
 
