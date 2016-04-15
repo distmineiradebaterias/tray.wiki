@@ -8,9 +8,9 @@ Many thermal printers (such as Zebra or Epson manufactured printers) need specia
 
  > **Note:** Raw commands often do not need the printer driver, and can be sent using the Generic/Text driver supplied with your operating system. (Except USB printers, which sometimes require the device driver along side the Generic/Text driver).
 
-A confusing trait is that even when specifying "raw" mode in the properties of your print driver, most applications won't send the raw printer commands to your printer correctly.  In a simple test case, a Windows workstation printing with Notepad *will not* print raw commands properly.  QZ-PRINT will.
+A confusing trait is that even when specifying "raw" mode in the properties of your print driver, most applications won't send the raw printer commands to your printer correctly.  In a simple test case, a Windows workstation printing with Notepad *will not* print raw commands properly.  QZ Tray will.
 
-Raw Printing can be summarized as any text-based printing method.  This may be a dot-matrix printer, this may be an impact printer, however, **in the case of Shipping and Point Of Sale industries, Raw Printing is more commonly a vendor specified programming language that the web developer must understand and adapt for printing thermal labels and receipts.** These labels and receipts are generally Black & White and can have barcodes, logos, bold, centering, etc.  Raw Printing is also capable of doing some advanced features such as cutting receipt paper, kicking out cash drawers, encoding credit cards, etc.  QZ-PRINT can send these raw commands via all major Desktop web browsers.
+Raw Printing can be summarized as any text-based printing method.  This may be a dot-matrix printer, this may be an impact printer, however, **in the case of Shipping and Point Of Sale industries, Raw Printing is more commonly a vendor specified programming language that the web developer must understand and adapt for printing thermal labels and receipts.** These labels and receipts are generally Black & White and can have barcodes, logos, bold, centering, etc.  Raw Printing is also capable of doing some advanced features such as cutting receipt paper, kicking out cash drawers, encoding credit cards, etc.  QZ Tray can send these raw commands via all major Desktop web browsers.
 
 ***
 
