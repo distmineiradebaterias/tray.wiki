@@ -10,7 +10,7 @@
     * [2.0 Raw Printing](2.0-raw-printing)
     * [2.0 Serial Communication](2.0-serial-communication)
     * [2.0 USB Communication](2.0-usb-communication)
-    * [2.0 Override RSVP](2.0-override-rsvp)
+    * [2.0 API Overrides](2.0-api-overrides)
   * 1.9 Code Examples
     * [1.9 Getting Started](1.9-getting-started)
     * [1.9 Signing Messages](1.9-signing-messages)
