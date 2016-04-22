@@ -38,10 +38,10 @@
 | Safari            | Safari 6.0.3 or higher      |
 | Firefox           | Firefox 31 or higher*       |
 | Chrome            | Chrome 31 or higher         |
-| Internet Explorer | IE 10 or higher             |
-| Microsoft Edge    | 20.x or higher              |
+| Internet Explorer | IE 10 or higher*            |
+| Microsoft Edge    | 20.x or higher*             |
 \* Firefox requires a [browser restart for HTTPS](using-qz-tray#firefox-steps)
-
+\* IE/Edge on domain networks require ["Automatically detect intranet network" unchecked](https://cloud.githubusercontent.com/assets/6345473/14730158/20bbc480-0812-11e6-93fe-81a175326ecf.png).
 ***
 
 ### How much does QZ Tray cost?
