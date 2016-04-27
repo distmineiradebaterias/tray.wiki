@@ -1,15 +1,53 @@
-### Compatibility
+### Compatibility 
 
 * :white_check_mark: 2.0 | :white_check_mark: 1.9 | [...](Roadmap)
 
-### What is the difference between QZ Print and QZ Tray?
- * **QZ Tray** uses [websockets](http://en.wikipedia.org/wiki/WebSocket) to communicate to the browser without the use of [NPAPI](http://en.wikipedia.org/wiki/NPAPI).  On the contrary, in order for **QZ Print** (formerly "jzebra") to work, NPAPI **must** be enabled in the web browser.  This is a concern because Google (Chrome) has [disabled NPAPI in Chrome 32 and higher](https://www.chromium.org/developers/npapi-deprecation).  NPAPI was permanently blocked in Chrome in September 2015.  NPAPI will be permanently blocked in Firefox in [January 2017](https://blog.mozilla.org/futurereleases/2015/10/08/npapi-plugins-in-firefox/).
+***
 
- * For API changes, see [QZ Print vs QZ Tray](1.9-qz-print-vs-qz-tray).
+1. General Questions
+ * [How does the certificate licensing work?](#licensing)
+ * [How do you suppress print warning dialogues?](#suppressing-warnings)
+ * [How much does QZ Tray cost?](#qz-tray-cost)
+ * [Can a new version be installed on top of an old version?](#installing-new-version)
+1. Minimum Requirements
+ * [Java](#java-versions)
+ * [OS](#operating-systems)
+ * [Browser](#web-browsers)
+1. Troubleshooting
+ * [How do I debug QZ Tray?](#debugging-qz-tray)
+ * [Why won't QZ Tray load?](#cannot-launch-software)
+ * [Why can't I list my printers?](#cannot-list-printers)
+ * [How do I debug WebSockets?](#debugging-websockets)
+ * [Why do I receive invalid JSON?](#invalid-json)
 
 ***
 
-### What are the minimum system requirements?
+### General
+
+#### Licensing
+ * When you [purchase Premium Support](http://buy.qz.io/) you are granted the ability to generate an Intermediate Certificate and a public/private key pair to suppress all warning dialogues.  This certificate has:
+
+  * No client/user limitations
+  * No domain restrictions
+
+   *A single license will suffice for 99% of organizations*
+
+ * The purchase of the premium version also provides technical support for one year.  The Technical Support Team of QZ Industries, LLC will work diligently to help integrate the software into your environment.  All questions are promised to be answered as fast as possible (usually well within a 24-hour period).
+
+
+#### Suppressing Warnings
+ * In order to suppress print warning dialogues, all print requests must be signed using the Intermediate Certificate and private key.  An in-depth tutorial explaining how to do this can be [found here](https://qz.io/wiki/2.0-signing-messages).
+
+#### QZ Tray Cost
+ * QZ Tray is free.  Organizations wishing to print silently are required to purchase a certificate from QZ Industries, LLC or implement their [own root certificate](2.0-Signing-Messages#prerequisites).  Pricing options can be found on QZ's homepage at https://qz.io.
+
+#### Installing New Version
+ * Installation of a new version will succeed even if an older version is present and/or running.
+ * **Note:**  QZ Tray 2.0 is not backwards compatible with QZ tray 1.9.
+
+***
+
+### Minimum System Requirements
 
 #### Java Versions
    
@@ -42,28 +80,84 @@
 | Microsoft Edge    | 20.x or higher*             |
 \* Firefox requires a [browser restart for HTTPS](using-qz-tray#firefox-steps)<br>
 \* IE/Edge on domain networks require [Automatically detect intranet network](https://cloud.githubusercontent.com/assets/6345473/14730158/20bbc480-0812-11e6-93fe-81a175326ecf.png) unchecked.
-***
-
-### How much does QZ Tray cost?
- * QZ Tray is free.  Organizations wishing to print silently are required to purchase a certificate from QZ Industries, LLC or implement their [own root certificate](2.0-Signing-Messages#prerequisites).  Pricing options can be found on QZ's homepage at https://qz.io.
-
-### What does the premium version of QZ Tray offer?
- * The premium version of QZ Tray provides you the ability to generate a certificate to print silently.  Without this certificate, you will be given a warning on *each* print that an untrusted website is requesting to access local resources.  This certificate is valid for one year and must be renewed to continue silent printing.  Additionally, there are *no* client or user limitations; this certificate is valid for as many client/users as you need.
-
- * The purchase of the premium version also provides technical support for one year.  The Technical Support Team of QZ Industries, LLC will work diligently to help you integrate QZ Tray into your environment.  All questions are promised to be answered as fast as possible (usually well within a 24-hour period).
 
 ***
 
-### Can a new version be installed on top of an old version?
- * Yes, installation of a new version will succeed even if an older version is present and/or running.
- * **Note:**  QZ Tray 2.0 is not backwards compatible with QZ tray 1.9.
+### Troubleshooting
 
-***
+#### Debugging QZ Tray
+ * The recommended approach for getting verbose output from QZ Tray is to launch the software from command line.  This will expose the Java Console with detailed information about debug messages and exceptions including full backtrace of where a particular exception occurred.
 
-### Does QZ Tray support HTTPS (SSL)?
- * Yes, QZ Tray currently supports web pages hosted with 2048-bit SSL encryption using a just-in-time certificate installation method (all OSs require the certificate to be installed and trusted locally by your PC). Questions or concerns about the certificate installation can be directed at https://qz.io/support.  For a specific list of supported browsers, see [Web Browsers](#web-browsers) above.
+ * QZ Tray launches with `512MB` of memory.  We must specify `-Xms512M` in the command in order to prevent unexpected behavior and crashing. This unnecessary for Mac unless following the basic syntax (`java -jar qz-tray.jar`) . More memory can be allocated but should not be necessary.
 
-***
+   **Basic syntax**
+
+   ```bash
+   java -Xms512M -jar qz-tray.jar
+   ```
+
+   **Windows**
+
+   ```cmd
+   java -Xms512M -jar "%PROGRAMFILES%\QZ Tray\qz-tray.jar"
+   ```
+
+   **Mac OS X**
+
+   ```bash
+   /Applications/QZ\ Tray.app/Contents/MacOS/QZ\ Tray
+   ```
+
+   **Linux/Other**
+
+   ```bash
+   java -Xms512M -jar /opt/qz-tray/qz-tray.jar
+   ```
+
+#### Cannot Launch Software
+ 1. Sometimes custom `JAVA_HOME` environmental variables will prevent QZ Tray from loading.  If the software can be launched [via the command line](#debugging-qz-tray) this is likely the case. In windows this can be checked by going to **System > Advanced system settings > Environment Variables**
+
+ 1. A corrupt Java installation may prevent the software from loading.  A corrupt Java installation is fairly common in Windows, and can be resolved by reinstalling both 32-bit and 64-bit versions Java. We recommend using a Java [offline installer](https://java.com/en/download/manual.jsp) when reinstalling.
+
+#### Cannot List Printers
+
+1. Mac
+
+ Due to an upstream bug with Java, printer listings may fail on Mac.
+
+ The current workaround is to:
+  * Open System Preferences
+  * Printers and Scanners
+  * Right Click > Reset Printing System
+  * Re-add all printers
+
+ We realize this is not ideal, but have found no another work-around on Mac.
+
+1. Windows
+
+ Although rare, there are scenarios of not being able to list printers, only being able to list one printer, or listing printers takes several minutes to complete.  This is likely caused by a driver conflict between the offending printer driver and the print spooler, resulting in the entire print subsystem to hang.
+
+ The workaround is to remove the offending printer or printer driver.
+
+#### Debugging WebSockets
+
+By default, QZ Tray suppresses verbose websocket information from the console, however occasionally this information may be useful for debugging/troubleshooting connectivity issues.
+
+##### Debugging WebSockets in 2.0
+
+   * **2.0 Only** - Using the [`qz.api.showDebug(...)`](https://qz.io/api/qz.api#.showDebug) API option, verbose connection details will logged to the browser's console.
+
+   ```javascript
+   qz.api.showDebug(true);  // must be called prior to calling qz.websocket.connect()
+   ```
+
+##### Debugging WebSockets in 1.9
+
+   * **1.9 Only** - Using the [`deployQZ(...)`](https://github.com/qzind/qz-print/blob/1.9/js/qz-websocket.js#L50) API option, verbose connection details will logged to the browser's console.
+
+   ```javascript
+   deployQZ(null, true);  // usage: deployQZ(hostname, debug);
+   ```
 
 ### Invalid JSON
  * If the browser console says `Invalid JSON`, try changing your HTTP headers in the sign-message example to use `text/plain` instead of `application/json`.  In PHP, this is done via:
@@ -76,52 +170,3 @@
   **Note:** This technique will vary depending on the server-side language being used.
 
 ***
-
-### How do I debug QZ Tray?
- * The recommended approach for getting verbose output from QZ Tray is to launch QZ Tray from command line.  This will expose the Java Console with detailed information about debug messages and exceptions including full backtrace of where a particular exception occurred.
-
-   **Basic syntax**
-
-   ```bash
-   java -jar qz-tray.jar
-   ```
-
-   **Windows**
-
-   ```cmd
-   java -jar "%PROGRAMFILES%\QZ Tray\qz-tray.jar"
-   ```
-
-   **Mac OS X**
-
-   ```bash
-   /Applications/QZ\ Tray.app/Contents/MacOS/QZ\ Tray
-   ```
-
-   **Linux/Other**
-
-   ```bash
-   java -jar /opt/qz-tray/qz-tray.jar
-   ```
-
-***
-   
-### How do I debug WebSockets?
-
-By default, QZ Tray suppresses verbose websocket information from the console, however occasionally this information may be useful for debugging/troubleshooting connectivity issues.
-
-#### Debugging WebSockets in 2.0
-
-   * **2.0 Only** - Using the [`qz.api.showDebug(...)`](https://qz.io/api/qz.api#.showDebug) API option, verbose connection details will logged to the browser's console.
-
-   ```javascript
-   qz.api.showDebug(true);  // must be called prior to calling qz.websocket.connect()
-   ```
-
-#### Debugging WebSockets in 1.9
-
-   * **1.9 Only** - Using the [`deployQZ(...)`](https://github.com/qzind/qz-print/blob/1.9/js/qz-websocket.js#L50) API option, verbose connection details will logged to the browser's console.
-
-   ```javascript
-   deployQZ(null, true);  // usage: deployQZ(hostname, debug);
-   ```
