@@ -159,7 +159,7 @@ By default, QZ Tray suppresses verbose websocket information from the console, h
    deployQZ(null, true);  // usage: deployQZ(hostname, debug);
    ```
 
-### Invalid JSON
+#### Invalid JSON
  * If the browser console says `Invalid JSON`, try changing your HTTP headers in the sign-message example to use `text/plain` instead of `application/json`.  In PHP, this is done via:
 
    ```diff
