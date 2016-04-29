@@ -53,11 +53,11 @@
    
 | Product           | Minimum Version             |
 | ------------------|-----------------------------|
-| QZ Tray           | Java 7 / OpenJDK 1.7*       |
+| QZ Tray           | Java 7 / OpenJDK 1.7**      |
 | QZ Print          | Java 6 / OpenJDK 1.6        |
 
-\*HTML printing in QZ Tray 2.0 requires Java 8 + Java FX
-
+\*HTML printing in QZ Tray 2.0 requires Java 8 + Java FX<br>
+\*The software launches Java with `512MB` of memory, your system will need to be able to support this.
 #### Operating Systems
 
 | Operating System  | Minimum Version                |
