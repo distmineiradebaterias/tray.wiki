@@ -53,18 +53,20 @@
    
 | Product           | Minimum Version             |
 | ------------------|-----------------------------|
-| QZ Tray           | Java 7 / OpenJDK 1.7**      |
+| QZ Tray           | Java 7 / OpenJDK 1.7*       |
 | QZ Print          | Java 6 / OpenJDK 1.6        |
 
-\*HTML printing in QZ Tray 2.0 requires Java 8 + Java FX<br>
-\*QZ Tray 2.0 launches Java with `512MB` of memory, your system will need to be able to support this.
+\*HTML printing in QZ Tray 2.0 requires Java 8 + Java FX.<br>
+
 #### Operating Systems
 
 | Operating System  | Minimum Version                |
 | ------------------|--------------------------------|
 | Apple OS X        | OS X 10.7 Lion or higher*      |
-| Microsoft Windows | Windows XP or higher*         |
+| Microsoft Windows | Windows XP or higher*          |
 | Linux             | Ubuntu 12.04 Precise or higher |
+
+> Version 2.0 or higher requires `512MB` of free memory (RAM).
 
 \*Safari 5.1.7 is bundled with Lion but is not supported.  Alternate browser required.<br>
 \*Windows XP requires manual certificate installation. Will prompt at install time.
