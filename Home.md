@@ -21,6 +21,7 @@
     * [1.9 PostScript Printing](1.9-postscript-printing)
     * [1.9 Raw Printing](1.9-raw-printing)
     * [1.9 Serial Communication](1.9-serial-communication)
+    * [1.9 QZ-Print vs QZ-Tray](1.9-QZ-Print-vs-QZ-Tray)
     * [1.9 Removing Applet Fallback](1.9-removing-applet-fallback)
   * [Using QZ Tray](using-qz-tray)
   * [Generate Certificate](generate-certificate)
