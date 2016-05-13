@@ -119,8 +119,11 @@
 #### Cannot Launch Software
  1. Sometimes custom `JAVA_HOME` environmental variables will prevent QZ Tray from loading.  If the software can be launched [via the command line](#debugging-qz-tray) this is likely the case. In windows this can be checked by going to **System > Advanced system settings > Environment Variables**
 
- 1. A corrupt Java installation may prevent the software from installing or loading.  A corrupt Java installation is fairly common in Windows, and can be resolved by reinstalling Java using the Java [offline installer](https://java.com/en/download/manual.jsp).  The offline installer has been reported to fix many issues with corrupt Java installations.
-  * **Note:** Some 64-bit workstations have both 32-bit and 64-bit Java versions installed.  If both are needed, make sure both are upgraded, otherwise, removing the 32-bit version is advised to assist with the troubleshooting process.
+
+ 1. A corrupt Java installation may prevent the software from installing or loading.  A corrupt Java installation is fairly common in Windows, and can be resolved by reinstalling Java using the Java [offline installer](https://java.com/en/download/manual.jsp).  The offline installer has been reported to fix many issues with corrupt Java installations.<br><br>**Signs of a corrupt Java install:**
+  > **`java -version`**<br>`"An error has occurred while processing the shared archive file. Unable to unmap shared space. Error occurred during initialization of VM. Unable to use shared archive."`
+ 
+ 1. **32-bit vs. 64-bit:** Some 64-bit workstations have both 32-bit and 64-bit Java versions installed.  If both are needed, make sure both are upgraded, otherwise, removing the 32-bit version is advised to assist with the troubleshooting process.
 
 #### Cannot List Printers
 
@@ -161,6 +164,9 @@ By default, QZ Tray suppresses verbose websocket information from the console, h
    ```javascript
    deployQZ(null, true);  // usage: deployQZ(hostname, debug);
    ```
+
+#### Socket Disconnected
+ * This is often a sign of an incompatible version.  Please make sure you are using a build correct for your system (e.g. 1.9, 2.0)
 
 #### Invalid JSON
  * If the browser console says `Invalid JSON`, try changing your HTTP headers in the sign-message example to use `text/plain` instead of `application/json`.  In PHP, this is done via:
