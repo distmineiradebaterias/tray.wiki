@@ -28,7 +28,7 @@ If you have purchased a Premium Support Package for QZ Tray, you can follow the 
 1. Fill in the required fields and hit **Submit request**
  > **NOTE:** Currently, you cannot generate the certificate/keys in Safari. Please use IE11, Chrome, Firefox, or Microsoft Edge.
 
-    ![image](https://cloud.githubusercontent.com/assets/12505463/8027251/4893ef74-0d62-11e5-82e7-eb9f091e714a.png)
+    ![image](https://cloud.githubusercontent.com/assets/12505463/15443112/be0e153c-1eb3-11e6-972f-15c3c58a3220.png)
 
 1. After a few seconds a new field will appear at the bottom of the page.  Download the public key, private key, and certificate.
 
