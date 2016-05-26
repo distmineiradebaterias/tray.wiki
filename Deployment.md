@@ -12,12 +12,12 @@ We use [NSIS](http://nsis.sourceforge.net/Docs/Chapter3.html) (Nullsoft Scriptab
 
  * Install silently to the default location (run Command Prompt as Administrator)
    ```bat
-   start /wait "" qz-tray-1.9.x.exe /S
+   start /wait "" qz-tray-2.x.x.exe /S
    ```
 
  * Install silently to a non-standard location (run Command Prompt as Administrator)
    ```bat
-   start /wait "" qz-tray-1.9.x.exe /S /D=C:\Program Files\QZ Tray
+   start /wait "" qz-tray-2.x.x.exe /S /D=C:\Program Files\QZ Tray
    ```
 
 #### Linux
@@ -26,7 +26,7 @@ We use [Makeself](http://stephanepeter.com/makeself/) for Linux.
  * Install silently to the default location
 
    ```bash
-   sudo qz-tray-1.9.x.run -- -y
+   sudo qz-tray-2.x.x.run -- -y
    ```
 
 #### Mac
