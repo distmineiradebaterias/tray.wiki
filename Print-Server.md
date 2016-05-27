@@ -113,7 +113,9 @@ Certificate installation varies between browsers and platforms.  Distributing a 
     ![image](https://cloud.githubusercontent.com/assets/12505463/11509765/0ef39b78-982e-11e5-9f68-39425a1624b0.png)
 
   #### Linux
-  * `certutil -d sql:$HOME/.pki/nssdb -A -t TC -n  "QZ Industries, LLC" -i /path/to/qz-tray.crt`
+  * ```bash
+    certutil -d sql:$HOME/.pki/nssdb -A -t TC -n  "QZ Industries, LLC" -i /path/to/qz-tray.crt
+    ```
 
   #### Mac
   * Double click `qz-tray.crt`
