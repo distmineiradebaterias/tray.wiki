@@ -14,7 +14,7 @@ Learn the recommended way to install, remove, or upgrade Java
 
 1. Make sure QZ Tray and other Java dependent software are closed out of
  * The easiest way to close out of QZ Tray is to go to the System Tray > QZ Tray > Exit
- * Check Windows Task Manager for other Java programs
+ * Check Windows Task Manager for other Java programs.  Look for `java.exe` or `javaw.exe` in the process name/details.
 1. **Optional:** Uninstall all Java versions
  * If you do not require a specific version of Java for another program, it is highly recommended to uninstall all versions currently installed prior to updating
  * To uninstall, go to Control Panel > Programs  > Programs and Features
