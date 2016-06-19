@@ -71,7 +71,7 @@ Learn the recommended way to install, remove, or upgrade Java
 
  * Add the repository
    ```
-   sudo add-apt-repository ppa:webupd8team/java`
+   sudo add-apt-repository ppa:webupd8team/java
    ```
  * Update the package manager
    ```
