@@ -33,8 +33,9 @@ Learn the recommended way to install, remove, or upgrade Java
 
    ![image](https://cloud.githubusercontent.com/assets/12505463/16134934/33555860-33ee-11e6-8902-84cc9f445141.png)
 
-1. Launch QZ Tray
- * If no shortcut has been created, `C:\ProgramData\Microsoft\Windows\Start Menu\Programs\QZ Tray`
+1. Test QZ Tray
+ * If no shortcut has been created, launch the software by going to `C:\ProgramData\Microsoft\Windows\Start Menu\Programs\QZ Tray`
+ * Test functionality by [visiting our demo page](https://demo.qz.io/).  Note that this page only works with 2.0 or higher.
 
 ### Mac OS X
 
@@ -56,8 +57,9 @@ Learn the recommended way to install, remove, or upgrade Java
 
    > **Note:** If using the terminal `java -version` to detect the Java version, this will fallback on the JDK version found on the system.  It is best to use the above method.
 
-1. Launch QZ Tray
- * If there is no desktop shortcut, go to Applications > QZ Tray
+1. Test QZ Tray
+ * If there is no desktop shortcut, start QZ Tray by going to Applications > QZ Tray
+ * Test functionality by [visiting our demo page](https://demo.qz.io/).  Note that this page only works with 2.0 or higher.
 
 ### Linux
 
@@ -112,8 +114,8 @@ Learn the recommended way to install, remove, or upgrade Java
 
    ![image](https://cloud.githubusercontent.com/assets/12505463/16173422/53bde5e0-356f-11e6-8235-0122a7371b87.png)
 
-1. Launch QZ Tray
+1. Test QZ Tray
 
  If there is no desktop shortcut:
-  * Search for "QZ Tray"
-  * Go to `usr/share/applications` and find QZ Tray
+  * Search for "QZ Tray" or go to `usr/share/applications` and find QZ Tray
+  * Test functionality by [visiting our demo page](https://demo.qz.io/).  Note that this page only works with 2.0 or higher.
