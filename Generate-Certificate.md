@@ -21,7 +21,7 @@ If you have purchased a Premium Support Package for QZ Tray, you can follow the 
 
 1. At the next screen you have the ability to generate a CSR (Certificate Signing Request) and a public/private key pair.
 
- You may already have a CSR and/or a public/private key pair.  If that is the case, you can upload either of these at this screen.
+ You may already have a CSR and/or a public/private key pair.  If that is the case, you can upload either of these at this screen.  It must be 2048-bit.
 
  If you do not upload anything, a public key, private key, and a certificate will be generated.
 
