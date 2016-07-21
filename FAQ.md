@@ -15,8 +15,9 @@
  * [Browser](#web-browsers)
 1. Troubleshooting
  * [How do I debug QZ Tray?](#debugging-qz-tray)
- * [Why won't QZ Tray load?](#cannot-launch-software)
+ * [Why won't QZ Tray load?](#cannot-launch-software) 
  * [Why can't I list my printers?](#cannot-list-printers)
+ * [Why is my thermal printer only printing text characters?](#raw-printer-queues)
  * [How do I debug WebSockets?](#debugging-websockets)
  * [Why do I receive invalid JSON?](#invalid-json)
 
@@ -144,6 +145,15 @@
  Although rare, there are scenarios of not being able to list printers, only being able to list one printer, or listing printers takes several minutes to complete.  This is likely caused by a driver conflict between the offending printer driver and the print spooler, resulting in the entire print subsystem to hang.
 
  The workaround is to remove the offending printer or printer driver.
+
+#### Raw Printer Queues
+
+If your thermal or label printer has undesired results, it may be improperly configured. Here are our tutorials for setting up a printer to receive raw languages on each platform:
+ * [Windows](https://qz.io/wiki/setting-up-a-raw-printer-in-windows)
+ * [OS X](https://qz.io/wiki/setting-up-a-raw-printer-in-osx)
+ * [Linux](https://qz.io/wiki/setting-up-a-raw-printer-in-ubuntu-linux)
+
+**Note:** Some Windows drivers, such as Zebra's ZDesigner driver for Microsoft Windows, will support raw printing alongside pixel-based/PostScript printing. You may use those drivers or a raw-generic/text-only driver to send raw commands, but the generic driver will not be able to print images/PDF/HTML.
 
 #### Debugging WebSockets
 
