@@ -180,6 +180,10 @@ By default, QZ Tray suppresses verbose websocket information from the console, h
 #### Socket Disconnected
  * This is often a sign of an incompatible version.  Please make sure you are using a build correct for your system (e.g. 1.9, 2.0)
 
+#### Other Errors
+ * Error: `typeerror: _qz.tools.hash is not a function` 
+  * Cause: Make sure the page is being rendered with UTF-8 `<meta charset='utf-8'>`.
+
 #### Invalid JSON
  * If the browser console says `Invalid JSON`, try changing your HTTP headers in the sign-message example to use `text/plain` instead of `application/json`.  In PHP, this is done via:
 
