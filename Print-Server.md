@@ -20,7 +20,7 @@ Install QZ Tray 1.9.5 or higher onto the server via the desktop installer.  Refe
 ### Connect to QZ Tray
 By default, the `deployQZ();` and `qz.websocket.connect();` functions are bound to `localhost`.  This can be overridden.   
 
- > **Note:**`foo.bar` is the hostname or the IP address of the server.
+ > **Note:**`foo.bar` is the hostname of the server.
 
 #### 2.0
 
@@ -47,7 +47,7 @@ That's it! At this point, an HTTP connection can be made from a client to the se
  
 For secure websockets support (HTTPS), QZ Tray generates a certificate for `localhost` traffic at install time called `qz-tray.crt`.  In order for QZ Tray to run on a separate machine, the `hostname` (usually "localhost") must exist in the certificate.  This is an override which is done by running a custom script.
 
- 1. Re-run the certificate generation (`"foo.bar"` is the hostname or IP address that QZ Tray will run on)
+ 1. Re-run the certificate generation (`"foo.bar"` is the hostname that QZ Tray will run on)
 
    > **Note:**  This will re-generate the `qz-tray.properties`, `qz-tray.crt` and `qz-tray.jks`
 
@@ -67,7 +67,7 @@ For secure websockets support (HTTPS), QZ Tray generates a certificate for `loca
 
   #### Linux
   ```bash
-  # Reinstall completely with specified hostname or IP address
+  # Reinstall completely with specified hostname
   sudo qz-tray-1.9.x.run -- -y "foo.bar"
   ```
 
