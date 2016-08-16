@@ -59,7 +59,7 @@
 | QZ Tray 1.9          | Java 7 / OpenJDK 1.7        |
 | QZ Print 1.9         | Java 6 / OpenJDK 1.6        |
 
-\*HTML printing in QZ Tray 2.0 requires Java 8 + Java FX.<br>
+\*HTML printing in QZ Tray 2.x requires Java 8 + Java FX.<br>
 
 #### Operating Systems
 
