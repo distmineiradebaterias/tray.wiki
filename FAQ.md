@@ -56,7 +56,7 @@
 | ------------------|-----------------------------|
 | QZ Tray 2.1          | Java 8 / OpenJDK 1.8*       |
 | QZ Tray 2.0          | Java 7 / OpenJDK 1.7*       |
-| QZ Tray 1.9          | Java 7 / OpenJDK 1.7*       |
+| QZ Tray 1.9          | Java 7 / OpenJDK 1.7        |
 | QZ Print 1.9         | Java 6 / OpenJDK 1.6        |
 
 \*HTML printing in QZ Tray 2.0 requires Java 8 + Java FX.<br>
