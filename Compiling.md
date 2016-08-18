@@ -36,7 +36,31 @@
       * Cause: An apple-certified private key is expected during package time
       * Solution: Remove the line `--sign PMDMU6659X` from `ant/apple/apple-packager.sh.in`
 
-========
+---
+
+### Advanced
+#### ANT Command Line
+   * Override internal certificate used for signature validation*
+
+      ```bash
+      ant nsis -Dauthcert.use=path/to/override.crt
+      ```
+      *Since 2.0.2
+
+#### ANT Properties
+   * Use a custom code signing certificate for signing the Windows executable:
+
+      Create `tray/.../private/private.properties`
+      ```properties
+      signing.alias=#keystore alias
+      signing.tsaurl=#timestamp url
+      signing.keypass=#key password
+      signing.storepass=#store password
+      signing.keystore=#path to jks file
+      #authcert.use=#path to signing cert
+      ```
+
+---
  
 ### IntelliJ
  
