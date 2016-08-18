@@ -47,10 +47,12 @@
       ```
       *Since 2.0.2
 
-#### ANT Properties
-   * Use a custom code signing certificate for signing the Windows executable:
+#### ANT Properties File
+   * Common uses:
+     * Signing a Windows installer executable
+     * Providing persistent ant property overrides
 
-      Create `tray/.../private/private.properties`
+   Create `tray/.../private/private.properties`
       ```properties
       signing.alias=#keystore alias
       signing.tsaurl=#timestamp url
