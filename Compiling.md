@@ -57,7 +57,7 @@
       signing.keypass=#key password
       signing.storepass=#store password
       signing.keystore=#path to jks file
-      #authcert.use=#path to signing cert
+      #authcert.use=#path to signing auth cert
       ```
 
 ---
