@@ -47,6 +47,8 @@ That's it! At this point, an HTTP connection can be made from a client to the se
  
 For secure websockets support (HTTPS), QZ Tray generates a certificate for `localhost` traffic at install time called `qz-tray.crt`.  In order for QZ Tray to run on a separate machine, the `hostname` (usually "localhost") must exist in the certificate.  This is an override which is done by running a custom script.
 
+**Optional:** Organizations wishing to use a Trusted CA certificate can do so by [manually shimming](https://github.com/qzind/tray/pull/89#issue-169268163) it into the software.
+
  1. Re-run the certificate generation (`"foo.bar"` is the hostname that QZ Tray will run on)
 
    > **Note:**  This will re-generate the `qz-tray.properties`, `qz-tray.crt` and `qz-tray.jks`
