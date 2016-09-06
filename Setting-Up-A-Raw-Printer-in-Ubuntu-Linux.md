@@ -1,6 +1,7 @@
 ### Compatibility
 
 * :white_check_mark: 2.0 | :white_check_mark:  1.9 | [...](Roadmap)
+* [Windows](setting-up-a-raw-printer-in-windows) | [Mac](setting-up-a-raw-printer-in-osx) | **Linux**
 
 This tutorial is for raw printers _only_. If unsure please see [What is Raw Printing?](what-is-raw-printing)
 
