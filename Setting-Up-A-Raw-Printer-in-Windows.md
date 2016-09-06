@@ -1,8 +1,11 @@
 ### Compatibility
 
 * :white_check_mark: 2.0 | :white_check_mark:  1.9 | [...](Roadmap)
+*  **Windows** | [Mac](setting-up-a-raw-printer-in-osx) | [Linux](setting-up-a-raw-printer-in-ubuntu-linux)
 
 This tutorial is for raw printers _only_. If unsure please see [What is Raw Printing?](What-is-Raw-Printing)
+
+
 
 ### Background
 These steps will allow a USB, Network, Serial or Parallel attached printer to receive raw commands through Java on Windows.
