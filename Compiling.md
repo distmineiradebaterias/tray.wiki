@@ -86,13 +86,13 @@
  1. Open the project
  1. Switch to project view using `ALT + 1`
  1. Click **File, Project Structure**
-   * Verify Project SDK is correct.  This must be 1.7 or higher.
-   * If `<No SDK>`, click New, JDK and browse to the appropriate install location, e.g. `C:\Program Files\Java\jdk1.7.0_XX`
+   * Verify Project SDK is correct.  This must be 1.7 or higher (QZ Tray 2.1 requires 1.8 or higher).
+   * If `<No SDK>`, click New, JDK and browse to the appropriate install location, e.g. `C:\Program Files\Java\jdk1.8.0_XX`
  1. Keeping the Project Struture Window open. Navigate to **Modules, Dependencies Tab**
    * If `plugin.jar` shows an error, remove it and re-add it:
      * Click plugin.jar, Click `-` to remove
      * Click `+` to add, JARs or Directories
-     * Browse to the SDK location, e.g. `C:\Program Files\Java\jdk1.7.0_XX\jre\lib\plugin.jar`
+     * Browse to the SDK location, e.g. `C:\Program Files\Java\jdk1.8.0_XX\jre\lib\plugin.jar`
      * Make sure `plugin.jar` is at the top of the Dependencies listing, use arrows if needed, OK
  1. From the Project Explorer, Navigate to
    * `tray`, `src`, `qz`, `ws`, `PrintWebSocketServer`
@@ -101,16 +101,18 @@
  1. Exit PrintWebSocketServer by locating it in the System Tray, Right Click, Exit
    * Alternately, you can click **Stop** within IntelliJ from bottom left "Run" tab
  1. **Optional** to enable HTTPS support in IntelliJ
-   * Create a 2048 bit RSA java keystore with an alias `qz-tray`
-     * See also [self-sign.properties#L21](https://github.com/qzind/tray/blob/2.0/ant/self-sign.properties#L21)
-   * Create a properties file with the following lines in it:
+   * If a version of QZ Tray is NOT installed, generate a `qz-tray.jks` and `qz-tray.properties` manually
+      * Create a 2048 bit RSA java keystore with an alias `qz-tray`
+        * See also [self-sign.properties#L21](https://github.com/qzind/tray/blob/2.0/ant/self-sign.properties#L21)
+      * Create a properties file with the following lines in it:
  
-     ```properties
-     wss.alias=qz-tray
-     wss.keystore=<path-to>/private-key.jks
-     wss.keypass=<password>
-     wss.storepass=<password>
-     ```
+        ```properties
+        wss.alias=qz-tray
+        wss.keystore=<path-to>/private-key.jks
+        wss.keypass=<password>
+        wss.storepass=<password>
+        ```
+   * If QZ Tray is installed, you may use the `qz-tray.properties` located in the installation folder.
    * Click on `PrintWebSocketServer.java` in the Projects Navigator
    * From the file menu click **Run, Edit Configurations...**
    * In the VM Options add `-DsslPropertiesFile=<path-to>/qz-tray.properties`
