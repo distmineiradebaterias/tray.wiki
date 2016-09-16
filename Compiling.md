@@ -27,14 +27,11 @@
 
  > **Note:**  The installer will be placed in `./out/qz-tray-x.x.x.x`, (i.e. `.exe`, `.run`, `.pkg`)
  
- 1. Troubleshooting
+ 1. Additional Information
 
-   * `Class not found: javac1.8`
-      * Cause:  This is an ant + JDK8 bug
-      * Solution: Add the parameter `-Dbuild.compiler=javac1.7` to your ant command
-   * `Could not find appropriate signing identity for "P5DMU6659X"`
-      * Cause: An apple-certified private key is expected during package time
-      * Solution: Remove the line `--sign PMDMU6659X` from `ant/apple/apple-packager.sh.in`
+   * Having compiling issues due to missing JavaFX 8?
+      * Ubuntu: Get [webupd8](http://www.webupd8.org/2012/01/install-oracle-java-jdk-7-in-ubuntu-via.html)
+      * Fedora: Get [fedy](http://folkswithhats.org/)
 
 ---
 
