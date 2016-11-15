@@ -92,10 +92,10 @@
      * Browse to the SDK location, e.g. `C:\Program Files\Java\jdk1.8.0_XX\jre\lib\plugin.jar`
      * Make sure `plugin.jar` is at the top of the Dependencies listing, use arrows if needed, OK
  1. From the Project Explorer, Navigate to
-   * `tray`, `src`, `qz`, `ws`, `PrintWebSocketServer`
+   * `tray`, `src`, `qz`, `ws`, `PrintSocketServer`
    * Right Click, Run
    * On Windows, a firewall prompt may appear, click Run
- 1. Exit PrintWebSocketServer by locating it in the System Tray, Right Click, Exit
+ 1. Exit PrintSocketServer by locating it in the System Tray, Right Click, Exit
    * Alternately, you can click **Stop** within IntelliJ from bottom left "Run" tab
  1. **Optional** to enable HTTPS support in IntelliJ
    * If a version of QZ Tray is NOT installed, generate a `qz-tray.jks` and `qz-tray.properties` manually
@@ -110,6 +110,6 @@
         wss.storepass=<password>
         ```
    * If QZ Tray is installed, you may use the `qz-tray.properties` located in the installation folder.
-   * Click on `PrintWebSocketServer.java` in the Projects Navigator
+   * Click on `PrintSocketServer.java` in the Projects Navigator
    * From the file menu click **Run, Edit Configurations...**
    * In the VM Options add `-DsslPropertiesFile=<path-to>/qz-tray.properties`
