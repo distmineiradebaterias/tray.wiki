@@ -7,12 +7,12 @@ Learn the recommended way to install, remove, or upgrade Java
 ### Steps
 
 1. [Windows](#windows)
-1. [Mac OS X](#mac-os-x)
+1. [macOS](#macos)
 1. [Linux](#linux)
 
 ### Windows
 
-1. Make sure QZ Tray and other Java dependent software are closed out of
+1. Make sure QZ Tray and other Java dependent software are closed
  * The easiest way to close out of QZ Tray is to go to the System Tray > QZ Tray > Exit
  * Check Windows Task Manager for other Java programs.  Look for `java.exe` or `javaw.exe` in the process name/details.
 1. **Optional:** Uninstall all Java versions
@@ -37,9 +37,9 @@ Learn the recommended way to install, remove, or upgrade Java
  * If no shortcut has been created, launch the software by going to `C:\ProgramData\Microsoft\Windows\Start Menu\Programs\QZ Tray`
  * Test functionality by [visiting our demo page](https://demo.qz.io/).  Note that this page only works with 2.0 or higher.
 
-### Mac OS X
+### macOS
 
-1. Make sure QZ Tray and other Java dependent software are closed out of
+1. Make sure QZ Tray and other Java dependent software are closed
  * The easiest way to close out of QZ Tray is to go to the System Tray > QZ Tray > Exit
 1. **Optional:** Uninstall all Java versions
  * If you do not require a specific version of Java for another program, it is highly recommended to uninstall all versions currently installed prior to updating
@@ -50,12 +50,13 @@ Learn the recommended way to install, remove, or upgrade Java
   sudo rm -fr /Library/PreferencePanes/JavaControlPanel.prefpane
   ```
 1. Download the Java [offline installer here](https://java.com/en/download/manual.jsp)
-1. Run the installer and follow the prompts on the screen
- * The download should look similar to`jre-8u91-macosx-x64.dmg`
-1. Verify the Java version
- * System Preferences > Java > About
+ 
+ > **Note:** If JDK is installed, that must be upgraded, as QZ Tray defaults to the JDK vresion. Download the [JDK installer here](http://www.oracle.com/technetwork/java/javase/downloads). 
 
-   > **Note:** If using the terminal `java -version` to detect the Java version, this will fallback on the JDK version found on the system.  It is best to use the above method.
+1. Run the installer and follow the prompts on the screen
+ * The download should look similar to`jre-8u111-macosx-x64.dmg` or `jdk-8u111-macosx-x64.dmg`
+1. Verify the Java version
+ * Open up a terminal and type `java -version`.  This will first return the JDK version on the system.  If JDK is not installed, it will return the JRE version. Whatever version is displayed from this command is the version of Java that QZ Tray will use.
 
 1. Test QZ Tray
  * If there is no desktop shortcut, start QZ Tray by going to Applications > QZ Tray
@@ -63,7 +64,7 @@ Learn the recommended way to install, remove, or upgrade Java
 
 ### Linux
 
-1. Make sure QZ Tray and other Java dependent software are closed out of
+1. Make sure QZ Tray and other Java dependent software are closed
  * The easiest way to close out of QZ Tray is to go to the System Tray > QZ Tray > Exit
 
 1. Download and install Java
