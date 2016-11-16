@@ -51,7 +51,7 @@ Learn the recommended way to install, remove, or upgrade Java
   ```
 1. Download the Java [offline installer here](https://java.com/en/download/manual.jsp)
  
- > **Note:** If JDK is installed, that must be upgraded, as QZ Tray defaults to the JDK vresion. Download the [JDK installer here](http://www.oracle.com/technetwork/java/javase/downloads). 
+ > **Note:** If JDK is installed, that must be upgraded, as QZ Tray defaults to the JDK version. Download the [JDK installer here](http://www.oracle.com/technetwork/java/javase/downloads). 
 
 1. Run the installer and follow the prompts on the screen
  * The download should look similar to`jre-8u111-macosx-x64.dmg` or `jdk-8u111-macosx-x64.dmg`
