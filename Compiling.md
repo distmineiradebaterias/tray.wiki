@@ -17,6 +17,8 @@
  ```bash
  ant
  ```
+
+   **Optional:** Start the software up using [this command](faq#debugging-qz-tray).
  
  1. Package
  ```bash
