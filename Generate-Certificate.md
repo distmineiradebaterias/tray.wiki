@@ -38,8 +38,8 @@ If you have purchased a Premium Support Package for QZ Tray, you can follow the 
 
     ![image](https://cloud.githubusercontent.com/assets/12505463/8027846/bb5af560-0d6d-11e5-97ff-5b94756fcde4.png)
 
- * **Private Key:** `private-key.pem` Needed for signing messages.  This allows silent printing.
- * **Public Key:** `public-key.txt` Not needed for printing, but is used to request new certificates.
+ * **Private Key:** `private-key.pem` PKCS#1; Needed for signing messages.  This allows silent printing.
+ * **Public Key:** `public-key.txt` x509; Not needed for printing, but is used to request new certificates.
  * **Intermediate Certificate (Trusted Certificate):** `digital-certificate.txt` Used on page load for silent printing.
 
 ### Important
