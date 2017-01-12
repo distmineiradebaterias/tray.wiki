@@ -14,13 +14,10 @@
 
 ### Contents
 * [Basic Syntax](#basic-syntax)
-* [Printers](#printers)
- * [Filter Virtual Printers](#virtual-printers)
- * [Filter Raw Printers](raw-printers)
-* Network
- * [Filter MAC](#mac-address-filtering)
-* USB Devices
- * Filter USB Scales
+* Identify/Filter
+ * [Printers](#printers)
+ * [MAC Addresses](#mac-address-filtering)
+ * [Scales](#scales)
 
 ### Basic Syntax
 
@@ -110,3 +107,5 @@ function listNetworkDevices() {
     }).catch(function(e) { console.error(e); });
  }
 ```
+
+### Scales
