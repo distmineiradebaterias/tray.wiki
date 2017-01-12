@@ -1,0 +1,112 @@
+### Compatibility
+*  :white_check_mark: 2.1 | :no_entry: 2.0 | :no_entry: 1.9 | [...](Roadmap)
+
+### Objective
+* Use [`sift` library](https://github.com/qzind/sift) to filter/block unwanted MAC addresses, network adapters, and printers.
+
+### Prerequisites
+* Must be using QZ Tray 2.1 or later
+* Download and include [`sift.js`](https://github.com/qzind/sift)
+
+  ```js
+  <script type="text/javascript" src="path/to/sift.js"></script>`
+  ```
+
+### Contents
+* [Basic Syntax](#basic-syntax)
+* [Printers](#printers)
+ * [Filter Virtual Printers](#virtual-printers)
+ * [Filter Raw Printers](raw-printers)
+* Network
+ * [Filter MAC](#mac-address-filtering)
+* USB Devices
+ * Filter USB Scales
+
+### Basic Syntax
+
+Remove whatever matches the `option` from the `data` object
+
+ ```js
+ sift.toss(data, { option });
+ ```
+
+Keep whatever matches the `option` criteria from the `data` object
+
+ ```js
+ sift.keep(data, { option });
+ ```
+
+
+### Printers
+
+Per the [`sift` library](https://github.com/qzind/sift/#printer-prerequisites):
+ * Printers must be supplied in an object array and must contain a printer `name` and printer `driver`.
+
+   ```js
+   [ { name: 'foo', driver: 'bar' }, { ... } ]
+   ```
+
+QZ Tray has a built-in function `qz.printers.details();` that meets this criteria
+
+#### Virtual Printers
+
+The sift library can be used to filter out virtual printers.  This can be useful for preventing a user from printing, for example, coupons to a PDF printer.
+
+* Return only the physical printers
+
+ ```js
+function detailPrinters() {
+
+    qz.printers.details().then(function (data) {
+        data = sift.keep(data, { physical: true }); //same as sift.toss(data, { physical: false });
+        console.log(data);
+    }).catch(function(e) { console.error(e); });
+}
+ ```
+
+* Return only the virtual printers
+
+ ```js
+function detailPrinters() {
+
+    qz.printers.details().then(function (data) {
+        data = sift.keep(data, { physical: false }); //same as sift.toss(data, { physical: true });
+        console.log(data);
+    }).catch(function(e) { console.error(e); });
+}
+  ```
+
+#### Raw Printers
+
+Return only raw printers
+
+```js
+function detailPrinters() {
+
+    qz.printers.details().then(function (data) {
+        data = sift.keep(data, { type: 'raw' });
+        console.log(data);
+    }).catch(function(e) { console.error(e); });
+}
+```
+
+### Network Information
+
+#### MAC Address Filtering
+
+|Physical Adapter :moyai: |Virtual Adapter :space_invader:      |
+|-------------------------|-------------------------------------|
+|`burnedIn: true`         |`burnedIn: false`                    |
+
+
+Return only physical adapters
+
+ ```js
+function listNetworkDevices() {
+
+    qz.networking.devices().then(function(data) {
+    data = sift.keep(data, {burnedIn: true });
+    console.log(data);
+    }).catch(function(e) { console.error(e); });
+ }
+```
