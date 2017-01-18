@@ -115,3 +115,4 @@
    * Click on `PrintSocketServer.java` in the Projects Navigator
    * From the file menu click **Run, Edit Configurations...**
    * In the VM Options add `-DsslPropertiesFile=<path-to>/qz-tray.properties`
+     * **Windows:** `-DsslPropertiesFile="C:\\Program Files\\QZ Tray\\qz-tray.properties"`
