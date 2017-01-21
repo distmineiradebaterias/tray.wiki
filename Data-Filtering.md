@@ -100,10 +100,9 @@ Return only physical adapters
 
  ```js
 function listNetworkDevices() {
-
     qz.networking.devices().then(function(data) {
-    data = sift.keep(data, {burnedIn: true });
-    console.log(data);
+       data = sift.keep(data, {burnedIn: true });
+       console.log(data);
     }).catch(function(e) { console.error(e); });
  }
 ```
