@@ -38,15 +38,15 @@
 
   * Check "I don't have a key pair yet. Please generate one for me."
 
- ![image](https://cloud.githubusercontent.com/assets/12505463/10441516/cb957aa0-7117-11e5-8c25-7816dff7d616.png)
+ ![image](https://cloud.githubusercontent.com/assets/12505463/22178497/f17ba772-e005-11e6-9212-151250ed9e5f.png)
 
 1. Fill out the required information, then hit **Submit request**
 
- ![image](https://cloud.githubusercontent.com/assets/12505463/10441878/ae64a65a-711b-11e5-8a82-d8a52c030d1e.png)
+ ![image](https://cloud.githubusercontent.com/assets/12505463/22178472/21705096-e005-11e6-862b-425e731a68ad.png)
 
 1. After a few seconds a new field will appear at the bottom of the page.  Download the public key, private key, and certificate
 
- ![image](https://cloud.githubusercontent.com/assets/12505463/8027846/bb5af560-0d6d-11e5-97ff-5b94756fcde4.png)
+ ![image](https://cloud.githubusercontent.com/assets/12505463/22178477/56a79968-e005-11e6-8e3c-74a72152eac3.png)
 
 #### Replacing Keys
 
