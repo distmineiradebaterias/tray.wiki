@@ -53,7 +53,6 @@ The sift library can be used to filter out virtual printers.  This can be useful
 
  ```js
 function detailPrinters() {
-
     qz.printers.details().then(function (data) {
         data = sift.keep(data, { physical: true }); //same as sift.toss(data, { physical: false });
         console.log(data);
@@ -65,7 +64,6 @@ function detailPrinters() {
 
  ```js
 function detailPrinters() {
-
     qz.printers.details().then(function (data) {
         data = sift.keep(data, { physical: false }); //same as sift.toss(data, { physical: true });
         console.log(data);
@@ -79,7 +77,6 @@ Return only raw printers
 
 ```js
 function detailPrinters() {
-
     qz.printers.details().then(function (data) {
         data = sift.keep(data, { type: 'raw' });
         console.log(data);
