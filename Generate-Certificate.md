@@ -28,7 +28,7 @@ If you have purchased Premium Support, you can follow the steps below to generat
 1. Fill in the required fields and hit **Submit request**
  > **NOTE:** Currently, you cannot generate the certificate/keys in Safari. Please use IE11, Chrome, Firefox, or Microsoft Edge.
 
-    ![image](https://cloud.githubusercontent.com/assets/12505463/15443112/be0e153c-1eb3-11e6-972f-15c3c58a3220.png)
+    ![image](https://cloud.githubusercontent.com/assets/12505463/22178472/21705096-e005-11e6-862b-425e731a68ad.png)
 
 1. After a few seconds a new field will appear at the bottom of the page.  Download the public key, private key, and certificate.
 
@@ -36,7 +36,7 @@ If you have purchased Premium Support, you can follow the steps below to generat
 
  > This key chain will be used by QZ Tray to verify the authenticity of signed messages and to suppress the print warnings.
 
-    ![image](https://cloud.githubusercontent.com/assets/12505463/8027846/bb5af560-0d6d-11e5-97ff-5b94756fcde4.png)
+    ![image](https://cloud.githubusercontent.com/assets/12505463/22178477/56a79968-e005-11e6-8e3c-74a72152eac3.png)
 
  * **Private Key:** `private-key.pem` PKCS#1; Needed for signing messages.  This allows silent printing.
  * **Public Key:** `public-key.txt` x509; Not needed for printing, but is used to request new certificates.
