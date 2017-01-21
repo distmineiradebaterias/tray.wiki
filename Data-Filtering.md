@@ -9,7 +9,7 @@
 * Download and include [`sift.js`](https://github.com/qzind/sift)
 
   ```js
-  <script type="text/javascript" src="path/to/sift.js"></script>`
+  <script type="text/javascript" src="path/to/sift.js"></script>
   ```
 
 ### Contents
