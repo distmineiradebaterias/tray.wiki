@@ -1,13 +1,20 @@
 ### Compatibility
-* :white_check_mark: 2.1 | :white_check_mark: 2.0 | ⛔️  1.9 | [...](Roadmap)
+* ⛔️ 2.1 | :white_check_mark: 2.0 | ⛔️ 1.9 | [...](Roadmap)
 
 ### Objective
 * Create a custom build with your company's logo and information
+
+### Prerequisites 
+* White labeling service
+  * White labeling is not included in standard support. Please purchase "QZ White-labeling + Support" [from here](https://buy.qz.io/)
+
+* Five images (one SVG formatted and four PNG formatted) for step 2 of [Build QZ Tray](#build-qz-tray)
 
 ### Steps
 
 #### Login
 Log in to the white label building section of the website
+
 
 1. Navigate to https://qz.io/login/
 1. Enter in the product key and click **Sign In**
