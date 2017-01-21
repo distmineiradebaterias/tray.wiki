@@ -6,13 +6,13 @@
 
 1. Navigate to http://buy.qz.io/
 
-1. Select **ADD TO CART**
+1. Select**ADD TO CART** on the appropriate product
 
- ![image](https://cloud.githubusercontent.com/assets/12505463/12189611/595ee574-b58d-11e5-9a9a-108f31075acb.png)
+ ![image](https://cloud.githubusercontent.com/assets/12505463/22177989/e2de166c-dff8-11e6-98a9-6e31f0a5b258.png)
 
 1. Enter in the desired years you wish to purchase and select **PROCEED TO CHECKOUT**
 
- ![image](https://cloud.githubusercontent.com/assets/12505463/12189751/da8233a8-b58e-11e5-8d97-b7b01019bad8.png)
+ ![image](https://cloud.githubusercontent.com/assets/12505463/22177966/4af78a04-dff8-11e6-9c1c-70bdb6eebea7.png)
 
 1. Towards to bottom of the page, there will be a section to add in your current product key.  After putting in your product key, along with all of the other required information, select **CHECKOUT**
 
@@ -26,7 +26,7 @@
 
 1. Select QZ Tray
  
- ![image](https://cloud.githubusercontent.com/assets/12505463/7996882/6ba55a32-0af3-11e5-9250-68177aeae6b0.png)
+ ![image](https://cloud.githubusercontent.com/assets/12505463/22176739/b2535e5e-dfde-11e6-8759-b38c671e8c55.png)
 
 1. If you want to continue to use the same private key:
 
