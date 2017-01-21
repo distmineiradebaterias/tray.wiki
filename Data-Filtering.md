@@ -7,6 +7,7 @@
 ### Prerequisites
 * Must be using QZ Tray 2.1 or later
 * Download and include [`sift.js`](https://github.com/qzind/sift)
+  > **Note:** Optionally, you may [`npm install qz-sift`](https://www.npmjs.com/package/qz-sift)
 
   ```js
   <script type="text/javascript" src="path/to/sift.js"></script>
