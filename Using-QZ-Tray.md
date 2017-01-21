@@ -11,8 +11,7 @@ The screenshots may look different depending on your operating system and the ve
 ###Installing QZ Tray
 
 1. [Install Java 7 or higher](https://java.com/en/download) from Oracle's website.
-
- > **Note:** HTML printing in QZ Tray 2.0 requires Java 8 + Java FX.
+  > **Note:** QZ Tray 2.1 and HTML printing require Java 8 or higher.  See detailed [system requirements](faq#minimum-system-requirements).
 
 1. Download the appropriate version of QZ Tray for your operating system
 
