@@ -6,18 +6,18 @@
 
 ### Steps
 
-If you have purchased a Premium Support Package for QZ Tray, you can follow the steps below for trusted-signing.  Trusted-signing will suppress the print warnings.
+If you have purchased Premium Support, you can follow the steps below to generate an Intermediate Certificate and a public/private key pair to suppress dialogue warnings.
 
- ![image](https://cloud.githubusercontent.com/assets/12505463/8151249/1a16ce4a-12d6-11e5-821e-052513345e71.png)
+ ![image](https://cloud.githubusercontent.com/assets/12505463/22177749/b47a3de2-dff2-11e6-8fe6-4d27a262dff3.png)
 
 1. Navigate to https://qz.io/login/
 1. Enter in the product key and click **Sign In**
 
  > **Note:** Make sure there are no blank spaces before or after the product key.
 
-1. Once signed in, you are given two options.  **Select** QZ Tray.
+1. Once signed in, select **QZ Tray**.
 
- ![image](https://cloud.githubusercontent.com/assets/12505463/7996882/6ba55a32-0af3-11e5-9250-68177aeae6b0.png)
+ ![image](https://cloud.githubusercontent.com/assets/12505463/22176739/b2535e5e-dfde-11e6-8759-b38c671e8c55.png)
 
 1. At the next screen you have the ability to generate a CSR (Certificate Signing Request) and a public/private key pair.
 
