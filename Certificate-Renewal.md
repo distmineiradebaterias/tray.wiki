@@ -6,7 +6,7 @@
 
 1. Navigate to http://buy.qz.io/
 
-1. Select **ADD TO CART** on the appropriate product (QZ Whitelabeling or QZ Premium Support)
+1. Select **ADD TO CART** on the appropriate product (QZ Premium Support or QZ White-labeling + Premium Support)
 
  ![image](https://cloud.githubusercontent.com/assets/12505463/22177989/e2de166c-dff8-11e6-98a9-6e31f0a5b258.png)
 
