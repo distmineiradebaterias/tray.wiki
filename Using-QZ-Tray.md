@@ -14,13 +14,13 @@ The screenshots may look different depending on your operating system and the ve
 
  > **Note:** HTML printing in QZ Tray 2.0 requires Java 8 + Java FX.
 
-1. Download the appropriate version of QZ Tray for your operating system from the [qz website](https://qz.io/download/).
+1. Download the appropriate version of QZ Tray for your operating system
 
-   ![image](https://cloud.githubusercontent.com/assets/12505463/12436736/f14e8bf8-bee5-11e5-8671-ecdd5779f42d.png)
+   [![image](https://cloud.githubusercontent.com/assets/12505463/22177838/629ca378-dff4-11e6-995a-bd66e06addf4.png)](https://qz.io/download/)
 
 1. Install, taking the defaults.
 
-   ![image](https://cloud.githubusercontent.com/assets/12505463/12439612/6549546a-bf00-11e5-88f9-6066867ec87e.png)
+   ![image](https://cloud.githubusercontent.com/assets/12505463/22177885/a84267e0-dff5-11e6-9a5a-8109349f92eb.png)
 
 ### Firefox steps
 
@@ -40,7 +40,7 @@ The screenshots may look different depending on your operating system and the ve
 
 1. When prompted to allow access, click **Allow**
 
-   ![image](https://cloud.githubusercontent.com/assets/12505463/12439890/f4db630e-bf03-11e5-9616-21996611d4c9.png)
+   ![image](https://cloud.githubusercontent.com/assets/12505463/22177889/d9f842aa-dff5-11e6-8f97-af662e87b323.png)
 
 1. If the page is loaded properly, you will now be able to use the buttons provided in the `sample.html` file.
 
