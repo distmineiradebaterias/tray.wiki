@@ -29,7 +29,7 @@ Log in to the white label building section of the website
 
   |Field            |Example     |Description                                                                        |
 |-----------------|-------------|----------------------------------------------------------------------------------|
-|Application Name         |QZ Tray |Sain application name appears Control Panel, desktop shortcuts, etc.|
+|Application Name         |QZ Tray |Main application name appears Control Panel, desktop shortcuts, etc.|
 |Application Abbreviation |qz-tray |Abbreviated version of your application name (qz-tray.exe, qz-tray.jar, etc.) |
 |Vendor Abbreviation      |qz      |Short name used for the local data directory (`%APPDATA%\qz`) |
 |Company Name        |QZ Industries, LLC |Full company name for security dialogues, About Dialogues, and SSL Certificate |
