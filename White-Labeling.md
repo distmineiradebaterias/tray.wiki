@@ -5,7 +5,7 @@
 * Create a custom build with your company's logo and information
 
 ### Prerequisites 
-* White labeling service
+* Purchase [white labeling service](https://buy.qz.io/)
   * White labeling is not included in standard support. Please [purchase here.](https://buy.qz.io/)
 
 * Artwork
