@@ -26,6 +26,7 @@
   * [Using QZ Tray](using-qz-tray)
   * [Generate Certificate](generate-certificate)
   * [Certificate Renewal](certificate-renewal)
+  * [White Labeling](white-labeling)
   * [Print Server Deployment](print-server)
   * [Unattended Deployment](deployment)
 * QZ Print
