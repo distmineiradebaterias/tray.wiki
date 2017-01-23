@@ -68,7 +68,7 @@ These steps will allow a USB, Network, Serial or Parallel attached printer to re
 ***
 
 ### Optional - Adding a Printer Class
-Adding a printer class is purely optional and allows the raw device to be listed in the System Preferences, Print & Fax area of the desktop.  Without a printer class, the printer will function properly but will not be listed in the Print & Fax area.
+Adding a printer class is purely optional and allows the raw device to be listed in the System Preferences, Print & Scan area of the desktop.  Without a printer class, the printer will function properly but will not be listed in the Print & Scan area.
 
 1. From the CUPS web interface, click **Adminstration > Add Class**
 
