@@ -27,6 +27,7 @@
   * [Generate Certificate](generate-certificate)
   * [Certificate Renewal](certificate-renewal)
   * [White Labeling](white-labeling)
+  * [Printer Emulators](printer-emulators)
   * [Print Server Deployment](print-server)
   * [Unattended Deployment](deployment)
 * QZ Print
