@@ -2,14 +2,11 @@
 
 * :white_check_mark: 2.1 | :white_check_mark: 2.0 | :white_check_mark: 1.9 | [...](Roadmap)
 
-
-
-
 ### Background
 
 The high costs of printer hardware can make a developer's job difficult when designing a product which has printing capabilities.  Various methods exist for printing to virtual printers which avoid the need to purchase physical hardware during the research and development phases of a project as well as baseline troubleshooting of functionality.
 
-Printer emulation is a critical part of reducing the overhead associated with a development lifecycle.
+Printer emulation is a critical part of reducing the overhead associated with a development lifecycle.  Listed below are common printer hardware emulators/methods.
 
 ### Pixel
 
