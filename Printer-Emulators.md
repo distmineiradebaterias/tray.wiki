@@ -12,21 +12,21 @@ Printer emulation is a critical part of reducing the overhead associated with a 
 
 | OS          | Name                         | [Pixel](2.0-Pixel-Printing) | Comments                           |
 |-------------|------------------------------|-------|--------------------------------------------------------|
-| **Windows** |**PDFCreator**                |✔️    | **[Download](http://www.pdfforge.org/pdfcreator)**|
+| Windows     |PDFCreator                    |✔️    | Recommended choice for Windows. [Download](http://www.pdfforge.org/pdfcreator)|
 | Windows     |PrimoPDF                      |✔️    | Good alternative to PDFCreator                          |
 | Windows     |Microsoft XPS Document Writer |✔️    | 600 dpi only; known to degrade image quality            |
 | Windows     |Microsoft Print to PDF        |✔️    | 600 dpi only; known to degrade image quality           |
-| **macOS**   |**RWTS PDFwriter**            |✔️    | **[Download](https://github.com/rodyager/RWTS-PDFwriter/releases)** |
+| macOS       |RWTS PDFwriter                |✔️    | Recommended choice for MacOS. [Download](https://github.com/rodyager/RWTS-PDFwriter/releases)|
 | macOS       |Lisanet PDFwriter             |✔️    | Requires workarounds for macOS 10.10+                  |
-| **Linux**   |**CUPS-PDF**                  |✔️    | **Download via [`apt`](https://launchpad.net/cups-pdf)/[`dnf`](https://apps.fedoraproject.org/packages/cups-pdf)/etc** |
+| Linux       |CUPS-PDF                      |✔️    | Recommended choice for Linux.  Download via [`apt`](https://launchpad.net/cups-pdf)/[`dnf`](https://apps.fedoraproject.org/packages/cups-pdf)/etc** |
 
 
 ### Raw
-| OS          | Name                         | [Raw](2.0-Raw-Printing) | Comments                               |
-|-------------|------------------------------|---------|--------------------------------------------------------|
-| **Windows** |**QPCPrint**                  | ✔️ ESC/P | **[Download](https://www.kilgus.net/qpcprint/)**     |
-| **Windows** |**Bematech**                  | ✔️ ESC/Bema | **[Download](http://partners.bematech.com.br/suporte-e-recursos/paginas/DetalhesDownload.aspx?ID=100)** (Portugese)
-| **Windows** |**`FILE:`**                  | ✔️ Raw | **[Configure](Setting-Up-A-Raw-Printer-in-Windows#for-virtual-printer-file)**, Inspect output using [XVI32](http://www.chmaas.handshake.de/delphi/freeware/xvi32/xvi32.htm) hex editor |
-| **All**     |**Labelary**                  | ✔️ ZPL | **[Online only](labelary.com/viewer.html)**     |
+| OS      | Name                         | [Raw](2.0-Raw-Printing) | Comments                               |
+|---------|------------------------------|---------|--------------------------------------------------------|
+| Windows |QPCPrint                 | ✔️ ESC/P | [Download](https://www.kilgus.net/qpcprint/)     |
+| Windows |Bematech                 | ✔️ ESC/Bema | [Download](http://partners.bematech.com.br/suporte-e-recursos/paginas/DetalhesDownload.aspx?ID=100) (Portugese language)
+| Windows |`FILE:`                  | ✔️ Raw | [Configure](Setting-Up-A-Raw-Printer-in-Windows#for-virtual-printer-file), Inspect output using [XVI32](http://www.chmaas.handshake.de/delphi/freeware/xvi32/xvi32.htm) hex editor |
+| All     |Labelary                 | ✔️ ZPL |[Online only](labelary.com/viewer.html)     |
 
 
