@@ -1,0 +1,35 @@
+### Compatibility
+
+* :white_check_mark: 2.1 | :white_check_mark: 2.0 | :white_check_mark: 1.9 | [...](Roadmap)
+
+
+
+
+### Background
+
+The high costs of printer hardware can make a developer's job difficult when designing a product which has printing capabilities.  Various methods exist for printing to virtual printers which avoid the need to purchase physical hardware during the research and development phases of a project as well as baseline troubleshooting of functionality.
+
+Printer emulation is a critical part of reducing the overhead associated with a development lifecycle.
+
+### Pixel
+
+| OS          | Name                         | [Pixel](2.0-Pixel-Printing) | Comments                           |
+|-------------|------------------------------|-------|--------------------------------------------------------|
+| **Windows** |**PDFCreator**                |✔️    | **[Download](http://www.pdfforge.org/pdfcreator)**|
+| Windows     |PrimoPDF                      |✔️    | Good alternative to PDFCreator                          |
+| Windows     |Microsoft XPS Document Writer |✔️    | 600 dpi only; known to degrade image quality            |
+| Windows     |Microsoft Print to PDF        |✔️    | 600 dpi only; known to degrade image quality           |
+| **macOS**   |**RWTS PDFwriter**            |✔️    | **[Download](https://github.com/rodyager/RWTS-PDFwriter/releases)** |
+| macOS       |Lisanet PDFwriter             |✔️    | Requires workarounds for macOS 10.10+                  |
+| **Linux**   |**CUPS-PDF**                  |✔️    | **Download via [`apt`](https://launchpad.net/cups-pdf)/[`dnf`](https://apps.fedoraproject.org/packages/cups-pdf)/etc** |
+
+
+### Raw
+| OS          | Name                         | [Raw](2.0-Raw-Printing) | Comments                               |
+|-------------|------------------------------|---------|--------------------------------------------------------|
+| **Windows** |**QPCPrint**                  | ✔️ ESC/P | **[Download](https://www.kilgus.net/qpcprint/)**     |
+| **Windows** |**Bematech**                  | ✔️ ESC/Bema | **[Download](http://partners.bematech.com.br/suporte-e-recursos/paginas/DetalhesDownload.aspx?ID=100)** (Portugese)
+| **Windows** |**`FILE:`**                  | ✔️ Raw | **[Configure](Setting-Up-A-Raw-Printer-in-Windows#for-virtual-printer-file)**, Inspect output using [XVI32](http://www.chmaas.handshake.de/delphi/freeware/xvi32/xvi32.htm) hex editor |
+| **All**     |**Labelary**                  | ✔️ ZPL | **[Online only](labelary.com/viewer.html)**     |
+
+
