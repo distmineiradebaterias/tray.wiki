@@ -24,7 +24,7 @@ Printer emulation is a critical part of reducing the overhead associated with a 
 ### Raw
 | OS      | Name                         | [Raw](2.0-Raw-Printing) | Comments                               |
 |---------|------------------------------|---------|--------------------------------------------------------|
-| Windows |QPCPrint                 | ✔️ ESC/P | [Download](https://www.kilgus.net/qpcprint/)     |
+| Windows |QPCPrint                 | ✔️ ESC/P | Windows 7 or lower, no UAC. [Download](https://www.kilgus.net/qpcprint/)     |
 | Windows |Bematech                 | ✔️ ESC/Bema | [Download](http://partners.bematech.com.br/suporte-e-recursos/paginas/DetalhesDownload.aspx?ID=100) (Portugese language)
 | Windows |`FILE:`                  | ✔️ Raw | [Configure](Setting-Up-A-Raw-Printer-in-Windows#for-virtual-printer-file), Inspect output using [XVI32](http://www.chmaas.handshake.de/delphi/freeware/xvi32/xvi32.htm) hex editor |
 | All     |Labelary                 | ✔️ ZPL | Recommended for ZPL.  [Visit site](labelary.com/viewer.html)     |
