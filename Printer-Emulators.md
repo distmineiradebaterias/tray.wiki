@@ -13,6 +13,7 @@ Printer emulation is a critical part of reducing the overhead associated with a 
 | OS          | Name                         | [Pixel](2.0-Pixel-Printing) | Comments                           |
 |-------------|------------------------------|-------|--------------------------------------------------------|
 | Windows     |PDFCreator                    |✔️    | Recommended choice for Windows. [Download](http://www.pdfforge.org/pdfcreator)|
+| Windows     |CutePDF                       |✔️    | Good alternative to PDFCreator                          |
 | Windows     |PrimoPDF                      |✔️    | Good alternative to PDFCreator                          |
 | Windows     |Microsoft XPS Document Writer |✔️    | 600 dpi only; known to degrade image quality            |
 | Windows     |Microsoft Print to PDF        |✔️    | 600 dpi only; known to degrade image quality           |
