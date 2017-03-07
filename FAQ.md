@@ -91,6 +91,14 @@
 ### Troubleshooting
 
 #### Debugging QZ Tray
+
+##### Logs
+ * QZ Tray places log files in the following locations:
+   * Windows:  `%APPDATA%\qz`
+   * Mac: `~/Library/Application Support/qz`
+   * Linux: `~/.qz`
+
+##### Console Logs
  * The recommended approach for getting verbose output from QZ Tray is to launch the software from command line.  This will expose the Java Console with detailed information about debug messages and exceptions including full backtrace of where a particular exception occurred.
 
  * QZ Tray launches with `512MB` of memory.  We must specify `-Xms512M` in the command in order to prevent unexpected behavior and crashing. This unnecessary for Mac unless following the basic syntax (`java -jar qz-tray.jar`) . More memory can be allocated but should not be necessary.
