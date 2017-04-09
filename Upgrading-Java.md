@@ -45,10 +45,19 @@ Learn the recommended way to install, remove, or upgrade Java
  * If you do not require a specific version of Java for another program, it is highly recommended to uninstall all versions currently installed prior to updating
  * Open a terminal (found in Applications > Utilities) and type the following commands:
 
-  ```
+  ```bash
   sudo rm -fr /Library/Internet\ Plug-Ins/JavaAppletPlugin.plugin 
   sudo rm -fr /Library/PreferencePanes/JavaControlPanel.prefpane
+
+  # **Additional directories to purge to uninstall JDK**
+  sudo rm -rf /Library/Java/JavaVirtualMachines/jdk<version>.jdk
+  sudo rm -rf /Library/LaunchAgents/com.oracle.java.Java-Updater.plist
+  sudo rm -rf /Library/PrivilegedHelperTools/com.oracle.java.JavaUpdateHelper
+  sudo rm -rf /Library/LaunchDaemons/com.oracle.java.Helper-Tool.plist
+  sudo rm -rf /Library/Preferences/com.oracle.java.Helper-Tool.plist
   ```
+
+
 1. Download the Java [offline installer here](https://java.com/en/download/manual.jsp)
  
  > **Note:** If JDK is installed, that must be upgraded, as QZ Tray defaults to the JDK version. Download the [JDK installer here](http://www.oracle.com/technetwork/java/javase/downloads). 
