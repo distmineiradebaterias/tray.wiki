@@ -1,5 +1,5 @@
 ## Products
-Here is a list of our current products, and the support/EOL status.
+Here is a list of our current products, and the support and end-of-life status.
 
 |Product  |Version |Major Feature                  |Supported         |Through          |
 | --------|--------|-------------------------------|-------------------|---------------------|
