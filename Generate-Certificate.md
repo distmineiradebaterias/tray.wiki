@@ -32,7 +32,7 @@ If you have purchased Premium Support, you can follow the steps below to generat
 
 1. After a few seconds a new field will appear at the bottom of the page.  Download the public key, private key, and certificate.
 
- > **Note:** All three downloads will not be available if you provided QZ with a CSR or a public/private key pair.  The public key chain will *always* be provided by QZ.  
+ > **Note:** All three downloads will not be available if you provided QZ with a CSR or a public/private key pair.  The digital certificate will *always* be provided by QZ.  
 
  > This key chain will be used by QZ Tray to verify the authenticity of signed messages and to suppress the print warnings.
 
