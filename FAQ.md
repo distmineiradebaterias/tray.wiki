@@ -5,21 +5,21 @@
 ***
 
 1. General Questions
- * [How does the certificate licensing work?](#licensing)
- * [How do you suppress print warning dialogues?](#suppressing-warnings)
- * [How much does QZ Tray cost?](#qz-tray-cost)
- * [Can a new version be installed on top of an old version?](#installing-new-version)
+   * [How does the certificate licensing work?](#licensing)
+   * [How do you suppress print warning dialogues?](#suppressing-warnings)
+   * [How much does QZ Tray cost?](#qz-tray-cost)
+   * [Can a new version be installed on top of an old version?](#installing-new-version)
 1. Minimum Requirements
- * [Java](#java-versions)
- * [OS](#operating-systems)
- * [Browser](#web-browsers)
+   * [Java](#java-versions)
+   * [OS](#operating-systems)
+   * [Browser](#web-browsers)
 1. Troubleshooting
- * [How do I debug QZ Tray?](#debugging-qz-tray)
- * [Why won't QZ Tray load?](#cannot-launch-software) 
- * [Why can't I list my printers?](#cannot-list-printers)
- * [Why is my thermal printer only printing text characters?](#raw-printer-queues)
- * [How do I debug WebSockets?](#debugging-websockets)
- * [Why do I receive invalid JSON?](#invalid-json)
+   * [How do I debug QZ Tray?](#debugging-qz-tray)
+   * [Why won't QZ Tray load?](#cannot-launch-software) 
+   * [Why can't I list my printers?](#cannot-list-printers)
+   * [Why is my thermal printer only printing text characters?](#raw-printer-queues)
+   * [How do I debug WebSockets?](#debugging-websockets)
+   * [Why do I receive invalid JSON?](#invalid-json)
 
 ***
 
@@ -31,7 +31,7 @@
   * No client/user limitations
   * No domain restrictions
 
-   *A single license will suffice for 99% of organizations*
+    *A single license will suffice for 99% of organizations*
 
  * The purchase of the premium version also provides technical support for one year.  The Technical Support Team of QZ Industries, LLC will work diligently to help integrate the software into your environment.  All questions are promised to be answered as fast as possible (usually well within a 24-hour period).
 
@@ -132,7 +132,7 @@
 
 
  1. A corrupt Java installation may prevent the software from installing or loading.  A corrupt Java installation is fairly common in Windows, and can be resolved by reinstalling Java using the Java [offline installer](https://java.com/en/download/manual.jsp).  The offline installer has been reported to fix many issues with corrupt Java installations.  Take a look at [this guide](upgrading-java) for our recommended steps on reinstalling Java on all platforms. <br><br>**Signs of a corrupt Java install:**
-  > **`java -version`**<br>`"An error has occurred while processing the shared archive file. Unable to unmap shared space. Error occurred during initialization of VM. Unable to use shared archive."`
+    > **`java -version`**<br>`"An error has occurred while processing the shared archive file. Unable to unmap shared space. Error occurred during initialization of VM. Unable to use shared archive."`
  
  1. **32-bit vs. 64-bit:** Some 64-bit workstations have both 32-bit and 64-bit Java versions installed.  If both are needed, make sure both are upgraded, otherwise, removing the 32-bit version is advised to assist with the troubleshooting process.
 
@@ -142,21 +142,21 @@
 
 1. Mac
 
- Due to an upstream bug with Java, printer listings may fail on Mac.
+   Due to an upstream bug with Java, printer listings may fail on Mac.
 
- The current workaround is to:
-  * Open System Preferences
-  * Printers and Scanners
-  * Right Click > Reset Printing System
-  * Re-add all printers
+   The current workaround is to:
+   * Open System Preferences
+   * Printers and Scanners
+   * Right Click > Reset Printing System
+   * Re-add all printers
 
- We realize this is not ideal, but have found no another work-around on Mac.
+   We realize this is not ideal, but have found no another work-around on Mac.
 
 1. Windows
 
- Although rare, there are scenarios of not being able to list printers, only being able to list one printer, or listing printers takes several minutes to complete.  This is likely caused by a driver conflict between the offending printer driver and the print spooler, resulting in the entire print subsystem to hang.
+   Although rare, there are scenarios of not being able to list printers, only being able to list one printer, or listing printers takes several minutes to complete.  This is likely caused by a driver conflict between the offending printer driver and the print spooler, resulting in the entire print subsystem to hang.
 
- The workaround is to remove the offending printer or printer driver.
+   The workaround is to remove the offending printer or printer driver.
 
 #### Raw Printer Queues
 
@@ -173,7 +173,7 @@ By default, QZ Tray suppresses verbose websocket information from the console, h
 
 ##### Debugging WebSockets in 2.0
 
-   * **2.0 Only** - Using the [`qz.api.showDebug(...)`](https://qz.io/api/qz.api#.showDebug) API option, verbose connection details will logged to the browser's console.
+* **2.0 Only** - Using the [`qz.api.showDebug(...)`](https://qz.io/api/qz.api#.showDebug) API option, verbose connection details will logged to the browser's console.
 
    ```javascript
    qz.api.showDebug(true);  // must be called prior to calling qz.websocket.connect()
@@ -181,23 +181,23 @@ By default, QZ Tray suppresses verbose websocket information from the console, h
 
 ##### Debugging WebSockets in 1.9
 
-   * **1.9 Only** - Using the [`deployQZ(...)`](https://github.com/qzind/qz-print/blob/1.9/js/qz-websocket.js#L50) API option, verbose connection details will logged to the browser's console.
+* **1.9 Only** - Using the [`deployQZ(...)`](https://github.com/qzind/qz-print/blob/1.9/js/qz-websocket.js#L50) API option, verbose connection details will logged to the browser's console.
 
    ```javascript
-   deployQZ(null, true);  // usage: deployQZ(hostname, debug);
+    deployQZ(null, true);  // usage: deployQZ(hostname, debug);
    ```
 
 #### Socket Disconnected
- * This is often a sign of an incompatible version.  Please make sure you are using a build correct for your system (e.g. 1.9, 2.0)
+* This is often a sign of an incompatible version.  Please make sure you are using a build correct for your system (e.g. 1.9, 2.0)
 
 #### Other Errors
- * Error: `typeerror: _qz.tools.hash is not a function` 
-  * Cause: Make sure the page is being rendered with UTF-8 `<meta charset='utf-8'>`.
- * Error: `WebSocket connection to 'wss://localhost:8181/' failed: Error in connection establishment: net::ERR_CONNECTION_CLOSED`
-  * Cause:  Java 9 (Beta) is known to cause this error.  Please downgraded to a supported [Java version](#java-versions).
+* Error: `typeerror: _qz.tools.hash is not a function` 
+   * Cause: Make sure the page is being rendered with UTF-8 `<meta charset='utf-8'>`.
+* Error: `WebSocket connection to 'wss://localhost:8181/' failed: Error in connection establishment: net::ERR_CONNECTION_CLOSED`
+   * Cause:  Java 9 (Beta) is known to cause this error.  Please downgraded to a supported [Java version](#java-versions).
 
 #### Invalid JSON
- * If the browser console says `Invalid JSON`, try changing your HTTP headers in the sign-message example to use `text/plain` instead of `application/json`.  In PHP, this is done via:
+* If the browser console says `Invalid JSON`, try changing your HTTP headers in the sign-message example to use `text/plain` instead of `application/json`.  In PHP, this is done via:
 
    ```diff
    - header('Content-Type: application/json');
