@@ -76,7 +76,7 @@ Adding a printer class is purely optional and allows the raw device to be listed
 
 1. Enter an appropriate Name, Description, and Location for your class. It _must_ differ from the raw printer name chosen previously.
 
- > **Note:** If you encounter issues searching for your printer, please see [#131](https://github.com/qzind/qz-print/issues/131/)
+   > **Note:** If you encounter issues searching for your printer, please see [#131](https://github.com/qzind/qz-print/issues/131/)
 
 1. in **Members**, select the **raw printer name** chosen previously **> Add Class**
 
