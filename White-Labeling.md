@@ -43,16 +43,11 @@ Log in to the white label building section of the website
 
    |Image                 |Format      |Example |Description |
    |----------------------|------------|--------|------------|
-   |Desktop Icon          |SVG         |![image](https://cloud.githubusercontent.com/assets/12505463/22177361/0a8be446-dfea-11e6-99f3-4a7aa94b2e80.png)          
-   |Used for the desktop shortcut |
-   |System Tray - Default |PNG         |![image](https://cloud.githubusercontent.com/assets/12505463/22177398/91183730-dfea-11e6-855a-aa9b8e80d4fa.png)          
-   |Used for the normal system tray icon |
-   |System Tray - Warning |PNG         |![image](https://cloud.githubusercontent.com/assets/12505463/22177402/aa758372-dfea-11e6-8d58-363474193193.png)          
-   |Shows in tray when the software is loading, not ready for use |
-   |System Tray - Danger  |PNG         |![image](https://cloud.githubusercontent.com/assets/12505463/22177411/d22e29fa-dfea-11e6-84cb-00e2c4916b0e.png)          
-   |Shows in tray when the software is in an error state |
-   |About Dialogue Banner |PNG         |![image](https://cloud.githubusercontent.com/assets/12505463/22177333/7deec12a-dfe9-11e6-9a29-394e7d404fe6.png)          
-   |Shows in the About Dialogue
+   |Desktop Icon          |SVG         |![image](https://cloud.githubusercontent.com/assets/12505463/22177361/0a8be446-dfea-11e6-99f3-4a7aa94b2e80.png) |Used for the desktop shortcut |
+   |System Tray - Default |PNG         |![image](https://cloud.githubusercontent.com/assets/12505463/22177398/91183730-dfea-11e6-855a-aa9b8e80d4fa.png) |Used for the normal system tray icon |
+   |System Tray - Warning |PNG         |![image](https://cloud.githubusercontent.com/assets/12505463/22177402/aa758372-dfea-11e6-8d58-363474193193.png) |Shows in tray when the software is loading, not ready for use |
+   |System Tray - Danger  |PNG         |![image](https://cloud.githubusercontent.com/assets/12505463/22177411/d22e29fa-dfea-11e6-84cb-00e2c4916b0e.png) |Shows in tray when the software is in an error state |
+   |About Dialogue Banner |PNG         |![image](https://cloud.githubusercontent.com/assets/12505463/22177333/7deec12a-dfe9-11e6-9a29-394e7d404fe6.png) |Shows in the About Dialogue
 
 1. Request your build.
 
