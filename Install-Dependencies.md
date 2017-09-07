@@ -56,7 +56,6 @@
 1. Install **brew dependencies** via:
 
    ```bash
-   # Install ant
    brew install ant makeself nsis
    ```
 
