@@ -57,7 +57,7 @@
 
    ```bash
    # Install ant
-   brew install ant
+   brew install ant makeself nsis
    ```
 
 1. Install **git**:
