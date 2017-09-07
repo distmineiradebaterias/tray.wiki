@@ -53,7 +53,7 @@
    ```bash
    ruby -e "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/master/install)"
    ```
-1. Install **ant** dependencies via:
+1. Install **brew dependencies** via:
 
    ```bash
    # Install ant
