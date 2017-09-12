@@ -138,7 +138,7 @@
 
  1. **Insufficient Java Version** `"A Java Exception has occurred"` may appear if attempting to launch against an outdated Java version.  For a list of minimum Java requirements see [Java Versions](#java-versions).
 
- 1. **Disk Corrupted** Always try `fsck` (Linux), `Disk Utility` (MacOS) or `chkdsk` (Windows).  Physical drives can show strange symptoms when they are beginning to fail however SSDs hard drives are susceptible to a condition called "worn bits" or more properly "SSD Endurance" which is responsible for re-using NAND flash memory.  This process should be self-healing but on occasion can cause issues with certain drive firmwares.  Make sure to scan your disk for health when encountering launch issues.
+ 1. **Disk Corrupted:** Always try `fsck` (Linux), `Disk Utility` (MacOS) or `chkdsk` (Windows).  Physical drives can show strange symptoms when they are beginning to fail however SSDs hard drives are susceptible to a condition called "worn bits" or more properly "SSD Endurance" which is responsible for re-using NAND flash memory.  This process should be self-healing but on occasion can cause issues with certain drive firmwares.  Make sure to scan your disk for health when encountering launch issues.
 
 #### Cannot List Printers
 
