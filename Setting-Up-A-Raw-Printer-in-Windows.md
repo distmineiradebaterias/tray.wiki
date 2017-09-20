@@ -32,7 +32,7 @@ These steps will allow a USB, Network, Serial or Parallel attached printer to re
 
     * If unsure of the port, cancel the Wizard. Right Click the **USB Printer > Printer Properties > Port**. 
      (Reminder: In Windows 7, it's called "Printer Properties, not "Properties").
-       > **Note:** For USB to operate properly, the device driver should already be installed.  This is [automatic     in  Windows 7 when connected to the internet]  (https://cloud.githubusercontent.com/assets/12505463/7741647/d2dd09d4-ff4f-11e4-8c7c-0851d69edbeb.png) . 
+       > **Note:** For USB to operate properly, the device driver should already be installed. This is [automatic in  Windows 7 when connected to the internet](https://cloud.githubusercontent.com/assets/12505463/7741647/d2dd09d4-ff4f-11e4-8c7c-0851d69edbeb.png). 
        > Windows  XP may need a device driver installed manually. Download from manufacturer if needed.
 
    #### For Virtual Printer (FILE)
