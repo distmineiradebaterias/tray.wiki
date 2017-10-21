@@ -2,7 +2,7 @@
 * :white_check_mark: 2.0 | :white_check_mark: 1.9 | [...](Roadmap)
 
 ### Objective
- * Run QZ Tray as a dedicated service, useful for machines that cannot have QZ Tray installed (such as a Terminal Services/Citrix environment and mobile devices).
+ * Run QZ Tray as a dedicated service, useful for machines that cannot have QZ Tray installed (such as a Terminal Services/Citrix environment and mobile/sandboxed devices such as iOS, Android, ChromeOS).
 
 ### Steps
 The steps will be the same for each platform, however, the way you regenerate the certificate and install it on the client will vary.
