@@ -83,6 +83,7 @@
 | Chrome            | Chrome 31 or higher         |
 | Internet Explorer | IE 10 or higher*            |
 | Microsoft Edge    | 20.x or higher*             |
+
 \* Firefox requires a [browser restart for HTTPS](using-qz-tray#firefox-steps)<br>
 \* IE/Edge on domain networks require external DNS access to `localhost.qz.io` due to a [Local Intranet Limitation](https://github.com/qzind/qz-print/issues/39#issue-87042860).
 
