@@ -32,7 +32,7 @@ These steps will allow a USB, Network, Serial or Parallel attached printer to re
    #### For USB Printers
       * Type: (example) ``usb://Zebra/LP2844``
       * Get this port by issuing the command: 
-        ``lpinfo -v |grep``
+        ``lpinfo -v |grep usb``
 
         > **Note:** You do not need the "?location=1a200000" information.
  
