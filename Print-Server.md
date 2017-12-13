@@ -128,6 +128,8 @@ Certificate installation varies between browsers and platforms.  Distributing a 
 
      ![image](https://cloud.githubusercontent.com/assets/12505463/13585469/f727f34c-e489-11e5-8342-6d9e6ae71996.png)
 
+   * From KeyChain set certificate to "Always Trust".
+
 1.  Import Firefox certificates
 Firefox does not allow self-signed certificates to be imported directly, instead a manual import process is needed.
 
