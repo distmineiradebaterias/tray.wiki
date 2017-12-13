@@ -11,7 +11,7 @@ The steps will be the same for each platform, however, the way you regenerate th
 1. [Connect to QZ Tray](#connect-to-qz-tray)
 1. [Re-run the certificate generation](#remove-localhost-bindings)
 1. [Move certificates/files to the client](#copy-files-to-client)
-1. [Install `qz-tray.crt` on the client](#certificate-installation)
+1. [Install `root-ca.crt` on the client](#certificate-installation)
 1. [Verify secure connection](#verify-secure-connection)
 
 ### Install QZ Tray
@@ -45,13 +45,13 @@ That's it! At this point, an HTTP connection can be made from a client to the se
 ### Remove Localhost Bindings
 **Optional Step:** The steps provided in this section illustrate how to create a certificate for a secure (HTTPS) connection.  A connection can be made over HTTP.
  
-For secure websockets support (HTTPS), QZ Tray generates a certificate for `localhost` traffic at install time called `qz-tray.crt`.  In order for QZ Tray to run on a separate machine, the `hostname` (usually "localhost") must exist in the certificate.  This is an override which is done by running a custom script.
+For secure websockets support (HTTPS), QZ Tray generates a certificate for `localhost` traffic at install time called `root-ca.crt`.  In order for QZ Tray to run on a separate machine, the `hostname` (usually "localhost") must exist in the certificate.  This is an override which is done by running a custom script.
 
 **Optional:** Organizations wishing to use a Trusted CA SSL certificate can do so by [manually shimming](https://github.com/qzind/tray/pull/89#issue-169268163) it into the software.
 
 1. Re-run the certificate generation (`"foo.bar"` is the hostname that QZ Tray will run on)
 
-   > **Note:**  This will re-generate the `qz-tray.properties`, `qz-tray.crt` and `qz-tray.jks`
+   > **Note:**  This will re-generate the `qz-tray.properties`, `root-ca.crt` and `qz-tray.jks`
 
    > **Note:** If you require Firefox HTTPS support, Firefox needs to be installed prior to this step.
 
@@ -83,7 +83,7 @@ For secure websockets support (HTTPS), QZ Tray generates a certificate for `loca
    ```
 
 ### Copy Files to Client
-1. Copy `qz-tray.crt` from the server's QZ Tray installation directory to the client
+1. Copy `root-ca.crt` from the server's QZ Tray installation directory to the client
    > **Note:** Linux stores this in `/opt/qz-tray/`
 
 1.  Copy the `demo` folder for testing (located in `QZ Tray\demo`) from QZ Tray to the client.
@@ -101,10 +101,10 @@ For secure websockets support (HTTPS), QZ Tray generates a certificate for `loca
 
 Certificate installation varies between browsers and platforms.  Distributing a certificate marked for a custom hostname is a manual process which much be done on all workstations requiring HTTPS + QZ Tray.
 
-1. Install `qz-tray.crt` into Trusted Root Certificates
+1. Install `root-ca.crt` into Trusted Root Certificates
 
    #### Windows 
-   * Double click `qz-tray.crt`
+   * Double click `root-ca.crt`
    * Click Install Certificate
    * Local Machine, Next
    * Choose "Trust Root Certificate Authorities" and hit Next
@@ -119,11 +119,11 @@ Certificate installation varies between browsers and platforms.  Distributing a 
    * Run the following command to install the certificate
 
      ```bash
-     certutil -d sql:$HOME/.pki/nssdb -A -t TC -n  "QZ Industries, LLC" -i /path/to/qz-tray.crt
+     certutil -d sql:$HOME/.pki/nssdb -A -t TC -n  "QZ Industries, LLC" -i /path/to/root-ca.crt
      ```
 
    #### Mac
-   * Double click `qz-tray.crt`
+   * Double click `root-ca.crt`
    * Choose System, Add
 
      ![image](https://cloud.githubusercontent.com/assets/12505463/13585469/f727f34c-e489-11e5-8342-6d9e6ae71996.png)
