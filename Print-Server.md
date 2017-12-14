@@ -43,19 +43,17 @@ By default, the `deployQZ();` and `qz.websocket.connect();` functions are bound 
 That's it! At this point, an HTTP connection can be made from a client to the server running QZ Tray.  The steps below illustrate how to establish an HTTPS connection.
 
 ### Remove Localhost Bindings
-**Optional Step:** The steps provided in this section illustrate how to create a certificate for a secure (HTTPS) connection.  A connection can be made over HTTP.
+**HTTPS:** The steps provided in this section illustrate how to create a certificate for a secure (HTTPS) connection.  These steps are not needed for connections made via HTTP.
  
 For secure websockets support (HTTPS), QZ Tray generates a certificate for `localhost` traffic at install time called `root-ca.crt`.  In order for QZ Tray to run on a separate machine, the `hostname` (usually "localhost") must exist in the certificate.  This is an override which is done by running a custom script.
 
-**Optional:** Organizations wishing to use a Trusted CA SSL certificate can do so by [manually shimming](https://github.com/qzind/tray/pull/89#issue-169268163) it into the software.
+1. **Optional:** Organizations wishing to use a Trusted CA SSL certificate can do so by [manually shimming](https://github.com/qzind/tray/pull/89#issue-169268163) it into the software.
 
-1. Re-run the certificate generation (`"foo.bar"` is the hostname that QZ Tray will run on)
+2. Re-run the certificate generation (`"foo.bar"` is the hostname that QZ Tray will run on)
 
    > **Note:**  This will re-generate the `qz-tray.properties`, `root-ca.crt` and `qz-tray.jks`
 
    > **Note:** If you require Firefox HTTPS support, Firefox needs to be installed prior to this step.
-
-1. Restart QZ Tray.  ***This must be done every time you regenerate a certificate.***
 
    #### Windows
    Open a command prompt **as an administrator** and run the following commands:
@@ -81,6 +79,7 @@ For secure websockets support (HTTPS), QZ Tray generates a certificate for `loca
    # Optionally, regenerate the Firefox configuration files
    sudo /Applications/QZ\ Tray.app/auth/firefox/firefox-cert.sh install "foo.bar"
    ```
+4. Restart QZ Tray. ***This must be done every time you regenerate a certificate.***
 
 ### Copy Files to Client
 1. Copy `root-ca.crt` from the server's QZ Tray installation directory to the client
