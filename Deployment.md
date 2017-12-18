@@ -51,7 +51,7 @@ QZ Tray 2.1 automatically launches for all users after computer restart or login
 
 There are several methods for making an application launch automatically on various desktops, however to mimic the technique used by QZ Tray 1.9 - 2.0 is:
 
-#### Windows
+#### Windows Autolaunch
 
 1. First, uncheck "Automatically start" and close QZ Tray.
 2. Run the following command through a Command Prompt window.  Administrative access is not required.
