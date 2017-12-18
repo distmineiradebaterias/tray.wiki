@@ -47,7 +47,7 @@ We can use the `installer` command on Mac to silently install QZ Tray via the co
 
 ### Automatic Launch
 
-QZ Tray 2.1 automatically launches for all users after computer restart or login/logoff.  For versions older than 2.0, the user must click "Automatically Launch" in the tray icon, which may not be desired for corporate environments.
+QZ Tray 2.1 automatically launches for all users after computer restart or login/logoff.  For versions 2.0 and older, the user must click "Automatically Launch" in the tray icon, which may not be desired for corporate environments.
 
 There are several methods for making an application launch automatically on various desktops, however to mimic the technique used by QZ Tray 1.9 - 2.0 is:
 
