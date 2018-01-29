@@ -248,7 +248,7 @@ If the .NET signing example fails on a load balanced server, please try one of t
    +	X509Certificate2Collection certs= certStore.Certificates.Find(X509FindType.FindByThumbprint, "<fingerprint >", false);
    +	// Get the first cert with the fingerprint
    +	if (certs.Count > 0)
-   	{
+   +	{
    		X509Certificate2 cert = certs[0];
    		
    		RSACryptoServiceProvider csp = (RSACryptoServiceProvider)cert.PrivateKey;
