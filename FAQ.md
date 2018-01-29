@@ -20,6 +20,7 @@
    * [Why is my thermal printer only printing text characters?](#raw-printer-queues)
    * [How do I debug WebSockets?](#debugging-websockets)
    * [Why do I receive invalid JSON?](#invalid-json)
+   * [Why do I receive `Keyset does not exist` when using `sign-message.cs` or `sign-message.vb`?](#keyset-does-not-exist)
 
 ***
 
@@ -215,3 +216,46 @@ By default, QZ Tray suppresses verbose websocket information from the console, h
   **Note:** This technique will vary depending on the server-side language being used.
 
 ***
+
+#### Keyset Does Not Exist
+
+If the .NET signing example fails on a load balanced server, please try one of the following:
+
+##### IIS User Profile Setting
+1.  Change the setting which toggles the user profile for the application pool identity user. When set to false, the key containers aren't accessible:
+   * IIS, Application Pools, Advanced Settings
+   * Set Load User Profile option to True
+   * See also https://stackoverflow.com/a/10048789/3196753
+
+##### Azure Fingerprint Setting
+1. Alternately, within the Azure web app, in the section "SSL Certificates".
+   * Load the `.pfx` and place the password.
+   * Copy the fingerprint (thumbprint)
+   * Within the web app, in the "Application Settings" section
+   * In the [subsection, "App Setting"](https://user-images.githubusercontent.com/6345473/35530527-52c05baa-0502-11e8-8f63-3483581e7f7c.png), enter the following:
+      ```cmd
+      WEBSITE_LOAD_CERTIFICATES <fingerprint >
+      ```
+2. Adjust the code, replacing "`<fingerprint>`" with the certificate fingerprint.
+   ```diff
+   -	var KEY = "private-key.pfx";
+   -	var PASS = "S3cur3P@ssw0rd";
+   -
+   -	var cert = new X509Certificate2( KEY, PASS, X509KeyStorageFlags.MachineKeySet | X509KeyStorageFlags.PersistKeySet | X509KeyStorageFlags.Exportable );
+
+   +	X509Store certStore = new X509Store(StoreName.My, StoreLocation.CurrentUser);
+   +	certStore.Open(OpenFlags.ReadOnly);
+   +	X509Certificate2Collection certs= certStore.Certificates.Find(X509FindType.FindByThumbprint, "<fingerprint >", false);
+   +	// Get the first cert with the fingerprint
+   +	if (certs.Count > 0)
+   	{
+   		X509Certificate2 cert = certs[0];
+   		
+   		RSACryptoServiceProvider csp = (RSACryptoServiceProvider)cert.PrivateKey;
+   
+   		byte[] data = new ASCIIEncoding().GetBytes(request);
+   		byte[] hash = new SHA1Managed().ComputeHash(data);
+   		Response.ContentType = "text/plain";
+   		Response.Write(Convert.ToBase64String(csp.SignHash(hash, CryptoConfig.MapNameToOID("SHA1"))));
+   +      }
+```
