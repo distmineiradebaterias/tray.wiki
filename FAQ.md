@@ -234,7 +234,7 @@ If the .NET signing example fails on a load balanced server, please try one of t
    * Within the web app, in the "Application Settings" section
    * In the [subsection, "App Setting"](https://user-images.githubusercontent.com/6345473/35530527-52c05baa-0502-11e8-8f63-3483581e7f7c.png), enter the following:
       ```cmd
-      WEBSITE_LOAD_CERTIFICATES <fingerprint >
+      WEBSITE_LOAD_CERTIFICATES <fingerprint>
       ```
 2. Adjust the code, replacing "`<fingerprint>`" with the certificate fingerprint.
    ```diff
@@ -258,4 +258,5 @@ If the .NET signing example fails on a load balanced server, please try one of t
    		Response.ContentType = "text/plain";
    		Response.Write(Convert.ToBase64String(csp.SignHash(hash, CryptoConfig.MapNameToOID("SHA1"))));
    +      }
-```
+   ```
+3. These Azure steps will need to be reproduced each time the certificate is replaced or renewed.
