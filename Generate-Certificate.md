@@ -35,7 +35,7 @@ If you have purchased Premium Support, you can follow the steps below to generat
 
    ![image](https://cloud.githubusercontent.com/assets/12505463/22178477/56a79968-e005-11e6-8e3c-74a72152eac3.png)
 
-   * **Private Key:** `private-key.pem` PKCS#1; Needed for signing messages.  This allows silent printing.
+   * **Private Key:** `private-key.pem` PKCS#8; Needed for signing messages.  This allows silent printing.
    * **Public Key:** `public-key.txt` x509; Not needed for printing, but is used to request new certificates.
    * **Intermediate Certificate (Trusted Certificate):** `digital-certificate.txt` Used on page load for silent printing.
 
