@@ -19,6 +19,7 @@ Printer emulation is a critical part of reducing the overhead associated with a 
 | Windows     |Microsoft Print to PDF        |✔️    | 600 dpi only; known to degrade image quality           |
 | macOS       |RWTS PDFwriter                |✔️    | Recommended choice for MacOS. [Download](https://github.com/rodyager/RWTS-PDFwriter/releases)|
 | macOS       |Lisanet PDFwriter             |✔️    | Requires workarounds for macOS 10.10+                  |
+| macOS       |CUPS-PDF for Mac OS X         |✔️    | Good alternative to RWTS PDFwriter. [Download](https://bitbucket.org/codepoet/cups-pdf-for-mac-os-x/wiki/Home)
 | Linux       |CUPS-PDF                      |✔️    | Recommended choice for Linux.  Download via [`apt`](https://launchpad.net/cups-pdf)/[`dnf`](https://apps.fedoraproject.org/packages/cups-pdf)/etc |
 
 
