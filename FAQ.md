@@ -15,6 +15,7 @@
    * [Browser](#web-browsers)
 1. Troubleshooting
    * [How do I debug QZ Tray?](#debugging-qz-tray)
+   * [Why does QZ Tray keep crashing](#crash-during-printing) 
    * [Why won't QZ Tray load?](#cannot-launch-software) 
    * [Why can't I list my printers?](#cannot-list-printers)
    * [Why is my thermal printer only printing text characters?](#raw-printer-queues)
@@ -128,7 +129,7 @@
    ```bash
    java -Xms512M -jar /opt/qz-tray/qz-tray.jar
    ```
-
+#### Crash During Printing
 #### Cannot Launch Software
  1. A corrupt Java installation may prevent the software from installing or loading.  A corrupt Java installation is fairly common in Windows, and can be resolved by reinstalling Java using the Java [offline installer](https://java.com/en/download/manual.jsp).  The offline installer has been reported to fix many issues with corrupt Java installations.  Take a look at [this guide](upgrading-java) for our recommended steps on reinstalling Java on all platforms. <br><br>**Signs of a corrupt Java install:**
 
