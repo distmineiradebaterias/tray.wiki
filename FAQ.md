@@ -15,7 +15,7 @@
    * [Browser](#web-browsers)
 1. Troubleshooting
    * [How do I debug QZ Tray?](#debugging-qz-tray)
-   * [Why does QZ Tray keep crashing](#crash-during-printing) 
+   * [Why does QZ Tray keep crashing?](#crash-during-printing) 
    * [Why won't QZ Tray load?](#cannot-launch-software) 
    * [Why can't I list my printers?](#cannot-list-printers)
    * [Why is my thermal printer only printing text characters?](#raw-printer-queues)
