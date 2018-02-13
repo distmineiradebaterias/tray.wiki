@@ -1,5 +1,13 @@
 * [FAQ](faq)
 * QZ Tray
+  * 2.1 Code Examples
+    * [2.1 Getting Started](2.0-getting-started)
+    * [2.1 Signing Messages](2.0-signing-messages)
+    * [2.1 HTML Printing](2.1-pixel-printing#html-printing)
+    * [2.1 PDF Printing](2.1-pixel-printing#pdf-printing)
+    * [2.1 Image Printing](2.1-pixel-printing#image-printing)
+    * [2.1 Advanced Pixel Printing](2.1-pixel-printing#advanced-printing)
+    * [2.1 Raw Printing](2.1-raw-printing)
   * 2.0 Code Examples
     * [2.0 Getting Started](2.0-getting-started)
     * [2.0 Signing Messages](2.0-signing-messages)
