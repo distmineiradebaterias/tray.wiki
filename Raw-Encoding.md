@@ -6,6 +6,8 @@
 
 The following guide is to help understand the techniques available for sending a specialized character encoding to a printer device which does not recognize UTF-8.  This is for [raw printing](what-is-raw-printing) only.
 
+* [ESCPOS](#escpos) | [Greek](#escpos-greek)
+
 ### Background
 
 Character encoding, also known as a "codepage" or sometimes "character map" is a raw byte representation of a language's character set.  It's much like a custom font with the letters in the incorrect places.
