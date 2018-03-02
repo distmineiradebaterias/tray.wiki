@@ -6,7 +6,7 @@
 
 The following guide is to help understand the techniques available for sending a specialized character encoding to a printer device which does not recognize UTF-8.  This is for [raw printing](what-is-raw-printing) only.
 
-* [ESCPOS](#escpos) | [Greek](#escpos-greek)
+* [ESCPOS](#escpos) | [French](#escpos-french) | [Spanish](#escpos-spanish)| [Italian](#escpos-italian) | [German](#escpos-german) | [Greek](#escpos-greek) | [Vietnamese](#escpos-vietnamese) | [Tradional Chinese](#escpos-traditiona-chinese)
 
 ### Background
 
@@ -23,6 +23,14 @@ Character sets often start with `CP-xxxx`, `UTF-xxxx`, `IBM-xxxx` or `ISO-xxxx` 
 ### ESCPOS
 
 The following section is written for ESCPOS capable printers.  Due to hardware and firmware differences, not all encodings and fonts are available on all ESCPOS compatible hardware.  Please consult your hardware manufacturer for determining compatibility.
+
+#### ESCPOS French
+
+#### ESCPOS Spanish
+
+#### ESCPOS Italian
+
+#### ESCPOS German
 
 #### ESCPOS Greek
 
