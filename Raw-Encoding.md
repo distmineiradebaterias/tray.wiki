@@ -59,7 +59,7 @@ qz.print(config, data);
 #### ESCPOS Greek
 
 ```js
-var config = qz.configs.create("Printer Name", { encoding: 'CP1253' });
+var config = qz.configs.create("Printer Name", { encoding: '' /* Fixme */ });
 
 var data = [
    /* Fixme Toggle Greek */
