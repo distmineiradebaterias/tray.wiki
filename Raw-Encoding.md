@@ -62,7 +62,7 @@ qz.print(config, data);
 var config = qz.configs.create("Printer Name", { encoding: 'CP1253' });
 
 var data = [
-   //FIXME
+   /* Fixme Toggle Greek */
    'Ταχίστη αλώπηξ βαφής ψημένη γη, δρασκελίζει υπέρ νωθρού κυνός';
 ];
 
