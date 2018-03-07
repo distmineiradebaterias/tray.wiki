@@ -39,7 +39,7 @@ var printData = [
 #### ESCPOS Spanish
 
 ```js
-var config = qz.configs.create("88", { encoding: 'CP1252' });   // Toggle CP1252 in Java
+var config = qz.configs.create("Printer Name", { encoding: 'CP1252' });   // Toggle CP1252 in Java
 
 var printData = [
    '\x1B' + '\x74' + '\x10',                                    // Toggle WPC1252 in ESCPOS
@@ -51,7 +51,7 @@ var printData = [
 #### ESCPOS Italian
 
 ```js
-var config = qz.configs.create("88", { encoding: 'CP1252' });   // Toggle CP1252 in Java
+var config = qz.configs.create("Printer Name", { encoding: 'CP1252' });   // Toggle CP1252 in Java
 
 var printData = [
    '\x1B' + '\x74' + '\x10',                                    // Toggle WPC1252 in ESCPOS
@@ -63,7 +63,7 @@ var printData = [
 #### ESCPOS German
 
 ```js
-var config = qz.configs.create("88", { encoding: 'CP1252' });   // Toggle CP1252 in Java
+var config = qz.configs.create("Printer Name", { encoding: 'CP1252' });   // Toggle CP1252 in Java
 
 var printData = [
    '\x1B' + '\x74' + '\x10',                                    // Toggle WPC1252 in ESCPOS
