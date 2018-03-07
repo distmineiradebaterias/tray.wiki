@@ -24,50 +24,32 @@ Character sets often start with `CP-xxxx`, `UTF-xxxx`, `IBM-xxxx` or `ISO-xxxx` 
 
 The following section is written for ESCPOS capable printers.  Due to hardware and firmware differences, not all encodings and fonts are available on all ESCPOS compatible hardware.  Please consult your hardware manufacturer for determining compatibility.
 
-#### ESCPOS French
+#### ESCPOS Western European
+Covers French, Spanish, Italian, Portuguese, German
 
 ```js
 var config = qz.configs.create("Printer name", { encoding: 'CP1252' });   // Toggle CP1252 in Java
 
 var printData = [
-   '\x1B' + '\x74' + '\x10',                                    // Toggle WPC1252 in ESCPOS
+   /* Toggle WPC1252 in ESCPOS */
+   '\x1B' + '\x74' + '\x10',
+
+   /* Sample French */
    'Voix ambiguë d\'un cœur qui, au zéphyr, préfère les jattes de kiwis',
-   '\n\n\n\n\n'
-];
-```
 
-#### ESCPOS Spanish
+   /* Sample Spanish */
+   'Tendré que ir a España. ¿Cómo? Por avion.',
 
-```js
-var config = qz.configs.create("Printer Name", { encoding: 'CP1252' });   // Toggle CP1252 in Java
-
-var printData = [
-   '\x1B' + '\x74' + '\x10',                                    // Toggle WPC1252 in ESCPOS
-   ' Tendré que ir a España. ¿Cómo? Por avion. ',
-   '\n\n\n\n\n'
-];
-```
-
-#### ESCPOS Italian
-
-```js
-var config = qz.configs.create("Printer Name", { encoding: 'CP1252' });   // Toggle CP1252 in Java
-
-var printData = [
-   '\x1B' + '\x74' + '\x10',                                    // Toggle WPC1252 in ESCPOS
+   /* Sample Italian */
    'L\'articolo è “uno”. Uno scontrino, perché? Perché la parola inizia per s più consonante.',
-   '\n\n\n\n\n'
-];
-```
 
-#### ESCPOS German
+   /* Sample Portuguese */
+   Luís argüia à Júlia que «brações, fé, chá, óxido, pôr, zângão» eram palavras do português.
 
-```js
-var config = qz.configs.create("Printer Name", { encoding: 'CP1252' });   // Toggle CP1252 in Java
-
-var printData = [
-   '\x1B' + '\x74' + '\x10',                                    // Toggle WPC1252 in ESCPOS
+   /* Sample German */
    'Köln ist größer als Garmisch Partenkirchen. Der Rhein ist länger als die Mosel.',
+
+   /* Line Feeds */
    '\n\n\n\n\n'
 ];
 ```
