@@ -59,10 +59,13 @@ qz.print(config, data);
 #### ESCPOS Greek
 
 ```js
-var config = qz.configs.create("Printer Name", { encoding: '' /* Fixme */ });
+var config = qz.configs.create("Printer Name", { encoding: 'CP1253' });
 
 var data = [
-   /* Fixme Toggle Greek */
+   /* Toggle CP1253 in ESCPOS */
+   '\x1B' + '\x74' + '\x0E',
+
+   /* Sample Greek Text */
    'Ταχίστη αλώπηξ βαφής ψημένη γη, δρασκελίζει υπέρ νωθρού κυνός';
 ];
 
