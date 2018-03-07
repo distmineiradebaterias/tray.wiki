@@ -26,7 +26,27 @@ The following section is written for ESCPOS capable printers.  Due to hardware a
 
 #### ESCPOS French
 
+```js
+var config = qz.configs.create("Printer name", { encoding: 'CP1252' });   // Toggle CP1252 in Java
+
+var printData = [
+   '\x1B' + '\x74' + '\x10',                                    // Toggle WPC1252 in ESCPOS
+   'Voix ambiguë d\'un cœur qui, au zéphyr, préfère les jattes de kiwis',
+   '\n\n\n\n\n'
+];
+```
+
 #### ESCPOS Spanish
+
+```js
+var config = qz.configs.create("88", { encoding: 'CP1252' });   // Toggle CP1252 in Java
+
+var printData = [
+   '\x1B' + '\x74' + '\x10',                                    // Toggle WPC1252 in ESCPOS
+   ' Tendré que ir a España. ¿Cómo? Por avion. ',
+   '\n\n\n\n\n'
+];
+```
 
 #### ESCPOS Italian
 
