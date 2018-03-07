@@ -44,7 +44,7 @@ var printData = [
    'L\'articolo è “uno”. Uno scontrino, perché? Perché la parola inizia per s più consonante.',
 
    /* Sample Portuguese */
-   Luís argüia à Júlia que «brações, fé, chá, óxido, pôr, zângão» eram palavras do português.
+   'Luís argüia à Júlia que «brações, fé, chá, óxido, pôr, zângão» eram palavras do português.',
 
    /* Sample German */
    'Köln ist größer als Garmisch Partenkirchen. Der Rhein ist länger als die Mosel.',
