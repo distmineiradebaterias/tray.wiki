@@ -55,7 +55,7 @@ var config = qz.configs.create("Printer Name", { encoding: 'CP1252' });   // Tog
 
 var printData = [
    '\x1B' + '\x74' + '\x10',                                    // Toggle WPC1252 in ESCPOS
-   'L'articolo è “uno”. Uno scontrino, perché? Perché la parola inizia per s più consonante.',
+   'L\'articolo è “uno”. Uno scontrino, perché? Perché la parola inizia per s più consonante.',
    '\n\n\n\n\n'
 ];
 ```
