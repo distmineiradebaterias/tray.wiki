@@ -30,7 +30,7 @@ Covers French, Spanish, Italian, Portuguese, German
 ```js
 var config = qz.configs.create("Printer name", { encoding: 'CP1252' });   // Toggle CP1252 in Java
 
-var printData = [
+var data = [
    /* Toggle WPC1252 in ESCPOS */
    '\x1B' + '\x74' + '\x10',
 
@@ -52,9 +52,22 @@ var printData = [
    /* Line Feeds */
    '\n\n\n\n\n'
 ];
+
+qz.print(config, data);
 ```
 
 #### ESCPOS Greek
+
+```js
+var config = qz.configs.create("Printer Name", { encoding: 'CP1253' });
+
+var data = [
+   //FIXME
+   'Ταχίστη αλώπηξ βαφής ψημένη γη, δρασκελίζει υπέρ νωθρού κυνός';
+];
+
+qz.print(config, data);
+```
 
 #### ESCPOS Vietnamese
 
