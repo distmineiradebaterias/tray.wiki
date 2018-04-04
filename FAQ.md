@@ -28,7 +28,7 @@
 ### General
 
 #### Licensing
- * When you [purchase Premium Support](http://buy.qz.io/) you are granted the ability to generate an Intermediate Certificate and a public/private key pair to suppress all warning dialogues.  This certificate has:
+ * When you [purchase Premium Support](http://buy.qz.io/) you are granted the ability to generate an digital certificate and a public/private key pair to suppress all warning dialogues.  This certificate has:
 
   * No client/user limitations
   * No domain restrictions
