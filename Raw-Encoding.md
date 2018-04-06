@@ -35,19 +35,19 @@ var data = [
    '\x1B' + '\x74' + '\x10',
 
    /* Sample French */
-   'Voix ambiguë d\'un cœur qui, au zéphyr, préfère les jattes de kiwis',
+   'Voix ambiguë d\'un cœur qui, au zéphyr, préfère les jattes de kiwis\n',
 
    /* Sample Spanish */
-   'Tendré que ir a España. ¿Cómo? Por avion.',
+   'Tendré que ir a España. ¿Cómo? Por avion.\n',
 
    /* Sample Italian */
-   'L\'articolo è “uno”. Uno scontrino, perché? Perché la parola inizia per s più consonante.',
+   'L\'articolo è “uno”. Uno scontrino, perché? Perché la parola inizia per s più consonante.\n',
 
    /* Sample Portuguese */
-   'Luís argüia à Júlia que «brações, fé, chá, óxido, pôr, zângão» eram palavras do português.',
+   'Luís argüia à Júlia que «brações, fé, chá, óxido, pôr, zângão» eram palavras do português.\n',
 
    /* Sample German */
-   'Köln ist größer als Garmisch Partenkirchen. Der Rhein ist länger als die Mosel.',
+   'Köln ist größer als Garmisch Partenkirchen. Der Rhein ist länger als die Mosel.\n',
 
    /* Line Feeds */
    '\n\n\n\n\n'
@@ -66,7 +66,7 @@ var data = [
    '\x1B' + '\x74' + '\x0E',
 
    /* Sample Greek Text */
-   'Ταχίστη αλώπηξ βαφής ψημένη γη, δρασκελίζει υπέρ νωθρού κυνός';
+   'Ταχίστη αλώπηξ βαφής ψημένη γη, δρασκελίζει υπέρ νωθρού κυνός\n';
 ];
 
 qz.print(config, data);
@@ -81,7 +81,7 @@ var data = [
    '\x1B' +  '\x74' + '\x30' + // TOGGLE TCVN-3-1
 
    /* Sample Vietnamese */
-   "Tiếng Việt, còn gọi tiếng Việt Nam hay Việt ngữ, là ngôn ngữ của người Việt (người Kinh) và là ngôn ngữ chính thức tại Việt Nam.\n"
+   'Tiếng Việt, còn gọi tiếng Việt Nam hay Việt ngữ, là ngôn ngữ của người Việt (người Kinh) và là ngôn ngữ chính thức tại Việt Nam.\n'
 ];
 
 qz.print(config, data);
