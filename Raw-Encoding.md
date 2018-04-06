@@ -73,5 +73,18 @@ qz.print(config, data);
 ```
 
 #### ESCPOS Vietnamese
+Since `2.0.6`
+
+```js
+var config = qz.configs.create(printer, {encoding: 'TCVN-3-1'})
+var data = [
+   '\x1B' +  '\x74' + '\x30' + // TOGGLE TCVN-3-1
+
+   /* Sample Vietnamese */
+   "Tiếng Việt, còn gọi tiếng Việt Nam hay Việt ngữ, là ngôn ngữ của người Việt (người Kinh) và là ngôn ngữ chính thức tại Việt Nam.\n"
+];
+
+qz.print(config, data);
+```
 
 #### ESCPOS Traditional Chinese
