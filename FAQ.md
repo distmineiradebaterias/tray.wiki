@@ -138,7 +138,10 @@
 
  1. Sometimes custom `JAVA_HOME` environmental variables will prevent QZ Tray from loading.  If the software can be launched [via the command line](#debugging-qz-tray) this is likely the case. In windows this can be checked by going to **System > Advanced system settings > Environment Variables**
 
-
+ 1. HTML printing (JavaFX) can cause printing to fail if the following is true:
+    * **Issue**: HTML page width is set to 100%.<br>**Remedy:** Hard-code an acceptable page with using CSS, e.g. `800px`
+    * **Issue**: Printer resolution for HTML print is high (e.g. 600dpi, 1200dpi).<br>**Remedy**: Hard-code a lower DPI (e.g. 300dpi) using [`{ units: 'in', density: 300 }`](https://qz.io/api/qz.configs#.setDefaults).  We also recommend setting a sane `fallbackDensity` incase 300dpi is unsupported by certain hardware.
+    * **Issue**: Out of memory issues can occur if running the 32-bit JVM.<br>**Remedy**:  See **32-bit vs. 64-bit:** section below.
 
  1. **Images/PDFs cause software to stop working**: More commonly `Cannot call method public void qz.ws.PrintSocketClient#onMessage`, this is generally a sign that the JVM has hit an unrecoverable error.  The most common cause is large print operations on a 32-bit JVM.  A temporary workaround is to specify [`{ rasterize: false }`](https://qz.io/wiki/2.0-Pixel-Printing#rasterize) in the configuration, but this will only fix PDFs.  A permanent solution is to switch to a 64-bit JVM which allocates a larger heap space.  If 32-bit is required, additional heap space may be allocated via [command-line](#troubleshooting).
 
