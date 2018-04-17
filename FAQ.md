@@ -208,6 +208,8 @@ By default, QZ Tray suppresses verbose websocket information from the console, h
    * Cause: Make sure the page is being rendered with UTF-8 `<meta charset='utf-8'>`.
 * Error: `WebSocket connection to 'wss://localhost:8181/' failed: Error in connection establishment: net::ERR_CONNECTION_CLOSED`
    * Cause:  Java 9 (Beta) is known to cause this error.  Please downgraded to a supported [Java version](#java-versions).
+* Error: `SCRIPT1010: Expected identifier qz-tray.js`
+   * Cause:  IE11 may be emulating an older browser.  Please use IE10, IE11 or Edge browser emulation.  Offending code may look like this `<meta http-equiv="X-UA-Compatible" content="IE=EmulateIE7" />`
 
 #### Invalid JSON
 * If the browser console says `Invalid JSON`, try changing your HTTP headers in the sign-message example to use `text/plain` instead of `application/json`.  In PHP, this is done via:
