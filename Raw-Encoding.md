@@ -117,5 +117,3 @@ var config = qz.configs.create("Fukun", {encoding: 'GBK'});  //Toggle GBK in Jav
             
             
         ];
-
-];
