@@ -87,7 +87,7 @@ var data = [
 qz.print(config, data);
 ```
 
-#### ESCPOS Traditional Chinese
+#### ESCPOS Simplified Chinese
 
 ```js
 
@@ -100,6 +100,13 @@ var config = qz.configs.create("Fukun", {encoding: 'GBK'});  //Toggle GBK in Jav
             '\x0A' + '\x0A' + '\x0A' + '\x0A' + '\x0A' + '\x0A' + '\x0A',
             '\x0A' + '\x0A' + '\x0A' + '\x0A' + '\x0A' + '\x0A' + '\x0A',
             '\x1B' + '\x69'          // cut paper
+
+            ];
+
+qz.print(config, data);
+
+#### ESCPOS Traditional Chinese
+
 
 ```js
 
@@ -117,3 +124,5 @@ var config = qz.configs.create("Fukun", {encoding: 'GBK'});  //Toggle GBK in Jav
             
             
         ];
+
+qz.print(config, data);
