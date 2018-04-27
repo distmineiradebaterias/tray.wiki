@@ -88,3 +88,34 @@ qz.print(config, data);
 ```
 
 #### ESCPOS Traditional Chinese
+
+```js
+
+var config = qz.configs.create("Fukun", {encoding: 'GBK'});  //Toggle GBK in Java (GB18030 did not work) 
+
+        var printData = [
+            '\x1B' + '\x40',
+            //'\x1B' + '\x74' + '\x0E', 
+            '这句话是简体中文',
+            '\x0A' + '\x0A' + '\x0A' + '\x0A' + '\x0A' + '\x0A' + '\x0A',
+            '\x0A' + '\x0A' + '\x0A' + '\x0A' + '\x0A' + '\x0A' + '\x0A',
+            '\x1B' + '\x69'          // cut paper
+
+```js
+
+var config = qz.configs.create("Fukun", {encoding: 'GBK'});  //Toggle GBK in Java (GB18030 did not work) 
+
+        var printData = [
+            '\x1B' + '\x40',
+            //'\x1B' + '\x74' + '\x0E', 
+            '艾德蒙 AOC E2450SWH 23.6吋\n',
+            ' LED液晶寬螢幕特價$ 19900',
+            '\x0A' + '\x0A' + '\x0A' + '\x0A' + '\x0A' + '\x0A' + `'\x0A',`
+            '\x0A' + '\x0A' + '\x0A' + '\x0A' + '\x0A' + '\x0A' + '\x0A',
+            '\x1B' + '\x69'          // cut paper
+ 
+            
+            
+        ];
+
+];
