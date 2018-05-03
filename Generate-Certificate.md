@@ -2,7 +2,7 @@
 * :white_check_mark: 2.1 | :white_check_mark: 2.0 | :white_check_mark: 1.9 | [...](Roadmap)
 
 ### Objective
-* Generate an Intermediate Certificate and a public/private key pair for signing messages
+* Generate a public certificate and a public/private key pair for signing messages
 
 ### Steps
 
