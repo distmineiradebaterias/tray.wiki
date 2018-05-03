@@ -46,17 +46,19 @@
 
 1. After a few seconds a new field will appear at the bottom of the page.  Download the public key, private key, and certificate
 
-   ![image](https://cloud.githubusercontent.com/assets/12505463/22178477/56a79968-e005-11e6-8e3c-74a72152eac3.png)
+   * **Note:** PKCS#12 format is required for .NET, while PEM format is required by most other environments
+
+   ![image](https://user-images.githubusercontent.com/12505463/39555640-cec7468e-4e48-11e8-867b-c1daf2febede.png)
 
 ### Replacing Keys
 
-* Use the `private-key.pem` and the `digital-certificate.txt` on your website in place of the old copies.
+* Use the `private-key.pem` and the `digital-certificate.txt` on your website in place of the old copies
 
    * The private key is generally located in a non-public directory, used by a [signing mechanism (2.0](2.0-signing-messages#supplying-the-signature) | [1.9)](1.9-signing-messages#signing-the-privileged-send-communication).  This is generally referenced in a file named `sign-message.php` or [similar](https://github.com/qzind/tray/tree/2.0/assets/signing).
 
    * The certificate is generally located in a public directory used by JavaScript on [initial connection (2.0](2.0-signing-messages#loading-the-intermediate-certificate) | [1.9)](1.9-signing-messages#supplying-qz-with-the-intermediate-trusted-certificate).  If it doesn't work properly after being replaced, you can force a reload of the cache by modifying the URL.  e.g. `http://foo/bar/digital-certificate.txt`**`?modify_url`**
 
-   * The public key is not needed for signing and can be saved for next renewal time.
+   * The public key is not needed for signing and can be saved for next renewal time
 
 
 
