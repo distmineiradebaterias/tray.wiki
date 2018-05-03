@@ -29,13 +29,16 @@ If you have purchased Premium Support, you can follow the steps below to generat
    ![image](https://cloud.githubusercontent.com/assets/12505463/22178472/21705096-e005-11e6-862b-425e731a68ad.png)
 
 1. After a few seconds a new field will appear at the bottom of the page.  Download the public key, private key, and certificate.
-   > **Note:** All three downloads will not be available if you provided QZ with a CSR or a public/private key pair.  The digital certificate will *always* be provided by QZ.  
 
-   > This key chain will be used by QZ Tray to verify the authenticity of signed messages and to suppress the print warnings.
+   * Download the appropriate private key format for your environment. Most environments require `PEM`, however `.NET` environments require PKCS#12 (`PFX`)
 
-   ![image](https://cloud.githubusercontent.com/assets/12505463/22178477/56a79968-e005-11e6-8e3c-74a72152eac3.png)
+   * All three downloads will not be available if you provided QZ with a CSR or a public/private key pair.  The digital certificate will *always* be provided by QZ.  
 
-   * **Private Key:** `private-key.pem` PKCS#8; Needed for signing messages.  This allows silent printing.
+   * This key chain will be used by QZ Tray to verify the authenticity of signed messages and to suppress the print warnings.
+
+   ![image](https://user-images.githubusercontent.com/12505463/39555640-cec7468e-4e48-11e8-867b-c1daf2febede.png)
+
+   * **Private Key:** `private-key.pem` PKCS#8, `private-key.pfx` PKCS#12; needed for signing messages. This allows silent printing.
    * **Public Key:** `public-key.txt` x509; Not needed for printing, but is used to request new certificates.
    * **Intermediate Certificate (Trusted Certificate):** `digital-certificate.txt` Used on page load for silent printing.
 
