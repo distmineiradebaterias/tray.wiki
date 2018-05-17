@@ -107,6 +107,8 @@ qz.print(config, data);
 
 #### ESCPOS Traditional Chinese
 
+Using Fukun POS80 Printer (this printer comes with GB18030 as default code page; no ESC/POS command is necessary to change the code page).
+
 
 ```js
 
