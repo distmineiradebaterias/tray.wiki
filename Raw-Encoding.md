@@ -87,7 +87,11 @@ var data = [
 qz.print(config, data);
 ```
 
-#### ESCPOS Simplified Chinese
+#### ESCPOS Simplified Chinese example 1
+
+Note: This example works with Fukun POS80 Printer (this printer comes with GB18030 as default code page; no ESC/POS command is necessary to change the code page).
+
+Note2:  Simplified Chinese = Mandarin, much different from Traditional Chinese
 
 ```js
 
@@ -102,13 +106,38 @@ var printData = [
    '\x1B' + '\x69'          // cut paper
 ];
 
-qz.print(config, data);
+qz.print(config, printData);
+```
+### Simplified Chinese example 2
+
+Note:  This example works with Epson TM-T88VI printer with _special firmware update from Epson reseller_.  Please contact official Epson reseller for firmware update, as incorrect firmware update may damage printer.  Like Fukun printer, default codepage is GB18030, but Java encoding must be either GBK or GB2312 for Epson TM-T88VI with the firmware update.  To check default codepage, turn printer off, then press "feed" and turn printer on.  Read status under "Resident Character."  It should be:
+
+"Alphanumeric"
+"Simple Chinese"
+
+```
+ function printESCPOS() {
+        var config = qz.configs.create("VI", {encoding: 'GBK'});  //Toggle GBK in Java (GB18030 did not work) 
+
+        var printData = [
+            '\x1B' + '\x40',
+           '这句话是简体中文',
+            '\x0A' + '\x0A' + '\x0A' + '\x0A' + '\x0A' + '\x0A' + '\x0A',
+            '\x0A' + '\x0A' + '\x0A' + '\x0A' + '\x0A' + '\x0A' + '\x0A',
+            '\x1B' + '\x69'          // cut paper
+ 
+            
+            
+        ];
+
+        qz.print(config, printData).catch(displayError);
+    }
 ```
 
 #### ESCPOS Traditional Chinese
 
-Using Fukun POS80 Printer (this printer comes with GB18030 as default code page; no ESC/POS command is necessary to change the code page).
-
+Note: This example works with Fukun POS80 Printer (this printer comes with GB18030 as default code page; no ESC/POS command is necessary to change the code page).
+Note2:  Traditional Chinese = Cantonese, much different from Simplified Chinese
 
 ```js
 
@@ -124,5 +153,5 @@ var printData = [
    '\x1B' + '\x69'          // cut paper
 ];
 
-qz.print(config, data);
+qz.print(config, printData);
 ```
