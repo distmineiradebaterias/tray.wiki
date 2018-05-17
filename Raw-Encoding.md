@@ -108,7 +108,7 @@ var printData = [
 
 qz.print(config, printData);
 ```
-### Simplified Chinese example 2
+### ESCPOS Simplified Chinese example 2
 
 Note:  This example works with Epson TM-T88VI printer with _special firmware update from Epson reseller_.  Please contact official Epson reseller for firmware update, as incorrect firmware update may damage printer.  Like Fukun printer, default codepage is GB18030, but Java encoding must be either GBK or GB2312 for Epson TM-T88VI with the firmware update.  To check default codepage, turn printer off, then press "feed" and turn printer on.  Read status under "Resident Character."  It should be:
 
