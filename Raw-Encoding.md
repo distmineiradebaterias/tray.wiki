@@ -137,6 +137,7 @@ Note:  This example works with Epson TM-T88VI printer with _special firmware upd
 #### ESCPOS Traditional Chinese
 
 Note: This example works with Fukun POS80 Printer (this printer comes with GB18030 as default code page; no ESC/POS command is necessary to change the code page).
+
 Note2:  Traditional Chinese = Cantonese, much different from Simplified Chinese
 
 ```js
