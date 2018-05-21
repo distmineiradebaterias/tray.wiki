@@ -8,7 +8,7 @@ The following guide is to help understand the techniques available for sending a
 
 | Language | French | Spanish | Italian | Portuguese | German | Greek | Vietnamese | Chinese |
 |----------|--------|---------|---------|------------|--------|-------|------------|---------|
-| [ESCPOS](#escpos) | [French](#escpos-western-european) | [Spanish](#escpos-western-european) | [Italian](#escpos-western-european) | [Portuguese](#escpos-western-european) | [German](#escpos-western-european) | [Greek](#escpos-greek) | [Vietnamese](#escpos-vietnamese) | [Simplified](#escpos-simplified-chinese) \| [Traditional](#escpos-traditional-chinese) |
+| [ESCPOS](#escpos) | [French](#escpos-western-european) | [Spanish](#escpos-western-european) | [Italian](#escpos-western-european) | [Portuguese](#escpos-western-european) | [German](#escpos-western-european) | [Greek](#escpos-greek) | [Vietnamese](#escpos-vietnamese) | [Simplified](#escpos-simplified-chinese, [Traditional](#escpos-traditional-chinese) |
 
 
 ### Background
