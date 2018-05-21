@@ -96,7 +96,7 @@ Note:  Simplified Chinese = Mandarin
 ```js
 //This example works with Fukun POS80 Printer (this printer comes with GB18030 as default code page; no ESC/POS command is necessary to change the code page).
 
-var config = qz.configs.create("Fukun", {encoding: 'GBK'});  //Toggle GBK in Java (GB18030 did not work) 
+var config = qz.configs.create("Printer Name", {encoding: 'GBK'});  //Toggle GBK in Java (GB18030 does not work) 
 
 var printData = [
    '\x1B' + '\x40',
@@ -115,7 +115,7 @@ OR
 
 
  function printESCPOS() {
-        var config = qz.configs.create("VI", {encoding: 'GBK'});  //Toggle GBK in Java (GB18030 did not work) 
+        var config = qz.configs.create("Printer Name", {encoding: 'GB2312'});  //Toggle GB2312 in Java
 
         var printData = [
             '\x1B' + '\x40',
@@ -142,7 +142,7 @@ Note:  Traditional Chinese = Cantonese
 
 
 
-var config = qz.configs.create("Printer Name", {encoding: 'GBK'});  //Toggle GBK in Java (GB18030 did not work) 
+var config = qz.configs.create("Printer Name", {encoding: 'GBK'});  //Toggle GBK in Java (GB18030 does not work) 
 
 var printData = [
    '\x1B' + '\x40',
