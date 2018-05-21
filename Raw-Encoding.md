@@ -6,7 +6,10 @@
 
 The following guide is to help understand the techniques available for sending a specialized character encoding to a printer device which does not recognize UTF-8.  This is for [raw printing](what-is-raw-printing) only.
 
-* [ESCPOS](#escpos) | [French](#escpos-western-european) | [Spanish](#escpos-western-european)| [Italian](#escpos-western-european) | [Portuguese](#escpos-western-european) | [German](#escpos-western-european) | [Greek](#escpos-greek) | [Vietnamese](#escpos-vietnamese) | [Simplified Chinese](#escpos-simplified-chinese) | [Traditional Chinese](#escpos-traditional-chinese) 
+| Language | French | Spanish | Italian | Portuguese | German | Greek | Vietnamese | Chinese |
+|----------|--------|---------|---------|------------|--------|-------|------------|---------|
+| [ESCPOS](#escpos) | [French](#escpos-western-european) | [Spanish](#escpos-western-european) | [Italian](#escpos-western-european) | [Portuguese](#escpos-western-european) | [German](#escpos-western-european) | [Greek](#escpos-greek) | [Vietnamese](#escpos-vietnamese) | [Simplified](#escpos-simplified-chinese) \| [Traditional](#escpos-traditional-chinese) |
+
 
 ### Background
 
