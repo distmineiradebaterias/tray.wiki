@@ -127,3 +127,4 @@ var printData = [
 
 qz.print(config, printData);
 ```
+> \*Epson TM-T88VI has board capable of firmware update.  TM-T88V and older require special model printer.  Please contact official Epson reseller for firmware; incorrect firmware may damage printer. Printer status will read `Resident Character: Alphanumeric, Simple Chinese`
