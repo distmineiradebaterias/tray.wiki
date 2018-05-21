@@ -95,6 +95,7 @@ Note:  Simplified Chinese = Mandarin
 
 ```js
 //This example works with Fukun POS80 Printer (this printer comes with GB18030 as default code page; no ESC/POS command is necessary to change the code page).
+
 var config = qz.configs.create("Fukun", {encoding: 'GBK'});  //Toggle GBK in Java (GB18030 did not work) 
 
 var printData = [
@@ -107,11 +108,9 @@ var printData = [
 ];
 
 qz.print(config, printData);
-```
+
 OR
 
-
-```js
 //Example for Epson TM-T88VI printer with _special firmware update from Epson reseller_.  Please contact official Epson reseller for firmware update, as incorrect firmware update may damage printer. Printer status should read "Resident Character:" "Alphanumeric, Simple Chinese"
 
 
@@ -135,13 +134,15 @@ OR
 
 #### ESCPOS Traditional Chinese
 
-Note: This example works with Fukun POS80 Printer (this printer comes with GB18030 as default code page; no ESC/POS command is necessary to change the code page).
 
-Note2:  Traditional Chinese = Cantonese, much different from Simplified Chinese
+Note:  Traditional Chinese = Cantonese
 
 ```js
+// This example works with Fukun POS80 Printer (this printer comes with GB18030 as default code page; no ESC/POS command is necessary to change the code page).
 
-var config = qz.configs.create("Fukun", {encoding: 'GBK'});  //Toggle GBK in Java (GB18030 did not work) 
+
+
+var config = qz.configs.create("Printer Name", {encoding: 'GBK'});  //Toggle GBK in Java (GB18030 did not work) 
 
 var printData = [
    '\x1B' + '\x40',
