@@ -6,7 +6,7 @@
 
 The following guide is to help understand the techniques available for sending a specialized character encoding to a printer device which does not recognize UTF-8.  This is for [raw printing](what-is-raw-printing) only.
 
-* [ESCPOS](#escpos) | [French](#escpos-western-european) | [Spanish](#escpos-western-european)| [Italian](#escpos-western-european) | [Portuguese](#escpos-western-european) | [German](#escpos-western-european) | [Greek](#escpos-greek) | [Vietnamese](#escpos-vietnamese) | [Tradional Chinese](#escpos-traditiona-chinese)
+* [ESCPOS](#escpos) | [French](#escpos-western-european) | [Spanish](#escpos-western-european)| [Italian](#escpos-western-european) | [Portuguese](#escpos-western-european) | [German](#escpos-western-european) | [Greek](#escpos-greek) | [Vietnamese](#escpos-vietnamese) | [Chinese](#escpos-traditional-chinese)
 
 ### Background
 
@@ -115,7 +115,7 @@ Note:  This example works with Epson TM-T88VI printer with _special firmware upd
 "Alphanumeric"
 "Simple Chinese"
 
-```
+```js
  function printESCPOS() {
         var config = qz.configs.create("VI", {encoding: 'GBK'});  //Toggle GBK in Java (GB18030 did not work) 
 
