@@ -6,7 +6,7 @@
 
 The following guide is to help understand the techniques available for sending a specialized character encoding to a printer device which does not recognize UTF-8.  This is for [raw printing](what-is-raw-printing) only.
 
-* [ESCPOS](#escpos) | [French](#escpos-western-european) | [Spanish](#escpos-western-european)| [Italian](#escpos-western-european) | [Portuguese](#escpos-western-european) | [German](#escpos-western-european) | [Greek](#escpos-greek) | [Vietnamese](#escpos-vietnamese) | [Chinese](#escpos-traditional-chinese)
+* [ESCPOS](#escpos) | [French](#escpos-western-european) | [Spanish](#escpos-western-european)| [Italian](#escpos-western-european) | [Portuguese](#escpos-western-european) | [German](#escpos-western-european) | [Greek](#escpos-greek) | [Vietnamese](#escpos-vietnamese) | [Simplified Chinese](#escpos-simplified-chinese) | [Traditional Chinese](#escpos-traditional-chinese) 
 
 ### Background
 
@@ -87,14 +87,14 @@ var data = [
 qz.print(config, data);
 ```
 
-#### ESCPOS Simplified Chinese example 1
+#### ESCPOS Simplified Chinese
 
-Note: This example works with Fukun POS80 Printer (this printer comes with GB18030 as default code page; no ESC/POS command is necessary to change the code page).
 
-Note2:  Simplified Chinese = Mandarin, much different from Traditional Chinese
+
+Note:  Simplified Chinese = Mandarin
 
 ```js
-
+//This example works with Fukun POS80 Printer (this printer comes with GB18030 as default code page; no ESC/POS command is necessary to change the code page).
 var config = qz.configs.create("Fukun", {encoding: 'GBK'});  //Toggle GBK in Java (GB18030 did not work) 
 
 var printData = [
@@ -108,14 +108,13 @@ var printData = [
 
 qz.print(config, printData);
 ```
-### ESCPOS Simplified Chinese example 2
+OR
 
-Note:  This example works with Epson TM-T88VI printer with _special firmware update from Epson reseller_.  Please contact official Epson reseller for firmware update, as incorrect firmware update may damage printer.  Like Fukun printer, default codepage is GB18030, but Java encoding must be either GBK or GB2312 for Epson TM-T88VI with the firmware update.  To check default codepage, turn printer off, then press "feed" and turn printer on.  Read status under "Resident Character."  It should be:
-
-"Alphanumeric"
-"Simple Chinese"
 
 ```js
+//Example for Epson TM-T88VI printer with _special firmware update from Epson reseller_.  Please contact official Epson reseller for firmware update, as incorrect firmware update may damage printer. Printer status should read "Resident Character:" "Alphanumeric, Simple Chinese"
+
+
  function printESCPOS() {
         var config = qz.configs.create("VI", {encoding: 'GBK'});  //Toggle GBK in Java (GB18030 did not work) 
 
