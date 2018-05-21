@@ -88,15 +88,11 @@ qz.print(config, data);
 ```
 
 #### ESCPOS Simplified Chinese
-
-
-
-Note:  Simplified Chinese = Mandarin
+Covers Simplified (Mandarin) Chinese
 
 ```js
-//This example works with Fukun POS80 Printer (this printer comes with GB18030 as default code page; no ESC/POS command is necessary to change the code page).
-
-var config = qz.configs.create("Printer Name", {encoding: 'GBK'});  //Toggle GBK in Java (GB18030 does not work) 
+var config = qz.configs.create("Printer Name", {encoding: 'GB2312'});  // *Epson T88 models with correct firmware.  Toggles EUC encoding, Simplified Chinese
+//                                             {encoding: 'GBK'});     // Fuken POS90 ships with GB18030, but 'GBK' is required
 
 var printData = [
    '\x1B' + '\x40',
@@ -108,41 +104,16 @@ var printData = [
 ];
 
 qz.print(config, printData);
-
-OR
-
-//Example for Epson TM-T88VI printer with _special firmware update from Epson reseller_.  Please contact official Epson reseller for firmware update, as incorrect firmware update may damage printer. Printer status should read "Resident Character:" "Alphanumeric, Simple Chinese"
-
-
- function printESCPOS() {
-        var config = qz.configs.create("Printer Name", {encoding: 'GB2312'});  //Toggle GB2312 in Java
-
-        var printData = [
-            '\x1B' + '\x40',
-           '这句话是简体中文',
-            '\x0A' + '\x0A' + '\x0A' + '\x0A' + '\x0A' + '\x0A' + '\x0A',
-            '\x0A' + '\x0A' + '\x0A' + '\x0A' + '\x0A' + '\x0A' + '\x0A',
-            '\x1B' + '\x69'          // cut paper
- 
-            
-            
-        ];
-
-        qz.print(config, printData).catch(displayError);
-    }
 ```
+> \*Epson TM-T88VI has board capable of firmware update.  TM-T88V and older require special model printer.  Please contact official Epson reseller for firmware; incorrect firmware may damage printer. Printer status will read `Resident Character: Alphanumeric, Simple Chinese`
+
 
 #### ESCPOS Traditional Chinese
-
-
-Note:  Traditional Chinese = Cantonese
+Covers Traditional (Cantonese) Chinese
 
 ```js
-// This example works with Fukun POS80 Printer (this printer comes with GB18030 as default code page; no ESC/POS command is necessary to change the code page).
-
-
-
-var config = qz.configs.create("Printer Name", {encoding: 'GBK'});  //Toggle GBK in Java (GB18030 does not work) 
+var config = qz.configs.create("Printer Name", {encoding: 'Big5'});  // *Epson T88 models with correct firmware.  Toggles Big5 with Hong Kong extensions.
+//                                             {encoding: 'GBK'});     // Fuken POS90 ships with GB18030, but 'GBK' is required
 
 var printData = [
    '\x1B' + '\x40',
