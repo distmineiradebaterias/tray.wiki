@@ -92,7 +92,7 @@ Covers Simplified (Mandarin) Chinese
 
 ```js
 var config = qz.configs.create("Printer Name", {encoding: 'GB2312'});  // *Epson T88 models with correct firmware.  Toggles EUC encoding, Simplified Chinese
-//                                             {encoding: 'GBK'});     // Fuken POS90 ships with GB18030, but 'GBK' is required
+                                            // {encoding: 'GBK'});     // Fuken POS90 ships with GB18030, but 'GBK' is required
 
 var printData = [
    '\x1B' + '\x40',
@@ -113,7 +113,7 @@ Covers Traditional (Cantonese) Chinese
 
 ```js
 var config = qz.configs.create("Printer Name", {encoding: 'Big5'});  // *Epson T88 models with correct firmware.  Toggles Big5 with Hong Kong extensions.
-//                                             {encoding: 'GBK'});     // Fuken POS90 ships with GB18030, but 'GBK' is required
+                                            // {encoding: 'GBK'});     // Fuken POS90 ships with GB18030, but 'GBK' is required
 
 var printData = [
    '\x1B' + '\x40',
