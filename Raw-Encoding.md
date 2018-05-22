@@ -98,7 +98,7 @@ var config = qz.configs.create("Printer Name", {encoding: 'GB2312'});  // *Epson
                                             // {encoding: 'GBK'});     // Fuken POS90 ships with GB18030, but 'GBK' is required
 
 var printData = [
-   '\x1B' + '\x40',
+   '\x1B' + '\x40',  //init command - necessary for proper byte interpretation
    '这句话是简体中文',
    '\x0A' + '\x0A' + '\x0A' + '\x0A' + '\x0A' + '\x0A' + '\x0A',
    '\x0A' + '\x0A' + '\x0A' + '\x0A' + '\x0A' + '\x0A' + '\x0A',
@@ -118,7 +118,7 @@ var config = qz.configs.create("Printer Name", {encoding: 'Big5'});  // *Epson T
                                             // {encoding: 'GBK'});   // Fuken POS90 ships with GB18030, but 'GBK' is required
 
 var printData = [
-   '\x1B' + '\x40', 
+   '\x1B' + '\x40',   //init command - necessary for proper byte interpretation
    '艾德蒙 AOC E2450SWH 23.6吋\n',
    ' LED液晶寬螢幕特價$ 19900',
    '\x0A' + '\x0A' + '\x0A' + '\x0A' + '\x0A' + '\x0A' + `'\x0A',`
