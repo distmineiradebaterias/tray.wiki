@@ -11,7 +11,7 @@ If you have purchased Premium Support, you can follow the steps below to generat
 ![image](https://cloud.githubusercontent.com/assets/12505463/22177749/b47a3de2-dff2-11e6-8fe6-4d27a262dff3.png)
 
 1. Navigate to https://qz.io/login/
-1. Enter in the product key and click **Sign In**
+1. Enter the primary emaill address and product key and click **Sign In**
    > **Note:** Make sure there are no blank spaces before or after the product key.
 
 1. Once signed in, select **QZ Tray**.
