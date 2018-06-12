@@ -31,7 +31,7 @@ The following section is written for ESCPOS capable printers.  Due to hardware a
 Covers French, Spanish, Italian, Portuguese, German
 
 ```js
-var config = qz.configs.create("Printer name", { encoding: 'CP1252' });   // Toggle CP1252 in Java
+var config = qz.configs.create("Printer name", { encoding: 'CP1252' });   // Toggle CP1252 in Java - if this does not work and you get strange characters, try 'CP850'; The Epson TM-T20 programming guide, for example, claims to support 1252, but it actually supports cp850
 
 var data = [
    /* Toggle WPC1252 in ESCPOS */
