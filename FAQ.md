@@ -210,7 +210,7 @@ By default, QZ Tray suppresses verbose websocket information from the console, h
 
 #### Other Errors
 * Console logs say `Process finished with exit code 2`
-   * Cause: This indicates another instance of QZ Tray is already running on the designated ports on that machine.  If it has become unresponsive, attempt to kill the QZ Tray's `java` process and tray launching it again.
+   * Cause: This indicates another instance of QZ Tray is already running on the designated ports on that machine.  If it has become unresponsive, attempt to kill the QZ Tray's `java` process and try launching it again.
 * Error: `typeerror: _qz.tools.hash is not a function` 
    * Cause: Make sure the page is being rendered with UTF-8 `<meta charset='utf-8'>`.
 * Error: `WebSocket connection to 'wss://localhost:8181/' failed: Error in connection establishment: net::ERR_CONNECTION_CLOSED`
