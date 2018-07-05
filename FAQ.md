@@ -129,6 +129,11 @@
    ```bash
    java -Xms512M -jar /opt/qz-tray/qz-tray.jar
    ```
+
+   ##### PKIX Build Path Failed
+
+   * To fetch detailed HTTPS/SSL certificate information, append `-verbose -Djava.security.debug=certpath` before the `-Xms512` command.
+
 #### Crash During Printing
 #### Cannot Launch Software
  1. A corrupt Java installation may prevent the software from installing or loading.  A corrupt Java installation is fairly common in Windows, and can be resolved by reinstalling Java using the Java [offline installer](https://java.com/en/download/manual.jsp).  The offline installer has been reported to fix many issues with corrupt Java installations.  Take a look at [this guide](upgrading-java) for our recommended steps on reinstalling Java on all platforms. <br><br>**Signs of a corrupt Java install:**
