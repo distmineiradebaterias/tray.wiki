@@ -133,6 +133,7 @@
    ##### PKIX Build Path Failed
 
    * To fetch detailed HTTPS/SSL certificate information, append `-verbose -Djava.security.debug=certpath` before the `-Xms512` command.  The output will be very large, you may redirect it to file using `> file.log 2>&1` at the end.
+   * See also https://github.com/qzind/tray/files/2194181/Document.1906321.1.pdf
 
 #### Crash During Printing
 #### Cannot Launch Software
