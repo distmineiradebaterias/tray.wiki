@@ -134,6 +134,10 @@
 
    * To fetch detailed HTTPS/SSL certificate information, append `-verbose -Djava.security.debug=certpath` before the `-Xms512` command.  The output will be very large, you may redirect it to file using `> file.log 2>&1` at the end.
    * See also https://github.com/qzind/tray/files/2194181/Document.1906321.1.pdf
+   * **Common Causes**
+     * **Broken certificate chain** Remedy: Check validity sslshopper.com.
+     * **Self-signed certificate**  Remedy: Install certificate into Java.
+     * **Newly-trusted CA**  Remedy: Update Java.  This is fairly common for LetsEncrypt certificates.
 
 #### Crash During Printing
 #### Cannot Launch Software
