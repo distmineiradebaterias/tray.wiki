@@ -130,7 +130,9 @@
    java -Xms512M -jar /opt/qz-tray/qz-tray.jar
    ```
 
-   ##### PKIX Build Path Failed
+##### PKIX Build Path Failed
+
+Sometimes a message `java.lang.UnsupportedOperationException: Cannot parse (FILE)` will appear.  This is often a failure by Java to download the specific resource and it will be followed by `Caused by: javax.net.ssl.SSLHandshakeException: sun.security.validator.ValidatorException: PKIX path building failed`
 
    * To fetch detailed HTTPS/SSL certificate information, append `-verbose -Djava.security.debug=certpath` before the `-Xms512` command.  The output will be very large, you may redirect it to file using `> file.log 2>&1` at the end.
    * See also https://github.com/qzind/tray/files/2194181/Document.1906321.1.pdf
