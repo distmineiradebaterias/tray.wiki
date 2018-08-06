@@ -132,6 +132,8 @@ qz.print(config, printData);
 > \*Epson TM-T88VI and higher has board capable of firmware update.  TM-T88V and lower require special model printer.  Please contact official Epson reseller for firmware; incorrect firmware may damage printer. Printer status will read `Resident Character: Alphanumeric, Traditional Chinese`
 
 #### ESCPOS Arabic
+Since `2.0.8`
+
 Instruct an Epson printer to use IBM864 codepage.  Note, this lacks most of the Arabic diacritics which are used in Modern Standard Arabic as well as Dialectal Arabic as well as some additional letters, however, these are often omitted, so IBM864 should be suitable for Arabic characters.
 
 For the Epson printer to recognize IBM864, we had to use a [utility to change settings in the printer](https://user-images.githubusercontent.com/6345473/42548380-c0e2034c-8494-11e8-8ffe-15bb3563583a.png).  More details about this is available here: [#339](https://github.com/qzind/tray/pull/339)
