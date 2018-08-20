@@ -24,7 +24,7 @@ If you have purchased Premium Support, you can follow the steps below to generat
  If you do not upload anything, a public key, private key, and a certificate will be generated.
 
 1. Fill in the required fields and hit **Submit request**
-   > **NOTE:** Currently, you cannot generate the certificate/keys in Safari. Please use IE11, Chrome, Firefox, or Microsoft Edge.
+   > **NOTE:** Currently, you cannot generate the certificate/keys in Safari or Internet Explorer. Please use Opera, Chrome, Firefox, or Microsoft Edge.
 
    ![image](https://cloud.githubusercontent.com/assets/12505463/22178472/21705096-e005-11e6-862b-425e731a68ad.png)
 
