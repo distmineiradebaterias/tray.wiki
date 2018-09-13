@@ -31,8 +31,8 @@ The following section is written for ESCPOS capable printers.  Due to hardware a
 Covers French, Spanish, Italian, Portuguese, German
 
 ```js
-var config = qz.configs.create("Printer name", { encoding: 'CP1252' });   // Toggle CP1252 in Java 
-/* If 1252 does not work and you get strange characters, try 'CP850'; The Epson TM-T20 programming guide, for example, claims to support 1252, but it actually supports cp850*/
+var config = qz.configs.create("Printer name", { encoding: 'Cp1252' });   // Toggle CP1252 in Java 
+/* If 1252 does not work and you get strange characters, try 'Cp850'; The Epson TM-T20 programming guide, for example, claims to support Cp1252, but it actually supports Cp850*/
 
 var data = [
    /* Toggle WPC1252 in ESCPOS */
@@ -63,10 +63,10 @@ qz.print(config, data);
 #### ESCPOS Greek
 
 ```js
-var config = qz.configs.create("Printer Name", { encoding: 'CP1253' });
+var config = qz.configs.create("Printer Name", { encoding: 'Cp1253' });
 
 var data = [
-   /* Toggle CP1253 in ESCPOS */
+   /* Toggle Cp1253 in ESCPOS */
    '\x1B' + '\x74' + '\x0E',
 
    /* Sample Greek Text */
