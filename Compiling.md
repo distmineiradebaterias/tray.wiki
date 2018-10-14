@@ -49,16 +49,16 @@
      * Signing a Windows installer executable
      * Providing persistent ant property overrides
 
-   Create `tray/.../private/private.properties`
+   * Create `tray/.../private/private.properties`
 
-      ```properties
-      signing.alias=#keystore alias
-      signing.tsaurl=#timestamp url
-      signing.keypass=#key password
-      signing.storepass=#store password
-      signing.keystore=#path to jks file
-      #authcert.use=#path to signing auth cert
-      ```
+   ```properties
+   signing.alias=#keystore alias
+   signing.tsaurl=#timestamp url
+   signing.keypass=#key password
+   signing.storepass=#store password
+   signing.keystore=#path to jks file
+   #authcert.use=#path to signing auth cert
+   ```
 
 ---
  
