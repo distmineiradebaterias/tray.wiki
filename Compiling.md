@@ -50,6 +50,7 @@
      * Providing persistent ant property overrides
 
    Create `tray/.../private/private.properties`
+
       ```properties
       signing.alias=#keystore alias
       signing.tsaurl=#timestamp url
