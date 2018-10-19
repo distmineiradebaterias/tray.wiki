@@ -4,7 +4,7 @@
 
 ### JDK
  * QZ Tray 2.0
-  * :warning: JDK8 + [JavaFX](docs.oracle.com/javafx/) is required for high-resolution (>72 dpi) HTML printing.
+  * :warning: JDK8 + [JavaFX](https://docs.oracle.com/javafx/) is required for high-resolution (>72 dpi) HTML printing.
   * :warning: By default, JavaFX is **NOT** included in OpenJDK
     * :bulb: Older Ubuntu versions can get Oracle JDK8 + JavaFX here: http://www.webupd8.org/2012/09/install-oracle-java-8-in-ubuntu-via-ppa.html
 
