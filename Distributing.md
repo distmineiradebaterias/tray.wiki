@@ -1,0 +1,41 @@
+Create a QZ Tray distribution
+
+# Update the version
+* `src/qz/common/Constants.java`
+* `js/qz-tray.js` (two places)
+
+# Create the builds
+Chain all three builds on macOS, following [[compiling]] tutorial.
+```
+ant nsis && cp out/*.exe ~/Desktop/ && \
+ant pkgbuild && cp out/*.pkg ~/Desktop/ && \
+ant makeself && cp out/*.run ~/Desktop/
+```
+
+# Sign Windows Release
+Sign the `.exe` using DigiCert EV cert on Windows.
+* Insert the USB hardware key (if it's not ready, read [this](https://www.digicert.com/code-signing/ev-code-signing-dual-signing-sha256-sha1.htm) first)
+* Download the [`DigiCertUtil.exe`](https://www.digicert.com/util/)
+* Wait for Windows to setup the hardware key (about 5 minutes)
+* Sign using SHA1, then SHA2
+
+# Publish
+* Upload builds to https://github.com/qzind/tray/releases/new
+   * Tag: `v2.x.x` (remember the `v`)
+   * Name: `2.x.x`
+* Create simple, effective release notes.  e.g.
+
+   ```markdown
+   **201X-01-01**
+
+   **Features**
+
+   * CP-987 support (#954)
+
+   **Fixes**
+
+   * Fixes HTTPS connections (#956)
+   * Better signing example for js (a1b2c3d)
+   ```
+* Update `npm`
+   * TODO
