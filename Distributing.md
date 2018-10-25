@@ -37,5 +37,13 @@ Sign the `.exe` using DigiCert EV cert on Windows.
    * Fixes HTTPS connections (#956)
    * Better signing example for js (a1b2c3d)
    ```
+
+* Email premium clients (`qz.io` (slash) `admin`)
+   * Include abridged version of release notes
+   * Link to download
+   * Provide any additional information (such as status of 2.x.x beta)
+
+* Post to [Facebook](https://facebook.com/qzind), [Twitter](https://twitter.com/qzind)
+
 * Update `npm`
    * TODO
