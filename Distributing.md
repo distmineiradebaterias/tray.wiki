@@ -1,6 +1,6 @@
 Create a QZ Tray distribution
 
-This assumes [Windows signing(https://github.com/qzind/tray/wiki/Compiling#ant-properties-file) and [macOS package signing](https://github.com/qzind/tray/blob/2.0/ant/apple/apple.properties#L10) have been configured.
+This assumes [Windows signing](https://github.com/qzind/tray/wiki/Compiling#ant-properties-file) and [macOS package signing](https://github.com/qzind/tray/blob/2.0/ant/apple/apple.properties#L10) have been configured.
 
 # Update the version
 * `src/qz/common/Constants.java`
