@@ -7,6 +7,8 @@ This assumes [Windows signing](https://github.com/qzind/tray/wiki/Compiling#ant-
 * `js/qz-tray.js` (two places)
 * `js/package.json` (for npm)
 
+Before [publishing](#publish) make sure to commit the above version changes.  We usually just call this [`Bump version`](https://github.com/qzind/tray/search?q=bump+version&type=Commits).
+
 # Create the builds
 Chain all three builds on macOS, following [compiling](https://github.com/qzind/tray/wiki/Compiling) tutorial.
 ```
