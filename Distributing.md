@@ -44,6 +44,10 @@ Sign the `.exe` using DigiCert EV cert on Windows.  Note, if you're on a High DP
    ```bash
    xcrun altool --eval-info a1b2c3d4e5-a1b2-a1b2-a1b2-a1b2c3d4e5f6 -u <developer-id>@qz.io
    ```
+* If approved, Apple will send an email:
+
+   > **Subject:** Your Mac software was notarized.<br>
+   > **Body:** The Mac software that you uploaded (bundle identifier `io.qz.qz-tray`) was successfully notarized.
 
 # Publish
 * Upload builds to https://github.com/qzind/tray/releases/new
