@@ -17,6 +17,7 @@ Sign the `.exe` using DigiCert EV cert on Windows.  Note, if you're on a High DP
 * Insert the USB hardware key (if it's not ready, read [this](https://www.digicert.com/code-signing/ev-code-signing-dual-signing-sha256-sha1.htm) first)
 * Download the [`DigiCertUtil.exe`](https://www.digicert.com/util/)
 * Wait for Windows to setup the hardware key (about 5 minutes)
+* If it's the first time using the key on this computer, click "Repair cert"
 * Sign using SHA1, then SHA2
 
 # Publish
