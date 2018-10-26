@@ -13,7 +13,7 @@ ant makeself && cp out/*.run ~/Desktop/
 ```
 
 # Sign Windows Release
-Sign the `.exe` using DigiCert EV cert on Windows.  Note, if you're on a Hi-Def screen, the app might look weird.  Use [this regkey and manifest to fix it](https://github.com/qzind/tray/files/2517135/PreferExternalManifest.zip).
+Sign the `.exe` using DigiCert EV cert on Windows.  Note, if you're on a High DPI screen, the app might look weird.  Use [this regkey and manifest to fix it](https://github.com/qzind/tray/files/2517135/PreferExternalManifest.zip).
 * Insert the USB hardware key (if it's not ready, read [this](https://www.digicert.com/code-signing/ev-code-signing-dual-signing-sha256-sha1.htm) first)
 * Download the [`DigiCertUtil.exe`](https://www.digicert.com/util/)
 * Wait for Windows to setup the hardware key (about 5 minutes)
