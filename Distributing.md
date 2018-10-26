@@ -71,6 +71,7 @@ Sign the `.exe` using DigiCert EV cert on Windows.  Note, if you're on a High DP
 
 * Update `npm`
 Assumes `npm` is installed (e.g. `brew install npm`)
+   * Open a terminal to `js` (e.g. `~/tray/js`)
    * Ensure `js/package.json` version is up to date
    * If not already, call `npm adduser`
        * User: `qzind`
