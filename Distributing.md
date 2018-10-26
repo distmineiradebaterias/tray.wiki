@@ -1,5 +1,7 @@
 Create a QZ Tray distribution
 
+This assumes [Windows signing(https://github.com/qzind/tray/wiki/Compiling#ant-properties-file) and [macOS package signing](https://github.com/qzind/tray/blob/2.0/ant/apple/apple.properties#L10) have been configured.
+
 # Update the version
 * `src/qz/common/Constants.java`
 * `js/qz-tray.js` (two places)
@@ -21,6 +23,25 @@ Sign the `.exe` using DigiCert EV cert on Windows.  Note, if you're on a High DP
 * If it's the first time using the key on this computer, click "Repair cert"
 * Sign using SHA1, then SHA2
    * When prompted for a password, Windows 10 may ask for a `PIN`, but actually use the full hardware password.
+
+# Notarize macOS Release
+* Send the package to Apple for [notarization](https://github.com/qzind/tray/issues/372):
+
+   ```bash
+   xcrun altool --eval-app --primary-bundle-id io.qz.qz-tray -u <developer-id>@qz.io -f out/dist/qz-tray-2.x.x.pkg
+   ```
+
+* After a few minutes, it returns:
+
+   ```properties
+   RequestUUID = a1b2c3d4e5-a1b2-a1b2-a1b2-a1b2c3d4e5f6
+   ```
+
+* Which then can be monitored remotely using:
+
+   ```bash
+   xcrun altool --eval-info a1b2c3d4e5-a1b2-a1b2-a1b2-a1b2c3d4e5f6 -u <developer-id>@qz.io
+   ```
 
 # Publish
 * Upload builds to https://github.com/qzind/tray/releases/new
