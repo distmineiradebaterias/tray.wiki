@@ -3,6 +3,7 @@ Create a QZ Tray distribution
 # Update the version
 * `src/qz/common/Constants.java`
 * `js/qz-tray.js` (two places)
+* `js/package.json` (for npm)
 
 # Create the builds
 Chain all three builds on macOS, following [[compiling]] tutorial.
@@ -48,4 +49,9 @@ Sign the `.exe` using DigiCert EV cert on Windows.  Note, if you're on a High DP
 * Post to [Facebook](https://facebook.com/qzind), [Twitter](https://twitter.com/qzind)
 
 * Update `npm`
-   * TODO
+Assumes `npm` is installed (e.g. `brew install npm`)
+   * Ensure `js/package.json` version is up to date
+   * If not already, call `npm adduser`
+       * User: `qzind`
+       * Public Email: `support@qz.io`
+   * Finally, call `npm publish`
