@@ -8,7 +8,7 @@ This assumes [Windows signing](https://github.com/qzind/tray/wiki/Compiling#ant-
 * `js/package.json` (for npm)
 
 # Create the builds
-Chain all three builds on macOS, following [[compiling]] tutorial.
+Chain all three builds on macOS, following [compiling](https://github.com/qzind/tray/wiki/Compiling) tutorial.
 ```
 ant nsis && cp out/*.exe ~/Desktop/ && \
 ant pkgbuild && cp out/*.pkg ~/Desktop/ && \
