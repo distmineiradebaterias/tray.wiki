@@ -19,6 +19,7 @@ Sign the `.exe` using DigiCert EV cert on Windows.  Note, if you're on a High DP
 * Wait for Windows to setup the hardware key (about 5 minutes)
 * If it's the first time using the key on this computer, click "Repair cert"
 * Sign using SHA1, then SHA2
+   * When prompted for a password, Windows 10 may ask for a `PIN`, but actually use the full hardware password.
 
 # Publish
 * Upload builds to https://github.com/qzind/tray/releases/new
