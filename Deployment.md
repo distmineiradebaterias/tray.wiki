@@ -26,7 +26,7 @@ We use [Makeself](http://stephanepeter.com/makeself/) for Linux.
  * Install silently to the default location
 
    ```bash
-   sudo qz-tray-2.x.x.run -- -y
+   sudo bash qz-tray-2.x.x.run -- -y
    ```
 
 #### Mac
