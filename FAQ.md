@@ -106,25 +106,25 @@
 
  * QZ Tray launches with `512MB` of memory.  We must specify `-Xms512M` in the command in order to prevent unexpected behavior and crashing. This unnecessary for Mac unless following the basic syntax (`java -jar qz-tray.jar`) . More memory can be allocated but should not be necessary.
 
-   **Basic syntax**
+   **Basic syntax** (after closing all instances of QZ Tray)
 
    ```bash
    java -Xms512M -jar qz-tray.jar
    ```
 
-   **Windows**
+   **Windows** (after closing all instances of QZ Tray)
 
    ```cmd
    java -Xms512M -jar "%PROGRAMFILES%\QZ Tray\qz-tray.jar"
    ```
 
-   **Mac OS X**
+   **Mac OS X** (after closing all instances of QZ Tray)
 
    ```bash
    /Applications/QZ\ Tray.app/Contents/MacOS/QZ\ Tray
    ```
 
-   **Linux/Other**
+   **Linux/Other** (after closing all instances of QZ Tray)
 
    ```bash
    java -Xms512M -jar /opt/qz-tray/qz-tray.jar
