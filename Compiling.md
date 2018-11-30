@@ -101,7 +101,7 @@
  1. **Optional** to enable HTTPS support in IntelliJ
     * If a version of QZ Tray is NOT installed, generate a `qz-tray.jks` and `qz-tray.properties` manually
        * Create a 2048 bit RSA java keystore with an alias `qz-tray`
-         * See also [self-sign.properties#L21](https://github.com/qzind/tray/blob/2.0/ant/self-sign.properties#L21)
+         * See also [ssl.properties#L21](https://github.com/qzind/tray/blob/2.0/ant/ssl.properties#L21)
        * Create a properties file with the following lines in it:
  
         ```properties
