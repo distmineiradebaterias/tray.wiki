@@ -75,7 +75,7 @@
 1. Install **all dependencies** ([:warning:](#jdk)jdk, ant, nsis, makeself) via:
 
    ```
-   sudo yum install git java-1.?.0-openjdk-devel ant nsis makeself
+   sudo yum install git java-1.?.0-openjdk-devel java-1.?.0-openjdk-openjfx-devel ant nsis makeself
    ```
 
 ---
