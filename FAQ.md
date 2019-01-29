@@ -226,7 +226,7 @@ By default, QZ Tray suppresses verbose websocket information from the console, h
 * Error: `SCRIPT1010: Expected identifier qz-tray.js`
    * Cause:  IE11 may be emulating an older browser.  Please use IE10, IE11 or Edge browser emulation.  Offending code may look like this `<meta http-equiv="X-UA-Compatible" content="IE=EmulateIE7" />`
 * Error: `Server returned HTTP response code: 403 for URL`
-   * Cause: Assuming permission issues have been ruled out, some servers require a `User Agent String` to be passed to the web controller.  QZ Tray 2.0 sends a blank `User Agent String`.  QZ Tray 2.1+ provides a proper `User Agent String`.  Alternately, disable the `User Agent Filtering` on the web controller.
+   * Cause: Assuming permission issues have been ruled out, some servers require a `User Agent String` to be passed to the web controller.  QZ Tray 2.0 sends a blank `User Agent String`.  QZ Tray 2.1+ provides a proper `User Agent String`.  Alternately, disable the `User Agent Filtering` on the web controller.  For example, Cloudfare callls this `Browser Integrity Check` and can be disabled.
 
 #### Invalid JSON
 * If the browser console says `Invalid JSON`, try changing your HTTP headers in the sign-message example to use `text/plain` instead of `application/json`.  In PHP, this is done via:
