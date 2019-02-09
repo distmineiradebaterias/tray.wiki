@@ -15,7 +15,7 @@ Quickly install OpenJDK on Mac, Windows, Linux.
 
 ### Mac
 
-1. Download Java 8 or Java 11 from https://adoptopenjdk.net/.
+1. Download OpenJDK8 or OpenJDK11 Hotspot VM from https://adoptopenjdk.net/.
 1. From Terminal:
    ```bash
    sudo mkdir -p /Library/Java/JavaVirtualMachines/
@@ -24,7 +24,7 @@ Quickly install OpenJDK on Mac, Windows, Linux.
 
 ### Windows
 
-1. Download Java 8 or Java 11 from https://adoptopenjdk.net/.
+1. Download OpenJDK8 or OpenJDK11 Hotspot VM from https://adoptopenjdk.net/.
 1. From PowerShell
    ```ps1
    powershell Start-Process powershell -Verb runAs
