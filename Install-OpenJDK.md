@@ -10,7 +10,7 @@ Quickly install OpenJDK on Mac, Windows, Linux.
 1. Use the `openjdk8` or `openjdk11` package provided by your Linux distribution.
    ```bash
    # Example
-   sudo apt-get install openjdk11-jre
+   sudo apt-get install openjdk11-jdk
    ```
 
 ### Mac
