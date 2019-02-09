@@ -15,6 +15,7 @@ Quickly install OpenJDK on Mac, Windows, Linux.
    $env:JAVA_HOME = (Get-ChildItem -Path "$env:PROGRAMFILES\OpenJDK" | Where-Object {$_.PSIsContainer} |
        Sort-Object LastWriteTime -Descending | Select-Object -First 1).FullName
    $env:PATH += ";$env:JAVA_HOME\bin"
+   setx /M JAVA_HOME "$env:JAVA_HOME"
    setx /M PATH "$env:PATH"
    Remove-Item -Path "$env:USERPROFILE\Downloads\OpenJDK*.zip"
    ```
