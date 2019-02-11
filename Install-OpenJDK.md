@@ -40,8 +40,8 @@ Quickly install OpenJDK on Mac, Windows, Linux.
    # Registry
    $VERSION = ("$env:JAVA_HOME" -Split "\\jdk-")[1]
    $MAJOR_VERSION = ($VERSION -Split "\.")[0] + "." + ($VERSION -Split "\.")[1]
-   reg add "HKLM\SOFTWARE\JavaSoft\Java Runtime Environment" /v CurrentVersion /t REG_SZ /d "$MAJOR_VERSION" /f
-   reg add "HKLM\SOFTWARE\JavaSoft\Java Runtime Environment\$MAJOR_VERSION" /v JavaHome /t REG_SZ /d "$env:JAVA_HOME" /f
+   reg add "HKLM\SOFTWARE\JavaSoft\JDK" /v CurrentVersion /t REG_SZ /d "$MAJOR_VERSION" /f
+   reg add "HKLM\SOFTWARE\JavaSoft\JDK\$MAJOR_VERSION" /v JavaHome /t REG_SZ /d "$env:JAVA_HOME" /f
 
    # Cleanup
    Remove-Item -Path "$env:USERPROFILE\Downloads\OpenJDK*.zip"
