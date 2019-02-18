@@ -8,6 +8,7 @@
     * [2.1 Image Printing](2.1-pixel-printing#image-printing)
     * [2.1 Advanced Pixel Printing](2.1-pixel-printing#advanced-printing)
     * [2.1 Raw Printing](2.1-raw-printing)
+    * [2.1 Printer Status](2.1-printer-status)
     * [2.1 File Communication](2.1-file-communication)
   * 2.0 Code Examples
     * [2.0 Getting Started](2.0-getting-started)
