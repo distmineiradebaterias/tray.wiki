@@ -28,38 +28,30 @@
  
    ![image](https://cloud.githubusercontent.com/assets/12505463/22176739/b2535e5e-dfde-11e6-8759-b38c671e8c55.png)
 
-1. If you want to continue to use the same private key:
+1.  If you do not need to change any of the information on the certificate from the previous year (e.g. Company Name), it is recommended to click the "Renew certificate" button at the top of the page. This is the easiest option, as only 1 file (digital-certificate.txt) needs to be replaced on the server.
 
-   * Make sure to check "I already have a public/private key pair that I want to use for signing." 
+      ![image](https://user-images.githubusercontent.com/12505463/53462309-64b5c580-3a11-11e9-8ebe-e733c5baa421.png)
 
-   * Then, paste the contents of your `public-key.txt` in the field.
+1. If you need to change any information, check "I don't have a key pair yet. Please generate one for me."
 
-   If you do not mind using a new private key:
+      ![image](https://cloud.githubusercontent.com/assets/12505463/22178497/f17ba772-e005-11e6-9212-151250ed9e5f.png)
 
-   * Check "I don't have a key pair yet. Please generate one for me."
+   * Fill out the required information, then hit **Submit request**
 
-   ![image](https://cloud.githubusercontent.com/assets/12505463/22178497/f17ba772-e005-11e6-9212-151250ed9e5f.png)
+      ![image](https://cloud.githubusercontent.com/assets/12505463/22178472/21705096-e005-11e6-862b-425e731a68ad.png)
 
-1. Fill out the required information, then hit **Submit request**
+   * After a few seconds a new field will appear at the bottom of the page.  Download the public key, private key, and certificate
 
-   ![image](https://cloud.githubusercontent.com/assets/12505463/22178472/21705096-e005-11e6-862b-425e731a68ad.png)
+      * **Note:** PKCS#12 format is required for .NET, while PEM format is required by most other environments
 
-1. After a few seconds a new field will appear at the bottom of the page.  Download the public key, private key, and certificate
-
-   * **Note:** PKCS#12 format is required for .NET, while PEM format is required by most other environments
-
-   ![image](https://user-images.githubusercontent.com/12505463/39555640-cec7468e-4e48-11e8-867b-c1daf2febede.png)
+      ![image](https://user-images.githubusercontent.com/12505463/39555640-cec7468e-4e48-11e8-867b-c1daf2febede.png)
 
 ### Replacing Keys
 
-* Use the `private-key.pem` and the `digital-certificate.txt` on your website in place of the old copies
+* Use the `private-key.pem` (if generated) and the `digital-certificate.txt` on your website in place of the old copies
 
    * The private key is generally located in a non-public directory, used by a [signing mechanism (2.0](2.0-signing-messages#supplying-the-signature) | [1.9)](1.9-signing-messages#signing-the-privileged-send-communication).  This is generally referenced in a file named `sign-message.php` or [similar](https://github.com/qzind/tray/tree/2.0/assets/signing).
 
    * The certificate is generally located in a public directory used by JavaScript on [initial connection (2.0](2.0-signing-messages#loading-the-intermediate-certificate) | [1.9)](1.9-signing-messages#supplying-qz-with-the-intermediate-trusted-certificate).  If it doesn't work properly after being replaced, you can force a reload of the cache by modifying the URL.  e.g. `http://foo/bar/digital-certificate.txt`**`?modify_url`**
 
    * The public key is not needed for signing and can be saved for next renewal time
-
-
-
-
