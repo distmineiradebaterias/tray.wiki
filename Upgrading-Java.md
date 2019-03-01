@@ -106,6 +106,14 @@ Learn the recommended way to install, remove, or upgrade Java
      tar zxvf jre-8u91-linux-x64.tar.gz
      ```
 
+   #### Install OpenJDK 11 
+
+      ```bash
+      sudo add-apt-repository ppa:openjdk-r/ppa \
+      && sudo apt-get update -q \
+      && sudo apt install -y openjdk-11-jdk
+      ```
+
 1. Verify the Java Version
 
    * On the command line
