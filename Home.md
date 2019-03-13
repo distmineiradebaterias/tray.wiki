@@ -10,6 +10,7 @@
     * [2.1 Raw Printing](2.1-raw-printing)
     * [2.1 Printer Status](2.1-printer-status)
     * [2.1 File Communication](2.1-file-communication)
+    * [2.1 Headless Operation](2.1-headless)
   * 2.0 Code Examples
     * [2.0 Getting Started](2.0-getting-started)
     * [2.0 Signing Messages](2.0-signing-messages)
