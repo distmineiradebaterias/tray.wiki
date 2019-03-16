@@ -72,7 +72,7 @@ For secure websockets support (HTTPS), QZ Tray generates a certificate for `loca
    #### Linux
    ```bash
    # Reinstall completely with specified hostname
-   sudo qz-tray-1.9.x.run -- -y "foo.bar"
+   sudo bash qz-tray-1.9.x.run -- -y "foo.bar"
    ```
 
    #### macOS
