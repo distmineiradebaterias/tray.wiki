@@ -14,11 +14,38 @@
   ```
 
 ### Contents
+* [Printer Details](printer-details)
 * [Basic Syntax](#basic-syntax)
 * Identify/Filter
  * [Printers](#printers)
  * [MAC Addresses](#mac-address-filtering)
  * [Scales](#scales)
+
+### Printer Details
+
+**Note:** The `sift.js` library is not needed for this.
+
+You can get various printer information (driver, densities, default printer, trays) for system attached printers
+
+```js
+qz.printers.details();
+```
+
+The result is returned as an array
+
+![image](https://user-images.githubusercontent.com/12505463/54492535-df019900-489d-11e9-893f-ae73cb1b1a08.png)
+
+#### Loop through your results
+
+```js
+function detailPrinters() {
+    qz.printers.details().then(function(data) {
+        for(var i = 0; i < data.length; i++) {
+            console.log(data[i].name + " " + data[i].driver + " " + data[i].density + " " + data[i].trays);
+        }
+    }).catch(function(e) { console.error(e); });
+}
+```
 
 ### Basic Syntax
 
@@ -33,7 +60,6 @@ Keep whatever matches the `option` criteria from the `data` object
  ```js
  sift.keep(data, { option });
  ```
-
 
 ### Printers
 
@@ -89,7 +115,7 @@ function detailPrinters() {
 
 #### MAC Address Filtering
 
-|Physical Adapter :moyai: |Virtual Adapter :space_invader:      |
+|Physical Adapter         |Virtual Adapter                      |
 |-------------------------|-------------------------------------|
 |`burnedIn: true`         |`burnedIn: false`                    |
 
