@@ -30,10 +30,7 @@ You can get various printer information (driver, densities, default printer, tra
 ```js
 qz.printers.details();
 ```
-
-The result is returned as an array
-
-![image](https://user-images.githubusercontent.com/12505463/54492535-df019900-489d-11e9-893f-ae73cb1b1a08.png)
+The result is returned as an object array
 
 #### Loop through your results
 
