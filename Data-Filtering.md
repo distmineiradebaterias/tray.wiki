@@ -17,9 +17,9 @@
 * [Printer Details](printer-details)
 * [Basic Syntax](#basic-syntax)
 * Identify/Filter
- * [Printers](#printers)
- * [MAC Addresses](#mac-address-filtering)
- * [Scales](#scales)
+   * [Printers](#printers)
+   * [MAC Addresses](#mac-address-filtering)
+   * [Scales](#scales)
 
 ### Printer Details
 
