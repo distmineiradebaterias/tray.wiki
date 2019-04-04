@@ -6,9 +6,9 @@
 
 The following guide is to help understand the techniques available for sending a specialized character encoding to a printer device which does not recognize UTF-8.  This is for [raw printing](what-is-raw-printing) only.
 
-| Language | Arabic | Chinese | French | German | Greek | Italian | Portuguese | Russian | Spanish | Vietnamese |
-|----------|--------|---------|--------|--------|-------|---------|------------|---------|---------|------------|
-| [ESCPOS](#escpos) | [Arabic](#escpos-arabic) | [Simplified](#escpos-simplified-chinese), [Traditional](#escpos-traditional-chinese) | [French](#escpos-western-european) | [German](#escpos-western-european) | [Greek](#escpos-greek) | [Italian](#escpos-western-european) | [Portuguese](#escpos-western-european) | [Russian](#escpos-russian) | [Spanish](#escpos-western-european) | [Vietnamese](#escpos-vietnamese) |
+| Language | French | Spanish | Italian | Portuguese | German | Greek | Vietnamese | Chinese | Arabic | Russian |
+|----------|--------|---------|---------|------------|--------|-------|------------|---------|--------|---------|
+| [ESCPOS](#escpos) | [French](#escpos-western-european) | [Spanish](#escpos-western-european) | [Italian](#escpos-western-european) | [Portuguese](#escpos-western-european) | [German](#escpos-western-european) | [Greek](#escpos-greek) | [Vietnamese](#escpos-vietnamese) | [Simplified](#escpos-simplified-chinese), [Traditional](#escpos-traditional-chinese) | [Arabic](#escpos-arabic) | [Russian](#escpos-russian) |
 
 
 ### Background
@@ -72,22 +72,6 @@ var data = [
 
    /* Sample Greek Text */
    'Ταχίστη αλώπηξ βαφής ψημένη γη, δρασκελίζει υπέρ νωθρού κυνός\n';
-];
-
-qz.print(config, data);
-```
-
-#### ESCPOS Russian
-
-```js
-var config = qz.configs.create("Printer Name", { encoding: 'Cp866' });
-
-var data = [
-   /* Toggle Cp866 in ESCPOS */
-   '\x1B' + '\x74' + '\x11',   // ESC t 17 = Cyrillic #2 (Cp866)
-
-   /* Sample Russian Text */
-   'Быстрая коричневая лиса прыгает через ленивую собаку.\n';
 ];
 
 qz.print(config, data);
@@ -168,4 +152,20 @@ var printData = [
 ];
 
 qz.print(config, printData);
+```
+
+#### ESCPOS Russian
+
+```js
+var config = qz.configs.create("Printer Name", { encoding: 'Cp866' });
+
+var data = [
+   /* Toggle Cp866 in ESCPOS */
+   '\x1B' + '\x74' + '\x11',   // ESC t 17 = Cyrillic #2 (Cp866)
+
+   /* Sample Russian Text */
+   'Быстрая коричневая лиса прыгает через ленивую собаку.\n';
+];
+
+qz.print(config, data);
 ```
