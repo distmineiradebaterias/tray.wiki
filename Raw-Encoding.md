@@ -97,7 +97,8 @@ qz.print(config, data);
 Since `2.0.6`
 
 ```js
-var config = qz.configs.create(printer, {encoding: 'TCVN-3-1'})
+var config = qz.configs.create(printer, {encoding: 'TCVN-3-1'});
+
 var data = [
    /* Toggle TCVN-3-1 in ESCPOS */
    '\x1B' +  '\x74' + '\x30',
