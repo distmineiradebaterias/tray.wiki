@@ -15,7 +15,7 @@ The following guide is to help understand the techniques available for sending a
 
 Character encoding, also known as a "codepage" or sometimes "character map" is a raw byte representation of a language's character set.  It's much like a custom font with the letters in (what would appear to be) incorrect places.
 
-Why would someone use a codepage instead of UTF-8?  Well, put simply, most people wouldn't if they had a choice however the thermal printing industry (as well as several others) still has good, reliable hardware in the wild that doesn't offer UTF-8 support.  Chances are if you've received a receipt from a restaurant, store or gas station, it was printed in a raw codepage for your language.  For the US, this is often `CP-1252`, or more formally called <a href="https://en.wikipedia.org/wiki/Windows-1252" target="_blank">Windows-1252</a>.
+Why would someone use a codepage instead of UTF-8?  Well, put simply, most people wouldn't if they had a choice however the thermal printing industry (as well as several others) still has good, reliable hardware in the wild that doesn't offer UTF-8 support.  Chances are if you've received a receipt from a restaurant, store or gas station, it was printed in a raw codepage for your language.  For the US, this is often `CP-1252`, or more formally called `Windows-1252`.
 
 Java 7 supports [about 130 encoding formats](https://docs.oracle.com/javase/7/docs/technotes/guides/intl/encoding.doc.html) which reside in `lib/rt.jar` and `lib/charsets.jar`.  Choosing the correct codepage is often dependent on strict requirements such as hardware limitations but each character set will have some history behind it which may help understand its usefulness to you or your company.
 
