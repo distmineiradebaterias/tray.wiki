@@ -57,8 +57,7 @@ There are several methods for making an application launch automatically on vari
 2. Run the following command through a Command Prompt window.  Administrative access is not required.
 
     ```cmd
-    reg.exe add HKCU\Software\Microsoft\Windows\CurrentVersion\Run\ /v "QZ Tray" /d "%programfiles%\QZ Tray\qz-
-    tray.exe" /f
+    reg.exe add HKCU\Software\Microsoft\Windows\CurrentVersion\Run\ /v "QZ Tray" /d "%programfiles%\QZ Tray\qz-tray.exe" /f
     ```
 
     * For [white-label](https://qz.io/wiki/white-labeling) customers, replace `QZ Tray` with the name of your application, e.g. `Acme Printing`, etc.
