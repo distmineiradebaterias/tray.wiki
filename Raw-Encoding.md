@@ -31,12 +31,13 @@ The following section is written for ESCPOS capable printers.  Due to hardware a
 Covers French, Spanish, Italian, Portuguese, German
 
 ```js
-var config = qz.configs.create("Printer name", { encoding: 'Cp1252' });   // Toggle CP1252 in Java 
+var config = qz.configs.create("Printer name", { encoding: 'Cp1252' });   // Toggle Cp1252 in Java 
 /* If 1252 does not work and you get strange characters, try 'Cp850'; The Epson TM-T20 programming guide, for example, claims to support Cp1252, but it actually supports Cp850*/
 
 var data = [
    /* Toggle WPC1252 in ESCPOS */
-   '\x1B' + '\x74' + '\x10',
+   '\x1B' + '\x74' + '\x10',   // ESC t 16 = Cp1252
+  // '\x1B' + '\x74' + '\x02',   // ESC t 2 = Cp850
 
    /* Sample French */
    'Voix ambiguë d\'un cœur qui, au zéphyr, préfère les jattes de kiwis\n',
@@ -67,7 +68,7 @@ var config = qz.configs.create("Printer Name", { encoding: 'Cp1253' });
 
 var data = [
    /* Toggle Cp1253 in ESCPOS */
-   '\x1B' + '\x74' + '\x0E',
+   '\x1B' + '\x74' + '\x0E',   // ESC t 14 = Greek (Cp1253)
 
    /* Sample Greek Text */
    'Ταχίστη αλώπηξ βαφής ψημένη γη, δρασκελίζει υπέρ νωθρού κυνός\n';
@@ -83,7 +84,7 @@ var config = qz.configs.create("Printer Name", { encoding: 'Cp866' });
 
 var data = [
    /* Toggle Cp866 in ESCPOS */
-   '\x1B' + '\x74' + '\x0E',   // ESC t 17
+   '\x1B' + '\x74' + '\x11',   // ESC t 17 = Cyrillic #2 (Cp866)
 
    /* Sample Russian Text */
    'Быстрая коричневая лиса прыгает через ленивую собаку.\n';
@@ -98,7 +99,8 @@ Since `2.0.6`
 ```js
 var config = qz.configs.create(printer, {encoding: 'TCVN-3-1'})
 var data = [
-   '\x1B' +  '\x74' + '\x30' + // TOGGLE TCVN-3-1
+   /* Toggle TCVN-3-1 in ESCPOS */
+   '\x1B' +  '\x74' + '\x30',
 
    /* Sample Vietnamese */
    'Tiếng Việt, còn gọi tiếng Việt Nam hay Việt ngữ, là ngôn ngữ của người Việt (người Kinh) và là ngôn ngữ chính thức tại Việt Nam.\n'
@@ -115,7 +117,7 @@ var config = qz.configs.create("Printer Name", {encoding: 'GB2312'});  // *Epson
                                             // {encoding: 'GBK'});     // Fuken POS90 ships with GB18030, but 'GBK' is required
 
 var printData = [
-   '\x1B' + '\x40',  //init command - necessary for proper byte interpretation
+   '\x1B' + '\x40',  // ESC @ - init command, necessary for proper byte interpretation
    '这句话是简体中文',
    '\x0A' + '\x0A' + '\x0A' + '\x0A' + '\x0A' + '\x0A' + '\x0A',
    '\x0A' + '\x0A' + '\x0A' + '\x0A' + '\x0A' + '\x0A' + '\x0A',
@@ -135,7 +137,7 @@ var config = qz.configs.create("Printer Name", {encoding: 'Big5'});  // *Epson T
                                             // {encoding: 'GBK'});   // Fuken POS90 ships with GB18030, but 'GBK' is required
 
 var printData = [
-   '\x1B' + '\x40',   //init command - necessary for proper byte interpretation
+   '\x1B' + '\x40',   // ESC @ - init command, necessary for proper byte interpretation
    '艾德蒙 AOC E2450SWH 23.6吋\n',
    ' LED液晶寬螢幕特價$ 19900',
    '\x0A' + '\x0A' + '\x0A' + '\x0A' + '\x0A' + '\x0A' + '\x0A',
@@ -158,7 +160,7 @@ For the Epson printer to recognize IBM864, we had to use a [utility to change se
 var config = qz.configs.create("Printer Name", { encoding: "IBM864" });  // Toggle IBM864 in Java 
 
 var printData = [
-   '\x1B' + '\x40',   //init command - necessary for proper byte interpretation
+   '\x1B' + '\x40',   // ESC @ - init command, necessary for proper byte interpretation
    '\x1B' + '\x74' + '\x25', // Setup "codepage 37", which is Epson's IBM864
    'لكن لا بد أن أوضح لك أن كل هذه الأفكار', '\n', // UTF-8 RTL text
    '\x1B' + '\x69'          // cut paper
