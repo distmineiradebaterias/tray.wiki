@@ -46,15 +46,18 @@ Learn the recommended way to install, remove, or upgrade Java
    * Open a terminal (found in Applications > Utilities) and type the following commands:
 
      ```bash
-     sudo rm -fr /Library/Internet\ Plug-Ins/JavaAppletPlugin.plugin 
-     sudo rm -fr /Library/PreferencePanes/JavaControlPanel.prefpane
+     sudo rm -fr /Library/Internet\ Plug-Ins/JavaAppletPlugin.plugin \
+     sudo rm -fr /Library/PreferencePanes/JavaControlPanel.prefpane \
 
-     # **Additional directories to purge to uninstall JDK**
-     sudo rm -rf /Library/Java/JavaVirtualMachines/jdk<version>.jdk
-     sudo rm -rf /Library/LaunchAgents/com.oracle.java.Java-Updater.plist
-     sudo rm -rf /Library/PrivilegedHelperTools/com.oracle.java.JavaUpdateHelper
-     sudo rm -rf /Library/LaunchDaemons/com.oracle.java.Helper-Tool.plist
+     # **Additional directories to purge to uninstall JDK** \
+     sudo rm -rf /Library/LaunchAgents/com.oracle.java.Java-Updater.plist \
+     sudo rm -rf /Library/PrivilegedHelperTools/com.oracle.java.JavaUpdateHelper \
+     sudo rm -rf /Library/LaunchDaemons/com.oracle.java.Helper-Tool.plist \
      sudo rm -rf /Library/Preferences/com.oracle.java.Helper-Tool.plist
+
+     # Change for jdk version
+     # AdoptOpenJDK is found in /Library/Java/JavaVirtualMachines/adoptopenjdk
+     sudo rm -rf /Library/Java/JavaVirtualMachines/jdk<version>.jdk
      ```
 
 1. Download the Java [offline installer here](https://java.com/en/download/manual.jsp)
