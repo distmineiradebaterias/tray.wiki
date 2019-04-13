@@ -115,6 +115,15 @@ Learn the recommended way to install, remove, or upgrade Java
       && sudo apt install -y openjdk-11-jdk
       ```
 
+   #### Install AdoptOpenJDK
+
+   * Follow the [steps here to add a PPA](https://github.com/rpardini/adoptopenjdk-deb-installer#for-ubuntu)
+   * Switch using `sudo update-alternatives --config java`
+
+
+
+
+
 1. Verify the Java Version
 
    * On the command line
