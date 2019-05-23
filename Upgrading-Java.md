@@ -73,12 +73,8 @@ Because of this change, we have switched all development and testing to [AdoptOp
    * Open up a terminal and type `java -version`.  This will first return the JDK version on the system.  If JDK is not installed, it will return the JRE version. Whatever version is displayed from this command is the version of Java that QZ Tray will use.
 ![image](https://user-images.githubusercontent.com/12505463/58216803-f3af4280-7ccd-11e9-8fd4-066b7bb4c18f.png)
 
-1. Test QZ Tray
-   * If there is no desktop shortcut, start QZ Tray by going to Applications > QZ Tray
-   * Test functionality by [visiting our demo page](https://demo.qz.io/).  Note that this page only works with 2.0 or higher.
-
 1. Launch QZ Tray
- * If there is no desktop shortcut, go to Applications > QZ Tray
+ * If there is no desktop shortcut, start QZ Tray by going to Applications > QZ Tray
 
 ### Linux
 
