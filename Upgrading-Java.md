@@ -19,7 +19,7 @@ Because of this change, we have switched all development and testing to [AdoptOp
 
 ### Windows
 
-1. Make sure QZ Tray and other Java dependent software are closed out of
+1. Make sure QZ Tray and other Java dependent software are closed
    * The easiest way to close out of QZ Tray is to go to the System Tray > QZ Tray > Exit
    * Check Windows Task Manager for other Java programs
 
@@ -86,7 +86,7 @@ AdoptOpenJDK has a PPA for Debian, Rhel, and OpenSUSE flavors of Linux. Below ar
 
 Alternatively, you may download and install AdoptOpenJDK11 [directly from AdoptOpenJDK.net](https://adoptopenjdk.net/releases.html)
 
-1. Make sure QZ Tray and other Java dependent software are closed out of
+1. Make sure QZ Tray and other Java dependent software are closed
    * The easiest way to close out of QZ Tray is to go to the System Tray > QZ Tray > Exit
 
 1. Add AdoptOpenJDK's PPA and install AdoptOpenJDK11
