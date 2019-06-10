@@ -1,9 +1,5 @@
 * [FAQ](faq)
 * 2.1 Code Examples
-   * [Getting Started](2.0-getting-started)
-   * [Using QZ Tray](using-qz-tray)
-   * [Signing Messages](2.0-signing-messages)
-   * [API Overrides](api-overrides)
    * Pixel Printing
       * [Pixel Printing](2.1-pixel-printing)
       * [HTML Printing](2.1-pixel-printing#html-printing)
@@ -23,6 +19,10 @@
       * [HID Communication](2.0-hid-communication)
       * [Serial Communication](2.0-serial-communication)
    * [Data Filtering](data-filtering)
+   * [Getting Started](2.0-getting-started)
+   * [Using QZ Tray](using-qz-tray)
+   * [Signing Messages](2.0-signing-messages)
+   * [API Overrides](api-overrides)
 * 2.0 Code Examples
     * [2.0 Getting Started](2.0-getting-started)
     * [2.0 Signing Messages](2.0-signing-messages)
