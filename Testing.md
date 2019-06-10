@@ -3,12 +3,17 @@
    * [2.1 Getting Started](2.0-getting-started)
    * [2.1 Signing Messages](2.0-signing-messages)
    * 2.1 Pixel Printing
+      * [2.1 Pixel Printing](2.1-pixel-printing)
       * [2.1 HTML Printing](2.1-pixel-printing#html-printing)
       * [2.1 PDF Printing](2.1-pixel-printing#pdf-printing)
       * [2.1 Image Printing](2.1-pixel-printing#image-printing)
       * [2.1 Advanced Pixel Printing](2.1-pixel-printing#advanced-printing)
    * 2.1 Raw Printing
       * [Raw Printing](2.1-raw-printing)
+      * [ZPL](2.1-raw-printing#zpl)
+      * [EPL](2.1-raw-printing#epl)
+      * [ESC/POS](2.1-raw-printing#escpos)
+      * [DPL](2.1-raw-printing#dpl)
       * [Raw Encoding](raw-encoding)
    * 2.1 Features
       * [Printer Status](2.1-printer-status)
@@ -44,7 +49,6 @@
 * Compiling
     * [Install Dependencies](install-dependencies)
     * [Compile (QZ Tray)](compiling)
-    * [1.8 Compile (QZ Print)](1.8-compile)
 * Archive
    * 1.9 Code Examples
       * [1.9 Getting Started](1.9-getting-started)
