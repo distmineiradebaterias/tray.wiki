@@ -1,14 +1,15 @@
 * [FAQ](faq)
 * 2.1 Code Examples
    * [Getting Started](2.0-getting-started)
+   * [Using QZ Tray](using-qz-tray)
    * [Signing Messages](2.0-signing-messages)
    * [API Overrides](api-overrides)
    * Pixel Printing
-      * [2.1 Pixel Printing](2.1-pixel-printing)
-      * [2.1 HTML Printing](2.1-pixel-printing#html-printing)
-      * [2.1 PDF Printing](2.1-pixel-printing#pdf-printing)
-      * [2.1 Image Printing](2.1-pixel-printing#image-printing)
-      * [2.1 Advanced Pixel Printing](2.1-pixel-printing#advanced-printing)
+      * [Pixel Printing](2.1-pixel-printing)
+      * [HTML Printing](2.1-pixel-printing#html-printing)
+      * [PDF Printing](2.1-pixel-printing#pdf-printing)
+      * [Image Printing](2.1-pixel-printing#image-printing)
+      * [Advanced Pixel Printing](2.1-pixel-printing#advanced-printing)
    * Raw Printing
       * [Raw Printing](2.1-raw-printing)
       * [Raw Encoding](raw-encoding)
