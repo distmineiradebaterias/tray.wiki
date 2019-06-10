@@ -40,6 +40,7 @@
      * [Generate Certificate](generate-certificate)
      * [Certificate Renewal](certificate-renewal)
      * [White Labeling](white-labeling)
+     * [Signing Messages](2.0-signing-messages)
 * [Printer Emulators](printer-emulators)
 * Deployment Options
    * [Print Server Deployment](print-server)
@@ -52,20 +53,3 @@
 * Compiling
     * [Install Dependencies](install-dependencies)
     * [Compile (QZ Tray)](compiling)
-* Archive
-   * 1.9 Code Examples
-      * [1.9 Getting Started](1.9-getting-started)
-      * [1.9 Signing Messages](1.9-signing-messages)
-      * [1.9 QuickStart](1.9-quickstart)
-      * [1.9 HTML Printing](1.9-postscript-printing#html-printing)
-      * [1.9 PDF Printing](1.9-postscript-printing#pdf-printing)
-      * [1.9 Image Printing](1.9-postscript-printing#image-printing)
-      * [1.9 PostScript Printing](1.9-postscript-printing)
-      * [1.9 Raw Printing](1.9-raw-printing)
-      * [1.9 Serial Communication](1.9-serial-communication)
-      * [1.9 QZ-Print vs QZ-Tray](1.9-QZ-Print-vs-QZ-Tray)
-      * [1.9 Removing Applet Fallback](1.9-removing-applet-fallback)
-      * [1.9 Getting Started](1.9-getting-started)
-   * [1.8 QuickStart](1.8-quickstart)
-   * [1.8 Compile (QZ Print)](1.8-compile)
-   * [1.8 Import Certificate](1.8-import-certificate)
