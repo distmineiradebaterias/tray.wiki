@@ -42,6 +42,7 @@
 * [Printer Emulators](printer-emulators)
 * [Print Server Deployment](print-server)
 * [Unattended Deployment](deployment)
+* [API Overrides](api-overrides)
 * Configure Raw Printer
     * [Windows](setting-up-a-raw-printer-in-windows)
     * [Ubuntu Linux](setting-up-a-raw-printer-in-ubuntu-linux)
