@@ -7,7 +7,8 @@
       * [2.1 PDF Printing](2.1-pixel-printing#pdf-printing)
       * [2.1 Image Printing](2.1-pixel-printing#image-printing)
       * [2.1 Advanced Pixel Printing](2.1-pixel-printing#advanced-printing)
-   * test
+   * 2.1 Raw Printing
+      * [2.1 Raw Printing](2.1-raw-printing)
       * [Raw Encoding](raw-encoding)
    * 2.1 Features
       * [2.1 Printer Status](2.1-printer-status)
