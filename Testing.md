@@ -8,13 +8,13 @@
       * [2.1 Image Printing](2.1-pixel-printing#image-printing)
       * [2.1 Advanced Pixel Printing](2.1-pixel-printing#advanced-printing)
    * 2.1 Raw Printing
-      * [2.1 Raw Printing](2.1-raw-printing)
+      * [Raw Printing](2.1-raw-printing)
       * [Raw Encoding](raw-encoding)
    * 2.1 Features
-      * [2.1 Printer Status](2.1-printer-status)
-      * [2.1 File Communication](2.1-file-communication)
-      * [2.1 Headless Operation](2.1-headless-deployment)
-      * [2.1 Data Filtering](data-filtering)
+      * [Printer Status](2.1-printer-status)
+      * [File Communication](2.1-file-communication)
+      * [Headless Operation](2.1-headless-deployment)
+      * [Data Filtering](data-filtering)
       * [HID Communication](2.0-hid-communication)
       * [Serial Communication](2.0-serial-communication)
 * 2.0 Code Examples
@@ -58,6 +58,7 @@
       * [1.9 Serial Communication](1.9-serial-communication)
       * [1.9 QZ-Print vs QZ-Tray](1.9-QZ-Print-vs-QZ-Tray)
       * [1.9 Removing Applet Fallback](1.9-removing-applet-fallback)
-   * [1.9 Getting Started](1.9-getting-started)
+      * [1.9 Getting Started](1.9-getting-started)
    * [1.8 QuickStart](1.8-quickstart)
+   * [1.8 Compile (QZ Print)](1.8-compile)
    * [1.8 Import Certificate](1.8-import-certificate)
