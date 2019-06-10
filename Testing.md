@@ -1,26 +1,27 @@
 * [FAQ](faq)
 * 2.1 Code Examples
-   * [2.1 Getting Started](2.0-getting-started)
-   * [2.1 Signing Messages](2.0-signing-messages)
-   * 2.1 Pixel Printing
+   * [Getting Started](2.0-getting-started)
+   * [Signing Messages](2.0-signing-messages)
+   * [API Overrides](api-overrides)
+   * Pixel Printing
       * [2.1 Pixel Printing](2.1-pixel-printing)
       * [2.1 HTML Printing](2.1-pixel-printing#html-printing)
       * [2.1 PDF Printing](2.1-pixel-printing#pdf-printing)
       * [2.1 Image Printing](2.1-pixel-printing#image-printing)
       * [2.1 Advanced Pixel Printing](2.1-pixel-printing#advanced-printing)
-   * 2.1 Raw Printing
+   * Raw Printing
       * [Raw Printing](2.1-raw-printing)
       * [Raw Encoding](raw-encoding)
       * [ZPL](2.1-raw-printing#zpl)
       * [EPL](2.1-raw-printing#epl)
       * [ESC/POS](2.1-raw-printing#escpos)
       * [DPL](2.1-raw-printing#dpl)
-   * 2.1 Features
+   * Communication
       * [Printer Status](2.1-printer-status)
       * [File Communication](2.1-file-communication)
-      * [Data Filtering](data-filtering)
-   * [HID Communication](2.0-hid-communication)
-   * [Serial Communication](2.0-serial-communication)
+      * [HID Communication](2.0-hid-communication)
+      * [Serial Communication](2.0-serial-communication)
+   * [Data Filtering](data-filtering)
 * 2.0 Code Examples
     * [2.0 Getting Started](2.0-getting-started)
     * [2.0 Signing Messages](2.0-signing-messages)
@@ -39,10 +40,10 @@
      * [Certificate Renewal](certificate-renewal)
      * [White Labeling](white-labeling)
 * [Printer Emulators](printer-emulators)
-* [Print Server Deployment](print-server)
-* [Headless Operation](headless-deployment)
-* [Unattended Deployment](deployment)
-* [API Overrides](api-overrides)
+* Deployment Options
+   * [Print Server Deployment](print-server)
+   * [Headless Operation](headless-deployment)
+   * [Unattended Deployment](deployment)
 * Configure Raw Printer
     * [Windows](setting-up-a-raw-printer-in-windows)
     * [Ubuntu Linux](setting-up-a-raw-printer-in-ubuntu-linux)
