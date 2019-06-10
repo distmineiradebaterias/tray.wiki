@@ -10,18 +10,17 @@
       * [2.1 Advanced Pixel Printing](2.1-pixel-printing#advanced-printing)
    * 2.1 Raw Printing
       * [Raw Printing](2.1-raw-printing)
+      * [Raw Encoding](raw-encoding)
       * [ZPL](2.1-raw-printing#zpl)
       * [EPL](2.1-raw-printing#epl)
       * [ESC/POS](2.1-raw-printing#escpos)
       * [DPL](2.1-raw-printing#dpl)
-      * [Raw Encoding](raw-encoding)
    * 2.1 Features
       * [Printer Status](2.1-printer-status)
       * [File Communication](2.1-file-communication)
-      * [Headless Operation](2.1-headless-deployment)
       * [Data Filtering](data-filtering)
-      * [HID Communication](2.0-hid-communication)
-      * [Serial Communication](2.0-serial-communication)
+   * [HID Communication](2.0-hid-communication)
+   * [Serial Communication](2.0-serial-communication)
 * 2.0 Code Examples
     * [2.0 Getting Started](2.0-getting-started)
     * [2.0 Signing Messages](2.0-signing-messages)
@@ -41,6 +40,7 @@
      * [White Labeling](white-labeling)
 * [Printer Emulators](printer-emulators)
 * [Print Server Deployment](print-server)
+* [Headless Operation](headless-deployment)
 * [Unattended Deployment](deployment)
 * [API Overrides](api-overrides)
 * Configure Raw Printer
