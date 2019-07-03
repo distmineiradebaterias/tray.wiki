@@ -9,6 +9,7 @@ The following guide is to help understand the techniques available for sending a
 | Language | French | Spanish | Italian | Portuguese | German | Greek | Vietnamese | Chinese | Arabic | Russian |
 |----------|--------|---------|---------|------------|--------|-------|------------|---------|--------|---------|
 | [ESCPOS](#escpos) | [French](#escpos-western-european) | [Spanish](#escpos-western-european) | [Italian](#escpos-western-european) | [Portuguese](#escpos-western-european) | [German](#escpos-western-european) | [Greek](#escpos-greek) | [Vietnamese](#escpos-vietnamese) | [Simplified](#escpos-simplified-chinese), [Traditional](#escpos-traditional-chinese) | [Arabic](#escpos-arabic) | [Russian](#escpos-russian) |
+| ZPL    |     |         |         |            |        |       |            | [Simplified](#zpl-simplified-chinese)         |        |         |
 
 
 ### Background
@@ -169,4 +170,31 @@ var data = [
 ];
 
 qz.print(config, data);
+```
+
+
+#### ZPL Simplified Chinese
+Pre-requisites:
+* Zebra Printers using Unicode compatible x.14 firmware (or later) and the 64MB Flash Memory Option
+* A Unicode compatible font set for printing Simplified Chinese characters is installed
+
+This example uses the Andale font set (P/N 56080-001)
+```js
+var config = qz.configs.create("PrinterName");
+
+var data = [
+   '^XA\n',
+   '^SEE:GB.DAT^CI28^FH_\n', //^SE = set the encoding table & location; ^CI28 = change encoding to UTF-8
+   '^CW1,E:ANMDS.TTF\n',     //^CW = set the font identifier & location (Andale font)
+   '^FO50,50\n',
+   '^A1,50,50\n'
+   '^FD Chinese Andale 盒呆艾丙^FS\n',
+   '^FO50,200\n',
+   '^A1,50,50\n',
+   '^FD Zebra 盒呆艾丙^FS\n',
+   '^XZ\n'
+];
+
+qz.print(config, data);
+}
 ```
