@@ -23,18 +23,6 @@
     * [2.0 HID Communication](2.0-hid-communication)
     * [2.0 USB Communication](2.0-usb-communication)
     * [2.0 API Overrides](2.0-api-overrides)
-  * 1.9 Code Examples
-    * [1.9 Getting Started](1.9-getting-started)
-    * [1.9 Signing Messages](1.9-signing-messages)
-    * [1.9 QuickStart](1.9-quickstart)
-    * [1.9 HTML Printing](1.9-postscript-printing#html-printing)
-    * [1.9 PDF Printing](1.9-postscript-printing#pdf-printing)
-    * [1.9 Image Printing](1.9-postscript-printing#image-printing)
-    * [1.9 PostScript Printing](1.9-postscript-printing)
-    * [1.9 Raw Printing](1.9-raw-printing)
-    * [1.9 Serial Communication](1.9-serial-communication)
-    * [1.9 QZ-Print vs QZ-Tray](1.9-QZ-Print-vs-QZ-Tray)
-    * [1.9 Removing Applet Fallback](1.9-removing-applet-fallback)
   * [Using QZ Tray](using-qz-tray)
   * [Generate Certificate](generate-certificate)
   * [Certificate Renewal](certificate-renewal)
@@ -42,10 +30,6 @@
   * [Printer Emulators](printer-emulators)
   * [Print Server Deployment](print-server)
   * [Unattended Deployment](deployment)
-* QZ Print
-  * [1.9 Getting Started](1.9-getting-started)
-  * [1.8 QuickStart](1.8-quickstart)
-  * [1.8 Import Certificate](1.8-import-certificate)
 * Configure Raw Printer
   * [Windows](setting-up-a-raw-printer-in-windows)
   * [Ubuntu Linux](setting-up-a-raw-printer-in-ubuntu-linux)
@@ -53,4 +37,3 @@
 * Compiling
   * [Install Dependencies](install-dependencies)
   * [Compile (QZ Tray)](compiling)
-  * [1.8 Compile (QZ Print)](1.8-compile)
