@@ -160,7 +160,7 @@ Sometimes a message `java.lang.UnsupportedOperationException: Cannot parse (FILE
 
  1. **32-bit vs. 64-bit:** Some 64-bit workstations have both 32-bit and 64-bit Java versions installed.  If both are needed, make sure both are upgraded, otherwise, removing the 32-bit version is advised to assist with the troubleshooting process.
 
- 1. **Insufficient Java Version** `"A Java Exception has occurred"` may appear if attempting to launch against an outdated Java version.  For a list of minimum Java requirements see [Java Versions](#java-versions).
+ 1. **Insufficient Java Version** `"A Java Exception has occurred"` may appear if attempting to launch against an outdated Java version.  For a list of minimum Java requirements see [Java Versions](#java-versions).  May also be reported as `Could not find the main class qz.ws.PrintSocketServer. Program will exit.`
 
  1. **Disk Corrupted:** Always try `fsck` (Linux), `Disk Utility` (MacOS) or `chkdsk` (Windows).  Physical drives can show strange symptoms when they are beginning to fail however SSDs hard drives are susceptible to a condition called "worn bits" or more properly "SSD Endurance" which is responsible for re-using NAND flash memory.  This process should be self-healing but on occasion can cause issues with certain drive firmwares.  Make sure to scan your disk for health when encountering launch issues.
 
