@@ -34,10 +34,10 @@ To install files on a Zebra printer, the [Zebra Setup Utilities](https://www.zeb
 5. From the list of actions, select Send File. When selected, the Command Description updates and a text box with a browse button (...) displays.
 
 6. Select the browse button (...) to navigate to the location of the Andale font pack. Select the Encoding file (.ZSE) to send and select the Open button to populate the path in the text box.
-    * GB.ZSE for Simplified Chinese
-    * BIG5.ZSE for Traditional Chinese
-    * JIS.ZSE for Japanese
-    * UHANGUL.ZSE for Korean
+    - GB.ZSE for Simplified Chinese
+    - BIG5.ZSE for Traditional Chinese
+    - JIS.ZSE for Japanese
+    - UHANGUL.ZSE for Korean
 
 7. Select the Send button to send the file to the printer.
 
