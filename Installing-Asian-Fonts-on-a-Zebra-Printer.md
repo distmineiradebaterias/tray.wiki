@@ -34,10 +34,10 @@ To install files on a Zebra printer, the [Zebra Setup Utilities](https://www.zeb
 5. From the list of actions, select Send File. When selected, the Command Description updates and a text box with a browse button (...) displays.
 
 6. Select the browse button (...) to navigate to the location of the Andale font pack. Select the Encoding file (.ZSE) to send and select the Open button to populate the path in the text box.
-    - GB.ZSE for Simplified Chinese
-    - BIG5.ZSE for Traditional Chinese
-    - JIS.ZSE for Japanese
-    - UHANGUL.ZSE for Korean
+    * GB.ZSE for Simplified Chinese
+    * BIG5.ZSE for Traditional Chinese
+    * JIS.ZSE for Japanese
+    * UHANGUL.ZSE for Korean <br>
 
 7. Select the Send button to send the file to the printer.
 
@@ -45,14 +45,14 @@ To install files on a Zebra printer, the [Zebra Setup Utilities](https://www.zeb
     * Andale_simplified.ZPL for Simplified Chinese
     * Andale_traditional.ZPL for Traditional Chinese
     * Andale_japanese.ZPL for Japanese
-    * Andale_korean.ZPL for Korean
+    * Andale_korean.ZPL for Korean <br>
 
 
 9. Install the Andale .TTF font file on the PC.
     * ANMDS.TTF for Simplified Chinese
     * ANMDT.TTF for Traditional Chinese
     * ANMDJ.TTF for Japanese
-    * ANMDK.TTF for Korean
+    * ANMDK.TTF for Korean <br>
 
 
 10. Verify the files were sent to the printer correctly by opening direct communication with the printer and sending the following ZPL command string to return the entire E: Flash memory contents: `^XA^HWE:*.*^XZ`
