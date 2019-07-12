@@ -176,7 +176,7 @@ qz.print(config, data);
 #### ZPL Simplified Chinese
 Requirements:
 * Zebra Printers using Unicode compatible x.14 firmware (or later) and the 64MB Flash Memory Option
-* A Unicode compatible font set for printing Simplified Chinese characters is installed - for more information on installing fonts on a Zebra printer, refer to [Installing Asian Fonts on a Zebra Printer](https://qz.io/wiki/Installing-Asian-Fonts-on-a-Zebra-Printer)
+* A Unicode compatible font set for printing Simplified Chinese characters is installed - for more information on installing fonts on a Zebra printer, refer to [Installing Fonts on a Zebra Printer](https://qz.io/wiki/Installing-Fonts-on-a-Zebra-Printer)
     * This example uses the Andale Simplified Chinese font set (P/N 56080-001)
 > **Note:** The printer will not permanently store the Font Assignment command (^CW) or Encoding table command (^SE) -- if the printer powers off, these settings are lost. Send both of these commands at the beginning of every format or you can use an Autoexec file, which automatically sends these settings when the printer is powered on: ``^XA^DFE:AUTOEXEC.ZPL^CW1,E:ANMDS.TTF^SEE:GB.DAT^XZ``
 
