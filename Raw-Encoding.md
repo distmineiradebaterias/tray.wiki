@@ -9,7 +9,7 @@ The following guide is to help understand the techniques available for sending a
 | Language | French | Spanish | Italian | Portuguese | German | Greek | Vietnamese | Chinese | Arabic | Russian |
 |----------|--------|---------|---------|------------|--------|-------|------------|---------|--------|---------|
 | [ESCPOS](#escpos) | [French](#escpos-western-european) | [Spanish](#escpos-western-european) | [Italian](#escpos-western-european) | [Portuguese](#escpos-western-european) | [German](#escpos-western-european) | [Greek](#escpos-greek) | [Vietnamese](#escpos-vietnamese) | [Simplified](#escpos-simplified-chinese), [Traditional](#escpos-traditional-chinese) | [Arabic](#escpos-arabic) | [Russian](#escpos-russian) |
-| ZPL    |     |         |         |            |        |       |            | [Simplified](#zpl-simplified-chinese)         |        |         |
+| [ZPL](#zpl)    |     |         |         |            |        |       |            | [Simplified](#zpl-simplified-chinese)         |        |         |
 
 
 ### Background
@@ -171,7 +171,7 @@ var data = [
 
 qz.print(config, data);
 ```
-
+### ZPL
 
 #### ZPL Simplified Chinese
 Requirements:
