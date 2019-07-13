@@ -185,7 +185,7 @@ var config = qz.configs.create("PrinterName");
 
 var data = [
    '^XA\n',
-   '^SEE:GB.DAT^CI28^FH_\n', //^SE = set the encoding table & location; ^CI28 = change encoding to UTF-8
+   '^SEE:GB.DAT^CI28\n', //^SE = set the encoding table & location; ^CI28 = change encoding to UTF-8
    '^CW1,E:ANMDS.TTF\n',     //^CW = set the font identifier & location (Andale font)
    '^FO50,50\n',
    '^A1,50,50\n'
