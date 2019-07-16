@@ -11,6 +11,10 @@ Because of this change, we have switched all development and testing to [AdoptOp
 
 * AdoptOpenJDK 11 64-bit with the Hotspot JVM is our recommended version of Java for all platforms.
 
+### Requirements
+
+* Requires using QZ Tray 2.0.10 or newer
+
 ### Steps
 
 1. [Windows](#windows)
@@ -30,9 +34,7 @@ Because of this change, we have switched all development and testing to [AdoptOp
 1. Download AdoptOpenJDK 11 64-bit (HotSpot JVM) [from adoptopenjdk.net](https://adoptopenjdk.net/?variant=openjdk11&jvmVariant=hotspot)
 
 1. Run the installer (e.g. `OpenJDK11U-jre_x64_windows_hotspot_11.0.3_7.msi`)
-   * When asked to select features, you will need to select the Javasoft (Oracle) registry keys for using any version prior to QZ Tray 2.0.10 
-
-      ![image](https://user-images.githubusercontent.com/12505463/58216302-1fc9c400-7ccc-11e9-97ae-3c6c09c34e04.png)
+   * When asked to select features, take defaults
 
 1. Verify the Java version
    * Open a `cmd` prompt and type `java -version`
