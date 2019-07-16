@@ -13,7 +13,7 @@ Because of this change, we have switched all development and testing to [AdoptOp
 
 ### Requirements
 
-* Requires using QZ Tray 2.0.10 or newer
+* QZ Tray 2.0.10 or newer
 
 ### Steps
 
