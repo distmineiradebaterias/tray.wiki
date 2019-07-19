@@ -45,7 +45,7 @@
 * [Printer Emulators](printer-emulators)
 * Deployment Options
    * [Print Server Deployment](print-server)
-   * [Headless Operation](headless-deployment)
+   * [Headless Operation](2.1-headless-deployment)
    * [Unattended Deployment](deployment)
 * Configure Raw Printer
     * [Windows](setting-up-a-raw-printer-in-windows)
