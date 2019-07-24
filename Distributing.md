@@ -49,6 +49,11 @@ Sign the `.exe` using DigiCert EV cert on Windows.  Note, if you're on a High DP
    > **Subject:** Your Mac software was notarized.<br>
    > **Body:** The Mac software that you uploaded (bundle identifier `io.qz.qz-tray`) was successfully notarized.
 
+* Finally, staple the installer:
+   ```bash
+   xcrun stapler staple out/dist/qz-tray-2.x.x.pkg
+   ```
+
 # Publish
 * Upload builds to https://github.com/qzind/tray/releases/new
    * Tag: `v2.x.x` (remember the `v`)
