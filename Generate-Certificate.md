@@ -7,7 +7,7 @@
 
 ### Steps
 
-If you have purchased Premium Support, you can follow the steps below to generate an Intermediate Certificate and a public/private key pair to suppress dialogue warnings.
+If you have purchased Premium Support, you can follow the steps below to generate a Certificate and Private Key pair to suppress dialogue warnings.  For renewals, please see [certificate renewal](certificate-renewal) steps instead.
 
 ![image](https://cloud.githubusercontent.com/assets/12505463/22177749/b47a3de2-dff2-11e6-8fe6-4d27a262dff3.png)
 
