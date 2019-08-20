@@ -3,7 +3,7 @@
 
 ### Objective
 * Generate a public certificate and a public/private key pair for signing messages.
-* ⚠️ **Note:** For renewals, please see [[certificate renewal]] steps instead.
+* ⚠️ **Note:** For renewals, please see [certificate renewal](certificate-renewal) steps instead.
 
 ### Steps
 
