@@ -41,7 +41,7 @@ If you have purchased Premium Support, you can follow the steps below to generat
 
    * **Private Key:** `private-key.pem` PKCS#8, `private-key.pfx` PKCS#12; needed for signing messages. This allows silent printing.
    * **Public Key:** `public-key.txt` x509; Not needed for printing, but is used to request new certificates.
-   * **Intermediate Certificate (Trusted Certificate):** `digital-certificate.txt` Used on page load for silent printing.
+   * **Digital Certificate (Trusted Certificate):** `digital-certificate.txt` Used on page load for silent printing.
 
    ### Important
 
