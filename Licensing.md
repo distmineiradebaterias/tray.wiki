@@ -7,7 +7,7 @@ Revision 1.0, September 2019
 - The exact license text of "QZ Tray" and its components is available here: [LICENSE.txt](https://raw.githubusercontent.com/qzind/tray/2.1/LICENSE.txt)
 
 ### Premium License
-- "QZ Tray" ships with a code restriction that encourages a premium support purchase.  This premium license (in the form of an electronic certificate) is available for purchase at https://buy.qz.io.
+- "QZ Tray" binaries provided for download by https://qz.io ship with a code restriction that encourages a premium support purchase.  This premium license (in the form of an electronic certificate) is available for purchase at https://buy.qz.io.
 
 ### Terms Of Use
 
