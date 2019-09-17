@@ -18,5 +18,5 @@ Revision [1.0](https://github.com/qzind/tray/wiki/Licensing/_history), September
 ## Support
 
 "QZ Tray" is supported through two options:
-* Community Support - Free, public, best effort basis: qz-print@googlegroups.com
+* Community Support - Free, public, best effort basis: https://qz.io/support
 * Premium Support - Paid, 2-business day response: support@qz.io
