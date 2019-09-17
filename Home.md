@@ -42,6 +42,7 @@
      * [Certificate Renewal](certificate-renewal)
      * [White Labeling](white-labeling)
      * [Signing Messages](signing-messages)
+     * [General Licensing Information](Licensing)
 * [Printer Emulators](printer-emulators)
 * Deployment Options
    * [Print Server Deployment](print-server)
