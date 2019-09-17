@@ -1,5 +1,5 @@
 # Licensing
-Revision 1.0, September 2019 [previous versions](Licensing/_history)
+Revision [1.0](Licensing/_history), September 2019
 
 "QZ Tray" is open source software authored by QZ Industries, LLC and published under the LGPL 2.1 license.
 
