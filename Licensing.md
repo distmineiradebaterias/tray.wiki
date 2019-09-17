@@ -1,10 +1,15 @@
 # Licensing
 
-"QZ Tray" is open source software authored primarily by QZ Industries, LLC and published under the LGPL 2.1 license.
+Revision 1.0, September 2019
+
+### Source Code License
+"QZ Tray" is open source software authored by QZ Industries, LLC and published under the LGPL 2.1 license.
 - The exact license text of "QZ Tray" and its components is available here: [LICENSE.txt](https://raw.githubusercontent.com/qzind/tray/2.1/LICENSE.txt)
 
+### Premium License
+- "QZ Tray" ships with a code restriction that encourages a premium support purchase.  This premium license (in the form of an electronic certificate) is available for purchase at https://buy.qz.io.
 
-## Terms Of Use
+### Terms Of Use
 
 "QZ Tray White-Label Service" is a special rebranding service offered by QZ Industries, LLC released under a special Terms Of Use.
 - A description of the "White-Label Service" is available here: [White-Labeling](White-Labeling)
