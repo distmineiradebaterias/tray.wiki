@@ -1,9 +1,9 @@
 # Licensing
-
 Revision 1.0, September 2019
 
-### Source Code License
 "QZ Tray" is open source software authored by QZ Industries, LLC and published under the LGPL 2.1 license.
+
+### Source Code License
 - The exact license text of "QZ Tray" and its components is available here: [LICENSE.txt](https://raw.githubusercontent.com/qzind/tray/2.1/LICENSE.txt)
 
 ### Premium License
