@@ -64,7 +64,7 @@
  
 ### IntelliJ
  
- 1. Download and install JDK 1.7 or higher from [oracle.com/technetwork](http://www.oracle.com/technetwork/java/javase/downloads/)
+ 1. Download and install JDK 1.7 or higher.  (AdoptOpenJDK 11 is recommended)
  1. Download and install IntelliJ from https://www.jetbrains.com/idea/
  1. Launch IntelliJ
  1. When prompted, click **Check out from Version Control (GitHub)**
