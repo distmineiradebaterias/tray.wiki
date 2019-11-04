@@ -56,14 +56,12 @@ The screenshots may look different depending on your operating system and the ve
 Now that QZ Tray is properly running, you can start integrating the code into your environment!
 
 1. Learn how to sign your messages to suppress all dialogue warnings:
-   * [Signing messages in QZ Tray 2.0](2.0-Signing-Messages)
-   * [Signing messages in QZ Tray 1.9](1.9-Signing-Messages)
+   * [Signing messages in QZ Tray](Signing-Messages)
 
 1. Learn the minimal code needed to print from your browser to your printer:
-   * [Bare-bone example in QZ Tray 2.0](2.0-getting-started)
-   * [Bare-bone example in QZ Tray 1.9](1.9-quickstart)
+   * [Bare-bone example in QZ Tray](2.0-getting-started)
 
 1. Learn how to run QZ Tray as a dedicated service (print server):
-   * [Create a print server in QZ Tray 2.0 / 1.9](print-server)
+   * [Create a print server in QZ Tray](print-server)
 
  
