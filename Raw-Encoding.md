@@ -6,9 +6,9 @@
 
 The following guide is to help understand the techniques available for sending a specialized character encoding to a printer device which does not recognize UTF-8.  This is for [raw printing](what-is-raw-printing) only.
 
-| Language | French | Spanish | Italian | Portuguese | German | Greek | Vietnamese | Chinese | Arabic | Russian |
-|----------|--------|---------|---------|------------|--------|-------|------------|---------|--------|---------|
-| [ESCPOS](#escpos) | [French](#escpos-western-european) | [Spanish](#escpos-western-european) | [Italian](#escpos-western-european) | [Portuguese](#escpos-western-european) | [German](#escpos-western-european) | [Greek](#escpos-greek) | [Vietnamese](#escpos-vietnamese) | [Simplified](#escpos-simplified-chinese), [Traditional](#escpos-traditional-chinese) | [Arabic](#escpos-arabic) | [Russian](#escpos-russian) |
+| Language | French | Spanish | Italian | Portuguese | German | Greek | Vietnamese | Chinese | Korean | Arabic | Russian |
+|----------|--------|---------|---------|------------|--------|-------|------------|---------|--------|--------|---------|
+| [ESCPOS](#escpos) | [French](#escpos-western-european) | [Spanish](#escpos-western-european) | [Italian](#escpos-western-european) | [Portuguese](#escpos-western-european) | [German](#escpos-western-european) | [Greek](#escpos-greek) | [Vietnamese](#escpos-vietnamese) | [Simplified](#escpos-simplified-chinese), [Traditional](#escpos-traditional-chinese) | [Korean](#escpos-korean) | [Arabic](#escpos-arabic) | [Russian](#escpos-russian) |
 | [ZPL](#zpl)    |     |         |         |            |        |       |            | [Simplified](#zpl-simplified-chinese)         |        |         |
 
 
@@ -114,6 +114,26 @@ qz.print(config, printData);
 ```
 > \*Epson TM-T88VI and higher has board capable of firmware update.  TM-T88V and lower require special model printer.  Please contact official Epson reseller for firmware; incorrect firmware may damage printer. Printer status will read `Resident Character: Alphanumeric, Simple Chinese`
 
+#### ESCPOS Korean
+Only supported for certain hardware.  Contact Epson support if unsure.
+
+```js
+var config = qz.configs.create("Printer Name", { encoding: 'EUC_KR' });  // Instruct Java to use EUC_KR
+
+var printData = [
+   '\x1B' + '\x40',   // ESC @ - init command, necessary for proper byte interpretation
+   '\x1B' + '\x52' + '\x13', // Select international character set 13
+   '국가안전보장에 관련되는 대외정책·군사정책과 국내정책의 수립에 관하여 국무회의의 심의에 앞서 ',
+   '대통령의 자문에 응하기 위하여 국가안전보장회의를 둔다. 국민의 모든 자유와 권리는 국가안전보장·질서유지 ',
+   '또는 공공복리를 위하여 필요한 경우에 한하여 법률로써 제한할 수 있으며, 모든 권력은 국민으로부터 나온다. ',
+   '형사피고인이 스스로 변호인을 구할 수 없을 때에는 법률이 정하는 바에 의하여 국가가 변호인을 붙인다.',
+   '\x0A' + '\x0A' + '\x0A' + '\x0A' + '\x0A' + '\x0A' + '\x0A',
+   '\x0A' + '\x0A' + '\x0A' + '\x0A' + '\x0A' + '\x0A' + '\x0A',
+   '\x1B' + '\x69'          // cut paper
+];
+
+qz.print(config, printData);
+```
 
 #### ESCPOS Traditional Chinese
 Covers Traditional (Cantonese) Chinese
