@@ -30,7 +30,7 @@ Sign the `.exe` using DigiCert EV cert on Windows.  Note, if you're on a High DP
 * Send the package to Apple for [notarization](https://github.com/qzind/tray/issues/372):
 
    ```bash
-   xcrun altool --eval-app --primary-bundle-id io.qz.qz-tray -u <developer-id>@qz.io -f out/dist/qz-tray-2.x.x.pkg
+   xcrun altool --eval-app --primary-bundle-id io.qz.qz-tray -u <developer-id>@qz.io -f out/qz-tray-2.x.x.pkg
    ```
 
 * After a few minutes, it returns:
