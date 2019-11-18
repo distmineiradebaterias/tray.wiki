@@ -7,7 +7,7 @@
 
 ### Prerequisites
 
-* NSSM Service Manager: https://nssm.cc/download (Prerelease version is required)
+* NSSM Service Manager: https://nssm.cc/download (**Important** Prerelease version is required)
 
 ### Steps
 
