@@ -23,7 +23,9 @@
    mkdir "%WINDIR%\System32\config\systemprofile\AppData\Roaming\qz"
    ```
 1. Copy the `allowed.dat` to the SYSTEM profile
-copy /Y "%APPDATA%\qz\allowed.dat" "%WINDIR%\System32\config\systemprofile\AppData\Roaming\qz\allowed.dat"
+   ```bat
+   copy /Y "%APPDATA%\qz\allowed.dat" "%WINDIR%\System32\config\systemprofile\AppData\Roaming\qz\allowed.dat"
+   ```
 
 #### Install the Service
 1. Open a command prompt **As Administrator**
