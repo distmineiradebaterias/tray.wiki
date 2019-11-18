@@ -1,0 +1,55 @@
+* :white_check_mark: 2.1 | :white_check_mark: 2.0 | :white_check_mark: 1.9 | [...](Roadmap)
+
+### Objective
+
+* Run QZ Tray as a Windows service
+
+### Prerequisites
+
+* NSSM Service Manager: https://nssm.cc/download (Prerelease version is required)
+
+### Steps
+
+#### Prepare QZ Tray
+
+1. **Warning:** Services can't show the "Trusted" dialog!  First, whitelist the website with the certificate to be "trusted" by visiting this site and clicking "Remember this decision".
+1. Open a command prompt **As Administrator**
+1. Create a `.bat` file that can launch QZ Tray
+   ```bat
+   echo java -Xms512M -jar "%~dp0\qz-tray.jar" %* > "%PROGRAMFILES%\QZ Tray\qz-tray.bat"
+   ```
+1. Make a location for SYSTEM certificate whitelist
+   ```bat
+   mkdir "%WINDIR%\System32\config\systemprofile\AppData\Roaming\qz"
+   ```
+1. Copy the `allowed.dat` to the SYSTEM profile
+copy /Y "%APPDATA%\qz\allowed.dat" "%WINDIR%\System32\config\systemprofile\AppData\Roaming\qz\allowed.dat"
+
+#### Install the Service
+1. Open a command prompt **As Administrator**
+1. If not already, extract NSSM to `C:\` (e.g. `C:\nssm`)
+1. Change to the `win64` directory within NSSM.
+   ```bat
+   cd C:\nssm\win64
+   ```
+1. Install the `QZ Tray` service
+   ```bat
+   nssm install "QZ Tray" "%PROGRAMFILES%\QZ Tray\qz-tray.bat"
+   nssm set "QZ Tray" Description "Browser printing utility"
+   ```
+1. Start the service
+   ```bat
+   net start "QZ Tray"
+   ```
+
+#### Remove the Service
+1. Open a command prompt **As Administrator**
+1. Change to the `win64` directory within NSSM.
+   ```bat
+   cd C:\nssm\win64
+   ```
+1. Uninstall the `QZ Tray` service
+   ```bat
+   net stop "QZ Tray"
+   nssm remove "QZ Tray"
+   ```
