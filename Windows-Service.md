@@ -66,3 +66,11 @@
    net stop "QZ Tray"
    nssm remove "QZ Tray"
    ```
+
+### Troubleshooting
+1. Make sure you can call `java` from a command prompt
+   ```bat
+   java -version
+   ```
+
+2. If initial connection works, but printing, listing printers, fails, make sure you've properly configured signing. [[Signing-Messages]]
