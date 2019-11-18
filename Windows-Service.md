@@ -3,6 +3,7 @@
 ### Objective
 
 * Run QZ Tray as a Windows service
+   ![image](https://user-images.githubusercontent.com/6345473/69070661-8834fc00-09f6-11ea-9a8c-cea419e9583b.png)
 
 ### Prerequisites
 
