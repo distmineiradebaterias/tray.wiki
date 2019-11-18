@@ -13,7 +13,9 @@
 
 #### Prepare QZ Tray
 
-1. **Warning:** Services can't show the "Trusted" dialog!  First, whitelist the website with the certificate to be "trusted" by visiting this site and clicking "Remember this decision".
+1. **Warning:** Services can't show the "Trusted" dialog.  If not already...
+   a. Visit a website with the certificate that needs to be whitelisted.
+   b. Click "Remember this decision".  This will save a file `allowed.dat` to `%APPDATA%\qz`.
 1. Open a command prompt **As Administrator**
 1. Create a `.bat` file that can launch QZ Tray
    ```bat
