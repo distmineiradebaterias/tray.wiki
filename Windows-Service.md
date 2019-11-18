@@ -42,6 +42,14 @@ copy /Y "%APPDATA%\qz\allowed.dat" "%WINDIR%\System32\config\systemprofile\AppDa
    net start "QZ Tray"
    ```
 
+### Advanced
+1. Run QZ Tray with a custom Java version
+   ```bat
+   echo PATH=%PATH%;c:\Program Files\Java\jdk1.8.0_231\bin
+   echo java -Xms512M -jar "%~dp0\qz-tray.jar" %* >> "%PROGRAMFILES%\QZ Tray\qz-tray.bat"
+   ```
+
+
 #### Remove the Service
 1. Open a command prompt **As Administrator**
 1. Change to the `win64` directory within NSSM.
