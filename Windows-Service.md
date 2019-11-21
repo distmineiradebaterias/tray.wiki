@@ -53,6 +53,10 @@
    ```
 
 #### Advanced
+1. Before making any changes, make sure to stop the service
+   ```bat
+   net stop "QZ Tray"
+   ```
 1. Run QZ Tray with a custom Java version (**Important:** change `c:\Program Files\Java\jdk1.8.0_231\bin` to point to a proper JDK)
    ```bat
    echo PATH=^%PATH^%;c:\Program Files\Java\jdk1.8.0_231\bin> "%PROGRAMFILES%\QZ Tray\qz-tray.bat"
