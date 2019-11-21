@@ -47,6 +47,11 @@
    net start "QZ Tray"
    ```
 
+1. Check that it's running, look for `QZ Tray` in the services listing.
+   ```bat
+   start services.msc
+   ```
+
 #### Advanced
 1. Run QZ Tray with a custom Java version (**Important:** change `c:\Program Files\Java\jdk1.8.0_231\bin` to point to a proper JDK)
    ```bat
