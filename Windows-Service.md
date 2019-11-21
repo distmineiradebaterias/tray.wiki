@@ -19,7 +19,7 @@
 1. Open a command prompt **As Administrator**
 1. Create a `.bat` file that can launch QZ Tray
    ```bat
-   echo java -Xms512M -jar "%~dp0\qz-tray.jar" %*> "%PROGRAMFILES%\QZ Tray\qz-tray.bat"
+   echo java -Xms512M -jar "%~dp0qz-tray.jar" %*> "%PROGRAMFILES%\QZ Tray\qz-tray.bat"
    ```
 1. Make a location for SYSTEM certificate whitelist
    ```bat
@@ -59,8 +59,8 @@
    ```
 1. Run QZ Tray with a custom Java version (**Important:** change `c:\Program Files\Java\jdk1.8.0_231\bin` to point to a proper JDK)
    ```bat
-   echo PATH=^%PATH^%;c:\Program Files\Java\jdk1.8.0_231\bin> "%PROGRAMFILES%\QZ Tray\qz-tray.bat"
-   echo java -Xms512M -jar "%~dp0\qz-tray.jar" %*>> "%PROGRAMFILES%\QZ Tray\qz-tray.bat"
+   echo PATH=C:\Program Files\Java\jdk1.8.0_231\bin;^%PATH^%> "%PROGRAMFILES%\QZ Tray\qz-tray.bat"
+   echo java -Xms512M -jar "%~dp0qz-tray.jar" %*>> "%PROGRAMFILES%\QZ Tray\qz-tray.bat"
    ```
 
 
