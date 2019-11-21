@@ -58,7 +58,7 @@
    ```bat
    net stop "QZ Tray"
    ```
-1. Run QZ Tray with a custom Java version (**Important:** change `c:\Program Files\Java\jdk1.8.0_231\bin` to point to a proper JDK)
+1. Run QZ Tray with a custom Java version (**Important:** change `C:\Program Files\Java\jdk1.8.0_231\bin` to point to a proper JDK)
    ```bat
    echo PATH=C:\Program Files\Java\jdk1.8.0_231\bin;^%PATH^%> "%PROGRAMFILES%\QZ Tray\qz-tray.bat"
    echo wmic.exe process where "Name like '%%java%%' and CommandLine like '%%qz-tray.jar%%'" call terminate>>"%PROGRAMFILES%\QZ Tray\qz-tray.bat"
