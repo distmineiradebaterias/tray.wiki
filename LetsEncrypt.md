@@ -37,6 +37,8 @@ QZ Tray is only capable of renewing a LetsEncrypt certificate but it must be in 
    sudo /opt/qz-tray/qz-tray certgen --key /srv/qz/ssl/letsencrypt/live/<hostname>/privkey.pem --cert /srv/qz/ssl/letsencrypt/live/<hostname>/fullchain.pem
    ```
 
+3. Start QZ Tray
+
 ### Modify Code
 
 By default QZ Tray will attempt to connect to `localhost`.  To force QZ Tray to connect to the [[Print-Server]] add the `{ host: '<hostname>' }` parameter:
@@ -48,4 +50,19 @@ qz.websocket.connect({ host: '<hostname>' });
 ### Renew Certificate
 
 Five days before the LetsEncrypt certificate expires, QZ Tray will call `certbot` using the above path and automatically attempt to renew the certificate.
-   
+
+### Uninstall LetsEncrypt
+
+1. Delete the certificate
+   ```bash
+   certbot delete --cert-name <hostname> --config-dir /srv/qz/ssl/letsencrypt/config --logs-dir /srv/qz/ssl/letsencrypt/logs --work-dir /srv/qz/ssl/letsencrypt/
+   ```
+2. Delete the `letsencrypt` folder
+   ```bash
+   rm -rf /srv/qz/ssl/letsencrypt
+   ```
+3. Reset QZ Tray to use a self-signed certificate.
+   ```bash
+   sudo /opt/qz-tray/qz-tray certgen
+   ```
+4. Start QZ Tray 
