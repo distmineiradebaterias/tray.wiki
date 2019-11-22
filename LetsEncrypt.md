@@ -17,7 +17,7 @@ Add LetsEncrypt certificate support to QZ Tray.
 * A fully qualified DNS name pointing to this machine
    * For testing purposes, you may use a free DNS service such as https://www.duckdns.org/.
 
-### Generate The Initial Certificate
+### Generate Certificate
 
 QZ Tray is only capable of renewing a LetsEncrypt certificate but it must be in a writable location.  First step is to generate the initial certificate.
 
@@ -32,6 +32,14 @@ QZ Tray is only capable of renewing a LetsEncrypt certificate but it must be in 
    ```bash
    sudo /opt/qz-tray/qz-tray certgen --key /srv/qz/ssl/letsencrypt/live/<hostname>/privkey.pem --cert /srv/qz/ssl/letsencrypt/live/<hostname>/fullchain.pem
    ```
+
+### Modify Code
+
+By default QZ Tray will attempt to connect to `localhost`.  To force QZ Tray to connect to the [[Print-Server]] add the `{ host: '<hostname>' }` parameter:
+
+```js
+qz.websocket.connect({ host: '<hostname>' });
+```
 
 ### Renew Certificate
 
