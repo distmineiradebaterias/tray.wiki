@@ -8,7 +8,7 @@ Add LetsEncrypt certificate support to QZ Tray.
 
 ### Prerequisites
 
-* QZ Tray 2.1 with `certgen` command line option (See #504)
+* QZ Tray 2.1 with `certgen` command line option (See [#504](https://github.com/qzind/tray/pull/504))
 * Unix machine with `certbot` installed
 * Internet-accessible machine
    * For a basic (e.g. home/small business) router, this is usually involves:
