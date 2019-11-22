@@ -21,9 +21,9 @@ Add LetsEncrypt certificate support to QZ Tray.
 
 QZ Tray is only capable of renewing a LetsEncrypt certificate but it must be in a writable location.  First step is to generate the initial certificate.
 
-> :warning: **Mac Users:** The below commands were written for Linux, however this tutorial will work on MacOS if `/srv/qz/ssl` is replaced with `/Library/Application\ Support/qz`.
+> :warning: **Mac Users:** The below commands were written for Linux, however this tutorial will work on MacOS if `/srv/qz/ssl` is replaced with `/Library/Application\ Support/qz` and replace `/opt/qz-tray/qz-tray` with `/Applications/QZ\ Tray/Contents/MacOS/QZ\ Tray`.
 
-> :warning: **White-Label Users:** If using a white-labeled version of QZ Tray, make sure to replace `qz` with your [`Vendor Abbreviation`](white-labeling) value.
+> :warning: **White-Label Users:** If using a white-labeled version of QZ Tray, make sure to replace all instance of `qz`, `qz-tray`, or `QZ Tray` with your [`branded`](white-labeling) value.
 
 1. Ask certbot to write files to the QZ shared directory:
    ```bash
