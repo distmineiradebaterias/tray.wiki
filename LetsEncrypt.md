@@ -1,0 +1,39 @@
+### Compatibility
+
+* :hourglass: 2.1 | :no_entry: 2.0 | :no_entry: 1.9 | [...](Roadmap)
+
+### Objective
+
+Add LetsEncrypt certificate support to QZ Tray.
+
+### Prerequisites
+
+* QZ Tray 2.1 with `certgen` command line option (See #504)
+* Unix machine with `certbot` installed
+* Internet-accessible machine
+   * For a basic (e.g. home/small business) router, this is usually involves:
+       * Static IP for the machine running QZ Tray
+       * Port forwarding enabled for ports `80`, `8181` and optionally `8182`
+* A fully qualified DNS name pointing to this machine
+   * For testing purposes, you may use a free DNS service such as https://www.duckdns.org/.
+
+### Generate The Initial Certificate
+
+QZ Tray is only capable of renewing a LetsEncrypt certificate but it must be in a writable location.  First step is to generate the initial certificate.
+
+1. Ask certbot to write files to the QZ shared directory:
+   ```bash
+   certbot certonly --standalone --config-dir /srv/qz/ssl/letsencrypt/config --logs-dir /srv/qz/ssl/letsencrypt/logs --work-dir /srv/qz/ssl/letsencrypt/
+   ```
+
+   This will install your certificate into `/srv/qz/ssl/letsencrypt/live/<hostname>`.
+
+2. Using the `certgen` command, tell QZ Tray to reconfigure using these files.
+   ```bash
+   sudo /opt/qz-tray/qz-tray certgen --key /srv/qz/ssl/letsencrypt/live/<hostname>/privkey.pem --cert /srv/qz/ssl/letsencrypt/live/<hostname>/fullchain.pem
+   ```
+
+### Renew Certificate
+
+Five days before the LetsEncrypt certificate expires, QZ Tray will call `certbot` using the above path and automatically attempt to renew the certificate.
+   
