@@ -28,7 +28,7 @@ QZ Tray is only capable of renewing a LetsEncrypt certificate but it must be in 
 
    This will install your certificate into `/srv/qz/ssl/letsencrypt/live/<hostname>`.
 
-2. Using the `certgen` command, tell QZ Tray to reconfigure using these files.
+2. Using the `certgen` command, tell QZ Tray to reconfigure using these files, updating `<hostname>` with your domain name.
    ```bash
    sudo /opt/qz-tray/qz-tray certgen --key /srv/qz/ssl/letsencrypt/live/<hostname>/privkey.pem --cert /srv/qz/ssl/letsencrypt/live/<hostname>/fullchain.pem
    ```
