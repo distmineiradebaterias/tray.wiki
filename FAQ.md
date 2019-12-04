@@ -21,6 +21,7 @@
    * [Why is my thermal printer only printing text characters?](#raw-printer-queues)
    * [How do I debug WebSockets?](#debugging-websockets)
    * [Why do I receive invalid JSON?](#invalid-json)
+   * [Why do I receive `Can’t find script engine “JScript” for script.`](#jscript)
    * [Why do I receive `Keyset does not exist` when using `sign-message.cs` or `sign-message.vb`?](#keyset-does-not-exist)
 
 ***
@@ -237,6 +238,20 @@ By default, QZ Tray suppresses verbose websocket information from the console, h
    ```
 
   **Note:** This technique will vary depending on the server-side language being used.
+
+***
+
+#### JScript
+* Error: Can’t find script engine “VBScript” for script.
+   * Cause: The Windows desktop installers for Windows use `JScript` engine for certain tasks.  On occasion Antivirus Engines may try to replace this engine.  To determine if this is the cause run the following from Command Prompt:
+      ```bat
+      reg query HKCR\CLSID\{cc5bbec3-db4a-4bed-828d-08d78ee3e1ed}\InprocServer32 /ve
+      ```
+   * If the system is configured properly, it will return the following value:
+      ```
+      (Default)    REG_SZ    C:\Windows\System32\jscript.dll
+      ```
+   * If the system is misconfigured, it will return some other value.  This value can be repaired by hand using the Windows Registry Editor.
 
 ***
 
