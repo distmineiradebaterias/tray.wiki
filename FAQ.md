@@ -243,11 +243,14 @@ By default, QZ Tray suppresses verbose websocket information from the console, h
 
 #### JScript
 * Error: `Can’t find script engine “VBScript” for script.`
-   * Cause: The Windows desktop installers for Windows use `JScript` engine for certain tasks.  On occasion Antivirus Engines may try to replace this engine.  To determine if this is the cause run the following from Command Prompt:
+   * Cause: The Windows desktop installers for Windows use `JScript` engine for certain tasks.  On occasion Antivirus Engines may try to replace this engine.  To determine if this is the cause run the following commands from Command Prompt:
       ```bat
       reg query HKCR\CLSID\{cc5bbec3-db4a-4bed-828d-08d78ee3e1ed}\InprocServer32 /ve
+      reg query HKCR\CLSID\{f414c260-6ac0-11cf-b6d1-00aa00bbbb58}\InprocServer32 /ve
+      reg query HKCR\CLSID\{f414c261-6ac0-11cf-b6d1-00aa00bbbb58}\InprocServer32 /ve
+      reg query HKCR\CLSID\{f414c262-6ac0-11cf-b6d1-00aa00bbbb58}\InprocServer32 /ve
       ```
-   * If the system is configured properly, it will return the following value:
+   * If the system is configured properly, each command will return the following value:
       ```
       (Default)    REG_SZ    C:\Windows\System32\jscript.dll
       ```
