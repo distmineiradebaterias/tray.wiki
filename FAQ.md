@@ -21,6 +21,7 @@
    * [Why is my thermal printer only printing text characters?](#raw-printer-queues)
    * [How do I debug WebSockets?](#debugging-websockets)
    * [Why do I receive invalid JSON?](#invalid-json)
+   * [Why do I receive `Automatic certificate installation is not available for this platform`](#jscript) 
    * [Why do I receive `Can’t find script engine “JScript” for script.`](#jscript)
    * [Why do I receive `Keyset does not exist` when using `sign-message.cs` or `sign-message.vb`?](#keyset-does-not-exist)
 
@@ -242,6 +243,11 @@ By default, QZ Tray suppresses verbose websocket information from the console, h
 ***
 
 #### JScript
+* Error: `Automatic certificate installation is not available for this platform`
+   * Cause: Several.
+      * If using Comodo antivirus, use Advanced View, Auto-containment, Disabled before installing.
+      * If using Windows XP, follow the on-screen instructions.
+      * This issue may be caused by bad data being returned from `certutil` command.  Contact support@qz.io for assistance.
 * Error: `Can’t find script engine “VBScript” for script.`
    * Cause: The Windows desktop installers for Windows use `JScript` engine for certain tasks.  On occasion Antivirus Engines may try to replace this engine.  To determine if this is the cause run the following commands from Command Prompt:
       ```bat
