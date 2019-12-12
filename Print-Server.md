@@ -191,7 +191,7 @@ Certificate installation varies between browsers and platforms.  Distributing a 
 #### Linux
 * Use the `Certificates > Install` directive using `policies.json` as described here: https://github.com/mozilla/policy-templates/blob/master/README.md#policiesjson-9
 
-   <details>
+<details>
    <summary>Legacy Firefox Versions</summary>
 
    Firefox does not allow self-signed certificates to be imported directly, instead a manual import process is needed.
