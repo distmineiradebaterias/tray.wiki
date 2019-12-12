@@ -94,7 +94,7 @@ For secure websockets support (HTTPS), QZ Tray generates a certificate for `loca
    # Regenerate the certificate
    cd /opt/qz-tray
    java -jar qz-tray.jar certgen --host "192.168.1.5"
-   REM -- OR --
+   # -- OR --
    java -jar qz-tray.jar certgen --hosts "domain1;domain2;..."
    ```
 
@@ -105,7 +105,7 @@ For secure websockets support (HTTPS), QZ Tray generates a certificate for `loca
    # Regenerate the certificate
    cd /Applications/QZ Tray.app/
    java -jar qz-tray.jar certgen --host "192.168.1.5"
-   REM -- OR --
+   # -- OR --
    java -jar qz-tray.jar certgen --hosts "domain1;domain2;..."
    ```
 4. Relaunch QZ Tray. ***This must be done every time you regenerate a certificate.***
