@@ -181,9 +181,20 @@ Certificate installation varies between browsers and platforms.  Distributing a 
 
       ![image](https://user-images.githubusercontent.com/12505463/51137680-1ce63080-180d-11e9-90c6-f9e186d3b5c6.png)
 
-### Import Firefox certificates
+### Import Firefox certificate
 
-Firefox does not allow self-signed certificates to be imported directly, instead a manual import process is needed.
+#### Windows, MacOS
+* Install the certificate to the OS per above instructions
+* Navigate to `about:config`
+* Search for `security.enterprise_roots.enabled`, change the value to `true`.
+
+#### Linux
+* Use the `Certificates > Install` directive using `policies.json` as described here: https://github.com/mozilla/policy-templates/blob/master/README.md#policiesjson-9
+
+   <details>
+   <summary>Legacy Firefox Versions</summary>
+
+   Firefox does not allow self-signed certificates to be imported directly, instead a manual import process is needed.
 
    1. Overlay the existing Firefox files with the ones transferred over from the server.
 
@@ -193,6 +204,7 @@ Firefox does not allow self-signed certificates to be imported directly, instead
       ```
 
    1. Again, these may be located in `C:\Program Files (x86)\Mozilla Firefox\`
+   </details>
 
 ### Verify Secure Connection
 
