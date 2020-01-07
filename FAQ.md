@@ -23,7 +23,7 @@
    * [Why do I receive invalid JSON?](#invalid-json)
    * [Why do I receive `Automatic certificate installation is not available for this platform`](#jscript) 
    * [Why do I receive `Can’t find script engine “JScript” for script.`](#jscript)
-   * [Why does the C#/VB/.NET code signing not work in Azure?](Azure Fingerprint Setting)
+   * [Why does the C#/VB/.NET code signing not work in Azure?](#azure-fingerprint-setting)
    * [Why do I receive `Keyset does not exist` when using `sign-message.cs` or `sign-message.vb`?](#keyset-does-not-exist)
 
 ***
