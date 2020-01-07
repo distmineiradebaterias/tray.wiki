@@ -281,7 +281,7 @@ If the .NET signing example fails on a load balanced server, please try one of t
    * Within the web app, in the "Application Settings" section
    * In the [subsection, "App Setting"](https://user-images.githubusercontent.com/6345473/35530527-52c05baa-0502-11e8-8f63-3483581e7f7c.png), enter the following:
       ```cmd
-      WEBSITE_LOAD_CERTIFICATES <fingerprint>
+      WEBSITE_LOAD_CERTIFICATES          *
       ```
 2. Adjust the code, replacing "`<fingerprint>`" with the certificate fingerprint.
    ```diff
