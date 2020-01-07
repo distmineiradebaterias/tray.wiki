@@ -23,6 +23,7 @@
    * [Why do I receive invalid JSON?](#invalid-json)
    * [Why do I receive `Automatic certificate installation is not available for this platform`](#jscript) 
    * [Why do I receive `Can’t find script engine “JScript” for script.`](#jscript)
+   * [Why does the C#/VB/.NET code signing not work in Azure?](Azure Fingerprint Setting)
    * [Why do I receive `Keyset does not exist` when using `sign-message.cs` or `sign-message.vb`?](#keyset-does-not-exist)
 
 ***
@@ -264,26 +265,14 @@ By default, QZ Tray suppresses verbose websocket information from the console, h
 
 ***
 
-#### Keyset Does Not Exist
-
-If the .NET signing example fails on a load balanced server, please try one of the following:
-
-##### IIS User Profile Setting
-1.  Change the setting which toggles the user profile for the application pool identity user. When set to false, the key containers aren't accessible:
-   * IIS, Application Pools, Advanced Settings
-   * Set Load User Profile option to True
-   * See also https://stackoverflow.com/a/10048789/3196753
-
 ##### Azure Fingerprint Setting
-1. Alternately, within the Azure web app, in the section "SSL Certificates".
-   * Load the `.pfx` and place the password.
-   * Copy the fingerprint (thumbprint)
-   * Within the web app, in the "Application Settings" section
-   * In the [subsection, "App Setting"](https://user-images.githubusercontent.com/6345473/35530527-52c05baa-0502-11e8-8f63-3483581e7f7c.png), enter the following:
-      ```cmd
-      WEBSITE_LOAD_CERTIFICATES          *
-      ```
-2. Adjust the code, replacing "`<fingerprint>`" with the certificate fingerprint.
+1. Within the Azure web app, in the section **Settings**, **TLS/SSL Settings**, **Private Key Certificates**, **Import**
+   * Upload the `.pfx` and type the password.
+2. Within the web app, in the **Settings**, **Configuration**, **Application Settings**, **New Application Setting**
+   ```cmd
+   WEBSITE_LOAD_CERTIFICATES          *
+   ```
+3. Adjust the code, replacing "`<fingerprint>`" with the certificate fingerprint.
    ```diff
    -	var KEY = "private-key.pfx";
    -	var PASS = "S3cur3P@ssw0rd";
@@ -307,3 +296,13 @@ If the .NET signing example fails on a load balanced server, please try one of t
    +      }
    ```
 3. These Azure steps will need to be reproduced each time the certificate is replaced or renewed.
+
+#### Keyset Does Not Exist
+
+If the .NET signing example fails on a load balanced server, please try one of the following:
+
+##### IIS User Profile Setting
+1.  Change the setting which toggles the user profile for the application pool identity user. When set to false, the key containers aren't accessible:
+   * IIS, Application Pools, Advanced Settings
+   * Set Load User Profile option to True
+   * See also https://stackoverflow.com/a/10048789/3196753
