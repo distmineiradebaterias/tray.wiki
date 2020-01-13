@@ -4,6 +4,8 @@
 ### Objective
  * Run QZ Tray as a dedicated service, useful for machines that cannot have QZ Tray installed (such as a Terminal Services/Citrix environment and mobile/sandboxed devices such as iOS, Android, ChromeOS).
 
+**Note:** If you're looking for step-by-step instructions for installing QZ Tray as a [Windows service, please see this tutorial](Windows-Service) 
+
 ### Steps
 The steps will be the same for each platform, however, the way you regenerate the certificate and install it on the client will vary.
 
