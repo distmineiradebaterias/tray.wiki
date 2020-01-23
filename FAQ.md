@@ -246,10 +246,12 @@ By default, QZ Tray suppresses verbose websocket information from the console, h
 #### JScript
 * Error: `Automatic certificate installation is not available for this platform`
    * Cause: Several.
+      * **Note:** [QZ Tray 2.1](https://qz.io/download) uses Java for certificate installation and may correct this problem.
       * If using Comodo antivirus, use Advanced View, Auto-containment, Disabled before installing.
       * If using Windows XP, follow the on-screen instructions.
       * This issue may be caused by bad data being returned from `certutil` command.  Contact support@qz.io for assistance.
 * Error: `Can’t find script engine “VBScript” for script.`
+   * **Note:** [QZ Tray 2.1](https://qz.io/download) has removed the `VBScript/JScript` dependency and may correct this problem.
    * Cause: The Windows desktop installers for Windows use `JScript` engine for certain tasks.  On occasion Antivirus Engines may try to replace this engine.  To determine if this is the cause run the following commands from Command Prompt:
       ```bat
       reg query HKCR\CLSID\{cc5bbec3-db4a-4bed-828d-08d78ee3e1ed}\InprocServer32 /ve
