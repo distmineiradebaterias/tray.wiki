@@ -6,12 +6,7 @@
 
 ```js
 qz.serial.findPorts().then(function(data) {
-   var list = '';
-   for(var i = 0; i < data.length; i++) {
-      list += "&nbsp; " + data[i] + "<br/>";
-   }
-
-   displayMessage("<strong>Available serial ports:</strong><br/>" + list);
+   console.log(list);
 }).catch(displayError);
 ```
 
@@ -28,16 +23,20 @@ qz.serial.findPorts().then(function(data) {
 
    // WARNING:  Since 2.0.7 baud properties should be set here in openPort()
    qz.serial.openPort('COM1', delims).then(function() { // or '/dev/ttyUSB0', etc
-       displayMessage("Serial port opened");
-   }).catch(displayError);
+       console.log('COM1 opened');
+   }).catch(function(err) {
+       console.error(err);
+   });
    ```
 
 * Close a serial port [`closePort(port)`](https://qz.io/api/qz.serial#.closePort)
 
    ```js
    qz.serial.closePort('COM1').then(function() {  // or '/dev/ttyUSB0', etc
-       displayMessage("Serial port closed");
-   }).catch(displayError);
+       console.log('COM1 closed');
+   }).catch(function(err) {
+       console.error(err);
+   });
    ```
 
 ### Send Data
@@ -87,9 +86,9 @@ qz.serial.findPorts().then(function(data) {
    qz.serial.setSerialCallbacks(function(evt) {
       if (evt.type !== 'ERROR') {
          console.log('Serial', evt.portName, 'received output', evt.output);
-       } else {
-          console.error(evt.exception);
-       }
+      } else {
+         console.error(evt.exception);
+      }
    });
    ```
 
