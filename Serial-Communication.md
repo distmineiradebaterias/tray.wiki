@@ -15,13 +15,11 @@ qz.serial.findPorts().then(function(data) {
 * Open a serial port: [`openPort(port, bounds)`](https://qz.io/api/qz.serial#.openPort)
 
    ```js
-   var delims = {
-       start: '\x02',
-       end: '\x0D',
-       width: null
-   };
-
    var properties = {
+      start: '\x02',
+      end: '\x0D',
+      width: null,
+
       baudRate: 9600,
       dataBits: 8,
       stopBits: 1,
@@ -30,7 +28,7 @@ qz.serial.findPorts().then(function(data) {
    };
 
    // WARNING:  Since 2.0.7 baud properties should be set here in openPort()
-   qz.serial.openPort('COM1', delims).then(function() { // or '/dev/ttyUSB0', etc
+   qz.serial.openPort('COM1', properties).then(function() { // or '/dev/ttyUSB0', etc
        console.log('COM1 opened');
    }).catch(function(err) {
        console.error(err);
