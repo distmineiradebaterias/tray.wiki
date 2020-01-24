@@ -21,6 +21,14 @@ qz.serial.findPorts().then(function(data) {
        width: null
    };
 
+   var properties = {
+      baudRate: 9600,
+      dataBits: 8,
+      stopBits: 1,
+      parity: 'NONE',
+      flowControl: 'NONE'
+   };
+
    // WARNING:  Since 2.0.7 baud properties should be set here in openPort()
    qz.serial.openPort('COM1', delims).then(function() { // or '/dev/ttyUSB0', etc
        console.log('COM1 opened');
@@ -47,16 +55,8 @@ qz.serial.findPorts().then(function(data) {
    ```js
    var data = 'hi, serial port\n';
 
-   var properties = {
-      baudRate: 9600,
-      dataBits: 8,
-      stopBits: 1,
-      parity: 'NONE',
-      flowControl: 'NONE'
-  };
-
    // WARNING:  sendData() properties are deprecated in 2.0.7.  Baud properties should be set in openPort() instead.
-  qz.serial.sendData('COM1', data, properties).catch(displayError);
+  qz.serial.sendData('COM1', data).catch(displayError);
   ```
 
  #### Mettler Toledo
