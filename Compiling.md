@@ -99,7 +99,7 @@
       * Click `+` to add, JARs or Directories
       * Browse to the SDK location, e.g. `C:\Program Files\Java\jdk1.8.0_XX\jre\lib\plugin.jar`
       * Make sure `plugin.jar` is at the top of the Dependencies listing, use arrows if needed, OK
- 1. **Optional** to enable HTTPS support in IntelliJ
+ 1. **Optional** to enable HTTPS support in IntelliJ (<=2.0 only)
     * If a version of QZ Tray is NOT installed, generate a `qz-tray.jks` and `qz-tray.properties` manually
        * Create a 2048 bit RSA java keystore with an alias `qz-tray`
          * See also [ssl.properties#L21](https://github.com/qzind/tray/blob/2.0/ant/ssl.properties#L21)
