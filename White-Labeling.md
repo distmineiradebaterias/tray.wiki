@@ -44,10 +44,11 @@ Log in to the white label building section of the website
    |Image                 |Format      |Example |Description |
    |----------------------|------------|--------|------------|
    |Desktop Icon          |SVG         |![image](https://cloud.githubusercontent.com/assets/12505463/22177361/0a8be446-dfea-11e6-99f3-4a7aa94b2e80.png) |Used for the desktop shortcut |
-   |System Tray - Default |PNG         |![image](https://cloud.githubusercontent.com/assets/12505463/22177398/91183730-dfea-11e6-855a-aa9b8e80d4fa.png) `(48px x 48px)` |Used for the normal system tray icon |
-   |System Tray - Warning |PNG         |![image](https://cloud.githubusercontent.com/assets/12505463/22177402/aa758372-dfea-11e6-8d58-363474193193.png) `(48px x 48px)` |Shows in tray when the software is loading, not ready for use |
-   |System Tray - Danger  |PNG         |![image](https://cloud.githubusercontent.com/assets/12505463/22177411/d22e29fa-dfea-11e6-84cb-00e2c4916b0e.png) `(48px x 48px)` |Shows in tray when the software is in an error state |
-   |About Dialogue Banner |PNG         |![image](https://cloud.githubusercontent.com/assets/12505463/22177333/7deec12a-dfe9-11e6-9a29-394e7d404fe6.png) |Shows in the About Dialogue
+   |System Tray - Mask | PNG           |![mask](https://user-images.githubusercontent.com/6345473/75050947-fb895680-549a-11ea-8738-e2a3bd0cec4c.png) `(48px x 48px)` | Used for system tray icon on modern desktops |
+   |System Tray - Default |PNG         |![default](https://user-images.githubusercontent.com/6345473/75050978-0b089f80-549b-11ea-9f31-c3bd95bc6271.png) `(48px x 48px)` |Used for the system tray icon on older desktops |
+   |System Tray - Warning |PNG         |![warning](https://user-images.githubusercontent.com/6345473/75051002-16f46180-549b-11ea-8f45-1cbc4d442f4a.png) `(48px x 48px)` |Shows in tray when the software is loading |
+   |System Tray - Danger  |PNG         |![danger](https://user-images.githubusercontent.com/6345473/75051025-207dc980-549b-11ea-82a7-725b9f9cc895.png) `(48px x 48px)` |Shows in tray when the software is in an error state |
+   |About Dialogue Banner |PNG         |![about](https://user-images.githubusercontent.com/6345473/75051306-a1d55c00-549b-11ea-8562-8a107b67fe0f.png) |Shows in the About Dialogue
 
 1. Request your build.
 
