@@ -48,7 +48,7 @@ Because of this change, we have switched all development and testing to [AdoptOp
 
 1. Make sure QZ Tray and other Java dependent software are closed
    * The easiest way to close QZ Tray is to go to the System Tray > QZ Tray > Exit
-      * If QZ Tray is stuck in error you can kill it and all Java processed using this command from terminal.<br>**Warning: This will end ALL Java apps that are running.**
+      * If QZ Tray is stuck in error you can close it and all Java processes using this command from terminal.<br>**Warning: This will end ALL Java apps that are running.**
       ```bash
       pkill -9 java
       ```
