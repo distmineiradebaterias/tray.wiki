@@ -53,7 +53,11 @@ That's it! At this point, an HTTP connection can be made from a client to the se
 ### Remove Localhost Bindings
 **HTTPS:** The steps provided in this section illustrate how to create a certificate for a secure (HTTPS) connection.  These steps are not needed for connections made via HTTP.
 
-> **Important:** Organizations wishing to use a Trusted CA SSL certificate can do so by [manually shimming](https://github.com/qzind/tray/pull/89#issue-169268163) it into the software.  The rest of this section can be skipped.
+> **Important:** Organizations wishing to use a Trusted CA SSL certificate can do so by manually shimmin g it into the software.  The rest of this section can be skipped.
+> ```bash
+> java -jar qz-tray.jar certgen --key "privkey.pem" --cert "fullchain.pem"
+> # ... or for 2.0 please see https://github.com/qzind/tray/pull/89
+> ```
  
 For secure websockets support (HTTPS), QZ Tray generates a certificate for `localhost` traffic at install time called `root-ca.crt`.  In order for QZ Tray to run on a separate machine, the `hostname` (usually "localhost") must exist in the certificate.  This is an override which is done by running a custom script.
 
