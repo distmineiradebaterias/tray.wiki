@@ -37,11 +37,10 @@ By default, the `deployQZ();` and `qz.websocket.connect();` functions are bound 
    qz.websocket.connect({host: "192.168.1.2"});
    ```
 
-#### 1.9
-
 <details>
 <summary>Deprecated</summary>
 
+#### 1.9
 * Replace all calls to `deployQZ` with `deployQZ("foo.bar");` 
  
    ```js
