@@ -49,9 +49,9 @@ By default, the `deployQZ();` and `qz.websocket.connect();` functions are bound 
    deployQZ("192.168.1.2");
    ```
 
-That's it! At this point, an HTTP connection can be made from a client to the server running QZ Tray.  The steps below illustrate how to establish an HTTPS connection.
-
 </details>
+
+That's it! At this point, an HTTP connection can be made from a client to the server running QZ Tray.  The steps below illustrate how to establish an HTTPS connection.
 
 ## HTTPS Support
 
