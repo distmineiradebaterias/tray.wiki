@@ -53,7 +53,7 @@ That's it! At this point, an HTTP connection can be made from a client to the se
 ### Remove Localhost Bindings
 **HTTPS:** The steps provided in this section illustrate how to create a certificate for a secure (HTTPS) connection.  These steps are not needed for connections made via HTTP.
 
-> **Important:** Organizations wishing to use a Trusted CA SSL certificate can do so by manually shimmin g it into the software.  The rest of this section can be skipped.
+> **Important:** Organizations wishing to use a Trusted CA SSL certificate can do so by manually shimming it into the software.  The rest of this section can be skipped.
 > ```bash
 > java -jar qz-tray.jar certgen --key "privkey.pem" --cert "fullchain.pem"
 > # ... or for 2.0 please see https://github.com/qzind/tray/pull/89
