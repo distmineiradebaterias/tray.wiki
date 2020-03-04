@@ -21,7 +21,7 @@ The steps will be the same for each platform, however, the way you regenerate th
 1. [Verify secure connection](#verify-secure-connection)
 
 ### Install QZ Tray
-Install QZ Tray 1.9.5 or higher onto the server via the desktop installer.  Refer to [this guide](using-qz-tray) if unsure how to do this.
+Install QZ Tray onto the server via the desktop installer.  Refer to [this guide](using-qz-tray) if unsure how to do this.
 
 ### Connect to QZ Tray
 By default, the `deployQZ();` and `qz.websocket.connect();` functions are bound to `localhost`.  This can be overridden.   
@@ -39,6 +39,9 @@ By default, the `deployQZ();` and `qz.websocket.connect();` functions are bound 
 
 #### 1.9
 
+<details>
+<summary>Deprecated</summary>
+
 * Replace all calls to `deployQZ` with `deployQZ("foo.bar");` 
  
    ```js
@@ -47,6 +50,8 @@ By default, the `deployQZ();` and `qz.websocket.connect();` functions are bound 
    ```
 
 That's it! At this point, an HTTP connection can be made from a client to the server running QZ Tray.  The steps below illustrate how to establish an HTTPS connection.
+
+</details>
 
 ## HTTPS Support
 
@@ -92,7 +97,7 @@ For secure websockets support (HTTPS), QZ Tray generates a certificate for `loca
    #### Linux (QZ Tray 2.0)
    ```bash
    # Reinstall completely with specified hostname
-   sudo bash qz-tray-1.9.x.run -- -y "foo.bar"
+   sudo bash qz-tray-2.0.x.run -- -y "foo.bar"
    ```
    #### Linux (QZ Tray 2.1)*
    ```bash
