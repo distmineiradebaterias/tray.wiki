@@ -34,6 +34,7 @@ qz.serial.findPorts().then(function(data) {
        console.error(err);
    });
    ```
+   * **Note:**  Since 2.1, the properties syntax is: [`rx.start`, `rx.end`, `rx.width`](https://qz.io/api/qz.serial#.openPort),  The old syntax is honored for backwards compatibility.
 
 * Close a serial port [`closePort(port)`](https://qz.io/api/qz.serial#.closePort)
 
