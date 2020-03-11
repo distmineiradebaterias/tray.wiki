@@ -73,14 +73,6 @@ For secure websockets support (HTTPS), QZ Tray generates a certificate for `loca
    #### Windows
    Open a command prompt **as an administrator** and run the following commands:
 
-   #### Windows (QZ Tray 2.0)
-   ```cmd
-   REM Regenerate the certificate
-   cd "%PROGRAMFILES%\QZ Tray\"
-   cscript auth\windows-keygen.js . install "foo.bar"
-   ```
-   ![image](https://cloud.githubusercontent.com/assets/12505463/11433576/d5bae20c-948c-11e5-97a7-c6135c7728ef.png)
-
    #### Windows (QZ Tray 2.1)*
    ```cmd
    REM Regenerate the certificate
@@ -90,14 +82,17 @@ For secure websockets support (HTTPS), QZ Tray generates a certificate for `loca
    java -jar qz-tray.jar certgen --hosts "domain1;domain2;..."
    ```
    >  *Since 2.1.0-RC9
+   #### Windows (QZ Tray 2.0)
+   ```cmd
+   REM Regenerate the certificate
+   cd "%PROGRAMFILES%\QZ Tray\"
+   cscript auth\windows-keygen.js . install "foo.bar"
+   ```
+   ![image](https://cloud.githubusercontent.com/assets/12505463/11433576/d5bae20c-948c-11e5-97a7-c6135c7728ef.png)
+
 
    #### Linux
 
-   #### Linux (QZ Tray 2.0)
-   ```bash
-   # Reinstall completely with specified hostname
-   sudo bash qz-tray-2.0.x.run -- -y "foo.bar"
-   ```
    #### Linux (QZ Tray 2.1)*
    ```bash
    # Regenerate the certificate
@@ -106,10 +101,16 @@ For secure websockets support (HTTPS), QZ Tray generates a certificate for `loca
    # -- OR --
    java -jar qz-tray.jar certgen --hosts "domain1;domain2;..."
    ```
-
    >  *Since 2.1.0-RC9
+   #### Linux (QZ Tray 2.0)
+   ```bash
+   # Reinstall completely with specified hostname
+   sudo bash qz-tray-2.0.x.run -- -y "foo.bar"
+   ```
 
    #### macOS
+
+   #### macOS (QZ Tray 2.1)*
    ```bash
    # Regenerate the certificate
    cd /Applications/QZ Tray.app/
@@ -117,6 +118,16 @@ For secure websockets support (HTTPS), QZ Tray generates a certificate for `loca
    # -- OR --
    java -jar qz-tray.jar certgen --hosts "domain1;domain2;..."
    ```
+   > *Since 2.1.0-RC9
+   #### macOS (QZ Tray 2.0)
+   ```bash
+   # Regenerate the certificate
+   sudo /Applications/QZ\ Tray.app/auth/apple-keygen.sh install "foo.bar"
+   
+   # Optionally, regenerate the Firefox configuration files
+   sudo /Applications/QZ\ Tray.app/auth/firefox/firefox-cert.sh install "foo.bar"
+   ```
+
 4. Relaunch QZ Tray. ***This must be done every time you regenerate a certificate.***
 
 ### Copy Files to Client
