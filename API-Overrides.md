@@ -59,7 +59,7 @@ Keep RSVP, but use it through a framework that doesn't pollute the global namesp
 As of Node 6.5, WebSockets are only available through 3rd party libraries causing `Error: WebSocket not supported by this browser`.
 
 ```js
-var WebSocket = require('ws');
+var WebSocket = require('ws'); // require('websocket').w3cwebsocket
 qz.api.setWebSocketType(WebSocket);
 ```
 
