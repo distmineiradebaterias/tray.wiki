@@ -3,13 +3,8 @@
 * :white_check_mark: 2.1 | :white_check_mark: 2.0 | :white_check_mark: 1.9 | [...](Roadmap)
 
 ### JDK
- * QZ Tray 2.0
-  * :warning: JDK8 + [JavaFX](https://docs.oracle.com/javafx/) is required for high-resolution (>72 dpi) HTML printing.
-  * :warning: By default, JavaFX is **NOT** included in OpenJDK
-    * :bulb: Older Ubuntu versions can get Oracle JDK8 + JavaFX here: http://www.webupd8.org/2012/09/install-oracle-java-8-in-ubuntu-via-ppa.html
-
- * QZ Tray 1.9
-  * JDK7 is sufficient for building QZ Tray/QZ Print 1.9
+ * QZ Tray 2.1 - JDK8 or higher (AdoptOpenJDK11 HotSpot recommended)
+ * QZ Tray 2.0 - JDK7 or higher (AdoptOpenJDK11 HotSpot recommended)
 
 ### Contents
 
