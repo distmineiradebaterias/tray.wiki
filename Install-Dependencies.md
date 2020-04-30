@@ -60,17 +60,23 @@
 
 ### Ubuntu
 
-1. Install **all dependencies** ([:warning:](#jdk)jdk7, ant, nsis, makeself) via:
+1. Install AdoptOpenJDK11 via https://adoptopenjdk.net/installation.html#linux-pkg
+   * **Note:** You can use OpenJDK 8+ via apt instead if desired
+
+1. Install **remaining dependencies** (ant, nsis, makeself) via:
 
    ```bash
-   sudo apt-get install git openjdk-7-jdk ant nsis makeself
+   sudo apt-get install git ant nsis makeself
    ```
  
 ### Fedora
-1. Install **all dependencies** ([:warning:](#jdk)jdk, ant, nsis, makeself) via:
+1. Install AdoptOpenJDK11 via https://adoptopenjdk.net/installation.html#linux-pkg
+   * **Note:** You can use OpenJDK 8+ via yum instead if desired
+
+1. Install **remaining dependencies** (ant, nsis, makeself) via:
 
    ```
-   sudo yum install git java-1.?.0-openjdk-devel java-1.?.0-openjdk-openjfx-devel ant nsis makeself
+   sudo yum install git ant nsis makeself
    ```
 
 ---
