@@ -26,12 +26,6 @@
     ant makeself   # <-- Linux installer
     ```
     > **Note:**  The installer will be placed in `./out/qz-tray-x.x.x.x`, (i.e. `.exe`, `.run`, `.pkg`)
- 
-### Additional Information
-
-   * Having compiling issues due to missing JavaFX 8?
-      * **Ubuntu**: Get [webupd8](http://www.webupd8.org/2012/01/install-oracle-java-jdk-7-in-ubuntu-via.html) PPA.
-      * **Fedora**: Get [fedy](http://folkswithhats.org/) desktop installer.
 
 ---
 
