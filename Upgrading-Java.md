@@ -65,8 +65,8 @@ Because of this change, we have switched all development and testing to [AdoptOp
      sudo rm -rf /Library/Preferences/com.oracle.java.Helper-Tool.plist
 
      # Change for jdk version
-     # AdoptOpenJDK is found in /Library/Java/JavaVirtualMachines/adoptopenjdk
      sudo rm -rf /Library/Java/JavaVirtualMachines/jdk<version>.jdk
+     sudo rm -rf /Library/Java/JavaVirtualMachines/adopt<version>.jdk
      ```
 
 1. Download AdoptOpenJDK 11 64-bit (HotSpot JVM) [from adoptopenjdk.net](https://adoptopenjdk.net/?variant=openjdk11&jvmVariant=hotspot)
