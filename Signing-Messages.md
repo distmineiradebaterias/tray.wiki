@@ -5,6 +5,10 @@
 ### Objective
 
 *  Use a Trusted Certificate (`digital-certificate.txt`) and a private key (`private-key.pem`) to achieve silent printing[*](#advanced).
+* Video tutorials:
+    * [C# Signing Tutorial (YouTube)](https://youtu.be/u3XcvAEWvEI)
+    * [PHP Signing Tutorial (YouTube)](https://youtu.be/OalEU2mZdEw)
+    * [JavaScript Signing Tutorial (YouTube)](https://youtu.be/X72y6ZZTWzE)
 
 ### Prerequisites
 
