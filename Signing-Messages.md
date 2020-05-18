@@ -163,3 +163,5 @@ To override the Trusted Root certificate:
    ```properties
    authcert.override=override.crt
    ```
+
+* Or since 2.1, just provide a file called `override.crt` (e.g. `C:\Program Files\QZ Tray\override.crt`)
