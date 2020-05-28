@@ -39,6 +39,7 @@ var data = [
    /* Toggle WPC1252 in ESCPOS */
    '\x1B' + '\x74' + '\x10',   // ESC t 16 = Cp1252
   // '\x1B' + '\x74' + '\x02',   // ESC t 2 = Cp850
+  // '\x1B' + '\x74' + '\x13',   // ESC t 19 = Cp858
 
    /* Sample French */
    'Voix ambiguë d\'un cœur qui, au zéphyr, préfère les jattes de kiwis\n',
