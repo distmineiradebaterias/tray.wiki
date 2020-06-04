@@ -68,6 +68,8 @@ qz.hid.setHidCallbacks(function (streamEvent) {
 
 ### Posiflex USB Cash Drawer
 
+This code was contributed by a community member and is untested.  Also please see [`#619`](https://github.com/qzind/tray/issues/619) about data length limitations.
+
 ```js
 // Posiflex Cash Drawer
 var usb = {
@@ -88,7 +90,7 @@ var drawer = String.fromCharCode(7);
 var prepend = [drawer, drawer];
 
 // Create 120 byte null-filled string (119 bytes data + 1 byte reportId)
-var data = prepend.join('') + Array(120 - (prepend.length + 1)).fill(null).join('');
+var data = prepend.join('') + Array(120 - (prepend.length + 1)).fill('\x00').join('');
 //                                                          ^-- Report ID is appended by QZ Tray automatically
 
 // Connect to QZ Tray, claim, write, release
