@@ -83,15 +83,11 @@ var drawer = String.fromCharCode(7);
 
 /**
    USB kick code for the posiflex 4000 series:
-   - 120 bytes including the report id
-   - all 0x00 with byte[1] and byte[2] the drawer number
+   - byte[0] and byte[1] are both the drawer number
    - the drawers can be assigned a number 0-7 (default is 7)
 **/
-var prepend = [drawer, drawer];
 
-// Create 120 byte null-filled string (119 bytes data + 1 byte reportId)
-var data = prepend.join('') + Array(120 - (prepend.length + 1)).fill('\x00').join('');
-//                                                          ^-- Report ID is appended by QZ Tray automatically
+var data = '\x07\x07';
 
 // Connect to QZ Tray, claim, write, release
 qz.websocket.connect().then(function() {
