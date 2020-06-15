@@ -183,7 +183,7 @@ Certificate installation varies between browsers and platforms.  Distributing a 
    #### iOS (iPad, iPhone)
 
    1. As of 2.0.9 `root-ca.crt` is automatically hosted on the about status page of QZ Tray
-      * To access the about page, navigate (in Safari) to the printer server on port 8182 (e.g. http://foobar:8182/)<br><br>:warning: **Warning:** A bug with 2.1.0 prevents the `root-ca` Download from working properly on iOS and manual installation (e.g. email) is needed instead.
+      * To access the about page, navigate (in Safari) to the printer server on port 8182 (e.g. http://foobar:8182/)<br><br>:warning: **Warning:** A bug with 2.1.0 prevents the `root-ca` Download from working properly on iOS and manual installation (e.g. email) is needed instead.  This is fixed in 2.1.1.
 
       * Under the SSL section, click the "Download certificate" with the alias of the newly created certificate.
 
