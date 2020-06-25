@@ -1,10 +1,13 @@
 # Licensing
-Revision [1.0](https://github.com/qzind/tray/wiki/Licensing/_history), September 17, 2019
+Revision [1.1](https://github.com/qzind/tray/wiki/Licensing/_history), June 25, 2020
 
 "QZ Tray" is open source software authored by QZ Industries, LLC and published under the LGPL 2.1 license.
 
 ### Source Code License
 - The exact license text of "QZ Tray" and its components is available here: [LICENSE.txt](https://raw.githubusercontent.com/qzind/tray/master/LICENSE.txt)
+
+### API License
+- The [API](https://qz.io/api/), demo code (e.g. `sample.html`) and wiki examples are provided as [Public Domain, no restrictions](https://creativecommons.org/share-your-work/public-domain/) unless noted otherwise.
 
 ### Premium License
 - "QZ Tray" binaries provided by https://qz.io ship with a code restriction that encourages a premium support purchase.  This premium license (in the form of an electronic certificate) is available for purchase at https://buy.qz.io.
