@@ -45,7 +45,7 @@ These steps will allow a USB, Network, Serial or Parallel attached printer to re
 
     > **Note:** Some print drivers, such as Zebra ZDesigner or CUPS Zebra driver have dual-mode drivers capable of accepting Raw commands as well as PostScript commands.  If Raw printing works with the vendor supplied driver, chose that over the Generic/Raw driver.
 
-1. If prompted to replace the current drive, click **"Replace the Current Driver."**
+1. If prompted to replace the current driver, click **"Replace the Current Driver."**
 
 1. **Name** the printer (ie. "zebra") **> Next**.
 
