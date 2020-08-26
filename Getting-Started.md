@@ -27,6 +27,18 @@ In this tutorial, we will break down the API into a simplistic, bare-bones examp
 
    | File                                | Description                 | Required |
    |-------------------------------------|-----------------------------|----------|
+   | `js/qz-tray.js`                     | QZ Tray websocket wrapper | :white_check_mark: Yes |
+   
+   > **Note:** Optionally, you may [`npm install qz-tray sha ws`](https://www.npmjs.com/package/qz-tray)
+   ```html
+     <script type="text/javascript" src="js/qz-tray.js"></script>
+   ```
+
+<details>
+<summary>Click to expand additional 2.0 dependencies</summary>
+
+| File                                | Description                 | Required |
+   |-------------------------------------|-----------------------------|----------|
    | `js/dependencies/rsvp-3.1.0.min.js` | ECMAScript 6 Promise lib | :white_check_mark: Yes, unless [overriden](2.0-api-overrides). |
    | `js/dependencies/sha-256.min.js` | SHA-256 hashing lib | :white_check_mark: Yes, unless [overriden](2.0-api-overrides#override-sha256). |
    | `js/qz-tray.js`                     | QZ Tray websocket wrapper | :white_check_mark: Yes |
@@ -40,6 +52,8 @@ In this tutorial, we will break down the API into a simplistic, bare-bones examp
      <script type="text/javascript" src="js/qz-tray.js"></script>
      </head>
    ```
+
+</details>
 
 1. This next portion of the code deploys QZ Tray by calling [`qz.websocket.connect()`](https://qz.io/api/qz.websocket#.connect) to bind to a local websocket instance of the running software.
 
