@@ -2,6 +2,10 @@
 
 * :white_check_mark: 2.1 | :white_check_mark: 2.0 | :no_entry: 1.9 | [...](Roadmap)
 
+Video tutorials:
+
+* [Getting Started Video](https://www.youtube.com/watch?v=wKIY4gqkIFE)
+
 ### Background
 
  * What is QZ Tray?  It's a cross-browser, cross-platform plugin for printing (and talking to serial/usb devices).  Here's [what it looks like](Using-QZ-Tray).
