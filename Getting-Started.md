@@ -8,17 +8,18 @@ Video tutorials:
 
 ### Background
 
- * What is QZ Tray?  It's a cross-browser, cross-platform plugin for printing (and talking to serial/usb devices).  Here's [what it looks like](Using-QZ-Tray).
+ * What is QZ Tray?  It's a cross-browser, cross-platform plugin for printing (and talking to serial/usb devices).
  * QZ Tray ships with a `sample.html` page to demonstrate its features.
- * The `sample.html` is bundled with the desktop software located at
-  * **QZ Tray, Advanced, Open File Location, demo**
- * Need to test HTTPS support?  We have a copy of our latest `sample.html` located at https://demo.qz.io.  Warning, this is not backwards compatible with 1.9.
- * This guide assumes you have a physical or virtual printer attached.
-  * For raw printing, make sure to follow the [Linux](setting-up-a-raw-printer-in-ubuntu-linux), [Windows](setting-up-a-raw-printer-in-windows) or [Mac](setting-up-a-raw-printer-in-osx) raw printer setup guide, respectively.
+ * The `sample.html` is bundled with the desktop software located in:
+    * Windows: `C:\Program Files\QZ Tray\demo`
+    * MacOS: `/Applications/QZ Tray.app/demo`
+    * Linux: `/opt/qz-tray/demo`
+ * Need to test HTTPS support?  Visit https://demo.qz.io.
+ * For raw printing, some systems may require the [Linux](setting-up-a-raw-printer-in-ubuntu-linux), [Windows](setting-up-a-raw-printer-in-windows) or [Mac](setting-up-a-raw-printer-in-osx) raw printer setup guide.
 
-## Summary
+## Objective
 
-In this tutorial, we will break down the API into a simplistic, bare-bones example to illustrate what is needed to print from a webpage with QZ Tray.
+Illustrate how to print from a web browser or web app with QZ Tray.
 
 ## The Code
 
@@ -35,7 +36,7 @@ In this tutorial, we will break down the API into a simplistic, bare-bones examp
    ```
 
 <details>
-<summary>Click to expand additional 2.0 dependencies</summary>
+<summary>(deprecated) Click to expand dependencies for 2.0 version</summary>
 
 | File                                | Description                 | Required |
    |-------------------------------------|-----------------------------|----------|
@@ -120,6 +121,9 @@ In this tutorial, we will break down the API into a simplistic, bare-bones examp
    }).catch(function(e) { console.error(e); });
    ```
 
+<details>
+<summary>(deprecated) Click to expand 1.9 to 2.0 migration guide</summary>
+
 ## Migration Guide
 
 ##### Function matrix
@@ -148,6 +152,7 @@ In this tutorial, we will break down the API into a simplistic, bare-bones examp
 | `qzDoneFindingPorts()`      | `qz.serial.findPorts()`[**`.then(function() { ... })`**](2.0-Serial-Communication#list-serial-ports) | 
 | `qzDoneOpeningPort()`       | `qz.serial.openPort(..., ...)`[**`.then(function() { ... })`**](2.0-Serial-Communication#open-and-close-ports) |
 
+</details>
 
 ## What Next?
 
