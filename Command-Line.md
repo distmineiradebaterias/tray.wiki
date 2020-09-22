@@ -90,7 +90,7 @@ For help on a specific command:
 
 ### System Properties
 
-QZ Tray will honor certain Java system properties via command-line override.
+QZ Tray will honor Java system properties via command-line override.
 
 | Property          | Description  | Example        |
 |-------------------|--------------|----------------|
