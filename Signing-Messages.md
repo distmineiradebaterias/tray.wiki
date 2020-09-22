@@ -158,6 +158,8 @@ To override the Trusted Root certificate:
    java -Xms512M -DtrustedRootCert=override.crt -jar qz-tray.jar
    ```
 
+   * For more command-line options, see [Command Line Usage](Command-Line#command-line-usage)
+
 * Or alternately via `qz-tray.properties` (since 2.0.2)
 
    ```properties
