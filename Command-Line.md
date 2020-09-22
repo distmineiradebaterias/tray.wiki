@@ -33,7 +33,7 @@ defaults write io.qz.qz-tray QZ_OPTS -string "-Xmx4096m"`
 
 ### Installer Options
 
-See [deployment](deployment)
+See [deployment](deployment) steps.
 
 ### Command Line Usage
 Since 2.1.3
