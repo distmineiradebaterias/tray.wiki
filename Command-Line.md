@@ -12,8 +12,7 @@ Advanced command line usage and environmental variable usage examples.  For comp
 | Variable         | Description | Usage |
 |------------------|-------------|-------|
 | `_JAVA_OPTIONS`  | Sets [Java command line options](https://docs.oracle.com/en/java/javase/11/tools/java.html) for **all** Java VMs to be picked up.<br>:warning: **WARNING**: Use with caution, impacts all Java instances and applications. | `export _JAVA_OPTIONS=-Xmx4096m` |
-| `QZ_OPTS`| Sets [Java command line options](https://docs.oracle.com/en/java/javase/11/tools/java.html) for **only QZ Tray** to pick up. 
- Will not impact other Java applications.<br>Since 2.1.3 | `export QZ_OPTS=-Xmx4096m` |
+| `QZ_OPTS`| Sets [Java command line options](https://docs.oracle.com/en/java/javase/11/tools/java.html) for **only QZ Tray** to pick up.<br>(will **NOT** impact other Java applications)<br>Since 2.1.3 | `export QZ_OPTS=-Xmx4096m` |
 
 > :bulb: Environmental variables will take effect after QZ Tray is restarted.
 
