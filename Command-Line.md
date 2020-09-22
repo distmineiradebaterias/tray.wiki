@@ -88,7 +88,7 @@ For help on a specific command:
     --help certgen
 ```
 
-### System Property Override
+### System Properties
 
 QZ Tray will honor certain Java system properties via command-line override.
 
