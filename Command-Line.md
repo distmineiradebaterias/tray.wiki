@@ -4,7 +4,7 @@
 
 ### Contents
 
-Documentation for advanced command line usage.
+Advanced command line usage and environmental variable usage examples.  For compiling options, see [compiling](compiling).  For installer options, see [deployment](deployment).
 
 ### Environmental Variables
 
@@ -23,12 +23,24 @@ Windows environmental variables are often set through **Advanced System Settings
 setx QZ_OPTS "-Xmx4096m"
 ```
 
+... and to revert:
+
+```cmd
+setx QZ_OPTS ""
+```
+
 #### macOS Environment Variables
 
 macOS environmental variables do not persist; set via `defaults write` instead:
 
 ```zsh
 defaults write io.qz.qz-tray QZ_OPTS -string "-Xmx4096m"`
+```
+
+... and to revert:
+
+```zsh
+defaults delete io.qz.qz-tray QZ_OPTS
 ```
 
 ### Installer Options
