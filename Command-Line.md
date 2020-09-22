@@ -87,3 +87,13 @@ For help on a specific command:
     --help install
     --help certgen
 ```
+
+### System Property Override
+
+QZ Tray will honor certain Java system properties via command-line override.
+
+| Property          | Description  | Example        |
+|-------------------|--------------|----------------|
+| `trustedRootCert` | Overrides the internal licensing certificate by reading the path provided. | `java -DtrustedRootCert=custom_cert.pem -jar qz-tray.jar ...` |
+
+
