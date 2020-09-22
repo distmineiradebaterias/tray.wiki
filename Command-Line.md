@@ -4,7 +4,7 @@
 
 ### Contents
 
-Documentation for QZ Tray advanced command line usage.
+Documentation for advanced command line usage.
 
 ### Environmental Variables
 
