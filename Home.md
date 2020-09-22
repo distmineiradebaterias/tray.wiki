@@ -23,6 +23,7 @@
    * [Using QZ Tray](using-qz-tray)
    * [Signing Messages](signing-messages)
    * [API Overrides](api-overrides)
+   * [Command Line Usage](command-line)
 * 2.0 Code Examples
     * [2.0 Getting Started](getting-started)
     * [2.0 Signing Messages](signing-messages)
