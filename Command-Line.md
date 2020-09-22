@@ -35,6 +35,9 @@ defaults write io.qz.qz-tray QZ_OPTS -string "-Xmx4096m"`
 Since 2.1.3
 
 ```
+USAGE
+   java -jar qz-tray.jar [options]
+
 INFORMATION
   --help, -h, /?              Display help information and exit.
   --version, -v               Display version information and exit.
