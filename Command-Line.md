@@ -43,6 +43,8 @@ defaults write io.qz.qz-tray QZ_OPTS -string "-Xmx4096m"`
 defaults delete io.qz.qz-tray QZ_OPTS
 ```
 
+> :bulb: For custom branded (white-label) customers, this command will change to `defaults write <BUNDLE_ID>`.<br>... where `<BUNDLE_ID>` is the value returned from `java -jar /Applications/MyApp.app/my-app.jar --bundleid`
+
 ### Installer Options
 
 See [deployment](deployment) steps.
