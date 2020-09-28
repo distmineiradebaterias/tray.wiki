@@ -141,7 +141,7 @@ Sometimes a message `java.lang.UnsupportedOperationException: Cannot parse (FILE
    * See also https://github.com/qzind/tray/files/2194181/Document.1906321.1.pdf
    * **Common Causes**
      * **Broken certificate chain** Remedy: Check validity sslshopper.com.
-     * **Self-signed certificate**  Remedy: Install certificate into Java.
+     * **Self-signed certificate**  Remedy: Add an exception to Proxy or Firewall for this address -- OR -- Install certificate into Java.
      * **Newly-trusted CA**  Remedy: Update Java.  This is fairly common for LetsEncrypt certificates.
 
 #### Crash During Printing
