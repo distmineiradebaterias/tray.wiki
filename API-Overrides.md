@@ -130,7 +130,7 @@ This is only for the API overrides.  To set up signing, see [`assets/signing/sig
 
 Install dependencies:
 ```bash
-npm install qz-tray js-sha256
+npm install qz-tray
 ```
 
 Provide API overrides and start talking to QZ Tray:
@@ -146,6 +146,10 @@ qz.websocket.connect()
 
 <details>
 <summary>QZ Tray 2.0</summary>
+
+```bash
+npm install js-sha256
+```
 
 ```js
 import { sha256 } from 'js-sha256';                       // QZ Tray 2.0 and older
