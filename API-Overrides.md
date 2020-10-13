@@ -136,10 +136,6 @@ npm install qz-tray js-sha256
 Provide API overrides and start talking to QZ Tray:
 ```js
 import * as qz from 'qz-tray';
-import { sha256 } from 'js-sha256';
-
-qz.api.setSha256Type(data => sha256(data));
-qz.api.setPromiseType(resolver => new Promise(resolver));
 
 qz.websocket.connect()
  .then(qz.printers.getDefault)
@@ -148,3 +144,12 @@ qz.websocket.connect()
  .catch(err => console.error(err));
 ```
 
+<details>
+<summary>Obsolete</summary>
+
+```js
+import { sha256 } from 'js-sha256';                       // QZ Tray 2.0 and older
+
+qz.api.setSha256Type(data => sha256(data));               // QZ Tray 2.0 and older
+qz.api.setPromiseType(resolver => new Promise(resolver)); // QZ Tray 2.0 and older
+```
