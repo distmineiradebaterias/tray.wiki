@@ -126,7 +126,7 @@ qz.websocket.connect()
 ```
 
 ### AngularJS Quickstart
-This is only for the API overrides.  To set up signing, see [`assets/signing/sign-message.ts`](https://github.com/qzind/tray/blob/2.0/assets/signing/sign-message.ts).
+This is only for the API overrides.  To set up signing, see [`assets/signing/sign-message.ts`](https://github.com/qzind/tray/blob/master/assets/signing/sign-message.ts).
 
 Install dependencies:
 ```bash
