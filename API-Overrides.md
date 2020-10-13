@@ -145,7 +145,7 @@ qz.websocket.connect()
 ```
 
 <details>
-<summary>Obsolete</summary>
+<summary>QZ Tray 2.0</summary>
 
 ```js
 import { sha256 } from 'js-sha256';                       // QZ Tray 2.0 and older
