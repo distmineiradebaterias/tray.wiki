@@ -147,7 +147,7 @@ Note, Angular 9 and higher will error with the following:
 
 ```diff
 - ERROR in ./node_modules/qz-tray/qz-tray.js
-- Module not found: Error: Can't resolve 'path' in '/Users/owner/Desktop/my-app/node_modules/qz-tray'
+- Module not found: Error: Can't resolve 'path' in 'node_modules/qz-tray'
 ```
 
 Add the following entry to your `package.json` to omit `path` from AOT compilation:
