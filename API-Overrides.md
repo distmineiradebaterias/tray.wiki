@@ -143,6 +143,18 @@ qz.websocket.connect()
  .then(qz.websocket.disconnect)
  .catch(err => console.error(err));
 ```
+Note, Angular 9 and higher will error with the following:
+
+```diff
+- ERROR in ./node_modules/qz-tray/qz-tray.js
+- Module not found: Error: Can't resolve 'path' in '/Users/owner/Desktop/my-app/node_modules/qz-tray'
+```
+
+Add the following entry to your `package.json` to omit these from AOT compilation:
+
+```js
+"browser": { "fs": false, "os": false, "path": false }
+```
 
 <details>
 <summary>QZ Tray 2.0</summary>
@@ -157,3 +169,4 @@ import { sha256 } from 'js-sha256';                       // QZ Tray 2.0 and old
 qz.api.setSha256Type(data => sha256(data));               // QZ Tray 2.0 and older
 qz.api.setPromiseType(resolver => new Promise(resolver)); // QZ Tray 2.0 and older
 ```
+</details.
