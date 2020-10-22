@@ -150,7 +150,7 @@ Note, Angular 9 and higher will error with the following:
 - Module not found: Error: Can't resolve 'path' in '/Users/owner/Desktop/my-app/node_modules/qz-tray'
 ```
 
-Add the following entry to your `package.json` to omit these from AOT compilation:
+Add the following entry to your `package.json` to omit `path` from AOT compilation:
 
 ```js
 "browser": { "fs": false, "os": false, "path": false }
