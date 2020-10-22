@@ -153,7 +153,7 @@ Note, Angular 9 and higher will error with the following:
 Add the following entry to your `package.json` to omit `path` from AOT compilation:
 
 ```js
-"browser": { "fs": false, "os": false, "path": false }
+"browser": { "path": false }
 ```
 
 <details>
