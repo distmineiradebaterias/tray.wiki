@@ -95,8 +95,11 @@ qz.api.setSha256Type(function(data) {
 #### AngularJS
 
 ```js
+// qz-tray.js 2.1.0 and older
 import * as sha256 from 'js-sha256';
 qz.api.setSha256Type(function(data) { return sha256(data); });
+
+// qz-tray.js 2.1.1 and higher: sha256 is bundled
 ```
 
 
