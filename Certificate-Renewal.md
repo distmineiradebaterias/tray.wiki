@@ -4,7 +4,9 @@
 
 ### Steps
 
-1. Navigate to http://buy.qz.io/
+1. Navigate to https://buy.qz.io/myaccount.asp (alternatively, https://buy.qz.io and click "My Account" at the top of the screen)
+
+1. Once signed in click "Buy Now" at the top of the screen.
 
 1. Select **ADD TO CART** on the appropriate product (QZ Premium Support or QZ White-labeling + Premium Support)
 
