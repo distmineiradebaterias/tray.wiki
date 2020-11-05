@@ -4,7 +4,7 @@
 
 ### Background
 
-1. Renewals only.  For new orders, see [[generate-certificate]] instead.
+1. Renewals only.  For new orders, see [generate certificate](generate-certificate) steps instead.
 1. Any remaining days on your previous certificate will roll into the renewed certificate.
 1. Renewal discounts are applied automatically.  Contact support@qz.io with any questions.
 1. Multi-year discounts are applied automatically.  Contact support@qz.io with any questions.
