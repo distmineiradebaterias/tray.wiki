@@ -2,6 +2,13 @@
 
 * :white_check_mark: 2.1 | :white_check_mark: 2.0 | :white_check_mark: 1.9 | [...](Roadmap)
 
+### Background
+
+1. Renewals only.  For new orders, see [[generate-certificate]] instead.
+1. Any remaining days on your previous certificate will roll into the renewed certificate.
+1. Renewal discounts are applied automatically.  Contact support@qz.io with any questions.
+1. Multi-year discounts are applied automatically.  Contact support@qz.io with any questions.
+
 ### Steps
 
 1. Navigate to https://buy.qz.io/myaccount.asp (alternatively, https://buy.qz.io and click "My Account" at the top of the screen)
@@ -10,21 +17,22 @@
 
 1. Select **ADD TO CART** on the appropriate product (QZ Premium Support or QZ White-labeling + Premium Support)
 
-   ![image](https://cloud.githubusercontent.com/assets/12505463/22177989/e2de166c-dff8-11e6-98a9-6e31f0a5b258.png)
+   > <img src="https://user-images.githubusercontent.com/6345473/98277352-44b80280-1f65-11eb-9d43-181e513394f6.png" width="700px"/>
 
-1. Enter in the desired years you wish to purchase and select **PROCEED TO CHECKOUT**
+1. Enter in the desired years you wish to purchase and select **PROCEED TO CHECKOUT**.
 
-   ![image](https://cloud.githubusercontent.com/assets/12505463/22177966/4af78a04-dff8-11e6-9c1c-70bdb6eebea7.png)
+   > <img src="https://user-images.githubusercontent.com/6345473/98277656-995b7d80-1f65-11eb-9d9c-1450f587b698.png" width="700px"/><br>
+   > **Note:**  Price should be discounted for renewals, reach out to support@qz.io if a discount does not display.
 
-1. Towards to bottom of the page, there will be a section to add in your current product key.  After putting in your product key, along with all of the other required information, select **CHECKOUT**
+1. **IMPORTANT**: Towards to bottom of the page, there will be a section to add in your current product key.  After putting in your product key, along with all of the other required information, select **CHECKOUT**
 
-   ![image](https://cloud.githubusercontent.com/assets/12505463/10432629/67113084-70da-11e5-982d-1a0611d0a9cd.png)
+   > <img src="https://user-images.githubusercontent.com/6345473/98278136-2e5e7680-1f66-11eb-9340-37e18586c4f9.png" width="700px"/>
 
-1. You will be emailed and assigned a new product key.  Any remaining days on your previous certificate will roll into the renewal
+1. You will be emailed and assigned a new product key.  Any remaining days on your previous certificate will roll into the renewal.
 
-1. Log in here https://qz.io/login/ using your newly assigned product key
+1. Log in here https://qz.io/login/ using your email and newly assigned product key
 
-   ![image](https://cloud.githubusercontent.com/assets/12505463/10434539/223b1ed0-70e8-11e5-96df-3f634cf4851c.png)
+   <img src="https://user-images.githubusercontent.com/6345473/98278673-ee4bc380-1f66-11eb-87c4-6e8e4225480a.png" width="500px"/>
 
 1. Select QZ Tray
  
