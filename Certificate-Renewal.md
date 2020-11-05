@@ -98,7 +98,7 @@
       + http://foo/bar/digital-certificate.txt?modify_url
       ```
 
-   * WARNING: The `?modify_url` technique is available for historical purposes and discouraged.  Please use a `cache` flag for `$.ajax()`, `fetch()`, etc.  Furthermore, if the above URL is referenced from a JavaScript file, the script file may need to be force refreshed as well, e.g:
+   * WARNING: The `?modify_url` technique is available for historical purposes and discouraged.  Instead, please use a [`cache` flag](https://github.com/qzind/tray/commit/b048ff49e3bfe655688dd064bf7e0fbff0cdc73c) for `$.ajax()`, `fetch()`, etc.  Furthermore, if the above URL is referenced from a JavaScript file, the script file may need to be force refreshed as well, e.g:
 
       ```diff
       - <script src="foo/bar/myscript.js"></script>
