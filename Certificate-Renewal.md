@@ -119,6 +119,6 @@ Most renewals will re-use the old `private-key.pem` or `private-key.pfx`.  These
 
 
 ### Public Key
-   * The `public-key.txt` does not need to be replaced as it is not needed for signing or licensing.  Hang onto this file for [edge-case reissuance](https://github.com/qzind/tray/wiki/Certificate-Renewal/_edit#change-certificate-information-using-public-key).
+   * The `public-key.txt` does not need to be replaced as it is not needed for signing or licensing.  Hang onto this file for [edge-case reissuance](#change-certificate-information-using-public-key).
 
 Questions, comments or concerns, please contact support@qz.io.
