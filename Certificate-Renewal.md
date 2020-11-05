@@ -15,7 +15,7 @@
 
 1. Once signed in click "Buy Now" at the top of the screen.
 
-1. Select **ADD TO CART** on the appropriate product (QZ Premium Support or QZ White-labeling + Premium Support)
+1. Select **ADD TO CART** on the appropriate product (Premium Support or Company Branded + Premium Support)
 
    > <img src="https://user-images.githubusercontent.com/6345473/98277352-44b80280-1f65-11eb-9d43-181e513394f6.png" width="700px"/>
 
