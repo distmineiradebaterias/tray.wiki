@@ -75,6 +75,8 @@
 * Use the `digital-certificate.txt` on your website in place of the old copy(s)
 
     * The certificate is generally located in a public directory accessible by JavaScript `$.ajax()` or `fetch()`.
+    * Find and replace `digital-certificate.txt` on your web server.
+       * If the contents of this file were instead pasted directly into code, search project for `-----BEGIN CERTIFICATE-----`.
     * Since QZ Tray 2.0.8, [simply replacing `digital-certificate.txt` is all that is needed](https://github.com/qzind/tray/commit/b048ff49e3bfe655688dd064bf7e0fbff0cdc73c).
 
     #### Replacing Certificate (Deprecated)
@@ -103,6 +105,7 @@ Most renewals will re-use the old `private-key.pem` or `private-key.pfx`.  These
 
    * If a new `private-key.pem` or `private-key.pfx` was generated above replace this as well.  This varies per-platform.  Please contact a developer and place support@qz.io on copy of communications.
    * The private key is generally located in a non-public directory, used by a [signing mechanism](https://qz.io/wiki/signing-messages).  This is generally referenced in a file named `sign-message.php` or [similar](https://github.com/qzind/tray/tree/master/assets/signing).
+   * If the contents of the private key were instead pasted directly into code, search project for `-----BEGIN PRIVATE KEY-----`.
     </details>
 
 
