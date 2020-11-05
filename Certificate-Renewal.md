@@ -88,7 +88,7 @@
     * Since QZ Tray 2.0.8, [simply replacing `digital-certificate.txt` is all that is needed](https://github.com/qzind/tray/commit/b048ff49e3bfe655688dd064bf7e0fbff0cdc73c).
 
     #### Replacing Certificate (Deprecated)
-    Cache-clearing steps for websites that were integrated prior to QZ Tray 2.0.8
+    Websites that were integrated prior to QZ Tray 2.0.8 may need to manually clear the cache. 
 
     <details><summary>Click to expand steps</summary>
 
