@@ -34,26 +34,79 @@
 
       ![image](https://user-images.githubusercontent.com/12505463/53462309-64b5c580-3a11-11e9-8ebe-e733c5baa421.png)
 
-1. If you need to change any information, check "I don't have a key pair yet. Please generate one for me."
+1. Alternately, if you need to change the information and **still have the `public-key.txt`**, follow these steps:
+    #### Change Certificate Information Using Public Key
+    <details>
+    <summary>Click to expand steps</summary>
 
-      ![image](https://cloud.githubusercontent.com/assets/12505463/22178497/f17ba772-e005-11e6-9212-151250ed9e5f.png)
+    * **These steps should ONLY be required if you wish to change information on the certificate.**
+    * Click "Please generate the CSR for me"
+    * Click "I already have a public/private key pair that I want to use for signing."
+    * Copy and paste the contents of the `public-key.txt` into the box.
+        * **⚠️ WARNING:** Do **NOT** paste your `private-key.pem`, it will result in a bad certificate!
+    * Fill out the required information, then hit **Submit request**
+        ![image](https://cloud.githubusercontent.com/assets/12505463/22178472/21705096-e005-11e6-862b-425e731a68ad.png)
+    * After a few seconds a new field will appear at the bottom of the page.  Download the public key, private key, and certificate
+        * **Note:** PKCS#12 format is required for .NET, while PEM format is required by most other environments
+        ![image](https://user-images.githubusercontent.com/12505463/39555640-cec7468e-4e48-11e8-867b-c1daf2febede.png)
 
-   * Fill out the required information, then hit **Submit request**
+    </details>
 
-      ![image](https://cloud.githubusercontent.com/assets/12505463/22178472/21705096-e005-11e6-862b-425e731a68ad.png)
+1. Alternately, if you need to change the information and **do NOT have the `public-key.txt`**, follow these steps:
 
-   * After a few seconds a new field will appear at the bottom of the page.  Download the public key, private key, and certificate
+    #### Change Certificate Information Without Public Key
+    <details>
+    <summary>Click to expand steps</summary>
 
-      * **Note:** PKCS#12 format is required for .NET, while PEM format is required by most other environments
+    * **These steps should ONLY be required if the `public-key.txt` is lost AND you wish to change information on the certificate.**
+    * Click "Please generate the CSR for me."
+    * Click "I don't have a key pair yet. Please generate one for me."
+        ![image](https://cloud.githubusercontent.com/assets/12505463/22178497/f17ba772-e005-11e6-9212-151250ed9e5f.png)
+    * Fill out the required information, then hit **Submit request**
+        ![image](https://cloud.githubusercontent.com/assets/12505463/22178472/21705096-e005-11e6-862b-425e731a68ad.png)
+    * After a few seconds a new field will appear at the bottom of the page.  Download the public key, private key, and certificate
+        * **Note:** PKCS#12 format is required for .NET, while PEM format is required by most other environments
+        ![image](https://user-images.githubusercontent.com/12505463/39555640-cec7468e-4e48-11e8-867b-c1daf2febede.png)
 
-      ![image](https://user-images.githubusercontent.com/12505463/39555640-cec7468e-4e48-11e8-867b-c1daf2febede.png)
+    </details>
 
-### Replacing Keys
+### Replacing Certificate
 
-* Use the `private-key.pem` (if generated) and the `digital-certificate.txt` on your website in place of the old copies
+* Use the `digital-certificate.txt` on your website in place of the old copy(s)
 
-   * The private key is generally located in a non-public directory, used by a [signing mechanism (2.0](2.0-signing-messages#supplying-the-signature) | [1.9)](1.9-signing-messages#signing-the-privileged-send-communication).  This is generally referenced in a file named `sign-message.php` or [similar](https://github.com/qzind/tray/tree/2.0/assets/signing).
+    * The certificate is generally located in a public directory accessible by JavaScript `$.ajax()` or `fetch()`.
+    * Since QZ Tray 2.0.8, [simply replacing `digital-certificate.txt` is all that is needed](https://github.com/qzind/tray/commit/b048ff49e3bfe655688dd064bf7e0fbff0cdc73c).
 
-   * The certificate is generally located in a public directory used by JavaScript on [initial connection (2.0](2.0-signing-messages#loading-the-intermediate-certificate) | [1.9)](1.9-signing-messages#supplying-qz-with-the-intermediate-trusted-certificate).  If it doesn't work properly after being replaced, you can force a reload of the cache by modifying the URL.  e.g. `http://foo/bar/digital-certificate.txt`**`?modify_url`**
+    #### Replacing Certificate (Deprecated)
+    Cache-clearing steps for websites that were integrated prior to QZ Tray 2.0.8
 
-   * The public key is not needed for signing and can be saved for next renewal time
+    <details><summary>Click to expand steps</summary>
+
+   * You can force a reload of the cache by modifying the URL. e.g.
+      ```diff
+      - http://foo/bar/digital-certificate.txt
+      + http://foo/bar/digital-certificate.txt?modify_url
+      ```
+
+   * WARNING: The `?modify_url` technique is available for historical purposes and discouraged.  Please use a `cache` flag for `$.ajax()`, `fetch()`, etc.  Furthermore, if the above URL is referenced from a JavaScript file, the script file may need to be force refreshed as well, e.g:
+
+      ```diff
+      - <script src="foo/bar/myscript.js"></script>
+      + <script src="foo/bar/myscript.js?modify_url"></script>
+      ```
+
+    </details>
+
+### Replacing Private Key
+Most renewals will re-use the old `private-key.pem` or `private-key.pfx`.  These steps are provided ONLY in the event that the `private-key.pem` or `private-key.pfx` was replaced as part of the renewal process.  Do NOT perform these steps unless you explicitly generated a new private key above.
+<details><summary>Click to expand steps</summary>
+
+   * If a new `private-key.pem` or `private-key.pfx` was generated above replace this as well.  This varies per-platform.  Please contact a developer and place support@qz.io on copy of communications.
+   * The private key is generally located in a non-public directory, used by a [signing mechanism](https://qz.io/wiki/signing-messages).  This is generally referenced in a file named `sign-message.php` or [similar](https://github.com/qzind/tray/tree/master/assets/signing).
+    </details>
+
+
+### Public Key
+   * The `public-key.txt` does not need to be replaced as it is not needed for signing or licensing.  Hang onto this file for [edge-case reissuance](https://github.com/qzind/tray/wiki/Certificate-Renewal/_edit#change-certificate-information-using-public-key).
+
+Questions, comments or concerns, please contact support@qz.io.
