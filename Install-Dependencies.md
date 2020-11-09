@@ -39,7 +39,7 @@
 
 ### Mac
  
-1. Install command line tools for OS X (installation methods vary)
+1. Install command line tools for macOS (installation methods vary)
 
 1. Install [:warning:](#jdk)**JDK 7** or higher via: http://www.oracle.com/technetwork/java/javase/downloads/
 
@@ -53,6 +53,8 @@
    ```bash
    brew install ant makeself nsis
    ```
+
+1. If you prefer to use a system-installed version of Java, you can use `brew install ant --ignore-dependencies`
 
 1. Install **git**:
 
