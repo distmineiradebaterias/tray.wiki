@@ -41,7 +41,7 @@
 * Licensing/Renewing
      * [Generate Certificate](generate-certificate)
      * [Certificate Renewal](certificate-renewal)
-     * [White Labeling](white-labeling)
+     * [Company Branded](company-branded)
      * [Signing Messages](signing-messages)
      * [General Licensing Information](Licensing)
 * [Printer Emulators](printer-emulators)
