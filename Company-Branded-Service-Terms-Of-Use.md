@@ -1,7 +1,7 @@
 Company Branded Service Terms Of Use
 --------------------------------
 
-**Version 1.4 - November 12, 2020**
+**Version [1.4](https://github.com/qzind/tray/wiki/Company-Branded-Service-Terms-Of-Use/_history) - November 12, 2020**
 
 QZ Industries (‘Company’ or ‘we’ or ‘us’), a limited liability company operating https://www.qz.io, is registered at 309 S. Main St., Canastota, NY 13032, USA. The Company offers the Service Portal under these Terms of Use to the purchasing entity or developer (an ‘Organization’). Individuals with the authority to act on behalf of the Organization will be referred to as ‘you’ and are also individually bound to this agreement. By purchasing access to the Portal, you shall be deemed to have entered into this Agreement with us. If you do not agree with any part of this Agreement, please do not use the Portal. Do not hesitate to contact us at support@qz.io with any questions or concerns regarding this
 Agreement.
