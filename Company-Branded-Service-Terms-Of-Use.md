@@ -1,14 +1,14 @@
-White Label Service Terms Of Use
+Company Branded Service Terms Of Use
 --------------------------------
 
-**Version 1.3 - February 20, 2017**
+**Version 1.4 - November 12, 2020**
 
 QZ Industries (‘Company’ or ‘we’ or ‘us’), a limited liability company operating https://www.qz.io, is registered at 309 S. Main St., Canastota, NY 13032, USA. The Company offers the Service Portal under these Terms of Use to the purchasing entity or developer (an ‘Organization’). Individuals with the authority to act on behalf of the Organization will be referred to as ‘you’ and are also individually bound to this agreement. By purchasing access to the Portal, you shall be deemed to have entered into this Agreement with us. If you do not agree with any part of this Agreement, please do not use the Portal. Do not hesitate to contact us at support@qz.io with any questions or concerns regarding this
 Agreement.
 
-1. **White Label Service Portal (the Portal)**
+1. **Company Branded (the Portal)**
 
-   1.1. We provide a white-label service portal that allows the Organization to deploy software
+   1.1. We provide a Company Branded service portal that allows the Organization to deploy software
 with its branding and logos.
 
    1.2. Support for the Portal will be between the Company and the Organization. We will not
