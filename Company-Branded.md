@@ -5,8 +5,8 @@
 * Create a custom build with your company's logo and information
 
 ### Prerequisites 
-* Purchase [white labeling service](https://buy.qz.io/)
-  * White labeling is not included in standard support. Please [purchase here.](https://buy.qz.io/)
+* Purchase [Company Branded + Premium Support](https://buy.qz.io/)
+  * Company Branded + Premium Support is not included in standard support. Please [purchase here.](https://buy.qz.io/)
 
 * Artwork
   * SVG [desktop icon](#build-qz-tray)
@@ -16,12 +16,12 @@
 ### Steps
 
 #### Login
-Log in to the white label building section of the website
+Log in to the Company Branded section of the website
 
 
 1. Navigate to https://qz.io/login/
 1. Enter in the product key and click **Sign In**
-1. Once logged in, select **White Label**
+1. Once logged in, select **Company Branded**
 
 #### Build QZ Tray
 
