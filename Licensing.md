@@ -15,8 +15,8 @@ Revision [1.3](https://github.com/qzind/tray/wiki/Licensing/_history), November 
 ### Terms Of Use
 
 "Company Branded + Premium Support" is a special rebranding service offered by QZ Industries, LLC released under a special Terms Of Use.
-- A description of the "Company Branded + Premium Support" is available here: [Company Branded + Premium Support](White-Labeling)
-- The exact Terms Of Use text for the "Company Branded + Premium Support" are available here: [Company Branded + Premium Support](White-Label-Service-Terms-Of-Use)
+- A description of the "Company Branded + Premium Support" is available here: [Company Branded + Premium Support](Company-Branded)
+- The exact Terms Of Use text for the "Company Branded + Premium Support" are available here: [Company Branded + Premium Support](Company-Branded-Service-Terms-Of-Use)
 
 ## Support
 
