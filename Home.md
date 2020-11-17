@@ -12,6 +12,7 @@
       * [ZPL](2.1-raw-printing#zpl)
       * [EPL](2.1-raw-printing#epl)
       * [ESC/POS](2.1-raw-printing#escpos)
+      * [ESC/P](2.1-raw-printing#escp)
       * [DPL](2.1-raw-printing#dpl)
    * Communication
       * [Printer Status](2.1-printer-status)
