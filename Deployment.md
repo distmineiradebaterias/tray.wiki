@@ -45,9 +45,9 @@ We can use the `installer` command on Mac to silently install QZ Tray via the co
   sudo installer -pkg qz-tray-2.x.x.pkg -target /Alternate/Volume
   ```
 
-### Automatic Launch
+### Automatic Start
 
-QZ Tray 2.1 automatically launches at login.
+QZ Tray 2.1 automatically starts at login.
 
 <details>
 <summary>QZ Tray 2.0</summary>
@@ -56,7 +56,7 @@ For versions 2.0 and older, the user must click "Automatically Launch" in the tr
 
 There are several methods for making an application launch automatically on various desktops, however to mimic the technique used by QZ Tray 1.9 - 2.0 is:
 
-#### Windows Autolaunch
+#### Windows Automatic Start
 
 1. First, uncheck "Automatically start" and close QZ Tray.
 2. Run the following command through a Command Prompt window.  Administrative access is not required.
