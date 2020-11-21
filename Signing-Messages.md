@@ -45,6 +45,7 @@ A sample certificate chain is provided with the demo, labeled as "localhost".  T
    qz.security.setCertificatePromise(function(resolve, reject) {
       fetch("assets/signing/digital-certificate.txt", {cache: 'no-store', headers: {'Content-Type': 'text/plain'}})
          .then(function(data) { data.ok ? resolve(data.text()) : reject(data.text()); });
+   });
    ```
 
    > **Note:** `fetch()` can be replaced with any ajax library of choice (`$.ajax()`, `xhr`, [`PageMethods`](net-pagemethods), etc).
