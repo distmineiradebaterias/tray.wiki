@@ -19,6 +19,7 @@
       * [File Communication](2.1-file-communication)
       * [HID Communication](hid-communication)
       * [Serial Communication](serial-communication)
+   * [Network Information](network-information)
    * [Data Filtering](data-filtering)
    * [Getting Started](getting-started)
    * [Using QZ Tray](using-qz-tray)
