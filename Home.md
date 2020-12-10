@@ -1,5 +1,5 @@
 * [FAQ](faq)
-* 2.1 Code Examples
+* Code Examples
    * Pixel Printing
       * [Pixel Printing](2.1-pixel-printing)
       * [HTML Printing](2.1-pixel-printing#html-printing)
@@ -26,20 +26,6 @@
    * [Signing Messages](signing-messages)
    * [API Overrides](api-overrides)
    * [Command Line Usage](command-line)
-* 2.0 Code Examples
-    * [2.0 Getting Started](getting-started)
-    * [2.0 Signing Messages](signing-messages)
-    * [2.0 HTML Printing](2.0-pixel-printing#html-printing)
-    * [2.0 PDF Printing](2.0-pixel-printing#pdf-printing)
-    * [2.0 Image Printing](2.0-pixel-printing#image-printing)
-    * [2.0 Advanced Pixel Printing](2.0-pixel-printing#advanced-printing)
-    * [2.0 Raw Printing](2.0-raw-printing)
-    * [Raw Encoding](raw-encoding)
-    * [Serial Communication](serial-communication)
-    * [HID Communication](hid-communication)
-    * [2.0 USB Communication](2.0-usb-communication)
-    * [API Overrides](api-overrides)
-    * [Using QZ Tray](using-qz-tray)
 * Licensing/Renewing
      * [Generate Certificate](generate-certificate)
      * [Certificate Renewal](certificate-renewal)
