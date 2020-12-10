@@ -4,7 +4,7 @@
 
 ### Background
 
-Obtain detailed network information from the PC such as `ipAddress`, `macAddress`, `interface` and `hostname`.
+Obtain detailed network information from the PC such as `ip`, `mac`, and `hostname`.
 
 ### Caveats
 
