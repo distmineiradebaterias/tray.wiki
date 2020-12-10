@@ -45,7 +45,8 @@ To obtain only the MAC address of the PC:
 // Get information about a single network device
 qz.networking.device().then(device => console.log(device.mac));
 
-// Returns "C4910CB0B9A7"
+// Returns
+"C4910CB0B9A7"
 ```
 
 #### All Adapters
