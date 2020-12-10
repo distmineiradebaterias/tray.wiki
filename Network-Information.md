@@ -10,7 +10,7 @@ Obtain detailed network information from the PC such as `ip`, `mac`, and `hostna
 
 * Since multiple adapters may be available on a PC, it may be required to [sift](data-filtering#network-information) through this information.
  * We attempt to locate the primary adapter automatically by making a socket connection to `google.com`.
- * If `google.com` is unreachable, you may override this with a domain of your choosing.
+ * If `google.com` is unreachable, you may [override this with a domain of your choosing](#override-default-domain).
  * Due to some edge-case configurations, the network information returned may be a virtual adapter (e.g. MAC address of zeros, etc).  For this reason, we're written a [data-filter](data-filtering#network-information) to help process the data using industry-wide MAC-address pattern matching.
 * **2.0 Compatibility:** Some (but not all) of this information is backwards-compatible with 2.0 through a compatibility wrapper.
 
@@ -63,3 +63,12 @@ qz.networking.devices().then(devices => console.log(devices));
 ```
 
 ... trouble locating the correct adapter?  Consider using a [data-filter](data-filtering#network-information).
+
+### Override Default Domain
+
+By default, QZ Tray makes a socket connection to `google.com` to resolve the default network adapter.  If `google.com` is unreachable, you may use an IP or hostname of your choosing.
+
+```js
+// use 'yahoo.com' to identify the default network adapter
+qz.networking.device({ hostname: 'yahoo.com', port: 443 }).then(device => console.log(device));
+```
