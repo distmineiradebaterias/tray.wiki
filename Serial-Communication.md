@@ -5,8 +5,8 @@
 ### List Serial Ports
 
 ```js
-qz.serial.findPorts().then(function(data) {
-   console.log(list);
+qz.serial.findPorts().then(function(ports) {
+   console.log(ports);
 }).catch(displayError);
 ```
 
