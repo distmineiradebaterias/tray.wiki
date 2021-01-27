@@ -29,6 +29,28 @@ QZ Tray is a Java application which uses a WebSocket connection to send and rece
 
 QZ Tray is able to communicate with the web browser by utilizing a secure WebSocket (`wss://`) running on `localhost` using a self-signed certificate.  With QZ Tray installed and running, this certificate can be examined by clicking **Advanced, Diagnostic, Browse Shared folder...** (e.g `C:\Program Data\qz\ssl`).
 
+### Printers
+
+QZ Tray utilizes the Java awt libraries for accessing locally installed printers as well as a combination of platform-specific registries available for obtaining information not exposed to Java using a mixture of [command line and native access techniques to access the Windows Printer Spool and CUPS, respectively](https://github.com/qzind/tray/tree/c4751f6f01281776b6ab97d51ed76cfc865f5a12/src/qz/printer/info).
+
+Printing is a "one-way" transmission as QZ Tray is capable of sending data to a printer, but information is not sent back which is not otherwise available to the spooler subsystem.  Two-way communication is achievable via USB or Serial.
+
+### USB Devices
+
+QZ Tray utilizes two techniques for accessing USB devices, `USB` (raw) and `HID`.  Both provide standard two-way communication for attached USB devices including but not limited to device iteration, sending and receiving raw data and listening for events, such as adding and removing devices.
+
+### Serial Devices
+
+QZ Tray offers the ability to iterate over, open and communicate with locally attached serial devices including port settings such as baud rate, stop bits, parity, flow control.
+
+### File IO
+
+QZ Tray offers the ability to [read and write files to a known list of approved locations](https://qz.io/wiki/2.1-file-communication).  These locations can be either [Shared or Sandboxed](https://qz.io/wiki/2.1-file-communication#local-storage), depending on the developer's intentions.  In all case, the locations are limited ONLY to that of which QZ Tray has created, or have been explicitly allowed through intentional, manual modification of the QZ Tray installation.
+
+### TCP Sockets
+
+QZ Tray offers the ability to read and write to [TCP sockets based on IP information](https://github.com/qzind/tray/pull/750).
+
 ### Permissions
 
 #### File Permissions
