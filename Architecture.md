@@ -38,7 +38,8 @@ QZ Tray is able to communicate with the web browser by utilizing a secure WebSoc
       "promise": {},
       "params": {},
       "timestamp": 1611603983918,
-      "uid": "77hiy0"
+      "uid": "77hiy0",
+      "signature":"JbfqcFNQ6iF..."
    }
    ```
 
