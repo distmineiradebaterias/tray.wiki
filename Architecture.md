@@ -8,12 +8,6 @@ The objective of this document is to explain the architectural design of QZ Tray
 ## Overview
 QZ Tray is a Java application which uses a WebSocket connection to send and receive data with a JavaScript client (usually a Web Browser).
 
-## Java
-Java is required to run QZ Tray.  Some components of QZ Tray also require Java FX, which is provided as a module by the Desktop installer.  It is possible to run QZ Tray without Java FX if the [`format: 'html'` APIs](https://qz.io/api/qz#.print) are avoided.  Java LTS is preferred, but not required.  For minimum requirements please see https://qz.io/wiki/faq#java-versions.
-
-## JavaScript
-JavaScript is required to communicate with QZ Tray though the [API](https://qz.io/api/) and uses the living standard as established by https://www.ecma-international.org/.
-
 * 🌐 Web Browser
    * [JavaScript](#javascript)
       * [WebSocket Server](#websocket)
@@ -23,6 +17,12 @@ JavaScript is required to communicate with QZ Tray though the [API](https://qz.i
             * [:balance_scale: Serial Devices](#serial-devices)
             * [:open_file_folder: File IO (restricted)](#file-io)
             * [:gear: TCP Sockets](#tcp-sockets)
+
+## Java
+Java is required to run QZ Tray.  Some components of QZ Tray also require Java FX, which is provided as a module by the Desktop installer.  It is possible to run QZ Tray without Java FX if the [`format: 'html'` APIs](https://qz.io/api/qz#.print) are avoided.  Java LTS is preferred, but not required.  For minimum requirements please see https://qz.io/wiki/faq#java-versions.
+
+## JavaScript
+JavaScript is required to communicate with QZ Tray though the [API](https://qz.io/api/) and uses the living standard as established by https://www.ecma-international.org/.
 
 ### WebSocket
 
