@@ -1,6 +1,3 @@
-Architecture
-============
-
 ## Objective
 
 The objective of this document is to explain the architectural design of QZ Tray and its components.
