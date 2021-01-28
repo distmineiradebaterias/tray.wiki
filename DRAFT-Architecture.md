@@ -29,6 +29,10 @@ QZ Tray is a Java application which uses a WebSocket connection to send and rece
 
 QZ Tray is able to communicate with the web browser by utilizing a secure WebSocket (`wss://`) running on `localhost` using a self-signed certificate.  With QZ Tray installed and running, this certificate can be examined by clicking **Advanced, Diagnostic, Browse Shared folder...** (e.g `C:\Program Data\qz\ssl`).
 
+### Privileged Actions
+
+QZ Tray considers [FIXME] privileged and requires the following to be digitally signed using the following algorithms [FIXME]
+
 ### Printers
 
 QZ Tray utilizes the Java awt libraries for accessing locally installed printers as well as a combination of platform-specific registries available for obtaining information not exposed to Java using a mixture of [command line and native access techniques to access the Windows Printer Spool and CUPS, respectively](https://github.com/qzind/tray/tree/c4751f6f01281776b6ab97d51ed76cfc865f5a12/src/qz/printer/info).
