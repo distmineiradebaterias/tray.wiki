@@ -6,7 +6,7 @@ Architecture
 The objective of this document is to explain the architectural design of QZ Tray and its components.
 
 ## Overview
-QZ Tray is a Java application which uses a WebSocket connection to send and receive data with a JavaScript client (usually a Web Browser).
+From a technical perspective, QZ Tray is a Java application which uses a WebSocket connection to send and receive data with a JavaScript client (usually a Web Browser).
 
 * 🌐 Web Browser
    * [JavaScript](#javascript)
