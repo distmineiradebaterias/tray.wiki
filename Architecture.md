@@ -28,7 +28,7 @@ JavaScript is required to communicate with QZ Tray though the [API](https://qz.i
 
 QZ Tray is able to communicate with the web browser by utilizing a secure WebSocket (`wss://`) running on `localhost` using a self-signed certificate.  With QZ Tray installed and running, this certificate can be examined by clicking **Advanced, Diagnostic, Browse Shared folder...** (e.g `C:\Program Data\qz\ssl`).
 
-* WebSocket encryption utilizes a [`825` day SSL-Cert created from a `20` year CA-Cert both created from `2,048` private keys}(https://github.com/qzind/tray/blob/0a8c36ced45bf0546f2ac57c25a920144e3a729a/src/qz/installer/certificate/CertificateChainBuilder.java#L41-L43) (subject to change)
+* WebSocket encryption utilizes a [`825` day SSL-Cert created from a `20` year CA-Cert both created from `2,048` private keys](https://github.com/qzind/tray/blob/0a8c36ced45bf0546f2ac57c25a920144e3a729a/src/qz/installer/certificate/CertificateChainBuilder.java#L41-L43) (subject to change)
 * WebSocket client is governed by JavaScript's [`WebSocket`](https://developer.mozilla.org/docs/Web/API/WebSocket) living standard.  To examine this certificate in the browser, please visit https://localhost:8181 on a machine with QZ Tray installed.
 * WebSocket server is managed by Eclipse foundations' [`jetty://`](https://www.eclipse.org/jetty/).  For library version information, please visit http://localhost:8182 on a machine with QZ Tray installed.
 
