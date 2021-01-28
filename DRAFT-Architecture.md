@@ -8,6 +8,12 @@ The objective of this document is to explain the architectural design of QZ Tray
 ## Overview
 QZ Tray is a Java application which uses a WebSocket connection to send and receive data with a JavaScript client (usually a Web Browser).
 
+## Java
+Java is required to run QZ Tray.  Some components of QZ Tray also require Java FX, which is provided as a module by the Desktop installer.  It is possible to run QZ Tray without Java FX if the [`format: 'html'` APIs](https://qz.io/api/qz#.print) are avoided.  Java LTS is preferred, but not required.  For minimum requirements please see https://qz.io/wiki/faq#java-versions.
+
+## JavaScript
+JavaScript is required to communicate with QZ Tray though the [API](https://qz.io/api/) and uses the living standard as established by https://www.ecma-international.org/.
+
 * 🌐 Web Browser
    * [JavaScript](#javascript)
       * [WebSocket Server](#websocket)
@@ -51,7 +57,7 @@ QZ Tray utilizes two techniques for accessing USB devices, `USB` (raw) and `HID`
 
 ### Serial Devices
 
-QZ Tray offers the ability to iterate over, open and communicate with locally attached serial devices including port settings such as baud rate, stop bits, parity, flow control.
+QZ Tray offers the ability to [iterate over, open and communicate with locally attached serial devices](https://qz.io/wiki/serial-communication) including port settings such as baud rate, stop bits, parity, flow control.
 
 ### File IO
 
@@ -59,7 +65,7 @@ QZ Tray offers the ability to [read and write files to a known list of approved 
 
 ### TCP Sockets
 
-QZ Tray offers the ability to read and write to [TCP sockets based on IP information](https://github.com/qzind/tray/pull/750).
+As of QZ Tray 2.1.4, the ability to read and write to [TCP sockets based on IP information](https://github.com/qzind/tray/pull/750).
 
 ### Permissions
 
@@ -84,11 +90,3 @@ To ensure viable communication, QZ Tray whitelists these ports in the Windows Fi
 ### AutoStart
 
 QZ Tray will automatically start with the computer, however it also registers a URI handler (`qz:launch`) so that it can be launched by `href`.
-
-
-
-## Java
-Java is required to run QZ Tray.  Some components of QZ Tray also require Java FX, which is provided as a module by the Desktop installer.  It is possible to run QZ Tray without Java FX if the [`format: 'html'` APIs](https://qz.io/api/qz#.print) are avoided.
-
-## JavaScript
-JavaScript is required to communicate with QZ Tray though the [API](https://qz.io/api/).  
