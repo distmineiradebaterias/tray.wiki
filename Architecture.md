@@ -17,7 +17,7 @@ JavaScript is required to communicate with QZ Tray though the [API](https://qz.i
 * 🌐 Web Browser
    * [JavaScript](#javascript)
       * [WebSocket Server](#websocket)
-         * :coffee: [Java](#java) ([Privileged Action](#privileged-action))
+         * :coffee: [Java](#java) ([Privileged Action](#privileged-actions))
             * [:printer: Printers](#printers)
             * [:credit_card: USB Devices](#usb-devices)
             * [:balance_scale: Serial Devices](#serial-devices)
