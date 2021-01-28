@@ -68,7 +68,7 @@ QZ Tray considers access to local resources as privileged and requires the follo
    * SHA1 [(deprecated)](https://github.com/qzind/tray/pull/525)
    * SHA256
    * SHA512 [(default)](https://github.com/qzind/tray/pull/525)<br><br>
-Signing should be done as a server-side task to avoid private key exposure.  Signing examples for most popular programming languages are provided for convenience purposes: https://github.com/qzind/tray/tree/master/assets/signing.  Video tutorials are available as well https://youtube.com/qzind.
+Signing should be done as a server-side task to avoid private key exposure.  Signing examples for most popular programming languages are provided for convenience purposes: [`master/assets/signing`](https://github.com/qzind/tray/tree/master/assets/signing).  Video tutorials are available as well [youtube.com/qzind](https://youtube.com/qzind).
 
 * CA Providers
    * Digital signatures must originate from a the QZ Industries, LLC Root-CA and are issued as part of the support and licensing package.
