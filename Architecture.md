@@ -25,6 +25,23 @@ QZ Tray is able to communicate with the web browser by utilizing a secure WebSoc
 * WebSocket encryption utilizes a [`825` day SSL-Cert created from a `20` year CA-Cert both created from `2,048` private keys](https://github.com/qzind/tray/blob/0a8c36ced45bf0546f2ac57c25a920144e3a729a/src/qz/installer/certificate/CertificateChainBuilder.java#L41-L43) (subject to change)
 * WebSocket client is governed by JavaScript's [`WebSocket`](https://developer.mozilla.org/docs/Web/API/WebSocket) living standard.  To examine this certificate in the browser, please visit https://localhost:8181 on a machine with QZ Tray installed.
 * WebSocket server is managed by Eclipse foundations' [`jetty://`](https://www.eclipse.org/jetty/).  For library version information, please visit http://localhost:8182 on a machine with QZ Tray installed.
+* Messages are constructed in JSON format with a message, timestamp, uid and trailing digital signature required for all [privileged actions](#privileged-actions].
+   ```json
+   {
+      "certificate": "-----BEGIN CERTIFICATE-----...",
+      "promise": {},
+      "timestamp": 1611603956527,
+      "uid": "bcntkb"
+   },
+   {
+      "call": "printers.find",
+      "promise": {},
+      "params": {},
+      "timestamp": 1611603983918,
+      "uid": "77hiy0"
+   }
+   ```
+
 
 ## Java
 Java is required to run QZ Tray.  Java LTS is preferred, but not required.  For minimum requirements please see https://qz.io/wiki/faq#java-versions.  Some components of QZ Tray also require Java FX, which is provided as a module by the Desktop installer.  It is possible to run QZ Tray without Java FX if the [`format: 'html'` APIs](https://qz.io/api/qz#.print) are avoided.
