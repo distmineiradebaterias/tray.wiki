@@ -30,7 +30,21 @@ QZ Tray is able to communicate with the web browser by utilizing a secure WebSoc
 * WebSocket server is managed by Eclipse foundations' [`jetty://`](https://www.eclipse.org/jetty/).  For library version information, please visit http://localhost:8182 on a machine with QZ Tray installed.
 
 ## Java
-Java is required to run QZ Tray.  Some components of QZ Tray also require Java FX, which is provided as a module by the Desktop installer.  It is possible to run QZ Tray without Java FX if the [`format: 'html'` APIs](https://qz.io/api/qz#.print) are avoided.  Java LTS is preferred, but not required.  For minimum requirements please see https://qz.io/wiki/faq#java-versions.
+Java is required to run QZ Tray.  Java LTS is preferred, but not required.  For minimum requirements please see https://qz.io/wiki/faq#java-versions.  Some components of QZ Tray also require Java FX, which is provided as a module by the Desktop installer.  It is possible to run QZ Tray without Java FX if the [`format: 'html'` APIs](https://qz.io/api/qz#.print) are avoided.
+
+In addition, several 3rd party libraries are used for various components.  An comprehensive list of these libraries and their versions are available by visiting http://localhost:8182 on a machine with QZ Tray installed.
+
+An example of components: (non-comprehensive)
+
+| Component | Use |
+|-----------|-----|
+| [JNA](https://github.com/java-native-access/jna) | Access native C/C++/Objective-C libraries |
+| [JSSC](https://github.com/java-native/jssc) | Access serial/com ports |
+| [HID4Java](https://github.com/gary-rowe/hid4java) | Access HID devices |
+| [PureJavaHidAPI](https://github.com/nyholku/purejavahidapi) | Access HID devices |
+| [Jetty](https://www.eclipse.org/jetty/) | All HTTP traffic (WebSocket) |
+| [PDFBox](https://pdfbox.apache.org/) | PDF render, rasterization and printing |
+| [JavaFX](https://openjfx.io/) | HTML render, rasterization and printing |
 
 ### Privileged Actions
 
