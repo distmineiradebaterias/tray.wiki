@@ -16,22 +16,35 @@ QZ Tray relies on the following core technologies, each with its own dependencie
 QZ Tray is a Java application which uses a WebSocket connection to send and receive data with a JavaScript client (usually a Web Browser).
 
 * 🌐 Web Browser
-   * JavaScript
+   * [JavaScript](#javascript)
       * [WebSocket Server](#websocket)
-         * :coffee: Java
-            * :printer: Printers
-            * :credit_card: USB Devices
-            * :balance_scale: Serial Devices
-            * :open_file_folder: File IO (restricted)
-            * :gear: TCP Sockets
+         * :coffee: [Java](#java) ([Privileged Action](#privileged-action))
+            * [:printer: Printers](#printers)
+            * [:credit_card: USB Devices](#usb-devices)
+            * [:balance_scale: Serial Devices](#serial-devices)
+            * [:open_file_folder: File IO (restricted)](#file-io)
+            * [:gear: TCP Sockets](#tcp-sockets)
 
 ### WebSocket
 
 QZ Tray is able to communicate with the web browser by utilizing a secure WebSocket (`wss://`) running on `localhost` using a self-signed certificate.  With QZ Tray installed and running, this certificate can be examined by clicking **Advanced, Diagnostic, Browse Shared folder...** (e.g `C:\Program Data\qz\ssl`).
 
+* WebSocket encryption utilizes a [`825` day SSL-Cert created from a `20` year CA-Cert both created from `2,048` private keys}(https://github.com/qzind/tray/blob/0a8c36ced45bf0546f2ac57c25a920144e3a729a/src/qz/installer/certificate/CertificateChainBuilder.java#L41-L43) (subject to change)
+* WebSocket client is governed by JavaScript's [`WebSocket`](https://developer.mozilla.org/docs/Web/API/WebSocket) living standard.  To examine this certificate in the browser, please visit https://localhost:8181 on a machine with QZ Tray installed.
+* WebSocket server is managed by Eclipse foundations' [`jetty://`](https://www.eclipse.org/jetty/).  For library version information, please visit http://localhost:8182 on a machine with QZ Tray installed.
+
 ### Privileged Actions
 
-QZ Tray considers [FIXME] privileged and requires the following to be digitally signed using the following algorithms [FIXME]
+QZ Tray considers access to local resources as privileged and requires the following to be [digitally signed](https://qz.io/wiki/signing-messages) using the following algorithms:
+* Signature Strength
+   * SHA1 [(deprecated)](https://github.com/qzind/tray/pull/525)
+   * SHA256
+   * SHA512 [(default)](https://github.com/qzind/tray/pull/525)
+
+* CA Providers
+   * Digital signatures must originate from a the QZ Industries, LLC Root-CA and are issued as part of the support and licensing package.
+   * Alternately, the Root-CA can be [overridden](https://qz.io/wiki/signing-messages#advanced) for increased control and security.
+
 
 ### Printers
 
