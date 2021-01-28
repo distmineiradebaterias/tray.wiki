@@ -5,13 +5,6 @@ Architecture
 
 The objective of this document is to explain the architectural design of QZ Tray and its components.
 
-## Core Technologies
-
-QZ Tray relies on the following core technologies, each with its own dependencies:
-* Java
-* JavaScript
-
-
 ## Overview
 QZ Tray is a Java application which uses a WebSocket connection to send and receive data with a JavaScript client (usually a Web Browser).
 
