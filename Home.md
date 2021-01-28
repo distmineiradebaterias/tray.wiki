@@ -16,7 +16,7 @@
       * [DPL](2.1-raw-printing#dpl)
    * Communication
       * [Printer Status](2.1-printer-status)
-      * [File Communication](2.1-file-communication)
+      * [File Communication](file-communication)
       * [HID Communication](hid-communication)
       * [Serial Communication](serial-communication)
    * [Network Information](network-information)
