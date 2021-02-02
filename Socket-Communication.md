@@ -36,3 +36,4 @@ qz.socket.close('192.168.1.1', '80').then(() => {
 }).catch(err => {
    console.error("An exception occurred closing the socket", err);
 });
+```
