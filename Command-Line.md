@@ -67,6 +67,11 @@ ACTION
                                 java -jar qz-tray.jar --allow cert.pem
   --block, --blacklist, -b    Add the specified certificate to blocked.dat.
                                 java -jar qz-tray.jar --block cert.pem
+  --file-allow                Add the specified file.allow entry to qz-tray.properties for FileIO operations
+                              sandboxed to a specified certificate if provided
+                                java -jar qz-tray.jar --file-allow /my/file/path [--sandbox "Company Name"]
+  --file-remove               Removes the specified file.allow entry from qz-tray.properties for FileIO operations
+                                java -jar qz-tray.jar --file-remove /my/file/path
 
 OPTION
   --honorautostart, -A        Read and honor any autostart preferences before launching.
