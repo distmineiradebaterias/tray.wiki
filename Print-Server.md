@@ -134,8 +134,9 @@ For secure websockets support (HTTPS), QZ Tray generates a certificate for `loca
 
 1. For iOS (iPad, iPhone), skip to the [iOS section below](#ios-ipad-iphone)
 
-1. Copy `root-ca.crt` from the server's QZ Tray installation directory to the client
-   > **Note:** Linux stores this in `/opt/qz-tray/`
+1. Copy `root-ca.crt` from the server's QZ Tray shared directory to the client
+   > * For 2.0: this is the installation directory
+   > * For 2.1: this is in **Advanced, Troubleshooting, Browse Shared Folder**.
 
 1. **Optional:** Copy the `demo` folder for testing (located in `QZ Tray\demo`) from QZ Tray to the client.
 
