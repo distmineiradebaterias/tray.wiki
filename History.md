@@ -38,4 +38,4 @@ In 2020, the desktop installer was rewritten using pure Java, removing developme
 
 Following its success, QZ now works directly with upstream projects such as OpenJDK, OpenJFX, PDFBOX and JNA (and others) to solidify its role in the Java ecosystem.
 
-By partnering on features, fixes and detailed feedback, QZ now focuses its energy on leading the industry on browser-to-hardware communication.
+By partnering on features, fixes and detailed user feedback, QZ now focuses its energy on leading the industry on improved quality, performance and features with each new release, while maintaining seemless backwards compatiblity.
