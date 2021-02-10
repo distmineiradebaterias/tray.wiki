@@ -12,7 +12,7 @@ In 2013, Oracle (e.g. Java) [began requiring certificates for Java Applets](http
 
 Faced with costs of certification combined with community demand, QZ Industries LLC was born as a partnership between programmer Tres Finocchiaro and brother Lite Finocchiaro.
 
-That year, jZebra was rebranded as "[qz-print](https://github.com/qzind/qz-print/tree/1.8)", and for a fee, was offered with a trusted certificate, complying with Oracle's new security requirements.
+That year, jZebra was rebranded as "[qz-print](https://github.com/qzind/qz-print/tree/1.8)", and for paying customers, was offered with a trusted certificate, compliant with Oracle's new security requirements.
 
 ## Java's Dead.  Long Live Java.
 
