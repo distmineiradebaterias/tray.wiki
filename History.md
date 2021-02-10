@@ -28,7 +28,7 @@ Early 2015, qz-print introduced a websocket wrapper, allowing the applet code to
 
 ## QZ Tray is born
 
-On June 1st, 2015 "QZ Tray" -- the qz-print applet, but running in the system tray -- was a websocket-first rewrite of qz-print, but with responsive design and bleeding edge technologies, such as JavaScript Promises.  In collaboration with [3rdsoft](https://3rdsoft.com/) and from the core of qz-print, a new API and desktop application were born.
+On June 1st, 2015 "QZ Tray" -- qz-print, but running in the system tray -- was a websocket-first rewrite but with a new asynchronous-by-design strategy using JavaScript Promises.  In collaboration with [3rdsoft](https://3rdsoft.com/) and from the core of qz-print, a new API and desktop application were born.
 
 ## Work smarter, not harder
 
