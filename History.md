@@ -10,7 +10,7 @@ Over its 5-year lifespan, the jZebra project answered over 3,000 emails -- more 
 
 In 2013, Oracle (e.g. Java) [began requiring certificates for Java Applets](https://www.oracle.com/java/technologies/javase/web-start-code-signing.html), resulting in an influx of security warnings to jZebra users -- in some cases -- inhibiting the ability to print altogether.
 
-Faced with costs to of certification and community demand, QZ Industries LLC was born as a partnership between programmer Tres Finocchiaro and brother Lite Finocchiaro.
+Faced with costs of certification combined with community demand, QZ Industries LLC was born as a partnership between programmer Tres Finocchiaro and brother Lite Finocchiaro.
 
 That year, jZebra was rebranded as "[qz-print](https://github.com/qzind/qz-print/tree/1.8)", and for a fee, was offered with a trusted certificate, complying with Oracle's new security requirements.
 
