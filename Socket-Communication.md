@@ -28,7 +28,7 @@ qz.socket.sendData('192.168.1.1', '80', "some data!").catch(err => {
 
 ### Processing Data
 ```js
-qz.socket.setSocketCallbacks(function(evt) {
+qz.socket.setSocketCallbacks(evt => {
    if (evt.type !== 'ERROR') {
       console.log('Socket', evt.host, evt.port, 'received response', evt.response);
    } else {
