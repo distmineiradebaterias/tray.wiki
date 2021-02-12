@@ -53,8 +53,11 @@
    ```bat
    start services.msc
    ```
+1. That's it, the `QZ Tray` service has been successfully installed.
 
-#### Advanced
+### Advanced
+
+#### Run with a dedicated Java version
 1. Before making any changes, make sure to stop the service
    ```bat
    net stop "QZ Tray"
