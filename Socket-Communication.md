@@ -21,10 +21,19 @@ qz.socket.open('192.168.1.1', '80').then(() => {
 ### Sending data
 
 ```js
-qz.socket.sendData('192.168.1.1', '80', "some data!").then(response => {
-   console.log(response);
-}).catch(err => {
+qz.socket.sendData('192.168.1.1', '80', "some data!").catch(err => {
    console.error("An exception occurred sending data to the socket", err);
+});
+```
+
+### Processing Data
+```js
+qz.socket.setSocketCallbacks(function(evt) {
+   if (evt.type !== 'ERROR') {
+      console.log('Socket', evt.host, evt.port, 'received response', evt.response);
+   } else {
+      console.error(evt.exception);
+   }
 });
 ```
 
