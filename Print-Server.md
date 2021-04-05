@@ -202,6 +202,29 @@ Certificate installation varies between browsers and platforms.  Distributing a 
 
       ![image](https://user-images.githubusercontent.com/12505463/51137680-1ce63080-180d-11e9-90c6-f9e186d3b5c6.png)
 
+### Android using Chrome browser (Pixel, Moto, Samsung, et cetera smart devices)
+    
+* As of the publication of this section of the tutorial (April 2, 2021), 
+Android must have a server-side modification for the IP address of the local print-server:
+
+```bash
+qz.websocket.connect({ host: 'IPv4.ADDRESS.OF.LAN-PRINT-SERVER', usingSecure: false });
+
+```
+* Next, the client (tablet, smart phone) must make an exception in Chrome to allow insecure traffic from this particular address.
+* Open Chrome on the smart device, and navigate to:
+
+`chrome://flags/#unsafely-treat-insecure-origin-as-secure`
+
+* From here, ENABLE the ability to use this feature, and add **ws://IPv4.ADDRESS.OF.LAN-PRINT-SERVER:8182** (8182 is our first default for ws://) to the exception list 
+![AddChromeExceptionAndroid](https://user-images.githubusercontent.com/3408749/113445710-6a3a2280-93c4-11eb-8a38-e9538bbf40f2.png)
+* You should then be able to navigate to that page from your Android Chrome browser:
+![AboutInfoOnInsecure8182](https://user-images.githubusercontent.com/3408749/113445581-20513c80-93c4-11eb-91b6-238854b2a0d7.png){:width="300px"}
+
+
+
+
+
 ### Import Firefox certificate
 
 #### Windows, MacOS
@@ -244,3 +267,8 @@ Certificate installation varies between browsers and platforms.  Distributing a 
    > **Note:** If HTTPS still fails, or you are experiencing long timeouts before a connection is made, a firewall may be blocking the connection.  Try disabling the firewall, or allowing the port on the server.
 
    ![image](https://cloud.githubusercontent.com/assets/12505463/11510017/78b437ba-982f-11e5-904a-b2f7779ccb8a.png)
+***
+
+***
+
+***
