@@ -216,10 +216,12 @@ qz.websocket.connect({ host: 'IPv4.ADDRESS.OF.LAN-PRINT-SERVER', usingSecure: fa
 
 `chrome://flags/#unsafely-treat-insecure-origin-as-secure`
 
-* From here, ENABLE the ability to use this feature, and add **ws://IPv4.ADDRESS.OF.LAN-PRINT-SERVER:8182** (8182 is our first default for ws://) to the exception list 
-<img width="200px" src="https://user-images.githubusercontent.com/3408749/113445710-6a3a2280-93c4-11eb-8a38-e9538bbf40f2.png" alt="Chrome exception android"/>
+* From here, ENABLE the ability to use this feature, and add **ws://IPv4.ADDRESS.OF.LAN-PRINT-SERVER:8182** (8182 is our first default for ws://) to the exception list
+
+   <img width="300px" src="https://user-images.githubusercontent.com/3408749/113445710-6a3a2280-93c4-11eb-8a38-e9538bbf40f2.png" alt="Chrome exception android"/>
 * You should then be able to navigate to that page from your Android Chrome browser:
-![AboutInfoOnInsecure8182](https://user-images.githubusercontent.com/3408749/113445581-20513c80-93c4-11eb-91b6-238854b2a0d7.png){:width="300px"}
+
+   <img width="300px" src="https://user-images.githubusercontent.com/3408749/113445581-20513c80-93c4-11eb-91b6-238854b2a0d7.png" alt="About info on insecure"/>
 
 
 
