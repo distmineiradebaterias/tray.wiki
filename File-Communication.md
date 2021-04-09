@@ -22,9 +22,7 @@ By default, data is stored local to the logged-in user next to the QZ Tray logs 
 | **MacOS** | `~/Library/Application Support/qz/data` | `~/Library/Application Support/qz/sandbox/<CN>` | `/Users/Shared/QZ Tray/data` | `/Users/Shared/QZ Tray/sandbox/<CN>`
 | **Linux** | `~/.qz/data` | `~/.qz/sandbox/<CN>` | `/srv/qz-tray/data/` | `/srv/qz-tray/sandbox/<CN>` |
 
-#### Custom Storage Locations
-<details>
-  <summary>Custom Storage Locations</summary><br>
+### Custom Storage Locations
 
 **Custom Shared Locations**
 
@@ -46,8 +44,6 @@ file.whitelist=C:\\FirstFolder\\;C:\\SecondFolder\\
 ```properties
 file.whitelist=C:\\FirstFolder\\|ABC Inc.;C:\\SecondFolder\\|XYZ Inc.
 ```
-
-</details>
 
 ### Read Data
 
