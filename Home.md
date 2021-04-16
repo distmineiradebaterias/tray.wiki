@@ -2,7 +2,6 @@
 * Code Examples
    * Pixel Printing
       * [Pixel Printing](2.1-pixel-printing)
-      * [Test Link](https://google.com)
       * [HTML Printing](2.1-pixel-printing#html-printing)
       * [PDF Printing](2.1-pixel-printing#pdf-printing)
       * [Image Printing](2.1-pixel-printing#image-printing)
