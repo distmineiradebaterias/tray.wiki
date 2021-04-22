@@ -218,10 +218,10 @@ qz.websocket.connect({ host: 'IPv4.ADDRESS.OF.LAN-PRINT-SERVER', usingSecure: fa
 
 * From here, ENABLE the ability to use this feature, and add **ws://IPv4.ADDRESS.OF.LAN-PRINT-SERVER:8182** (8182 is our first default for ws://) to the exception list
 
-   <img width="300px" src="https://user-images.githubusercontent.com/3408749/113445710-6a3a2280-93c4-11eb-8a38-e9538bbf40f2.png" alt="Chrome exception android"/>
+   <img width="300px" src="https://user-images.githubusercontent.com/3408749/115759258-0c1eb080-a36e-11eb-9bf3-fa7feb9e0d25.png" alt="Chrome exception android"/>
 * You should then be able to navigate to that page from your Android Chrome browser:
 
-   <img width="300px" src="https://user-images.githubusercontent.com/3408749/113445581-20513c80-93c4-11eb-91b6-238854b2a0d7.png" alt="About info on insecure"/>
+   <img width="300px" src="https://user-images.githubusercontent.com/3408749/115759196-fad5a400-a36d-11eb-87b0-82bb5e95f720.png" alt="About info on insecure"/>
 
 
 
