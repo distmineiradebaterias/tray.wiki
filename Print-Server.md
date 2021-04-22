@@ -17,7 +17,7 @@ The steps will be the same for each platform, however, the way you regenerate th
    * [Linux](#linux-1)
    * [macOS](#macOS-1)
    * [iOS (iPad, iPhone)](#ios-ipad-iphone)
-   * [Android](##android-using-chrome-browser-pixel-moto-samsung-et-cetera-smart-devices)
+   * [Android](#android-using-chrome-browser-pixel-moto-samsung-et-cetera-smart-devices)
 1. [Import Firefox Certificates](#import-firefox-certificates)
 1. [Verify secure connection](#verify-secure-connection)
 
