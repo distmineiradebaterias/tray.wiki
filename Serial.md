@@ -4,7 +4,7 @@
 
 ### Summary
 
-Use QZ Tray to read and write data to a serial, parallel or virtual serial port.
+Read and write data to a serial, parallel or virtual serial port.
 
 ### List Serial Ports
 
