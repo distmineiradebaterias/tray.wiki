@@ -6,7 +6,7 @@
 
 ### Deprecation Notice
 
-:warning: This API is deprecated.  Please use the 2.1 API [here](raw) with the latest [`qz-tray.js`](https://github.com/qzind/tray/blob/master/js/qz-tray.js), which is fully backwards compatible with the 2.0 version.
+:warning: This API is deprecated.  Please use the 2.1 API [here](pixel) with the latest [`qz-tray.js`](https://github.com/qzind/tray/blob/master/js/qz-tray.js), which is fully backwards compatible with the 2.0 version.
 
 ---
 
