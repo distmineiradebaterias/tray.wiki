@@ -2,7 +2,7 @@
 
 * :white_check_mark: 2.1 | :white_check_mark: 2.0.1 | :no_entry: 2.0 | :no_entry: 1.9 | [...](Roadmap)
 
-### Objective
+### Summary
 
 Read and write data to an attached HID device.
 
