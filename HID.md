@@ -5,6 +5,7 @@
 ### Summary
 
 Read and write data to an attached HID device.
+**Note:** For raw USB support, see [USB Communication](usb).
 
 ### Read Data
  * Claims device based on hardware information using [`claimDevice(vendorId, productId)`](https://qz.io/api/qz.hid#.claimDevice)
