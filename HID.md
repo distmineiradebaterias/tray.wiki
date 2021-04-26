@@ -4,7 +4,7 @@
 
 ### Objective
 
-Use QZ Tray to read data from an attached HID Device.
+Read and write data to an attached HID device.
 
 ### Read Data
  * Claims device based on hardware information using [`claimDevice(vendorId, productId)`](https://qz.io/api/qz.hid#.claimDevice)
