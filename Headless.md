@@ -5,7 +5,7 @@
 ### Objective
 
 * Run QZ Tray in a headless environment
-* See also [[windows-service]]
+* See also [windows-service](windows-service)
 
 ### Prerequisites
 
