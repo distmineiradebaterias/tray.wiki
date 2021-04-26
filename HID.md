@@ -2,6 +2,10 @@
 
 * :white_check_mark: 2.1 | :white_check_mark: 2.0.1 | :no_entry: 2.0 | :no_entry: 1.9 | [...](Roadmap)
 
+### Objective
+
+Use QZ Tray to read data from an attached HID Device.
+
 ### Read Data
  * Claims device based on hardware information using [`claimDevice(vendorId, productId)`](https://qz.io/api/qz.hid#.claimDevice)
  * Reads data from device using [`readData(vendorId, productId, responseSize)`](https://qz.io/api/qz.hid#.readData)
