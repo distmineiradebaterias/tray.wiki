@@ -2,6 +2,14 @@
 
 * :white_check_mark: 2.0 | :no_entry: 1.9 | [...](Roadmap)
 
+---
+
+### Deprecation Notice
+
+:warning: This API is deprecated.  Please use the 2.1 API [here](raw) with the latest [`qz-tray.js`](https://github.com/qzind/tray/blob/master/js/qz-tray.js), which is fully backwards compatible with the 2.0 version.
+
+---
+
 ### Contents
 
 The following code can be used for raw printing only.  If you are unsure what raw printing is, please refer to [What is Raw Printing?](what-is-raw-printing)
