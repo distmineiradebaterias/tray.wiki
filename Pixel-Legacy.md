@@ -2,6 +2,14 @@
 
 * :white_check_mark: 2.0 | :no_entry: 1.9 | [...](Roadmap)
 
+---
+
+### Deprecation Notice
+
+:warning: This API is deprecated.  Please use the 2.1 API [here](raw) with the latest [`qz-tray.js`](https://github.com/qzind/tray/blob/master/js/qz-tray.js), which is fully backwards compatible with the 2.0 version.
+
+---
+
 ### Background
 
 These features may not work with many [raw printing devices](what-is-raw-printing), such as Zebra, Epson, Citizen printers. The data is sent in Pixel Printing format, which is more common for LaserJet or Deskjet printers.  The `ZDesigner` driver from Zebra allows both raw and pixel printing.
