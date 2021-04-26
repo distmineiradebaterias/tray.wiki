@@ -2,8 +2,14 @@
 
 * :white_check_mark: 2.0 | :no_entry: 1.9 | [...](Roadmap)
 
+### Objective
+
+Use QZ Tray to read raw data from an attached USB Device.
+
+**Note:** Many devices utilize [HID](hid), which is easier to use and support.
+
 ### MacOS Support
- * USB communication to HID devices will [not work on MacOS](https://github.com/qzind/qz-print/issues/180) use [HID](2.0-hid-communication) instead.
+ * USB communication to HID devices will [not work on MacOS](https://github.com/qzind/qz-print/issues/180) use [HID](hid) instead.
 
 ### Read Data
  * Claims device based on hardware information using [`claimDevice(vendorId, productId, ifa)`](https://qz.io/api/qz.usb#.claimDevice)
