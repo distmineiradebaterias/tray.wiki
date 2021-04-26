@@ -2,6 +2,10 @@
 
 * :white_check_mark: 2.1 |:white_check_mark: 2.0 | :no_entry: 1.9 | [...](Roadmap)
 
+### Objective
+
+Use QZ Tray to read and write data to a serial, parallel or virtual serial port.
+
 ### List Serial Ports
 
 ```js
