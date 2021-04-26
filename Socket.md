@@ -6,7 +6,7 @@ Since 2.1.3
 
 ### Summary
 
-Socket IO offers the ability to establish a two-way TCP socket connection using the [`qz.socket`](https://qz.io/api/qz.socket) API.
+Establish a two-way TCP socket connection using the [`qz.socket`](https://qz.io/api/qz.socket) API.
 
 :warning: Socket API is experimental; API subject to change.
 
