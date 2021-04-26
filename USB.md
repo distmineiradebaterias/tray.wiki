@@ -6,7 +6,7 @@
 
 Read and write raw data to an attached USB device.
 
-**Note:** Many devices utilize [HID](hid), which is easier to use and support.
+**Note:** Many [HID](hid) is strongly recommended instead, if available.
 
 ### MacOS Support
  * USB communication to HID devices will [not work on MacOS](https://github.com/qzind/qz-print/issues/180) use [HID](hid) instead.
