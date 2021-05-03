@@ -294,7 +294,7 @@ By default, QZ Tray suppresses verbose websocket information from the console, h
    		byte[] data = new ASCIIEncoding().GetBytes(request);
    		byte[] hash = new SHA1Managed().ComputeHash(data);
    		Response.ContentType = "text/plain";
-   		Response.Write(Convert.ToBase64String(csp.SignHash(hash, CryptoConfig.MapNameToOID("SHA1"))));
+   		Response.Write(Convert.ToBase64String(cspStrong.SignHash(hash, CryptoConfig.MapNameToOID("SHA512"))));
    +      }
    ```
 3. These Azure steps will need to be reproduced each time the certificate is replaced or renewed.
