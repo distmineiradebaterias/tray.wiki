@@ -289,7 +289,7 @@ By default, QZ Tray suppresses verbose websocket information from the console, h
    +	{
    		X509Certificate2 cert = certs[0];
    		
-   		RSACryptoServiceProvider csp = (RSACryptoServiceProvider)cert.PrivateKey;
+   		RSACryptoServiceProvider cspStrong = (RSACryptoServiceProvider)cert.PrivateKey;
    
    		byte[] data = new ASCIIEncoding().GetBytes(request);
    		byte[] hash = new SHA1Managed().ComputeHash(data);
