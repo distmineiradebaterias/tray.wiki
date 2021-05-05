@@ -18,7 +18,7 @@
 | `private-key.pfx`         | `PKCS#12` | :key: Optionally replaces `.pem` file for .NET environments       |
 | `digital-certificate.txt` | `x509`   |:lock: [Trusted certificate](generate-certificate)[*](#advanced)    |
  * A language capable of reading an RSA private key and generating an SHA1 base64 encoded signature hash.
- * Signing examples are available here: [`assets/signing`](https://github.com/qzind/tray/tree/2.0/assets/signing)
+ * Signing examples are available here: [`assets/signing`](https://github.com/qzind/tray/tree/master/assets/signing)
 
 ### Steps
 1. [Generate a Trusted Certificate (`digital-certificate.txt`)](generate-certificate).
