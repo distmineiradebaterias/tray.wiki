@@ -1,13 +1,13 @@
 * [FAQ](faq)
 * Code Examples
    * Pixel Printing
-      * [Pixel Printing](pixel)
+      * [Overview](pixel)
       * [HTML Printing](pixel#html-printing)
       * [PDF Printing](pixel#pdf-printing)
       * [Image Printing](pixel#image-printing)
       * [Advanced Pixel Printing](pixel#advanced-printing)
    * Raw Printing
-      * [Raw Printing](raw)
+      * [Overview](raw)
       * [Raw Encoding](raw-encoding)
       * [ZPL](raw#zpl)
       * [EPL](raw#epl)
