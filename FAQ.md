@@ -24,6 +24,7 @@
    * [Why do I receive `Automatic certificate installation is not available for this platform`](#jscript) 
    * [Why do I receive `Can’t find script engine “JScript” for script.`](#jscript)
    * [Why does the C#/VB/.NET code signing not work in Azure?](#azure-fingerprint-setting)
+   * [Why is my code signing not working with CloudFront?](#cloudfront-cache-settings)
    * [Why do I receive `Keyset does not exist` when using `sign-message.cs` or `sign-message.vb`?](#keyset-does-not-exist)
 
 ***
@@ -300,6 +301,11 @@ By default, QZ Tray suppresses verbose websocket information from the console, h
    +      }
    ```
 3. These Azure steps will need to be reproduced each time the certificate is replaced or renewed.
+
+### Cloudfront Cache Settings
+* In some instances, Amazon CloudFront will cache the query-strings sent to a signing controller. The symptom of this is intermittent popups as some signing requests will show "invalid" signature, others will show as valid.
+* To fix this, you will need to modify the CloudFront Cache Behavior:
+   * Edit Cache Behavior, Cache Key Contents, Query Strings, Change from "None" to "All"
 
 #### Keyset Does Not Exist
 
