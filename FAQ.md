@@ -99,6 +99,8 @@
 #### Debugging QZ Tray
 
 ##### Logs
+ * To automatically zip logs and place on your desktop:
+   * QZ Tray Icon, Advanced, Troubleshooting, Zip Logs (To Desktop)
  * QZ Tray places log files in the following locations:
    * Windows:  `%APPDATA%\qz`
    * Mac: `~/Library/Application Support/qz`
