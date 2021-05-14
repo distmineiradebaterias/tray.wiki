@@ -248,6 +248,8 @@ var data = [
 
    'New York, NY' + '\x0A' + '\x0A' + '\x0A' + '\x0A' + '\x0A' + '\x0A'               // more line feeds and text to see if we messed up the QR Code syntax      
 ];
+
+qz.print(config, data).catch(function(e) { console.error(e); });
 ```
 
 ### ESC/P
