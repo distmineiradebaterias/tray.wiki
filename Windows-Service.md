@@ -23,6 +23,10 @@
    echo wmic.exe process where "Name like '%%java%%' and CommandLine like '%%qz-tray.jar%%'" call terminate>"%PROGRAMFILES%\QZ Tray\qz-tray.bat"
    echo java.exe -Xms512M -jar "%~dp0qz-tray.jar" %*>> "%PROGRAMFILES%\QZ Tray\qz-tray.bat"
    ```
+1. Disable auto-start of QZ Tray for ordinary users:
+   ```bat
+   echo 0 > "%PROGRAMDATA%\qz\.autostart"
+   ```
 1. Make a location for SYSTEM certificate whitelist
    ```bat
    mkdir "%WINDIR%\System32\config\systemprofile\AppData\Roaming\qz"
