@@ -87,7 +87,7 @@
    nssm remove "QZ Tray"
    ```
 1. Re-enable autostart for regular users
-   ```
+   ```bat
    del "%PROGRAMDATA%\qz\.autostart"
    ```
 
