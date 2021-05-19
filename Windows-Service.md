@@ -86,6 +86,10 @@
    net stop "QZ Tray"
    nssm remove "QZ Tray"
    ```
+1. Re-enable autostart for regular users
+   ```
+   del "%PROGRAMDATA%\qz\.autostart"
+   ```
 
 ### Troubleshooting
 1. Make sure you can call `java` from a command prompt
