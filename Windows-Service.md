@@ -31,6 +31,7 @@
    ```bat
    copy /Y "%APPDATA%\qz\allowed.dat" "%WINDIR%\System32\config\systemprofile\AppData\Roaming\qz\allowed.dat"
    ```
+   * 32-bit Java will need to change this to `%WINDIR%\SysWOW64` instead.
 
 #### Install the Service
 1. Open a command prompt **As Administrator**
