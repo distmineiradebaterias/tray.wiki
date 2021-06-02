@@ -250,7 +250,8 @@ qz.print(config, data).catch(function(e) { console.error(e); });
 ```
 
 #### Copies
-A [`config`](https://qz.io/api/qz.configs#.setDefaults) parameter `copies` can be provided to send the specified raw commands multiple times.  This is a convenience function as most raw languages already have an internal copies command.
+A [`config`](https://qz.io/api/qz.configs#.setDefaults) parameter `copies` can be provided to send the specified pixel content multiple times. 
+
 ```js
 var config = qz.configs.create("Printer Name", { copies: 4 });
 
