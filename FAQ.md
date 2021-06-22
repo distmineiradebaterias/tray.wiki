@@ -133,7 +133,7 @@
    **Linux/Other** (after closing all instances of QZ Tray)
 
    ```bash
-   java -Xms512M -jar /opt/qz-tray/qz-tray.jar
+   /opt/qz-tray/qz-tray
    ```
 
 ##### PKIX Build Path Failed
