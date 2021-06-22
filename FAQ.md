@@ -121,7 +121,7 @@
    **Windows** (after closing all instances of QZ Tray)
 
    ```cmd
-   java -Xms512M -jar "%PROGRAMFILES%\QZ Tray\qz-tray.jar"
+   java -Xms512M --add-exports java.desktop/sun.swing=ALL-UNNAMED -jar "%PROGRAMFILES%\QZ Tray\qz-tray.jar"
    ```
 
    **Mac OS X** (after closing all instances of QZ Tray)
