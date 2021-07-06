@@ -48,6 +48,7 @@ qz.printers.getStatus().then(() => console.log("Listening on printer status"));
 ```js
 {
    printerName: "PDFwriter",
+   jobName: "My Sample PDF",                                  /* since 2.1.3 */
    eventType: "JOB",                                          /* since 2.1.3 */
    statusText: "PAUSED",                                      /* since 2.1.3 */
    severity: "WARN",
