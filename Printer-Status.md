@@ -48,10 +48,10 @@ qz.printers.getStatus().then(() => console.log("Listening on printer status"));
 ```js
 {
    printerName: "PDFwriter",
-   eventType: "JOB",                                          /* since 2.1.4 */
-   statusText: "PAUSED",                                      /* since 2.1.4 */
+   eventType: "JOB",                                          /* since 2.1.3 */
+   statusText: "PAUSED",                                      /* since 2.1.3 */
    severity: "WARN",
-   statusCode: "media-empty", // (or for Windows, 0x00000040) /* since 2.1.4 */
+   statusCode: "media-empty", // (or for Windows, 0x00000040) /* since 2.1.3 */
    message: ...
 }
 ```
