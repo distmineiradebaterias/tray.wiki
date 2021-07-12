@@ -79,8 +79,8 @@ This code was contributed by a community member and is untested.  Also please se
 ```js
 // Posiflex Cash Drawer
 var usb = {
-   vendor: '0x0d3a',
-   product: '0x0207'
+   vendorId: '0x0d3a',
+   productId: '0x0207'
 };
 
 // Drawer number 0-7 (7 is default)
