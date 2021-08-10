@@ -41,7 +41,7 @@ QZ Tray is capable of renewing a LetsEncrypt certificate but it must be in a wri
 
 ### Modify Code
 
-By default QZ Tray will attempt to connect to `localhost`.  To force QZ Tray to connect to the [[Print-Server]] add the `{ host: '<hostname>' }` parameter:
+By default QZ Tray will attempt to connect to `localhost`.  To force QZ Tray to connect to the [Print-Server](Print-Server) add the `{ host: '<hostname>' }` parameter:
 
 ```js
 qz.websocket.connect({ host: '<hostname>' });

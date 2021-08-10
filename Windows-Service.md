@@ -96,6 +96,6 @@
    ```bat
    java -version
    ```
-   * If `java` is not available, you may hardcode the path using [[Windows-Service#advanced]] section above.
+   * If `java` is not available, you may hardcode the path using [Advanced](#advanced) section above.
 
-2. If initial connection works, but printing, listing printers, fails, make sure you've properly configured signing. [[Signing-Messages]]
+2. If initial connection works, but printing, listing printers, fails, make sure you've properly configured signing. [Signing-Messages](Signing-Messages)
