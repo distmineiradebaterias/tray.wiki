@@ -7,7 +7,7 @@ Explain the caveats and workarounds to running QZ Tray on a multi-user workstati
 
 ### Singleton
 
-QZ Tray is a [singleton](https://en.wikipedia.org/wiki/Singleton_pattern) application and it **cannot** support multiple simultaneous instances on the same machine because QZ Tray uses a localhost websocket connection (`wss://`) from the browser to a single port on the PC.  If a second instance of QZ Tray were allowed, the websocket would succeed to the first available port, rendering it useless.
+QZ Tray is a [singleton](https://en.wikipedia.org/wiki/Singleton_pattern) application and it **cannot** support multiple simultaneous instances on the same machine because QZ Tray uses a localhost websocket connection (`wss://`) from the browser to a single port on the PC.  If a second instance of QZ Tray were allowed, the websocket would only ever succeed to the first available port, rendering the second instance useless.
 
 Some options to help with this limitation:
 
