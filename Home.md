@@ -35,6 +35,7 @@
 * [Printer Emulators](printer-emulators)
 * Deployment Options
    * [Print Server Deployment](print-server)
+   * [Multiple Instances](multiple-instances)
    * [Windows Service](windows-service)
    * [Headless Operation](headless)
    * [Unattended Deployment](deployment)
