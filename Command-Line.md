@@ -75,6 +75,7 @@ ACTION
 
 OPTION
   --honorautostart, -A        Read and honor any autostart preferences before launching.
+  --steal                     Ask other running instance to stop so that this instance can take precedence.
   --headless                  Force startup "headless" without graphical interface or interactive components.
 
 INSTALLER
