@@ -12,6 +12,7 @@ QZ Tray is a [singleton](https://en.wikipedia.org/wiki/Singleton_pattern) applic
 Some options to help with this limitation:
 
 * If your environment requires **multiple users using QZ Tray simultaneously**, consider setting up a dedicated [Print Server](print-server) for this.
+* If your environment is happy having a [service account](windows-service) run the software, try to start QZ Tray as a persistent user on that machine.  Note: The printers available will those available or assigned to the service account. 
 * If your environment only requires **one user using QZ Tray at a time**, see [Stealing Instance](#stealing-instance) below.
 
 ### Symptoms
