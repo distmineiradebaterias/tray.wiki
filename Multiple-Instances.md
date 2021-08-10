@@ -28,9 +28,21 @@ Since QZ Tray will start automatically with the computer, this singleton limitat
 ### Stealing Instance
 
 Since 2.1.4, QZ Tray supports [stealing another instance](https://github.com/qzind/tray/issues/596), which can be helpful on shared workstations.  There are several ways to toggle this behavior on:
-* Administrators can set an [environment variable](https://user-images.githubusercontent.com/6345473/128921894-4e25e825-d4b0-4f77-9e03-472cde20891f.png) called `QZ_OPTS` to `stealWebsocket=true`.<br>-- OR --
-* Administrators can edit `qz-tray.properties` and add a line `websocket.steal=true`.  This file can be found by clicking QZ Tray, Advanced, Diagnostic, Browse App folder (secure environments may store this file in the User or Shared folder) <br>-- OR --
-* Administrators can start QZ Tray with the [command-line](command-line) flag `--steal`<br>-- OR --
+* Administrators can set an [environment variable](https://user-images.githubusercontent.com/6345473/128921894-4e25e825-d4b0-4f77-9e03-472cde20891f.png) called `QZ_OPTS` to `stealWebsocket=true`.
+* Administrators can edit `qz-tray.properties` and add a line `websocket.steal=true`.  This file can be found by clicking QZ Tray, Advanced, Diagnostic, Browse App folder (secure environments may store this file in the User or Shared folder)
+   ```properties
+   #Sat Jan 1 00:00:00 BOT 2022
+   websocket.steal=true # <--------- Steal Websocket
+   wss.host=0.0.0.0
+   wss.alias=qz-tray
+   ca.alias=root-ca
+   ca.storepass=a1b2c3d4
+   wss.storepass=a1b2c3d4
+   ca.keystore=root-ca.p12
+   wss.keystore=qz-tray.p12
+   networking.hostname=yahoo.com
+   ```
+* Administrators can start QZ Tray with the [command-line](command-line) flag `--steal`
 * Web developers can start QZ Tray with the hyperlink `qz:steal` (instead of `qz:launch`)
 
 
