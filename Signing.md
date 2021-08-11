@@ -17,12 +17,13 @@
 | `private-key.pem`         | `PKCS#8` | :key: Private key used for signing (generated once, contact support@qz.io if missing) |
 | `private-key.pfx`         | `PKCS#12` | :key: Optionally replaces `.pem` file for .NET environments       |
 | `digital-certificate.txt` | `x509`   |:lock: [Trusted certificate](generate-certificate)[*](#advanced)    |
- * A language capable of reading an RSA private key and generating an SHA1 base64 encoded signature hash.
+ * A language capable of reading an RSA private key and generating an `SHA512` (or for 2.0 users, `SHA1`) base64 encoded signature hash.
  * Signing examples are available here: [`assets/signing`](https://github.com/qzind/tray/tree/master/assets/signing)
 
 ### Steps
 1. [Generate a Trusted Certificate (`digital-certificate.txt`)](generate-certificate).
 1. [Edit `qz.security.setCertificatePromise()`](#loading-the-trusted-certificate) to use your Trusted Certificate.
+1. [Add `qz.security.setSignatureAlgorithm("SHA512");`](#loading-the-trusted-certificate) to use use `SHA512` (or `SHA256`, `SHA1`, etc)
 1. [Edit `qz.security.setSignaturePromise()`](#supplying-the-signature) to use your server-side signing method.
 1. [Edit `sign-message.php`](#server-side-signing-method) to sign print requests with your private key.  
 Examples in other languages can be find in `demo/assets/signing` of QZ Tray.
@@ -108,7 +109,8 @@ A server-side signing method must be used in combination with the AJAX call.  Th
 
 1. Change the line `$KEY = 'private-key.pem';` to match the name of your private key
 
-1. Edit the line: `$req = $_GET['request'];` appropriately to edit the method you are using in the AJAX call (`GET` or `POST`)
+1. Edit the line: `$req = $_GET['request'];` appropriate
+ly to edit the method you are using in the AJAX call (`GET` or `POST`)
 
    ```php
    <?php
