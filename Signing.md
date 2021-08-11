@@ -23,7 +23,7 @@
 ### Steps
 1. [Generate a Trusted Certificate (`digital-certificate.txt`)](generate-certificate).
 1. [Edit `qz.security.setCertificatePromise()`](#loading-the-trusted-certificate) to use your Trusted Certificate.
-1. [Add `qz.security.setSignatureAlgorithm("SHA512");`](#loading-the-trusted-certificate) to use use `SHA512` (or `SHA256`, `SHA1`, etc)
+1. [Add `qz.security.setSignatureAlgorithm("SHA512");`](#supplying-the-signature) to use use `SHA512` (or `SHA256`, `SHA1`, etc)
 1. [Edit `qz.security.setSignaturePromise()`](#supplying-the-signature) to use your server-side signing method.
 1. [Edit `sign-message.php`](#server-side-signing-method) to sign print requests with your private key.  
 Examples in other languages can be find in `demo/assets/signing` of QZ Tray.
