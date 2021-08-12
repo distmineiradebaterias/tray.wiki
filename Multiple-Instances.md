@@ -45,6 +45,6 @@ Since 2.1.4, QZ Tray supports [stealing another instance](https://github.com/qzi
    ```
 * Administrators can start QZ Tray with the [command-line](command-line) flag `--steal`
 * Web developers can start QZ Tray with the hyperlink `qz:steal` (instead of `qz:launch`)
-   * **Note:** At time of writing this, `qz:steal` is supported on Windows and Linux only.
+   * **Note:** `qz:steal` is supported on Windows and Linux only.
 
 
