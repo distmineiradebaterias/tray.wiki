@@ -11,6 +11,8 @@
 
 ### Steps
 
+#### Renew License
+
 1. Navigate to https://buy.qz.io/myaccount.asp (alternatively, https://buy.qz.io and click "My Account" at the top of the screen)
 
 1. Once signed in click "Buy Now" at the top of the screen.
@@ -29,6 +31,8 @@
    > <img src="https://user-images.githubusercontent.com/6345473/98278136-2e5e7680-1f66-11eb-9340-37e18586c4f9.png" width="700px"/>
 
 1. You will be emailed and assigned a new product key.  Any remaining days on your previous certificate will roll into the renewal.
+
+#### Renew Certificate
 
 1. Log in here https://qz.io/login/ using your email and newly assigned product key
 
