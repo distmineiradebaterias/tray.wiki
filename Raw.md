@@ -330,6 +330,7 @@ qz.websocket.connect().then(function() {
 ```
 
 ### SBPL
+Example for sending raw SBPL (SATO Barcode Printer Language) commands to a SBPL-compatible printer.
 
 ```js
 var config = qz.configs.create("Printer Name");
