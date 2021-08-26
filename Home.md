@@ -14,6 +14,7 @@
       * [ESC/POS](raw#escpos)
       * [ESC/P](raw#escp)
       * [DPL](raw#dpl)
+      * [SBPL](raw#sbpl)
    * Communication
       * [Printer Status](printer-status)
       * [File Communication](file)
