@@ -30,23 +30,26 @@ The following code can be used for raw printing only.  If you are unsure what ra
  * [DPL](#dpl)
    * [DPL Text](#dpl-text)
    * [DPL Barcode](#dpl-barcode)
+ * [SBPL](#sbpl)
 
 ### Language Aliases
 
 For compatibility with popular languages, often printer manufacturer run language emulation for compatibility with other applications.  Below is a comparison chart of language emulations and their respective names.  If a direct/raw printing language is not listed, [contact us](https://qz.io/contact/).
 
-|  Manufacturer :arrow_right:<br>Language :arrow_down: | Zebra          | Epson                | Datamax<br>(Honeywell)| Intermec   | Boca  | Godex | OKI Data | TSC | Avery / Monarch | Citizen |
-|---------------------------------|----------------|----------------------|-------------------|----------------|-------|-------|----------|----|-----|----|
-| Zebra Printing Language         | ✅ [ZPL](#zpl) | -                    | PL-Z              | ZSim           | -     | ~EZPL~/GZPL  |  ZEBRA ZPL    | TSPL-EZ | MLI | - |
-| Comtec Printer Control Language | ✅ CPCL        | -                    | PL-C/CPCL         | CSim           | -     | -     | -     | CPCL | - | - |
-| Eltron Printing Language        | ✅ [EPL](#epl) | -                    | PL-E              | -              | -     | GEPL  | -     | TSPL-EZ | - | - |
-| Epson Standard Code/POS Edition | -              | ✅ [ESCPOS](#escpos) | ESCP              | -              | -     | -     | OKI POS | ESC-POS | - | - |
-| Datamax Printing Language       | -              | -                    | ✅ [DPL](#dpl)    | DSim           | -     | -     |      | -    | - | CLP |
-| Intermec Printing Language      | -              | -                    | PL-I              | ✅ IPL         | -     | -     | -     | -   | - | - |
-| Friendly Ghosting Language      | -              | -                    | PL-B              | -              | ✅ FGL| -     | -     | -   | - | - |
-|  IBM Proprinter Command Set     | -              | -                    | PL-B              | -              | ✅ FGL| -     | OKI Microline | -   | - | - |
+| Manufacturer :arrow_right:<br>Language :arrow_down: | Zebra | Epson     | Datamax<br>(Honeywell)| Intermec   | Boca  | Godex       | OKI Data     | TSC      | Avery / Monarch | Citizen | SATO | Toshiba |
+|---------------------------------|----------------|----------------------|-------------------|----------------|-------|-------------|--------------|----------|-----|----|----------|-------|
+| Zebra Printing Language         | ✅ [ZPL](#zpl) | -                    | PL-Z              | ZSim           | -     | ~EZPL~/GZPL | ZEBRA ZPL     | TSPL-EZ | MLI | -   | SZPL    |-      |
+| Comtec Printer Control Language | ✅ CPCL        | -                    | PL-C/CPCL         | CSim           | -     | -           | -             | CPCL    | -   | -   | -       |-      |
+| Eltron Printing Language        | ✅ [EPL](#epl) | -                    | PL-E              | -              | -     | GEPL        | -             | TSPL-EZ | -   | -   | SEPL    |-      |
+| Epson Standard Code/POS Edition | -              | ✅ [ESCPOS](#escpos) | ESCP              | -              | -     | -           | OKI POS       | ESC-POS | -   | -   | -       |-      |
+| Datamax Printing Language       | -              | -                    | ✅ [DPL](#dpl)    | DSim           | -     | -           |               | -       | -   | CLP | SDPL    |-      |
+| Intermec Printing Language      | -              | -                    | PL-I              | ✅ IPL         | -     | -           | -             | -       | -   | -   | SIPL    |-      |
+| Friendly Ghosting Language      | -              | -                    | PL-B              | -              | ✅ FGL| -           | -             | -       | -   | -   | -       |-      |
+| IBM Proprinter Command Set      | -              | -                    | PL-B              | -              | -     | -           | OKI Microline | -       | -   | -   | -       |-      |
+| SATO Barcode Printer Language   | -              | -                    | -                 | -              | -     | -           | -             | -       | -   | -   | ✅ [SBPL](#sbpl) | -      |
+| Toshiba TEC Printronix          | -              | -                    | -                 | -              | -     | -           | -             | -       | -   | -   | STCL    | ✅ TEC |
 
-
+<!-- The above is best edited with a text editor -->
 
 ✅ = Official language vendor/name.
 
@@ -324,6 +327,26 @@ qz.websocket.connect().then(function() {
    return qz.print(config, data);
 }).catch(function(err) { alert(err); });
 
+```
+
+### SBPL
+
+```js
+var config = qz.configs.create("Printer Name");
+
+var data = [
+   '\x1B' + 'AA1V0250H0340',
+   '\x1B' + 'H0020V0015P02RDB@0,026,025,PRINTED USING QZ TRAY',
+   '\x1B' + 'H0050V0050',
+   { 
+      type: 'raw', format: 'image', flavor: 'file', data: 'assets/img/image_sample_bw.png', 
+      options: { language: "SBPL" }
+   },
+   '\x1B' + 'H0030V00195P02RDB@0,026,025,AND SATO SBPL CODE',
+   '\x1B' + 'Q1',
+   '\x1B' + 'Z'
+];
+qz.print(config, data).catch(function(e) { console.error(e); });
 ```
 
 ***
