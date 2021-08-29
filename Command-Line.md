@@ -88,6 +88,10 @@ INSTALLER
   spawn                       Spawn an instance of the specified program as the logged-in user, avoiding starting as the root user if possible.
                                 java -jar qz-tray.jar spawn [program params ...]
 
+BUILD
+  jlink                       Download, compress and bundle a Java Runtime
+                                java -jar qz-tray.jar jlink [--platform mac|windows|linux] [--arch x64|aarch64] [--gc hotspot|j9]
+
 For help on a specific command:
   Usage: java -jar qz-tray.jar --help (command)
     --help install
