@@ -90,7 +90,8 @@ INSTALLER
 
 BUILD
   jlink                       Download, compress and bundle a Java Runtime
-                                java -jar qz-tray.jar jlink [--platform mac|windows|linux] [--arch x64|aarch64] [--gc hotspot|j9]
+                                java -jar qz-tray.jar jlink [--platform mac|windows|linux] [--arch x64|aarch64]
+                                  [--gc hotspot|j9]
 
 For help on a specific command:
   Usage: java -jar qz-tray.jar --help (command)
