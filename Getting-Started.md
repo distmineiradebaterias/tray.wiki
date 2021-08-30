@@ -40,8 +40,8 @@ Illustrate how to print from a web browser or web app with QZ Tray.
 
 | File                                | Description                 | Required |
    |-------------------------------------|-----------------------------|----------|
-   | `js/dependencies/rsvp-3.1.0.min.js` | ECMAScript 6 Promise lib | :white_check_mark: Yes, unless [overriden](2.0-api-overrides). |
-   | `js/dependencies/sha-256.min.js` | SHA-256 hashing lib | :white_check_mark: Yes, unless [overriden](2.0-api-overrides#override-sha256). |
+   | `js/dependencies/rsvp-3.1.0.min.js` | ECMAScript 6 Promise lib | :white_check_mark: Yes, unless [overriden](api-overrides). |
+   | `js/dependencies/sha-256.min.js` | SHA-256 hashing lib | :white_check_mark: Yes, unless [overriden](api-overrides#override-sha256). |
    | `js/qz-tray.js`                     | QZ Tray websocket wrapper | :white_check_mark: Yes |
    
    > **Note:** Optionally, you may [`npm install qz-tray sha ws`](https://www.npmjs.com/package/qz-tray) and optionally `q`|`bluebird`|`rsvp`.
@@ -133,32 +133,32 @@ Illustrate how to print from a web browser or web app with QZ Tray.
 | Callback driven, synchronous | [Promise](https://developer.mozilla.org/docs/Web/JavaScript/Reference/Global_Objects/Promise) driven, asynchronous |
 | `deployQZ()`                | [`qz.websocket.connect()`](#connect)       |
 | `qz.findPrinter(...)`       | [`qz.printers.find(..)`](#find-printer)              |
-| `qz.append(...)`            | No direct equivalent.  See [Raw Printing](2.0-Raw-Printing#generic) example.               |
-| `qz.appendImage(...)`       | No direct equivalent.  See [Image Printing](2.0-Pixel-Printing#image-printing) example.               |
-| `qz.appendHTML(...)`        | No direct equivalent.  See [HTML Printing](2.0-Pixel-Printing#html-printing) example.               |
-| `qz.print()`                | [`qz.print(config, data)`](2.0-Raw-Printing#generic)                   |
-| `qz.printPS()`              | [`qz.print(config, data)`](2.0-Pixel-Printing)                   |
-| `qz.printHTML()`            | [`qz.print(config, data)`](2.0-Pixel-Printing#html-printing)                   |
-| `qz.setPaperSize(...)`      | [`qz.configs.create(..., { units: 'in', size: { width: 8.5, height: 11 } });`](2.0-pixel-printing#page-size)|
-| `qz.setAutoSize(...)`       | [`qz.configs.create(..., { scaleContent: ... });`](2.0-pixel-printing#disable-autoscale) |
-| `qz.setOrientation(...)`    | [`qz.configs.create(..., { orientation: ... });`](2.0-pixel-printing) |
+| `qz.append(...)`            | No direct equivalent.  See [Raw Printing](raw#generic) example.               |
+| `qz.appendImage(...)`       | No direct equivalent.  See [Image Printing](pixel#image-printing) example.               |
+| `qz.appendHTML(...)`        | No direct equivalent.  See [HTML Printing](pixel#html-printing) example.               |
+| `qz.print()`                | [`qz.print(config, data)`](raw#generic)                   |
+| `qz.printPS()`              | [`qz.print(config, data)`](pixel)                   |
+| `qz.printHTML()`            | [`qz.print(config, data)`](pixel#html-printing)                   |
+| `qz.setPaperSize(...)`      | [`qz.configs.create(..., { units: 'in', size: { width: 8.5, height: 11 } });`](pixel#page-size)|
+| `qz.setAutoSize(...)`       | [`qz.configs.create(..., { scaleContent: ... });`](pixel#disable-autoscale) |
+| `qz.setOrientation(...)`    | [`qz.configs.create(..., { orientation: ... });`](pixel) |
 | `qz.setEncoding(...)`       | `qz.configs.create("...", { encoding: 'UTF-8' /* etc */ });` |
-| `qz.findPorts()`            | [`qz.serial.findPorts()`](2.0-Serial-Communication#list-serial-ports)
-| `qz.openPort(...)`          | [`qz.serial.openPort(...)`](2.0-Serial-Communication#open-and-close-ports)
-| `qz.closePort(...)`         | [`qz.serial.closePort(...)`](2.0-Serial-Communication#open-and-close-ports)
+| `qz.findPorts()`            | [`qz.serial.findPorts()`](serial#list-serial-ports)
+| `qz.openPort(...)`          | [`qz.serial.openPort(...)`](serial#open-and-close-ports)
+| `qz.closePort(...)`         | [`qz.serial.closePort(...)`](serial#open-and-close-ports)
 | `qzReady()`                 | `qz.websocket.connect()`[**`.then(function() { ... })`**](#chaining-requests) |
 | `qzDoneFinding()`           | `qz.printers.find(...)`[**`.then(function() { ... })`**](#chaining-requests) |
-| `qzDoneAppending()`         | No direct equivalent, resolves promise [at print time](2.0-Pixel-Printing#image-printing). |
-| `qzDoneFindingPorts()`      | `qz.serial.findPorts()`[**`.then(function() { ... })`**](2.0-Serial-Communication#list-serial-ports) | 
-| `qzDoneOpeningPort()`       | `qz.serial.openPort(..., ...)`[**`.then(function() { ... })`**](2.0-Serial-Communication#open-and-close-ports) |
+| `qzDoneAppending()`         | No direct equivalent, resolves promise [at print time](pixel#image-printing). |
+| `qzDoneFindingPorts()`      | `qz.serial.findPorts()`[**`.then(function() { ... })`**](serial#list-serial-ports) | 
+| `qzDoneOpeningPort()`       | `qz.serial.openPort(..., ...)`[**`.then(function() { ... })`**](serial#open-and-close-ports) |
 
 </details>
 
 ## What Next?
 
- * Looking for another language?  See our [Raw Printing](2.0-raw-printing) tutorial for [ZPL](2.0-raw-printing#zpl), [EPL](2.0-raw-printing#epl), [ESC/P](2.0-raw-printing#escp) or try our [Generic](2.0-raw-printing#generic) method.
- * QZ Tray can do much more than print [raw commands](2.0-Raw-Printing). It can print:
-  * [PDFs](2.0-Pixel-Printing#pdf-printing), [HTML](2.0-Pixel-Printing#html-printing), [Images](2.0-Pixel-Printing#image-printing)
+ * Looking for another language?  See our [Raw Printing](raw) tutorial for [ZPL](raw-printing#zpl), [EPL](raw-printing#epl), [SBPL](raw#sbpl), [ESC/P](rraw#escp), [FGL](raw#fgl) or try our [Generic](raw#generic) method.
+ * QZ Tray can do much more than print [raw commands](raw). It can print:
+  * [PDFs](pixel#pdf-printing), [HTML](pixel#html-printing), [Images](pixel#image-printing)
  * It can send and receive data from:
-  * [USB](2.0-USB-Communication) and [Serial](2.0-Serial-Communication) attached devices
- * It can print silently, but only if messages are [digitally signed](2.0-Signing-Messages).
+  * [USB](usb) and [Serial](serial) attached devices
+ * It can print silently, but only if messages are [digitally signed](signing).
