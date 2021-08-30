@@ -4,7 +4,7 @@
 
 ### Background
 
-Many thermal printers (such as Zebra or Epson manufactured printers) need special *raw* printer commands sent to them in order to perform certain functions (such as barcode printing, reciept printing, card printing, etc). These *raw commands* are usually sent as text in a proprietary syntax.  This *raw* syntax is specified by the printer manufacturer (usually in the form of a developer's manual). Syntax will vary drastically between printer manufacturers and printer models.
+Many thermal printers (such as Zebra or Epson manufactured printers) need special *raw* printer commands sent to them in order to perform certain functions (such as barcode printing, receipt printing, card printing, etc). These *raw commands* are usually sent as text in a proprietary syntax.  This *raw* syntax is specified by the printer manufacturer (usually in the form of a developer's manual). Syntax will vary drastically between printer manufacturers and printer models.
 
    > **Note:** Raw commands often do not need the printer driver, and can be sent using the Generic/Text driver supplied with your operating system. (Except USB printers, which sometimes require the device driver along side the Generic/Text driver).
 
@@ -15,7 +15,7 @@ Raw Printing can be summarized as any text-based printing method.  This may be a
 ***
 
 ## Does My Printer Support Raw Printing?  What Raw Languages Should I Look For?
-For most printers, look for a technical specification or guide that refers to ZPL, EPL, ESCP, FGL, CPCL, EPCL.  Note, ZPLII, EPL2, ESC/POS are, for the most part, synonymous with their abbreviated counterparts.   If your printer specification lists *ESC/POS Emulation* or *ZPL Emulation*, then Raw Printing will also work.
+For most printers, look for a technical specification or guide that refers to ZPL, EPL, SBPL, DPL, ESCP, FGL, CPCL, EPCL.  Note, ZPLII, EPL2, ESC/POS are, for the most part, synonymous with their abbreviated counterparts.   If your printer specification lists *ESC/POS Emulation* or *ZPL Emulation*, then Raw Printing will also work.
 
 ### My web service provides a PDF... Can I print that?
 Yes, but not using Raw Printing.  First, check with your provider if they support one of the raw languages below.  If not, you may need to read [What is PostScript Printing?](what-is-postScript-printing)
