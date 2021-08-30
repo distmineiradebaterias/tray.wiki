@@ -26,6 +26,7 @@ Yes, but not using Raw Printing.  First, check with your provider if they suppor
 * ESCP - Epson Standard Code for Printing - *The defacto standard for Point Of Sales*
 * FGL - Friendly Ghost Language - *Popular with Ticket Printing, especially for Boca Printers*
 * DPL - Datamax Programming Language - Programming commands used specifically for control of and label production in Datamax-O’Neil(TM) printers - *Popular in Shipping, Barcoding and Labeling*
+* SBPL - SATO Barcode Printing Language - *Popular in shipping, Barcoding and Labeling*
 * CPCL - Comtec Printer Control Language - *Popular with Mobile Printing*
 * EPCL - Eltron Privilege Command Language - *Popular for Magnetic Card Printing*
 
