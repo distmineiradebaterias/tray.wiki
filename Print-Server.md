@@ -61,6 +61,10 @@ That's it! At this point, an HTTP connection can be made from a client to the se
 > **Important:** Organizations wishing to use a Trusted CA SSL certificate can do so by manually shimming it into the software.  The rest of this section can be skipped.
 > ```bash
 > java -jar qz-tray.jar certgen --key "privkey.pem" --cert "fullchain.pem"
+>
+> # or for a pfx/pkcs#12 file
+> java -jar qz-tray.jar certgen --pfx "mycert.pfx" --pass "12345"
+>
 > # ... or for 2.0 please see https://github.com/qzind/tray/pull/89
 > ```
  
