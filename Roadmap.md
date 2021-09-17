@@ -13,4 +13,4 @@ Here is a list of our current products, support status and end-of-life status.
 
 |Product  |Version |Major Feature                  |Supported         |Through          |
 | --------|--------|-------------------------------|-------------------|---------------------|
-|QZ Tray  |2.2     |Bundled Java runtime.          | :hourglass: | 10/1/2021 - 1/1/2023 |
+|QZ Tray  |2.2     |Bundled Java runtime           | :hourglass: | 10/1/2021 - 1/1/2023 |
