@@ -1,4 +1,4 @@
-* :white_check_mark: 2.1 | :white_check_mark: 2.0 | :white_check_mark: 1.9 | [...](Roadmap)
+* :white_check_mark: 2.2 | :white_check_mark: 2.1 | :white_check_mark: 2.0 | :white_check_mark: 1.9 | [...](Roadmap)
 
 ### Objective
 
@@ -19,10 +19,17 @@
    * Click "Remember this decision".  This will save a file `allowed.dat` to `%APPDATA%\qz`.
 1. Open a command prompt **As Administrator**
 1. Create a `.bat` file that can launch QZ Tray (the below commands will create this file)
-   ```bat
-   echo wmic.exe process where "Name like '%%java%%' and CommandLine like '%%qz-tray.jar%%'" call terminate>"%PROGRAMFILES%\QZ Tray\qz-tray.bat"
-   echo java.exe -Xms512M -jar "%~dp0qz-tray.jar" %*>> "%PROGRAMFILES%\QZ Tray\qz-tray.bat"
-   ```
+   * QZ Tray 2.2 and newer (Bundled Java)
+      ```bat
+      echo wmic.exe process where "Name like '%%java%%' and CommandLine like '%%qz-tray.jar%%'" call terminate>"%PROGRAMFILES%\QZ Tray\qz-tray.bat"
+      echo "%PROGRAMFILES%\QZ Tray\runtime\bin\java.exe" -Xms512M -jar "%~dp0qz-tray.jar" %*>> "%PROGRAMFILES%\QZ Tray\qz-tray.bat"
+      ```
+   * QZ Tray 2.1 and lower
+      ```bat
+      echo wmic.exe process where "Name like '%%java%%' and CommandLine like '%%qz-tray.jar%%'" call terminate>"%PROGRAMFILES%\QZ Tray\qz-tray.bat"
+      echo java.exe -Xms512M -jar "%~dp0qz-tray.jar" %*>> "%PROGRAMFILES%\QZ Tray\qz-tray.bat"
+      ```
+  
 1. Disable auto-start of QZ Tray for ordinary users:
    ```bat
    echo 0 > "%PROGRAMDATA%\qz\.autostart"
