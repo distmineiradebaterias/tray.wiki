@@ -295,7 +295,10 @@ var data = [
    '\x1BPwr;0\x0D',   // Landscape (zero degree) orientation
    '\x1BWcb;k;0\x0D', // Clear card memory
    '\x1BSs\x0D',      // Start of sequence
-   { type: 'raw', format: 'image', flavor: 'file', data: 'assets/img/fade-test.png', options: { language: "EVOLIS", precision: 128, overlay: true } }
+   {
+      type: 'raw', format: 'image', flavor: 'file', data: 'assets/img/fade-test.png',
+      options: { language: "EVOLIS", precision: 128, overlay: true }
+   }
    '\x1BSe\x0D'       // End of sequence
 ];
 
@@ -334,7 +337,10 @@ var data = [
    '\x1BSs\x0D',      // Start of sequence
 
    // Overlay provided with image command
-   { type: 'raw', format: 'image', flavor: 'file', data: 'assets/img/fade-test.png', options: { language: "EVOLIS", precision: 128, overlay: overlay } },
+   {
+      type: 'raw', format: 'image', flavor: 'file', data: 'assets/img/fade-test.png',
+      options: { language: "EVOLIS", precision: 128, overlay: overlay }
+    },
    '\x1BSe\x0D'       // End of sequence
 ];
 
