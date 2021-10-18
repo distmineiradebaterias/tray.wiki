@@ -27,6 +27,7 @@ The following code can be used for raw printing only.  If you are unsure what ra
    * [ESC/POS Barcode](#escpos-barcode)
    * [ESC/POS QR Code](#escpos-qr-code)
  * [ESC/P](#escp)
+ * [Evolis](#evolis)
  * [DPL](#dpl)
    * [DPL Text](#dpl-text)
    * [DPL Barcode](#dpl-barcode)
@@ -278,6 +279,147 @@ var data = [
 
 qz.print(config, data).catch(function(e) { console.error(e); });
 ```
+
+### Evolis
+
+#### Evolis Image
+Example for sending 648 x 1016 pixels of graphic data to an Evolis printer.  Take special note of `precision: 128`, which is 128 color precision (the highest) and [`overlay: true`](#evolis-overlay) which will use the clear overlay film after printing as a light protective coating.
+
+This technique can be combined with [magnetic encoding](#evolis-magnetic-stripe) and [text printing](#evolis-text).
+
+```js
+var config = qz.configs.create('Evolis');
+
+var data = [
+   '\x1BPps;0\x0D',   // Enable raw/disable driver printer parameter supervision
+   '\x1BPwr;0\x0D',   // Landscape (zero degree) orientation
+   '\x1BWcb;k;0\x0D', // Clear card memory
+   '\x1BSs\x0D',      // Start of sequence
+   { type: 'raw', format: 'image', flavor: 'file', data: 'assets/img/fade-test.png', options: { language: "EVOLIS", precision: 128, overlay: true } }
+   '\x1BSe\x0D'       // End of sequence
+];
+
+qz.print(config, data).catch(function(err) { alert(err); });
+```
+
+#### Evolis Overlay
+If available, the overlay is a light protective coating that is applied by clear film of the print ribbon.  In special cases, such as dual-sided printing, the overlay may need to be finely controlled (e.g. avoiding the magnetic stripe on the back side of the card).  Take special note of `overlay: overlay` in code example.
+
+Overlay can be the path to an image (black pixels will print as overlay) or can be a [series of coordinates](https://user-images.githubusercontent.com/6345473/44268836-b4186f00-a200-11e8-9d28-5e4ad23009de.png).
+
+```js
+var config = qz.configs.create('Evolis');
+
+// Technique 1 - Use rectangles to draw overlay
+
+// Supplied rectangle will print as overlay
+// Typical mag-stripe provided as example
+var overlay = [
+   [0, 0, 439, 1016],
+   [588, 0, 648, 1016]
+   // or if rotated 180 degrees
+   // [0, 0, 60, 1016],
+   // [209, 0, 648, 1016]
+];
+
+// Technique 2 - Use black pixels in 648 x 1016 image to draw overlay
+
+// Black pixels will print as overlay
+// var overlay = 'path/to/overlay.png';
+
+var data = [
+   '\x1BPps;0\x0D',   // Enable raw/disable driver printer parameter supervision
+   '\x1BPwr;0\x0D',   // Landscape (zero degree) orientation
+   '\x1BWcb;k;0\x0D', // Clear card memory
+   '\x1BSs\x0D',      // Start of sequence
+
+   // Overlay provided with image command
+   { type: 'raw', format: 'image', flavor: 'file', data: 'assets/img/fade-test.png', options: { language: "EVOLIS", precision: 128, overlay: overlay } },
+   '\x1BSe\x0D'       // End of sequence
+];
+
+qz.print(config, data).catch(function(err) { alert(err); });
+```
+
+#### Evolis Text
+Draws the given monochrome text at the specified coordinates and font style.
+
+**Note:** If combining with [image printing](#evolis-image), this should generally come after the image commands.
+
+```js
+var config = qz.configs.create('Evolis');
+
+var data = [
+   // Wt = Monochrome text in bitmap
+   // 50 = X Position
+   // 60 = Y Position
+   // 0  = Font Type.  0 = Arial Normal 100 dots, 1 = Arial Bold 100 dots
+   // <text>
+   '\x1B' + 'Wt;50;60;0;30;Printed using QZ Tray' + '\x0D',
+   '\x1BSe\x0D'       // End of sequence
+];
+
+qz.print(config, data).catch(function(err) { alert(err); });
+```
+
+#### Evolis Magnetic Stripe
+
+Magnetic stripe encoding is available through the `Ss` and `Dm;<track>;<data>` commands.  This technique can be combined with [image printing](#evolis-image) and [text printing](#evolis-text)
+
+```js
+var config = qz.configs.create('Evolis');
+
+// Magnetic Encoding example
+var data = [
+   '\x1BPps;0\x0D',                    // Enable raw/disable driver printer parameter supervision
+   '\x1BWcb;k;0\x0D',                  // Clear card memory
+   '\x1BSs\x0D',                       // Start of sequence
+
+    // Download magnetic track data using ISO 7811
+   '\x1B' + 'Pps;0' + '\x0D',          // Enable raw/disable driver printer parameter supervision
+// '\x1B' + 'Pmc;h' + '\x0D',          // Enable high coercivity
+// '\x1B' + 'Pmc;l' + '\x0D',          // Enable low coercivity
+   '\x1B' + 'Ss' + '\x0D'              // Start recording and clear the current magnetic buffer
+   '\x1B' + 'Dm;1;foo' + '\x0D',       // Track 1 = Alpha (ASCII Range 20 - 95) Len: 79 (including start/stop/lrc)
+   '\x1B' + 'Dm;2;12345' + '\x0D',     // Track 2 = Numeric, Len 40 (including start/stop/lrc)
+   '\x1B' + 'Dm;3;67890' + '\x0D',     // Track 3 = Numeric, Len 107 (including start/stop/lrc)
+   '\x1B' + 'Smw' + '\x0D'             // Write the magnetic data aka "Sequence write magnetic track"
+
+   '\x1BSe\x0D'                        // End of sequence
+];
+
+qz.print(config, data).catch(function(err) { alert(err); });
+```
+
+#### Evolis Manual Flip
+
+Manual card flipping is done by telling the printer where to insert and where to output the card using `Pcim` and `Pcem` commands respectively.  Remember when printing overlay ribbon to a magnetic strip or chip area to use the [evolis overlay](#evolis-overlay) mask area.
+
+```js
+var config = qz.configs.create('Evolis');
+
+// Manual flip example
+var data = [
+
+   // Front side
+   '\x1BPcim;F\x0D'   // F Position: Feeder insertion
+   '\x1BPcem;M\x0D'   // M Position: Manual ejection
+   '\x1BSs\x0D',      // Start of sequence
+// ... etc
+   '\x1BSe\x0D'       // End of sequence
+
+   // Back side
+   '\x1BPcim;M\x0D',  // M Position: Manual insertion
+   '\x1BPcem;D\x0D',  // D Position: Default ejection(output hopper)
+   '\x1BSs\x0D',      // Start of sequence
+// ... etc
+   '\x1BSe\x0D'       // End of sequence
+
+];
+
+qz.print(config, data).catch(function(err) { alert(err); });
+```
+
 ### DPL
 
 #### DPL Text
