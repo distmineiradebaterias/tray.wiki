@@ -156,7 +156,7 @@ The rest of the steps must be completed on the client
 
 ### Certificate Installation
 
-Certificate installation varies between browsers and platforms.  Distributing a certificate marked for a custom hostname is a manual process which much be done on all workstations requiring HTTPS + QZ Tray.
+Certificate installation varies between browsers and platforms.  Distributing a certificate marked for a custom hostname is a manual process which must be done on all workstations requiring HTTPS + QZ Tray.
 
    #### Windows 
    1. Double click `root-ca.crt`
