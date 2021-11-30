@@ -161,6 +161,8 @@ Add the following entry to your `package.json` to omit `path` from AOT compilati
 "browser": { "path": false }
 ```
 
+***
+
 <details>
 <summary>QZ Tray 2.0</summary>
 
@@ -174,4 +176,5 @@ import { sha256 } from 'js-sha256';                       // QZ Tray 2.0 and old
 qz.api.setSha256Type(data => sha256(data));               // QZ Tray 2.0 and older
 qz.api.setPromiseType(resolver => new Promise(resolver)); // QZ Tray 2.0 and older
 ```
+
 </details>
