@@ -161,8 +161,6 @@ Add the following entry to your `package.json` to omit `path` from AOT compilati
 "browser": { "path": false }
 ```
 
-***
-
 <details>
 <summary>QZ Tray 2.0</summary>
 
