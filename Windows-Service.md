@@ -13,7 +13,7 @@
 ### Steps
 
 #### Prepare QZ Tray
-
+1. If upgrading from QZ Tray version 2.x to 2.2, the [old service must be removed](#remove-the-service)
 1. **Warning:** Services can NOT show the "Trusted" dialog.  If not already...
    * Visit a website with the certificate that needs to be whitelisted.
    * Click "Remember this decision".  This will save a file `allowed.dat` to `%APPDATA%\qz`.
@@ -60,7 +60,6 @@
    ```bat
    net start "QZ Tray"
    ```
-
 1. Check that it's running, look for `QZ Tray` in the services listing.
    ```bat
    start services.msc
@@ -80,7 +79,6 @@
    echo wmic.exe process where "Name like '%%java%%' and CommandLine like '%%qz-tray.jar%%'" call terminate>>"%PROGRAMFILES%\QZ Tray\qz-tray.bat"
    echo java.exe -Xms512M -jar "%~dp0qz-tray.jar" %*>> "%PROGRAMFILES%\QZ Tray\qz-tray.bat"
    ```
-
 
 #### Remove the Service
 1. Open a command prompt **As Administrator**
