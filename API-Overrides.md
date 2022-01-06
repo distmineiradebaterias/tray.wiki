@@ -160,6 +160,16 @@ Add the following entry to your `package.json` to omit `path` from AOT compilati
 ```js
 "browser": { "path": false }
 ```
+Note, Angular 11 and higher will error with the following:
+
+```diff
+- Could not find a declaration file for module 'qz-tray'. '/Users/owner/my-app/node_modules/qz-tray/qz-tray.js' implicitly has an 'any' type.
+```
+
+Add a file to `src/qz-tray.d.ts` with the following content:
+```ts
+declare module 'qz-tray';
+```
 
 <details>
 <summary>QZ Tray 2.0</summary>
