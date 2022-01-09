@@ -212,7 +212,7 @@ qz.print(config, data).catch(function(e) { console.error(e); });
 A [`config`](https://qz.io/api/qz.configs#.setDefaults) parameter `margins` can be provided to change the default page margins around the content.
 ```js
 var top = 0.25, right = 0.25, bottom = 0.25, left = 0.25;
-var config = qz.configs.create("Printer Name", { margins: [ top, right, bottom, left] });
+var config = qz.configs.create("Printer Name", { margins: { top: top, right: right, bottom: bottom, left: left } });
 var data = [{ 
    type: 'pixel',
    format: 'image', //'pdf'
