@@ -10,7 +10,7 @@ If you'd rather watch a video explaining this, we have that too!
     * [JavaScript Signing Tutorial (YouTube)](https://youtu.be/X72y6ZZTWzE)
 
 ## Outline
-1. [Generate your signing keys](#generate-signing-keys)
+1. [Generate Signing Keys](#generate-signing-keys)
 1. [Setup the Sample Environment](#setup-the-sample-environment)
 1. [Option 1 - Server Side Signing (PHP)](#php)
 1. [Option 2 - Client Side Signing (JavaScript)](#javascript)
