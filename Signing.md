@@ -1,46 +1,84 @@
 ### Compatibility
-
 *  :white_check_mark: 2.1 | :white_check_mark: 2.0 | :no_entry: 1.9 | [...](Roadmap)
 
-### Objective
+## Background
+Removing pop-ups to achieve silent printing requires message signing for each print function. This tutorial will demonstrate the steps needed for leveraging our `digital-certificate.txt` and `private-key.pem` to sign messages.
 
-*  Use a Trusted Certificate (`digital-certificate.txt`) and a private key (`private-key.pem`) to achieve silent printing[*](#advanced).
-* Video tutorials:
+## Walk Through Tutorials
+
+We have several tutorials/videos that walk you through using the `demo` and `sample.html` webpage that ships with our software.
+
+* Video tutorials 🎥 :
     * [C# Signing Tutorial (YouTube)](https://youtu.be/u3XcvAEWvEI)
     * [PHP Signing Tutorial (YouTube)](https://youtu.be/OalEU2mZdEw)
     * [JavaScript Signing Tutorial (YouTube)](https://youtu.be/X72y6ZZTWzE)
+* Written tutorials 📜 :
+   * [PHP Signing Tutorial](signing-examples#php)
+   * [JavaScript Signing Tutorial](signing-examples#javascript)
 
-### Prerequisites
+## Overview
+1. [Generate Signing Keys](#generate-signing-keys)
+1. [Create your back-end function](#create-your-back-end-function)
+   * [Create your back-end function](#create-your-back-end-function)
+1. [Create your client-side functions](#create-your-client-side-functions)
+   * [Create `qz.security.setCertificatePromise`](#setCertificatePromise)
+   * [Create `qz.security.setSignaturePromise`](#setSignaturePromise)
+1. [Advanced Configurations](#advanced-configurations)
+   * [Client Side Signing with JavaScript](signing-examples#javascript)
+   * [Alternatives to `fetch();`](#alternatives-to-fetch)
+   * [Key Requirements](#key-requirements)
 
-| Component                 | Format   | Description                                                  |
-|---------------------------|----------|--------------------------------------------------------------|
-| `private-key.pem`         | `PKCS#8` | :key: Private key used for signing (generated once, contact support@qz.io if missing) |
-| `private-key.pfx`         | `PKCS#12` | :key: Optionally replaces `.pem` file for .NET environments       |
-| `digital-certificate.txt` | `x509`   |:lock: [Trusted certificate](generate-certificate)[*](#advanced)    |
- * A language capable of reading an RSA private key and generating an `SHA512` (or for 2.0 users, `SHA1`) base64 encoded signature hash.
- * Signing examples are available here: [`assets/signing`](https://github.com/qzind/tray/tree/master/assets/signing)
+## Generate Signing Keys
+In order to remove the dialogue warnings, a certificate and private trusted by the root certificate in QZ Tray must be generated. "Premium Support" and "Company Branded" customers may generate a `digital-certificate.txt` and a `private-key` in `pem` and `pfx` formats [through our portal following these steps](generate-certificate)
 
-### Steps
-1. [Generate a Trusted Certificate (`digital-certificate.txt`)](generate-certificate).
-1. [Edit `qz.security.setCertificatePromise()`](#loading-the-trusted-certificate) to use your Trusted Certificate.
-1. [Add `qz.security.setSignatureAlgorithm("SHA512");`](#supplying-the-signature) to use use `SHA512` (or `SHA256`, `SHA1`, etc)
-1. [Edit `qz.security.setSignaturePromise()`](#supplying-the-signature) to use your server-side signing method.
-1. [Edit `sign-message.php`](#server-side-signing-method) to sign print requests with your private key.  
-Examples in other languages can be find in `demo/assets/signing` of QZ Tray.
+Once you've downloaded these, copy them to your webserver.
 
-*  **Note:** *Your `public-key.txt` is not needed for signing.  Store your `public-key.txt` securely as you will need it for generating a new Trusted Certificate when it expires.*
+1. Move your `private-key.pem` to your webserver. 
+   * **Note:** If in a .NET environment, you will need to use the `pfx` format instead.
+1. Move `digital-certificate.txt` to your server. Make this publicly available so it can be accessed through AJAX.
+   * **Note:** This will need to be replaced every 1-5 years, depending how long you purchased support for
 
+## Server-Side Signing
+Utilizing a back end function / controller is the preferred method for implementing signing. If a 100% client-side solution is mandatory, please reference this tutorial for a [JavaScript signing example](#signing-examples#javascript).
 
-***
+### Create your back end function
+Any language capable of reading an RSA private key and generating an SHA512 (or for 2.0 users, SHA1) base64 encoded signature hash will work.
+We have examples in many other languages including: [Ruby, Python, JavaScript, C#, J#, Java, ASP and VB](https://github.com/qzind/tray/tree/master/assets/signing)
 
-### Loading the Trusted Certificate
+* Create a function/controller on your back-end server. In this example, we created `sign-message.php` with the below contents.
+   * Make sure to update the `$KEY` with the correct path to your private key.
 
-A sample certificate chain is provided with the demo, labeled as "localhost".  This will display a trusted message on load of the page. 
+In the next steps we will call this function using AJAX.
 
-1. Edit the [`setCertificatePromise()`](https://qz.io/api/qz.security#.setCertificatePromise) provided in the `sample.html` file.
-1. Replace the "localhost" certificate chain with your Trusted Certificate by changing the `fetch(...)` line to match the address of the certificate.  
+```php
+<?php
+$KEY = 'path/to/private-key.pem';
 
-   The Trusted Certificate [generated by QZ Industries, LLC](generate-certificate) is `digital-certificate.txt`
+$req = $_GET['request']; //GET method
+$privateKey = openssl_get_privatekey(file_get_contents($KEY));
+
+$signature = null;
+openssl_sign($req, $signature, $privateKey, "sha512"); // Use "sha1" for QZ Tray 2.0 and older
+
+if ($signature) {
+   header("Content-type: text/plain");
+   echo base64_encode($signature);
+   exit(0);
+}
+
+echo '<h1>Error signing message</h1>';
+exit(1);
+?>
+```
+
+### Create your client side functions
+Both of these functions are required in order to remove all of the dialogue warnings. QZ Tray will automatically call these as needed.
+
+#### setCertificatePromise
+This function is called automatically when the initial websocket connection between the browser and QZ Tray is attempted.
+
+* Add the below code snippet to your webpage, before any qz function calls.
+   * You can test if your certificate is loading properly by connecting to your webpage. If the dialogue pop-up contains your company's information, this is working correctly.
 
    ```js
    qz.security.setCertificatePromise(function(resolve, reject) {
@@ -49,30 +87,37 @@ A sample certificate chain is provided with the demo, labeled as "localhost".  T
    });
    ```
 
-   > **Note:** `fetch()` can be replaced with any ajax library of choice (`$.ajax()`, `xhr`, [`PageMethods`](net-pagemethods), etc).
- 
-### Supplying the Signature 
+> `fetch()` can be replaced with any ajax library of choice (`$.ajax()`, `xhr`, `PageMethods`, etc).
 
-The function [`setSignaturePromise()`](https://qz.io/api/qz.security#.setSignaturePromise) is used for proving a JavaScript callback method for signing each privileged method to prevent anonymous printing. This is a security measure to ensure the identity of websites can be verified by the software.
+#### setSignaturePromise
+This function is called automatically on each print/function call. It is responsible for getting a base64 signature from the back-end function created in the previous step.
 
-These methods are invoked on any privileged function, which includes finding attached devices, printing, or sending/reading data from a USB or serial device.
+* Add this function directly below your `setCertificatePromise`
 
-#### `GET` Method:
+   ```js
+   qz.security.setSignatureAlgorithm("SHA512"); // Since 2.1
+   qz.security.setSignaturePromise(function(toSign) {
+      return function(resolve, reject) {
+         fetch("/secure/url/for/sign-message?request=" + toSign, {cache: 'no-store', headers: {'Content-Type': 'text/plain'}})
+            .then(function(data) { data.ok ? resolve(data.text()) : reject(data.text()); });
+      };
+   });
+   ```
 
-Change the `fetch(...)` line to match the address of your php file.
+That's it! If everything is working, all dialogue windows should be trusted. You should be able to "Allow" and "Remember this decision".
 
-```js
-qz.security.setSignatureAlgorithm("SHA512"); // Since 2.1
-qz.security.setSignaturePromise(function(toSign) {
-   return function(resolve, reject) {
-      fetch("/secure/url/for/sign-message?request=" + toSign, {cache: 'no-store', headers: {'Content-Type': 'text/plain'}})
-         .then(function(data) { data.ok ? resolve(data.text()) : reject(data.text()); });
-   };
-});
-```
+## Advanced Configurations
 
-#### `POST` Method:
+### Client Side Signing with JavaScript
 
+A pure client side/offline solution is supported. This method is not preferred as it exposes your private key and signature. Please refer to the below guide for a walk-through tutorial on this setup.
+
+* [Client side signing with JavaScript](signing-examples#javascript)
+
+### Alternatives to fetch
+Our samples use `fetch();`, however you can use any AJAX method to retrieve the certificate/signature
+
+#### $`.ajax` Method:
 ```js
 qz.security.setSignatureAlgorithm("SHA512"); // Since 2.1
 qz.security.setSignaturePromise(function(toSign) {
@@ -83,7 +128,6 @@ qz.security.setSignaturePromise(function(toSign) {
 ```
 
 #### .NET `PageMethods`
-
 .NET conveniently exposes a promise-friendly `PageMethods` object which is capable of calling a server-side .NET function by name directly from JavaScript.  This assumes a [server-side signing example](2.0-Signing-Messages#server-side-signing-method) has already been setup in C#, VB.NET, etc.
 
 ```js
@@ -95,66 +139,14 @@ qz.security.setSignaturePromise(function (toSign) {
 });
 ```
 
-### Server-side Signing Method
+### Key Requirements
+| Component                 | Format   | Description                                                  |
+|---------------------------|----------|--------------------------------------------------------------|
+| `private-key.pem`         | `PKCS#8` | :key: Private key used for signing, must be 2048-bit                           |
+| `private-key.pfx`         | `PKCS#12` | :key: Optionally replaces `.pem` file for .NET environments, must be 2048-bit |
+| `digital-certificate.txt` | `x509`   |:lock: Trusted certificate                                    |
 
-A server-side signing method must be used in combination with the AJAX call.  This signing will happen with your company's private key. 
-
-* This private key MUST be 2048-bit
-* If [generated by QZ Industries, LLC](generate-certificate) the file name will be `private-key.pem`
-* If missing, this file must be recreated and a new certificate must be created.  Contact support@qz.io if missing.
-
- Trusted websites with a valid public key chain pair and a properly configured `qz.security.setSignaturePromise` AJAX function will unlock QZ Tray's ability to communicate silently (print, read serial ports, usb devices, etc). Non-signed requests (Untrusted websites) will continue to show a warning dialog.
-
- In this example we go over how to accomplish this in php by editing the `sign-message.php` file that is provided with the software (`demo/assets/signing/sign-message.php`). Examples in other languages including: Ruby, Python, JavaScript, C#, J#, Java, ASP and VB [can be found here](https://github.com/qzind/tray/tree/2.0/assets/signing).
-
-1. Change the line `$KEY = 'private-key.pem';` to match the name of your private key
-
-1. Edit the line: `$req = $_GET['request'];` appropriate
-ly to edit the method you are using in the AJAX call (`GET` or `POST`)
-
-   ```php
-   <?php
-   // #########################################################
-   // #                     PHP Signing                       #
-   // #########################################################
-   // Sample key.  Replace with one used for CSR generation
-   $KEY = 'private-key.pem';
-
-   $req = $_GET['request']; //GET method
-   //$req = $_POST['request']; //POST method
-
-   $privateKey = openssl_get_privatekey(file_get_contents($KEY));
-
-   $signature = null;
-   openssl_sign($req, $signature, $privateKey, "sha512"); // Use "sha1" for QZ Tray 2.0 and older
-
-   if ($signature) {
-      header("Content-type: text/plain");
-      echo base64_encode($signature);
-      exit(0);
-   }
-
-   echo '<h1>Error signing message</h1>';
-   exit(1);
-   ?>
-   ```
-
-1. If these changes have been done correctly, you will be able to suppress this dialog box:
-
-   ![image](https://cloud.githubusercontent.com/assets/12505463/22177749/b47a3de2-dff2-11e6-8fe6-4d27a262dff3.png)
-
-   This will no longer come from an untrusted source. 
-
-   ![image](https://cloud.githubusercontent.com/assets/12505463/22177765/c5721c6e-dff2-11e6-8bdd-fce92e48508a.png)
-
-   The new certificate should look similar to this (trusted, valid, fingerprint, and contains your information):
-
-   ![image](https://cloud.githubusercontent.com/assets/12505463/22177781/290fd96e-dff3-11e6-9ed2-4f7ce981021a.png)
-
----
-
-### Advanced
-To override the Trusted Root certificate:
+### To override the Trusted Root certificate:
 * Launch QZ Tray using manually specified certificate (since 1.9.7)
 
    ```bash
