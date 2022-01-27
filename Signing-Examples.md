@@ -87,6 +87,7 @@ As mentioned previously, this method is less preferred than server side signing.
 
       <img width="565" alt="image" src="https://user-images.githubusercontent.com/12505463/151280695-3c77d3e8-a38e-407d-ae66-2789dbfbece5.png">
 
+
       When complete, your entire function should look similar to this:
 
       ```js
