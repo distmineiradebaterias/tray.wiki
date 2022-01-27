@@ -32,7 +32,7 @@ For demonstration purposes, QZ Tray ships with `sample.html` for a complete demo
 <img width="517" alt="image" src="https://user-images.githubusercontent.com/12505463/151089951-5bed0603-39b8-4f1d-bb3c-855ce68236ad.png">
 
 ## Option 1 - Server Side Signing
-This is the preferred configuration and is what the vast majority of clients will use. If a pure client side setup is mandatory, go to [Option 2 - Client Side Signing](#option-2-client-side-signing)
+This is the preferred configuration and is what the vast majority of clients will use. If a pure client side setup is mandatory, go to [Option 2 - Client Side Signing](#option-2---client-side-signing)
 
 ### PHP
 ### Edit sign-message.php
