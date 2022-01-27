@@ -87,10 +87,11 @@ As mentioned previously, this method is less preferred than server side signing.
 
       <img width="565" alt="image" src="https://user-images.githubusercontent.com/12505463/151280695-3c77d3e8-a38e-407d-ae66-2789dbfbece5.png">
 
-When complete, your entire function should look similar to this: 
-```js
-qz.security.setCertificatePromise(function(resolve, reject) {
-    resolve("-----BEGIN CERTIFICATE-----\n" +
+      When complete, your entire function should look similar to this:
+
+      ```js
+      qz.security.setCertificatePromise(function(resolve, reject) {
+          resolve("-----BEGIN CERTIFICATE-----\n" +
             "MIIFAzCCAuugAwIBAgICEAIwDQYJKoZIhvcNAQEFBQAwgZgxCzAJBgNVBAYTAlVT\n" +
             "MQswCQYDVQQIDAJOWTEbMBkGA1UECgwSUVogSW5kdXN0cmllcywgTExDMRswGQYD\n" +
             "VQQLDBJRWiBJbmR1c3RyaWVzLCBMTEMxGTAXBgNVBAMMEHF6aW5kdXN0cmllcy5j\n" +
@@ -150,8 +151,8 @@ qz.security.setCertificatePromise(function(resolve, reject) {
             "2ur4rDErnHsiphBgZB71C5FD4cdfSONTsYxmPmyUb5T+KLUouxZ9B0Wh28ucc1Lp\n" +
             "rbO7BnjW\n" +
             "-----END CERTIFICATE-----\n");
-    });
-```
+       });
+      ```
 
 #### Edit the Signing Function
 1. Go to `assets\signing\sign-message.js` and edit it.
