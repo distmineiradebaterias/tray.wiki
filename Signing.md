@@ -113,7 +113,7 @@ A pure client side/offline solution is supported. This method is not preferred a
 
 * [Client side signing with JavaScript](signing-examples#javascript)
 
-### Alternatives to fetch
+### Alternatives to `fetch`
 Our samples use `fetch();`, however you can use any AJAX method to retrieve the certificate/signature
 
 #### $`.ajax` Method:
