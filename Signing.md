@@ -19,7 +19,6 @@ We have several tutorials/videos that walk you through using the `demo` and `sam
 ## Overview
 1. [Generate Signing Keys](#generate-signing-keys)
 1. [Create your back-end function](#create-your-back-end-function)
-   * [Create your back-end function](#create-your-back-end-function)
 1. [Create your client-side functions](#create-your-client-side-functions)
    * [Create `qz.security.setCertificatePromise`](#setCertificatePromise)
    * [Create `qz.security.setSignaturePromise`](#setSignaturePromise)
