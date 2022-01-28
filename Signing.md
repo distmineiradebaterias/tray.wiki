@@ -1,5 +1,5 @@
 ### Compatibility
-*  :white_check_mark: 2.2 : :white_check_mark: 2.1 | :white_check_mark: 2.0 | :no_entry: 1.9 | [...](Roadmap)
+*  :white_check_mark: 2.2 | :white_check_mark: 2.1 | :white_check_mark: 2.0 | :no_entry: 1.9 | [...](Roadmap)
 
 ## Background
 Removing pop-ups to achieve silent printing requires message signing for each print function. This tutorial will demonstrate the steps needed for leveraging our `digital-certificate.txt` and `private-key.pem` to sign messages.  This also applies to pop-ups for serial, usb or network communications.
