@@ -25,7 +25,7 @@ We have several tutorials/videos that walk you through using the `demo` and `sam
 1. [Advanced Configurations](#advanced-configurations)
    * [Client Side Signing with JavaScript](signing-examples#javascript)
    * [Alternatives to `fetch();`](#alternatives-to-fetch)
-   * [Generate Demo Keys](#demo-keys)
+   * [Demo Keys](#demo-keys)
    * [Key Requirements](#key-requirements)
 
 ## Generate Signing Keys
@@ -139,7 +139,7 @@ qz.security.setSignaturePromise(function (toSign) {
 });
 ```
 ## Demo Keys
-You can create a demo key pair that is trusted by QZ Tray for development. The key pair will only work with the QZ Tray installation on the computer you generate them on, but it will allow you to setup silent printing for development.
+A demo key pair can that is trusted by QZ Tray can be generated for development. The key pair will only work with the QZ Tray installation on the computer you generate them on, but it will allow you to setup silent printing for development.
 
 
 1. With QZ Tray installed on your dekstop, go to QZ Tray > Advanced > Site Manager
