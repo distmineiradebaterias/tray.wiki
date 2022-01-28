@@ -25,6 +25,7 @@ We have several tutorials/videos that walk you through using the `demo` and `sam
 1. [Advanced Configurations](#advanced-configurations)
    * [Client Side Signing with JavaScript](signing-examples#javascript)
    * [Alternatives to `fetch();`](#alternatives-to-fetch)
+   * [Generate Demo Keys](#demo-keys)
    * [Key Requirements](#key-requirements)
 
 ## Generate Signing Keys
@@ -137,6 +138,18 @@ qz.security.setSignaturePromise(function (toSign) {
    };
 });
 ```
+## Demo Keys
+You can create a demo key pair that is trusted by QZ Tray for development. The key pair will only work with the QZ Tray installation on the computer you generate them on, but it will allow you to setup silent printing for development.
+
+
+1. With QZ Tray installed on your dekstop, go to QZ Tray > Advanced > Site Manager
+2. Click the `+` sign and Create New
+
+   ![image](https://user-images.githubusercontent.com/12505463/151623427-c3367b1e-335c-481c-b2f8-f8f8d8415b20.png)
+
+3. Click "Yes" to create the keys, "Yes" to automatically install, and "Yes" to automatically copy the keys to `override.crt`
+4. Allow any UAC (on Windows) prompts for the installation to complete.
+5. A `QZ Tray Demo Cert` folder will be placed on your desktop with keys the `digital-certificate.txt` and `private-key.pem` you can use for signing.
 
 ### Key Requirements
 | Component                 | Format   | Description                                                  |
