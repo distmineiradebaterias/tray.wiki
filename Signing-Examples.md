@@ -1,4 +1,4 @@
-*  :white_check_mark: 2.1 | :white_check_mark: 2.0 | :no_entry: 1.9 | [...](Roadmap)
+*  :white_check_mark: 2.2 | :white_check_mark: 2.1 | :white_check_mark: 2.0 | :no_entry: 1.9 | [...](Roadmap)
 
 ## Background
 This page will walk you through setting up message signing in either PHP or JavaScript using the `demo` folder that is bundled with the QZ Tray client.
