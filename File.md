@@ -19,7 +19,7 @@ By default, data is stored local to the logged-in user next to the QZ Tray logs 
 |  | :bust_in_silhouette: User | :bust_in_silhouette: + :lock: User Sandbox | :busts_in_silhouette: Shared |  :busts_in_silhouette: + :lock: Shared Sandbox |
 |---|------|--------|---------------|---------------|
 | **Windows** | `%AppData%/qz/shared` | `%AppData%/qz/sandbox/<CN>` | `%ProgramData%/qz/shared` | `%ProgramData%/qz/sandbox/<CN>` |
-| **MacOS** | `~/Library/Application Support/qz/shared` | `~/Library/Application Support/qz/sandbox/<CN>` | `/Library/Application Support/qz/shared` | `/Users/Shared/QZ Tray/sandbox/<CN>`
+| **MacOS** | `~/Library/Application Support/qz/shared` | `~/Library/Application Support/qz/sandbox/<CN>` | `/Library/Application Support/qz/shared` | `/Library/Application Support/sandbox/<CN>`
 | **Linux** | `~/.qz/data` | `~/.qz/sandbox/<CN>` | `/srv/qz-tray/data/` | `/srv/qz-tray/sandbox/<CN>` |
 
 ### Custom Storage Locations
