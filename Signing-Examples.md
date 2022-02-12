@@ -26,6 +26,7 @@ For demonstration purposes, QZ Tray ships with `sample.html` for a complete demo
 1. Copy the `demo` folder that's installed with the client to your webserver
    * Windows: `C:\Program Files\QZ Tray\demo`
    * MacOS: `/Applications/QZ Tray.app/demo`
+      * 2.2 and newer: `/Applications/QZ\ Tray.app/Contents/Resources/demo`
    * Linux: `/opt/qz-tray/demo`
 
 1. Copy the keys you generated from the previous step to the demo folder on your webserver.
