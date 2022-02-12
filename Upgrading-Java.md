@@ -7,9 +7,9 @@ Learn the recommended way to install, remove, or upgrade Java
 ### Background
 Oracle [drastically changed their licensing model](https://blogs.oracle.com/java-platform-group/extension-of-oracle-java-se-8-public-updates-and-java-web-start-support) and has stopped providing public updates for Java. The last free Oracle Java update was January 2019.
 
-Because of this change, we have switched all development and testing to [AdoptOpenJDK](https://adoptopenjdk.net/).
+Because of this change, we have switched all development and testing to [Eclipse Adoptium](https://adoptium.net/).
 
-* AdoptOpenJDK 11 64-bit with the Hotspot JVM is our recommended version of Java for all platforms.
+* OpenJDK 11 64-bit with the Hotspot JVM is our recommended version of Java for all platforms.
 
 ### Requirements
 
@@ -31,15 +31,15 @@ Because of this change, we have switched all development and testing to [AdoptOp
    * If you do not require a specific version of Java for another program, it is highly recommended to uninstall all versions currently installed prior to updating
    * To uninstall, go to Control Panel > Programs  > Programs and Features
 
-1. Download AdoptOpenJDK 11 64-bit (HotSpot JVM) [from adoptopenjdk.net](https://adoptopenjdk.net/?variant=openjdk11&jvmVariant=hotspot)
+1. Download OpenJDK Temurin 11 64-bit (HotSpot JVM) [from adoptium.net](https://adoptium.net/releases.html?variant=openjdk11&jvmVariant=hotspot)
 
-1. Run the installer (e.g. `OpenJDK11U-jre_x64_windows_hotspot_11.0.3_7.msi`)
+1. Run the installer (e.g. `OpenJDK11U-jdk_x64_windows_hotspot_11.0.14.1_1.msi`)
    * When asked to select features, take defaults
 
 1. Verify the Java version
    * Open a `cmd` prompt and type `java -version`
 
-      ![image](https://user-images.githubusercontent.com/12505463/58216488-c746f680-7ccc-11e9-909b-b31de86e5294.png)
+      ![image](https://user-images.githubusercontent.com/12505463/153729803-e04fad1a-2244-4e56-afa0-8cbe544bdb7c.png)
 
 1. Launch QZ Tray
    * If no shortcut has been created, `C:\ProgramData\Microsoft\Windows\Start Menu\Programs\QZ Tray`
@@ -69,7 +69,7 @@ Because of this change, we have switched all development and testing to [AdoptOp
      sudo rm -rf /Library/Java/JavaVirtualMachines/adopt<version>.jdk
      ```
 
-1. Download AdoptOpenJDK 11 64-bit (HotSpot JVM) [from adoptopenjdk.net](https://adoptopenjdk.net/?variant=openjdk11&jvmVariant=hotspot)
+1. Download OpenJDK 11 64-bit (HotSpot JVM) [from adoptium.net](https://adoptium.net/releases.html?variant=openjdk11&jvmVariant=hotspot)
  
    > **Note:** If the JDK version is installed, that must be upgraded as well, as QZ Tray defaults to the JDK version.
 
@@ -77,16 +77,16 @@ Because of this change, we have switched all development and testing to [AdoptOp
    * The download will look similar to `OpenJDK11U-jdk_x64_mac_hotspot_11.0.3_7.pkg`
 1. Verify the Java version
    * Open up a terminal and type `java -version`.  This will first return the JDK version on the system.  If JDK is not installed, it will return the JRE version. Whatever version is displayed from this command is the version of Java that QZ Tray will use.
-![image](https://user-images.githubusercontent.com/12505463/58216803-f3af4280-7ccd-11e9-8fd4-066b7bb4c18f.png)
+
+   <img width="710" alt="image" src="https://user-images.githubusercontent.com/12505463/153729940-651217f1-1e92-4dd2-8c72-1d98c0d643e8.png">
 
 1. Launch QZ Tray
  * If there is no desktop shortcut, start QZ Tray by going to Applications > QZ Tray
 
 ### Linux
-
 AdoptOpenJDK has a PPA for Debian, Rhel, and OpenSUSE flavors of Linux. Below are instructions for Ubuntu. AdoptOpenJDK's documentation for other flavors [can be found here](https://medium.com/adoptopenjdk/adoptopenjdk-rpm-and-deb-files-7003ba38144e).
 
-Alternatively, you may download and install AdoptOpenJDK11 [directly from AdoptOpenJDK.net](https://adoptopenjdk.net/releases.html)
+Alternatively, you may download and install OpenJDK11 [directly from adoptium.net](https://adoptium.net/releases.html?variant=openjdk11&jvmVariant=hotspot)
 
 1. Make sure QZ Tray and other Java dependent software are closed
    * The easiest way to close QZ Tray is to go to the System Tray > QZ Tray > Exit
