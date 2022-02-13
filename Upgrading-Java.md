@@ -1,5 +1,5 @@
 ### Compatibility
-* :white_check_mark: 2.1 |:white_check_mark: 2.0 | ⛔️ 1.9 | [...](Roadmap)
+* ⛔️ 2.2 | :white_check_mark: 2.1 |:white_check_mark: 2.0 | ⛔️ 1.9 | [...](Roadmap)
 
 ### Objective
 Learn the recommended way to install, remove, or upgrade Java
@@ -10,6 +10,8 @@ Oracle [drastically changed their licensing model](https://blogs.oracle.com/java
 Because of this change, we have switched all development and testing to [Eclipse Adoptium](https://adoptium.net/).
 
 * OpenJDK 11 64-bit with the Hotspot JVM is our recommended version of Java for all platforms.
+
+> ⚠️ **Note:** QZ Tray 2.2 bundles Java, so these steps are irrelevant.
 
 ### Requirements
 
