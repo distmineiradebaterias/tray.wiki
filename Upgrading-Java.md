@@ -84,27 +84,27 @@ Because of this change, we have switched all development and testing to [Eclipse
  * If there is no desktop shortcut, start QZ Tray by going to Applications > QZ Tray
 
 ### Linux
-AdoptOpenJDK has a PPA for Debian, Rhel, and OpenSUSE flavors of Linux. Below are instructions for Ubuntu. AdoptOpenJDK's documentation for other flavors [can be found here](https://medium.com/adoptopenjdk/adoptopenjdk-rpm-and-deb-files-7003ba38144e).
+Adoptium has a PPA for Debian, Rhel, and OpenSUSE flavors of Linux. Below are instructions for Ubuntu. Adoptium's documentation for other flavors [can be found here](https://github.com/adoptium/website-v2/blob/main/src/asciidoc-pages/installation/linux.adoc#linux-rpmdeb-installer-packages).
 
 Alternatively, you may download and install OpenJDK11 [directly from adoptium.net](https://adoptium.net/releases.html?variant=openjdk11&jvmVariant=hotspot)
 
+Note these instructions were adapted from [here](https://github.com/adoptium/website-v2/blob/main/src/asciidoc-pages/installation/linux.adoc#deb-installation-on-debian-or-ubuntu)
 1. Make sure QZ Tray and other Java dependent software are closed
-   * The easiest way to close QZ Tray is to go to the System Tray > QZ Tray > Exit
+   * The easiest way to close QZ Tray is to go to the System Tray > QZ Tray > Exits
 
-1. Add AdoptOpenJDK's PPA and install AdoptOpenJDK11
    ```bash
-   # Import AdoptOpenJDK's GPG Key
-   wget -qO - https://adoptopenjdk.jfrog.io/adoptopenjdk/api/gpg/key/public | sudo apt-key add -
+   # Ensure the necessary packages are present:
+   sudo apt-get install -y wget apt-transport-https gnupg
 
-   # Add the PPA
-   sudo add-apt-repository --yes https://adoptopenjdk.jfrog.io/adoptopenjdk/deb/
+   # Download the Eclipse Adoptium GPG key:
+   wget https://packages.adoptium.net/artifactory/api/gpg/key/public && sudo apt-key add public
 
-   # Update the package manager
+   # Configure the Eclipse Adoptium apt repository
+   echo "deb https://packages.adoptium.net/artifactory/deb $(awk -F= '/^VERSION_CODENAME/{print$2}' /etc/os-release) main" | sudo tee /etc/apt/sources.list.d/adoptium.list
+
+   # Install the Temurin version 11
    sudo apt-get update
-
-   # Install AdoptOpenJDK11
-   sudo apt-get install adoptopenjdk-11-hotspot
-
+   sudo apt-get install temurin-11-jdk
    ```
 
 1. Verify Java Version
@@ -118,7 +118,7 @@ Alternatively, you may download and install OpenJDK11 [directly from adoptium.ne
    sudo update-alternatives --config java
    ```
 
-   ![image](https://user-images.githubusercontent.com/12505463/58195690-8a600d00-7c96-11e9-825c-b6c2b21aecba.png)
+   <img width="694" alt="image" src="https://user-images.githubusercontent.com/12505463/153765902-234c67be-2464-4fc0-b22a-006bc71695a2.png">
 
 1. Launch QZ Tray
 
