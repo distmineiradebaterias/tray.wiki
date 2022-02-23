@@ -501,6 +501,8 @@ qz.print(config, data).catch(function(e) { console.error(e); });
 
 ### FGL
 
+Example for sending raw FGL (BOCA Friendly Ghost Language) commands to a FGL-compatible printer.
+
 ```js
 var config = qz.configs.create("Lemur");
 
