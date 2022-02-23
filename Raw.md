@@ -914,7 +914,7 @@ qz.print(config, data).catch(function(e) { console.error(e); });
 ### Chaining Requests
 Print requests can be chained together to print several raw items at once, or to print to several different printers.
 
-   ```js
+```js
 var config = qz.configs.create();
 var data = [{ type: 'raw', data: null, }];
    
