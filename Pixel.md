@@ -18,6 +18,7 @@ The following code can be used for Pixel Printing (formerly Postscript Printing)
 * [Image Printing](#image-printing)
 * [Advanced Pixel Printing](#advanced-printing)
  * [Specifying Custom Page Size](#page-size) | [Dymo LabelWriter](#dymo-labelwriter)
+ * [Specifying Page Orientation](#orientation)
  * [Overriding Default Margins](#margins)
  * [Disabling Auto-Scaling of Content](#disable-autoscale)
  * [Forcing Image Interpolation](#image-interpolation)
@@ -207,6 +208,23 @@ var data = [{
 qz.print(config, data).catch(function(e) { console.error(e); });
 }
 ```
+
+#### Orientation
+A [`config`](https://qz.io/api/qz.configs#.setDefaults) parameter `orientation` can be provided to change the default page orientation.  Valid values are `null` (auto), `portrait`, `landscape` and `reverse-landscape`.
+
+If no value is provided, QZ Tray will attempt to determine the orientation automatically for the page and paper size.
+
+```js
+var config = qz.configs.create("Printer Name", { orientation: 'landscape' });
+var data = [{ 
+   type: 'pixel',
+   format: 'image', //'pdf'
+   flavor: 'file',
+   data: 'assets/img/pdf_sample.pdf'
+}];
+qz.print(config, data).catch(function(e) { console.error(e); });
+```
+
 
 #### Margins
 A [`config`](https://qz.io/api/qz.configs#.setDefaults) parameter `margins` can be provided to change the default page margins around the content.
