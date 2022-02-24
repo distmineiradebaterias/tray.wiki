@@ -218,7 +218,7 @@ If no value is provided, QZ Tray will attempt to determine the orientation autom
 var config = qz.configs.create("Printer Name", { orientation: 'landscape' });
 var data = [{ 
    type: 'pixel',
-   format: 'image', //'pdf'
+   format: 'pdf',
    flavor: 'file',
    data: 'assets/img/pdf_sample.pdf'
 }];
