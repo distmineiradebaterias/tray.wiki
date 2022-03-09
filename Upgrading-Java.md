@@ -66,7 +66,7 @@ Because of this change, we have switched all development and testing to [Eclipse
      sudo rm -rf /Library/LaunchDaemons/com.oracle.java.Helper-Tool.plist \
      sudo rm -rf /Library/Preferences/com.oracle.java.Helper-Tool.plist
 
-     # Change for jdk version
+     # WARNING: Don't type the <> symbols, change it for your jdk version!
      sudo rm -rf /Library/Java/JavaVirtualMachines/jdk<version>.jdk
      sudo rm -rf /Library/Java/JavaVirtualMachines/adopt<version>.jdk
      ```
