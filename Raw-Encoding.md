@@ -70,7 +70,11 @@ var config = qz.configs.create("Printer Name", { encoding: 'Cp1253' });
 
 var data = [
    /* Toggle Cp1253 in ESCPOS */
-   '\x1B' + '\x74' + '\x0E',   // ESC t 14 = Greek (Cp1253)
+   '\x1B' + '\x74' + '\x2F',   // ESC t 47 = Greek (Cp1253)
+   // '\x1B' + '\x74' + '\x0E',   // ESC t 14 = Greek (Cp737)
+   // '\x1B' + '\x74' + '\x0F',   // ESC t 15 = Greek (ISO8859_7)
+   // '\x1B' + '\x74' + '\x26',   // ESC t 38 = Greek (Cp869)
+   // '\x1B' + '\x74' + '\x0B',   // ESC t 11 = Greek (Cp851) (Cp851 is not be available in Java)
 
    /* Sample Greek Text */
    'Ταχίστη αλώπηξ βαφής ψημένη γη, δρασκελίζει υπέρ νωθρού κυνός\n';
