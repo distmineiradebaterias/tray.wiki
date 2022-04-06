@@ -1,3 +1,8 @@
+## Background
+
+If you do not have access to content/data that is being printed, you may not know what's actually being sent to your printer.
+
+## Windows
 ### Create a Print to File Printer
 
 1. Open the Control Panel and go to "Devices and Printers"
