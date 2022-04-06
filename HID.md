@@ -44,7 +44,7 @@ qz.websocket.connect().then(function() {
 ### Send Data
 * Send data to a claimed HID device using [`sendData(vendorId, productId, data)`](https://qz.io/api/qz.hid#.sendData)
 ```js
-qz.hid.sendData('0x0EB8', '0xF000', data).catch(displayError);
+qz.hid.sendData('0x0EB8', '0xF000', data).catch(function(e) { console.error(e); });
 ```
 
 
