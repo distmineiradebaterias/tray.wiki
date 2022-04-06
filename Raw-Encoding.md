@@ -6,10 +6,10 @@
 
 The following guide is to help understand the techniques available for sending a specialized character encoding to a printer device which does not recognize UTF-8.  This is for [raw printing](what-is-raw-printing) only.
 
-| Language | French | Spanish | Italian | Portuguese | German | Greek | Vietnamese | Chinese | Korean | Arabic | Russian |
-|----------|--------|---------|---------|------------|--------|-------|------------|---------|--------|--------|---------|
-| [ESCPOS](#escpos) | [French](#escpos-western-european) | [Spanish](#escpos-western-european) | [Italian](#escpos-western-european) | [Portuguese](#escpos-western-european) | [German](#escpos-western-european) | [Greek](#escpos-greek) | [Vietnamese](#escpos-vietnamese) | [Simplified](#escpos-simplified-chinese), [Traditional](#escpos-traditional-chinese) | [Korean](#escpos-korean) | [Arabic](#escpos-arabic) | [Russian](#escpos-russian) |
-| [ZPL](#zpl)    |     |         |         |            |        |       |            | [Simplified](#zpl-simplified-chinese)         |        |         |
+| Language | French | Spanish | Italian | Portuguese | German | Czech | Greek | Vietnamese | Chinese | Korean | Arabic | Russian |
+|----------|--------|---------|---------|------------|--------|-------|-------|------------|---------|--------|--------|---------|
+| [ESCPOS](#escpos) | [French](#escpos-western-european) | [Spanish](#escpos-western-european) | [Italian](#escpos-western-european) | [Portuguese](#escpos-western-european) | [German](#escpos-western-european) | [Czech](#escpos-czech) | [Greek](#escpos-greek) | [Vietnamese](#escpos-vietnamese) | [Simplified](#escpos-simplified-chinese), [Traditional](#escpos-traditional-chinese) | [Korean](#escpos-korean) | [Arabic](#escpos-arabic) | [Russian](#escpos-russian) |
+| [ZPL](#zpl)    |     |         |         |            |        |       |     |            | [Simplified](#zpl-simplified-chinese)         |        |         |
 
 
 ### Background
@@ -62,6 +62,28 @@ var data = [
 
 qz.print(config, data);
 ```
+
+
+#### ESCPOS Czech
+
+
+```js
+var config = qz.configs.create("Printer Name", { encoding: 'Cp1250' });
+
+var data = [
+   /* Toggle Cp1250 in ESCPOS */
+   '\x1B' + '\x74' + '\x2D',   // ESC t 45 = Central European/Eastern European (Cp1250)*
+      // * Polish, Czech, Slovak, Hungarian, Slovene, Serbo-Croatian (Latin script), Romanian (before 1993 spelling reform) and Albanian
+
+
+   /* Sample Czech Text */
+   'Ukončete výstup a nástup, dveře se zavírají!\n'
+];
+
+
+qz.print(config, data);
+```
+
 
 #### ESCPOS Greek
 
