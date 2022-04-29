@@ -131,7 +131,7 @@ The following code can be used for Pixel Printing (formerly Postscript Printing)
 
 * There's a [long-standing issue with Java and transparency](https://issues.apache.org/jira/browse/PDFBOX-4123) that can cause poor print quality and higher memory utilization when a PDF has transparent layers in it.  This issue is perpetuated for low-dpi printers such as 203/300 DPI label printers or 180 DPI receipt printers.
 
-* A workaround for this is to allow QZ Tray to strip out all transparent PDF layers when printing using 1. The `ignoreTransparency` data [`print` parameter](https://qz.io/api/qz#.print).
+* A workaround for this is to allow QZ Tray to strip out all transparent PDF layers when printing using the `ignoreTransparency` data [`print` parameter](https://qz.io/api/qz#.print).
 
    ```js
    var config = qz.configs.create("Printer Name");
