@@ -141,7 +141,7 @@ The following code can be used for Pixel Printing (formerly Postscript Printing)
       format: 'pdf',
       flavor: 'file'
       data: 'assets/pdf_sample.pdf',
-      options: { ignoreTransparency: true } # don't print transparent layers; workaround for PDFBOX-4123, PDFBOX-4380
+      options: { ignoreTransparency: true } // don't print transparent layers; workaround for PDFBOX-4123, PDFBOX-4380
    }];
    qz.print(config, data).catch(function(e) { console.error(e); });
    ```
