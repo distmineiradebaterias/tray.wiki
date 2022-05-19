@@ -55,6 +55,10 @@
 
 #### Browser Managed By Organization
 
+Question: Does QZ Tray make changes to the browser?
+
+Yes.  For normal QZ Tray operations a few, small changes are needed, please see below:
+
 * QZ Tray makes the following browser changes for proper operating:
    * **Google Chrome:**<br>A policy file is installed to the system to allow `qz:launch` URLs to open without prompting the user
       * Windows: `HKLM\SOFTWARE\Policies\Google\Chrome\URLWhitelist`
