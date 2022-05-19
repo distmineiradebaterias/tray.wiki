@@ -9,6 +9,7 @@
    * [How do you suppress print warning dialogues?](#suppressing-warnings)
    * [How much does QZ Tray cost?](#qz-tray-cost)
    * [Can a new version be installed on top of an old version?](#installing-new-version)
+   * [Does QZ Tray make changes to the browser?](#browser-managed-by-organization)
 1. Minimum Requirements
    * [Java](#java-versions)
    * [OS](#operating-systems)
@@ -51,6 +52,17 @@
 #### Installing New Version
  * Installation of a new version will succeed even if an older version is present and/or running.
  * **Note:**  QZ Tray 2.0 is not backwards compatible with QZ tray 1.9.
+
+#### Browser Managed By Organization
+
+* QZ Tray makes the following browser changes for proper operating:
+   * **Google Chrome:**<br>A policy file is installed to the system to allow `qz:launch` URLs to open without prompting the user
+      * Windows: `HKLM\SOFTWARE\Policies\Google\Chrome\URLWhitelist`
+      * MacOS: `/Library/Preferences/com.google.Chrome.plist`
+      * Linux: `/etc/opt/chrome/policies/managed`
+   * **Firefox:**<br>A policy file is installed to the system to allow Firefox to use the computer's certificate store.
+      * All Operating Systems: `<FIREFOX INSTALL>/distribution/policies.json`
+      * ESR Firefox Versions: `<FIREFOX INSTALL>/firefox-config.cfg`
 
 ***
 
