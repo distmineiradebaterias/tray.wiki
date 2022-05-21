@@ -123,9 +123,9 @@ The following applications may cause issues with QZ Tray installation.
    * If uninstalling old versions of Java is not possible, install QZ Tray 2.2 or higher, which will come bundled with its own Java version.
 
  * **Antivirus Software:** Some antivirus applications may prevent QZ Tray from installing or running.
-   * Comodo Antivirus will contain the QZ Tray installer and prevent it from being installed, uninstalled and prevent it from running.  Moreover, disabling Comodo will have very little effect because it will re-enable itself without warning.  QZ Tray is not supported with Comodo Antivirus.
+   * Comodo Antivirus will force application containment the QZ Tray installer and prevent it from being installed, uninstalled and prevent it from running.  Moreover, disabling Comodo will have very little effect because it will re-enable itself without warning.  QZ Tray is not supported with Comodo Antivirus.
  * **Other Antivirus:**
-   * **Application containment:** If the antivirus forces application containment, please disable this containment for QZ Tray and the Java Runtime which it uses.
+   * **Application containment:** If the antivirus forces application containment, please disable this application containment for QZ Tray and the Java Runtime which it uses.
    * **Web Filtering:** If the antivirus blocks access to local ports or localhost certificates, please disable or whitelist `https://localhost:8181`, `http://localhost:8182`.
    * **Temporary File Access:** If the antivirus blocks access to the temporary directory, please disable or whitelist the QZ Tray installer.
    * **Other issues:** QZ Industries does not provide support for issues created by third party antivirus applications.  Built-in features (such as Windows Defender) are supported and may be escalated to the various [support](https://qz.io/support/) channels.
