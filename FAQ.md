@@ -14,6 +14,8 @@
    * [Java](#java-versions)
    * [OS](#operating-systems)
    * [Browser](#web-browsers)
+1. Known Issues
+   * [What apps might conflict with QZ Tray?](#conflicting-applications)
 1. Troubleshooting
    * [How do I debug QZ Tray?](#debugging-qz-tray)
    * [Why does QZ Tray keep crashing?](#crash-during-printing) 
@@ -111,6 +113,22 @@ Yes.  For normal QZ Tray operations a few, small changes are needed, please see 
 \* IE/Edge on domain networks require external DNS access to `localhost.qz.io` due to a [Local Intranet Limitation](https://github.com/qzind/qz-print/issues/39#issue-87042860).
 
 ***
+
+### Known Issues
+
+#### Conflicting Applications
+The following applications may cause issues with QZ Tray installation.
+ * **Older Java versions:**  QZ Tray works best with Java 11 or higher.  Older QZ Tray versions may conflict with QZ Tray and cause it to fail to start.
+   * If possible, uninstall all versions of Java, JRE, JDK or OpenJDK from the system.
+   * If uninstalling old versions of Java is not possible, install QZ Tray 2.2 or higher, which will come bundled with its own Java version.
+
+ * **Antivirus Software:** Some antivirus applications may prevent QZ Tray from installing or running.
+   * Comodo Antivirus will contain the QZ Tray installer and prevent it from being installed, uninstalled and prevent it from running.  Moreover, disabling Comodo will have very little effect because it will re-enable itself without warning.  QZ Tray is not supported with Comodo Antivirus.
+ * **Other Antivirus:**
+   * **Application containment:** If the antivirus forces application containment, please disable this containment for QZ Tray and the Java Runtime which it uses.
+   * **Web Filtering:** If the antivirus blocks access to local ports or localhost certificates, please disable or whitelist `https://localhost:8181`, `http://localhost:8182`.
+   * **Temporary File Access:** If the antivirus blocks access to the temporary directory, please disable or whitelist the QZ Tray installer.
+   * **Other issues:** QZ Industries does not provide support for issues created by third party antivirus applications.  Built-in features (such as Windows Defender) are supported and may be escalated to the various [support](https://qz.io/support/) channels.
 
 ### Troubleshooting
 
