@@ -846,14 +846,14 @@ qz.print(config, data).catch(function(e) { console.error(e); });
 ### Combining Techniques
 
 ```javascript
-var config = qz.configs.create("Printer Name", { language: "ESCPOS" });
+var config = qz.configs.create("Printer Name");
 
 // Example only, not valid ESCPOS
 var data = [
    "My Raw Commands",
    String.fromCharCode(27) + String.fromCharCode(0),
    { flavor: 'hex', data: 'x1Bx00' },
-   { type: 'raw', format: 'image', flavor: 'file', data: 'assets/img/image_sample_bw.png', options: { dotDensity: 'double' } }, 
+   { type: 'raw', format: 'image', flavor: 'file', data: 'assets/img/image_sample_bw.png', options: { language: 'ESCPOS', dotDensity: 'double' } }, 
 ];
 
 qz.print(config, data).catch(function(e) { console.error(e); });
