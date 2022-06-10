@@ -56,7 +56,7 @@ QZ Tray 2.1 and higher will automatically start at login, no steps are needed.
 
 #### QZ Tray 2.0
 
-For versions 2.0 and older, the user must click "Automatically Launch" in the tray icon, which may not be desired for corporate environments.
+For versions 2.0 and older, the user must click "Automatically start" in the tray icon, which may not be desired for corporate environments.
 
 There are several methods for making an application launch automatically on various desktops, however to mimic the technique used by QZ Tray 1.9 - 2.0 is:
 
