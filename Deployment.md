@@ -45,6 +45,37 @@ We can use the `installer` command on Mac to silently install QZ Tray via the co
   sudo installer -pkg qz-tray-2.x.x.pkg -target /Alternate/Volume
   ```
 
+### Uninstall
+
+#### Windows Uninstall
+
+We use [NSIS](http://nsis.sourceforge.net/Docs/Chapter3.html) (Nullsoft Scriptable Installer System) for Windows.
+
+ * Uninstall silently
+   ```bat
+   start /wait "" "%programfiles%\QZ Tray\uninstall.exe" /S
+   ```
+
+#### Linux Uninstall
+
+* Uninstall silently
+
+   ```bash
+   sudo bash /opt/qz-tray/uninstall
+   ```
+
+#### Mac Uninstall
+
+* Uninstall silently
+  ```bash
+  # 2.2+
+  sudo bash /Applications/QZ\ Tray.app/Contents/Resources/uninstall
+
+  # 2.1 and older
+  sudo /Applications/QZ\ Tray.app/Contents/uninstall
+  ```
+
+
 ### Automatic Start
 
 <details>
