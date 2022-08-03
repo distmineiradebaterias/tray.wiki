@@ -65,6 +65,15 @@ qz.networking.devices().then(devices => console.log(devices));
 
 ... trouble locating the correct adapter?  Consider using a [data-filter](data-filtering#network-information).
 
+### Hostname
+
+Since 2.2.2: To get the computer's hostname only:
+
+```js
+qz.networking.hostname().then(hostname => console.log(hostname));
+```
+
+
 #### Override Default Domain
 
 By default, QZ Tray makes a socket connection to `google.com` to resolve the default network adapter.  If `google.com` is unreachable, you may use an IP or hostname of your choosing.
