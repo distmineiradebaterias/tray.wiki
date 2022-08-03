@@ -67,7 +67,7 @@ qz.networking.devices().then(devices => console.log(devices));
 
 ### Hostname
 
-Since 2.2.2: To get the computer's hostname only:
+Since 2.2.2: To get the computer's hostname only (this has an added benefit that it will never throw an exception when the [default domain](#override-default-domain) is unreachable)
 
 ```js
 qz.networking.hostname().then(hostname => console.log(hostname));
