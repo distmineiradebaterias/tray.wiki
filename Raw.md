@@ -904,7 +904,7 @@ lpr -o raw my-raw-file.txt
 This may be useful when troubleshooting issues with non-raw printer drivers.  QZ Tray can substitute the standard printing behavior with this technique by adding a [`config`](https://qz.io/api/qz.configs#.setDefaults) parameter `forceRaw`.  This parameter has no effect in a Windows environment.
 
 ```js
-var config = qz.configs.create("Printer Name", { forceRaw: true }); /* 2.1 and older use: { altPrinting: true }
+var config = qz.configs.create("Printer Name", { forceRaw: true }); // Since 2.2;  2.1 use: { altPrinting: true } instead
 
 var data = [
    'Raw Data\n',
