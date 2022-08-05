@@ -10,7 +10,7 @@ The following code can be used for raw printing only.  If you are unsure what ra
 
 * **Dual Mode Driver**: Some Windows drivers, (e.g. Zebra's __ZDesigner__ driver, Epson's __TM-series__ driver) will support raw printing alongside [pixel-based/PostScript](2.1-Pixel-Printing) printing. You may use those drivers if available.
 * **Raw Only Driver**: If your driver doesn't support raw, you must use a dedicated raw-generic/text-only driver to send raw commands, but the generic driver will not be able to print images/PDF/HTML.
-* **Bypass Driver**: If your driver DOES NOT support raw mode, you may use [`{ altPrinting: true }`](#alternate-printing) to bypass the printer driver and send content raw to the device.  Since 2.2, this is now called [`{ forceRaw: true }`](#alternate-printing).
+* **Bypass Driver**: If your driver DOES NOT support raw mode, you may use [`{ forceRaw: true }`](#force-raw) to bypass the printer driver and send content raw to the device.  Prior to 2.2, this was called [`{ altPrinting: true }`](#force-raw).
 
 ***
 
