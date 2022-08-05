@@ -895,7 +895,7 @@ A [`config`](https://qz.io/api/qz.configs#.setDefaults) parameter `jobName` can 
 ##### Alternate Printing
 When using CUPS (Linux/Unix/Mac), the printer driver can be bypassed completely by executing a command-line option
 
-> :warning: WARNING: This feature currently has no effect on Windows.
+> :warning: WARNING: This feature currently has no effect in a Windows environment.
 
 ```bash
 lpr -o raw my-raw-file.txt
