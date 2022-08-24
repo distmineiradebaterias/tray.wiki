@@ -277,6 +277,8 @@ qz.print(config, data).catch(function(e) { console.error(e); });
 Not providing a density will cause printing to use the default value for the printer. A [`config`](https://qz.io/api/qz.configs#.setDefaults) parameter `density` can be provided to change the DPI, dots/mm or dots/cm respectively.
 
 ```js
+// var config = qz.configs.create("Printer Name", { units: "in", density: "best" });  // select best quality (slowest print speed) density automatically
+// var config = qz.configs.create("Printer Name", { units: "in", density: "draft" });  // select poorest quality (fastest print speed) automatically
 var config = qz.configs.create("Printer Name", { units: "in", density: "600" });  // force 600dpi
 var data = [{ 
    type: 'pixel',
