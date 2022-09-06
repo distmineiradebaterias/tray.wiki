@@ -53,5 +53,5 @@ If you have purchased Premium Support, you can follow the steps below to generat
 
 1. Now at that you have these keys, navigate to the appropriate link below for instructions on how to securely sign messages.
 
-   * [QZ Tray 2.0 Signing Messages](2.0-signing-messages)
+   * [QZ Tray 2.x Signing Messages](2.0-signing-messages)
    * [QZ Tray 1.9 Signing Messages](1.9-signing-messages)
