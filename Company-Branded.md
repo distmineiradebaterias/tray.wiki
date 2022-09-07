@@ -61,4 +61,4 @@ Log in to the Company Branded section of the website
    * This will create three installers, one for Windows(`*.exe`), Mac(`*.pkg`), and Linux(`*.run`)
     * All builds will be stored in this portal and can be downloaded at any time
 
-       ![image](https://cloud.githubusercontent.com/assets/12505463/22177722/09f29d38-dff2-11e6-9c1e-df4b061e6150.png)
+       <img width="726" alt="image" src="https://user-images.githubusercontent.com/6345473/188791830-9bc63a1d-20d3-492b-a97a-8dd7d04d50eb.png">
