@@ -11,7 +11,7 @@
 * Artwork
   * SVG [desktop icon](#build-qz-tray)
   * PNG [about banner](#build-qz-tray)
-  * PNG [green, yellow and red tray icons](#build-qz-tray)
+  * PNG [green, yellow, red and mask tray icons](#build-qz-tray)
 
 ### Steps
 
