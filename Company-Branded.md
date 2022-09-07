@@ -44,7 +44,7 @@ Log in to the Company Branded section of the website
    |Image                 |Format      |Example |Description |
    |----------------------|------------|--------|------------|
    |Desktop Icon          |SVG         |![image](https://cloud.githubusercontent.com/assets/12505463/22177361/0a8be446-dfea-11e6-99f3-4a7aa94b2e80.png) |Used for the desktop shortcut |
-   |System Tray - Mask | PNG           |![mask](https://user-images.githubusercontent.com/6345473/75050947-fb895680-549a-11ea-8738-e2a3bd0cec4c.png) `(48px x 48px)` | Used for system tray icon on modern desktops |
+   |System Tray - Mask | PNG           |![mask](https://user-images.githubusercontent.com/6345473/75050947-fb895680-549a-11ea-8738-e2a3bd0cec4c.png) `(48px x 48px)` | Must be black and transparent only.  Used for system tray icon on modern desktops |
    |System Tray - Default |PNG         |![default](https://user-images.githubusercontent.com/6345473/75050978-0b089f80-549b-11ea-9f31-c3bd95bc6271.png) `(48px x 48px)` |Used for the system tray icon on older desktops |
    |System Tray - Warning |PNG         |![warning](https://user-images.githubusercontent.com/6345473/75051002-16f46180-549b-11ea-8f45-1cbc4d442f4a.png) `(48px x 48px)` |Shows in tray when the software is loading |
    |System Tray - Danger  |PNG         |![danger](https://user-images.githubusercontent.com/6345473/75051025-207dc980-549b-11ea-82a7-725b9f9cc895.png) `(48px x 48px)` |Shows in tray when the software is in an error state |
