@@ -48,7 +48,11 @@ Log in to the Company Branded section of the website
    |System Tray - Default |PNG         |![default](https://user-images.githubusercontent.com/6345473/75050978-0b089f80-549b-11ea-9f31-c3bd95bc6271.png) `(48px x 48px)` |Used for the system tray icon on older desktops |
    |System Tray - Warning |PNG         |![warning](https://user-images.githubusercontent.com/6345473/75051002-16f46180-549b-11ea-8f45-1cbc4d442f4a.png) `(48px x 48px)` |Shows in tray when the software is loading |
    |System Tray - Danger  |PNG         |![danger](https://user-images.githubusercontent.com/6345473/75051025-207dc980-549b-11ea-82a7-725b9f9cc895.png) `(48px x 48px)` |Shows in tray when the software is in an error state |
-   |About Dialogue Banner |PNG         |![about](https://user-images.githubusercontent.com/6345473/75051306-a1d55c00-549b-11ea-8562-8a107b67fe0f.png) |Shows in the About Dialogue
+   |About Dialog Banner |PNG         |![about](https://user-images.githubusercontent.com/6345473/75051306-a1d55c00-549b-11ea-8562-8a107b67fe0f.png) |Shows in the About Dialog
+
+1. Provide your brand's color.  This color will be applied to buttons and menu icons.
+   <br><img width="253" alt="image" src="https://user-images.githubusercontent.com/6345473/188791676-3f14c731-b618-4e92-ad36-a907affce23b.png">
+
 
 1. Request your build.
 
