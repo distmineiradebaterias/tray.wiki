@@ -1,6 +1,6 @@
 ### Compatibility
 
-* :white_check_mark: 2.1 | :white_check_mark: 2.0 | :no_entry: 1.9 | [...](Roadmap)
+* :white_check_mark: 2.1 | :no_entry: 2.0 | :no_entry: 1.9 | [...](Roadmap)
 
 ### Summary
 
@@ -20,9 +20,9 @@ qz.serial.findPorts().then(function(ports) {
 
    ```js
    var properties = {
-      start: '\x02',
-      end: '\x0D',
-      width: null,
+      rx.start: '\x02',
+      rx.end: '\x0D',
+      rx.width: null,
 
       baudRate: 9600,
       dataBits: 8,
@@ -38,7 +38,7 @@ qz.serial.findPorts().then(function(ports) {
        console.error(err);
    });
    ```
-   * **Note:**  Since 2.1, the properties syntax is: [`rx.start`, `rx.end`, `rx.width`](https://qz.io/api/qz.serial#.openPort),  The old syntax is honored for backwards compatibility.
+   * **Note:**  For versions 2.0 and older, the properties syntax does not use the `rx.` prefix: [`start`, `end`, `width`](https://qz.io/api/qz.serial#.openPort).  This is [partially supported](https://github.com/qzind/tray/issues/820) for backwards compatibility.
 
 * Close a serial port [`closePort(port)`](https://qz.io/api/qz.serial#.closePort)
 
@@ -70,6 +70,8 @@ qz.serial.findPorts().then(function(ports) {
    var data = 'W\n';   // <--- Weight command - Also works with 'W\r'
 
    var properties = {
+      // ...
+
       baudRate: 9600,
       dataBits: 7,     // <--- Changed from 8
       stopBits: 1,
