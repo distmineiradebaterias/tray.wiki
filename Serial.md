@@ -20,9 +20,11 @@ qz.serial.findPorts().then(function(ports) {
 
    ```js
    var properties = {
-      rx.start: '\x02',
-      rx.end: '\x0D',
-      rx.width: null,
+      rx: {
+         start: '\x02',
+         end: '\x0D',
+         width: null
+      },
 
       baudRate: 9600,
       dataBits: 8,
@@ -38,7 +40,7 @@ qz.serial.findPorts().then(function(ports) {
        console.error(err);
    });
    ```
-   * **Note:**  For versions 2.0 and older, the properties syntax does not use the `rx.` prefix: [`start`, `end`, `width`](https://qz.io/api/qz.serial#.openPort).  This is [partially supported](https://github.com/qzind/tray/issues/820) for backwards compatibility.
+   * **Note:**  For versions 2.0 and older, the properties syntax does not use the `rx { }` object, but instead uses [`start`, `end`, `width`](https://qz.io/api/qz.serial#.openPort).  Backwards support for the 2.0 syntax is [deprecated](https://github.com/qzind/tray/issues/820) in 2.1 versions.
 
 * Close a serial port [`closePort(port)`](https://qz.io/api/qz.serial#.closePort)
 
@@ -85,7 +87,7 @@ qz.serial.findPorts().then(function(ports) {
 
 ### Process Results
 
-1. Use a callback for processing the data retured from the serial port.
+1. Use a callback for processing the data returned from the serial port.
 
    ```js
    qz.serial.setSerialCallbacks(function(evt) {
