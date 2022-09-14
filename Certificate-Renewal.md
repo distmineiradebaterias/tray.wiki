@@ -49,7 +49,7 @@
 1. Alternately, if you need to change the information and **still have the `public-key.txt`**, follow these steps:
     #### Change Certificate Information Using Public Key
     <details>
-    <summary>Click to expand steps</summary>
+    <summary>Click <u>here</u> to expand steps</summary>
 
     * **These steps should ONLY be required if you wish to change information on the certificate.**
     * Click "Please generate the CSR for me"
@@ -68,7 +68,7 @@
 
     #### Change Certificate Information Without Public Key
     <details>
-    <summary>Click to expand steps</summary>
+    <summary>Click <u>here</u> to expand steps</summary>
 
     * **These steps should ONLY be required if the `public-key.txt` is lost AND you wish to change information on the certificate.**
     * Click "Please generate the CSR for me."
@@ -94,7 +94,7 @@
     #### Replacing Certificate (Deprecated)
     Websites that were integrated prior to QZ Tray 2.0.8 may need to manually clear the cache. 
 
-    <details><summary>Click to expand steps</summary>
+    <details><summary>Click <u>here</u> to expand steps</summary>
 
    * **⚠️ WARNING:** The `?modify_url` technique is available for historical purposes and discouraged.  Instead, please use a [`cache` flag](https://github.com/qzind/tray/commit/b048ff49e3bfe655688dd064bf7e0fbff0cdc73c) for `$.ajax()`, `fetch()`, etc.
    * You can force a reload of the cache by modifying the URL. e.g.
@@ -114,7 +114,7 @@
 
 ### Replacing Private Key
 Most renewals will re-use the old `private-key.pem` or `private-key.pfx`.  These steps are provided ONLY in the event that the `private-key.pem` or `private-key.pfx` was replaced as part of the renewal process.  Do NOT perform these steps unless you explicitly generated a new private key above.
-<details><summary>Click to expand steps</summary>
+<details><summary>Click <u>here</u> to expand steps</summary>
 
    * If a new `private-key.pem` or `private-key.pfx` was generated above replace this as well.  This varies per-platform.  Please contact a developer and place support@qz.io on copy of communications.
    * The private key is generally located in a non-public directory, used by a [signing mechanism](https://qz.io/wiki/signing-messages).  This is generally referenced in a file named `sign-message.php` or [similar](https://github.com/qzind/tray/tree/master/assets/signing).
