@@ -49,7 +49,7 @@
 1. Alternately, if you need to change the information and **still have the `public-key.txt`**, follow these steps:
     #### Change Certificate Information Using Public Key
     <details>
-    <summary>Click <u>here</u> to expand steps</summary>
+    <summary>Click <ins>here</ins> to expand steps</summary>
 
     * **These steps should ONLY be required if you wish to change information on the certificate.**
     * Click "Please generate the CSR for me"
