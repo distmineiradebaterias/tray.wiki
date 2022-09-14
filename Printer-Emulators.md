@@ -29,7 +29,7 @@ Printer emulation is a critical part of reducing the overhead associated with a 
 | Windows |Bematech                 | ✔️ ESC/Bema | [Download](http://partners.bematech.com.br/suporte-e-recursos/paginas/DetalhesDownload.aspx?ID=100) (Portugese language)
 | Windows |`FILE:`                  | ✔️ Raw | [Configure](Setting-Up-A-Raw-Printer-in-Windows#for-virtual-printer-file), Inspect output using [XVI32](http://www.chmaas.handshake.de/delphi/freeware/xvi32/xvi32.htm) hex editor |
 | All     |Labelary                 | ✔️ ZPL | Recommended for ZPL.  [Visit site](http://labelary.com/viewer.html)     |
-| All     |ZPL Emulator (Chrome app)| ✔️ ZPL | Based off Labelary. [Download](https://chrome.google.com/webstore/detail/zpl-printer/phoidlklenidapnijkabnfdgmadlcmjo/related?hl=en-US) <br/>**Note:** Increase the buffer to something large (e.g. 50000B) and use ["set to host"](https://user-images.githubusercontent.com/12505463/36881652-35f76546-1d9d-11e8-85af-2e5dd3720c14.png) to print.
+| All     |ZPL Emulator (Chrome app)| ✔️ ZPL | Based off Labelary. [Download](https://chrome.google.com/webstore/detail/zpl-printer/phoidlklenidapnijkabnfdgmadlcmjo/related?hl=en-US) <br/>**Note:** Increase the buffer to something large (e.g. 50000B) and use ["set to host"](https://user-images.githubusercontent.com/12505463/36881652-35f76546-1d9d-11e8-85af-2e5dd3720c14.png) to print.  Alternately, you may add a local printer which points to 127.0.0.1 with the emulator listening on 127.0.0.1.  Make sure to click "On" after making changes. |
 
 
 
