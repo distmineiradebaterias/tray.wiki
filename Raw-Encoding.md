@@ -113,7 +113,7 @@ var config = qz.configs.create(printer, {encoding: 'TCVN-3-1'});
 
 var data = [
    /* Toggle TCVN-3-1 in ESCPOS */
-   '\x1B' +  '\x74' + '\x30',
+   '\x1B' +  '\x74' + '\x1E', // ESC t 30 = Vietnamese (TCVN-3)
 
    /* Sample Vietnamese */
    'Tiếng Việt, còn gọi tiếng Việt Nam hay Việt ngữ, là ngôn ngữ của người Việt (người Kinh) và là ngôn ngữ chính thức tại Việt Nam.\n'
