@@ -200,6 +200,9 @@ var data = [
 // '\x1D' + '\x56'  + '\x31' // partial cut (new syntax)
    '\x10' + '\x14' + '\x01' + '\x00' + '\x05',  // Generate Pulse to kick-out cash drawer**
                                                 // **for legacy drawer cable CD-005A.  Research before using.
+// Star TSP100-series kick-out ONLY
+// '\x1B' + '\x70' + '\x00' /* drawer 1 */ + '\xC8' + '\xC8' + '\x1B' + '\x1F' + '\x70' + '\x03' + '\x00',
+// '\x1B' + '\x70' + '\x01' /* drawer 2 */ + '\xC8' + '\xC8' + '\x1B' + '\x1F' + '\x70' + '\x03' + '\x00',
 ];
 
 qz.print(config, data).catch(function(e) { console.error(e); });
