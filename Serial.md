@@ -52,17 +52,43 @@ qz.serial.findPorts().then(function(ports) {
    });
    ```
 
-### Send Data
+### Send String Data
 1. Send data to the open serial port via [`sendData(port, data, properties)`](https://qz.io/api/qz.serial#.sendData)
 
  **Note:** The default [`sendData()`](https://qz.io/api/qz.serial#.sendData) settings must be changed for [Mettler Toledo](#mettler-toledo) scales
 
    ```js
-   var data = 'hi, serial port\n';
-
+   var data = 'hi, serial port\n'; // or since 2.1.1: { type: 'plain', data: '...' }
+   
    // WARNING:  sendData() properties are deprecated in 2.0.7.  Baud properties should be set in openPort() instead.
-  qz.serial.sendData('COM1', data).catch(displayError);
-  ```
+   qz.serial.sendData('COM1', data).catch(displayError);
+   ```
+
+### Send Hex Data
+Since 2.1.1
+1. Send data to the open serial port via [`sendData(port, data, properties)`](https://qz.io/api/qz.serial#.sendData)
+
+   ```js
+   var data = {
+      type: 'hex',
+      data: 'x68x65x6Cx6Cx6Fx0A' // 'hello\n'
+   };
+   
+   qz.serial.sendData('COM1', data).catch(displayError);
+   ```
+
+### Send File Data
+Since 2.1.1
+1. Send data to the open serial port via [`sendData(port, data, properties)`](https://qz.io/api/qz.serial#.sendData)
+
+   ```js
+   var data = {
+      type: 'file',
+      data: 'mydirectory/myfile.txt'
+   };
+   
+   qz.serial.sendData('COM1', data).catch(displayError);
+   ```
 
  #### Mettler Toledo
 
