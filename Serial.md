@@ -90,6 +90,19 @@ Since 2.1.1
    qz.serial.sendData('COM1', data).catch(displayError);
    ```
 
+### Send Base64 Data
+Since 2.1.1
+1. Send data to the open serial port via [`sendData(port, data, properties)`](https://qz.io/api/qz.serial#.sendData)
+
+   ```js
+   var data = {
+      type: 'base64',
+      data: 'aGVsbG8K' // 'hello\n'
+   };
+   
+   qz.serial.sendData('COM1', data).catch(displayError);
+   ```
+
  #### Mettler Toledo
 
  The default settings need to be changed for serial communication to work with Mettler Toledo scales.
