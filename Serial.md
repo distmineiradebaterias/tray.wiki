@@ -53,10 +53,10 @@ qz.serial.findPorts().then(function(ports) {
    ```
 
 ### Send String Data
-1. Send data to the open serial port via [`sendData(port, data, properties)`](https://qz.io/api/qz.serial#.sendData)
-
- **Note:** The default [`sendData()`](https://qz.io/api/qz.serial#.sendData) settings must be changed for [Mettler Toledo](#mettler-toledo) scales
-
+* Send data to the open serial port via [`sendData(port, data, properties)`](https://qz.io/api/qz.serial#.sendData)
+   
+   **Note:** The default [`sendData()`](https://qz.io/api/qz.serial#.sendData) settings must be changed for [Mettler Toledo](#mettler-toledo) scales
+   
    ```js
    var data = 'hi, serial port\n'; // or since 2.1.1: { type: 'plain', data: '...' }
    
@@ -66,8 +66,8 @@ qz.serial.findPorts().then(function(ports) {
 
 ### Send Hex Data
 Since 2.1.1
-1. Send data to the open serial port via [`sendData(port, data, properties)`](https://qz.io/api/qz.serial#.sendData)
-
+* Send data to the open serial port via [`sendData(port, data, properties)`](https://qz.io/api/qz.serial#.sendData)
+   
    ```js
    var data = {
       type: 'hex',
@@ -79,8 +79,8 @@ Since 2.1.1
 
 ### Send File Data
 Since 2.1.1
-1. Send data to the open serial port via [`sendData(port, data, properties)`](https://qz.io/api/qz.serial#.sendData)
-
+* Send data to the open serial port via [`sendData(port, data, properties)`](https://qz.io/api/qz.serial#.sendData)
+   
    ```js
    var data = {
       type: 'file',
@@ -92,8 +92,8 @@ Since 2.1.1
 
 ### Send Base64 Data
 Since 2.1.1
-1. Send data to the open serial port via [`sendData(port, data, properties)`](https://qz.io/api/qz.serial#.sendData)
-
+* Send data to the open serial port via [`sendData(port, data, properties)`](https://qz.io/api/qz.serial#.sendData)
+   
    ```js
    var data = {
       type: 'base64',
