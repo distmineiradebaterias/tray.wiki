@@ -32,6 +32,7 @@ The following code can be used for raw printing only.  If you are unsure what ra
    * [DPL Text](#dpl-text)
    * [DPL Barcode](#dpl-barcode)
  * [SBPL](#sbpl)
+ * [PGL](#pgl)
  * [FGL](#fgl)
 
 ### Language Aliases
@@ -90,7 +91,7 @@ var data = [
    'Raw Data\n',
    'More Raw Data\n',
    'Even More Raw Data\n'
-];
+   ];
 
 qz.print(config, data).catch(function(e) { console.error(e); });
 ```
@@ -122,7 +123,7 @@ var data = [
    }, 
    '^FS\n',
    '^XZ\n'
-];
+   ];
 
 qz.print(config, data).catch(function(e) { console.error(e); });
 ```   
@@ -144,7 +145,7 @@ var data = [
     options: { language: "EPL", x: 20, y: 0 } 
    },
    '\nP1,1\n'
-];
+   ];
 
 qz.print(config, data).catch(function(e) { console.error(e); });
 ``` 
@@ -203,7 +204,7 @@ var data = [
 // Star TSP100-series kick-out ONLY
 // '\x1B' + '\x70' + '\x00' /* drawer 1 */ + '\xC8' + '\xC8' + '\x1B' + '\x1F' + '\x70' + '\x03' + '\x00',
 // '\x1B' + '\x70' + '\x01' /* drawer 2 */ + '\xC8' + '\xC8' + '\x1B' + '\x1F' + '\x70' + '\x03' + '\x00',
-];
+   ];
 
 qz.print(config, data).catch(function(e) { console.error(e); });
 ```
@@ -255,7 +256,7 @@ var data = [
    // <!-- END QR DATA -->
 
    'New York, NY' + '\x0A' + '\x0A' + '\x0A' + '\x0A' + '\x0A' + '\x0A'               // more line feeds and text to see if we messed up the QR Code syntax      
-];
+   ];
 
 qz.print(config, data).catch(function(e) { console.error(e); });
 ```
@@ -279,7 +280,7 @@ var data = [
     '\x42' + '1234567890' + '\x5C', // begin barcode data, data, end barcode data
     '\x0A' + '\x0A', // line feed 2x
     '\x0C' // <--- Tells the printer to print 
-];
+    ];
 
 qz.print(config, data).catch(function(e) { console.error(e); });
 ```
@@ -304,7 +305,7 @@ var data = [
       options: { language: "EVOLIS", precision: 128, overlay: true }
    }
    '\x1BSe\x0D'       // End of sequence
-];
+   ];
 
 qz.print(config, data).catch(function(err) { alert(err); });
 ```
@@ -327,7 +328,7 @@ var overlay = [
    // or if rotated 180 degrees
    // [0, 0, 60, 1016],
    // [209, 0, 648, 1016]
-];
+   ];
 
 // Technique 2 - Use black pixels in 648 x 1016 image to draw overlay
 
@@ -346,7 +347,7 @@ var data = [
       options: { language: "EVOLIS", precision: 128, overlay: overlay }
     },
    '\x1BSe\x0D'       // End of sequence
-];
+   ];
 
 qz.print(config, data).catch(function(err) { alert(err); });
 ```
@@ -367,7 +368,7 @@ var data = [
    // <text>
    '\x1B' + 'Wt;50;60;0;30;Printed using QZ Tray' + '\x0D',
    '\x1BSe\x0D'       // End of sequence
-];
+   ];
 
 qz.print(config, data).catch(function(err) { alert(err); });
 ```
@@ -396,7 +397,7 @@ var data = [
    '\x1B' + 'Smw' + '\x0D'             // Write the magnetic data aka "Sequence write magnetic track"
 
    '\x1BSe\x0D'                        // End of sequence
-];
+   ];
 
 qz.print(config, data).catch(function(err) { alert(err); });
 ```
@@ -425,7 +426,7 @@ var data = [
 // ... etc
    '\x1BSe\x0D'       // End of sequence
 
-];
+   ];
 
 qz.print(config, data).catch(function(err) { alert(err); });
 ```
@@ -443,7 +444,7 @@ var data = [
     '121100000300015TEST 1 2 3 4 5 6 7 8 9 10\n',
     'Q0001\n',
     'E\n'
-];
+    ];
 qz.print(config, data).catch(function(e) { console.error(e); });
 ```
 #### DPL Barcode
@@ -472,7 +473,7 @@ var data = [
    '1911A1201090155'+ code + '\n',
    'Q0001\n',
    'E\n'
-];
+   ];
 
 qz.websocket.connect().then(function() {
    var config = qz.configs.create("I-Class Mark II");
@@ -498,7 +499,32 @@ var data = [
    '\x1B' + 'H0030V00195P02RDB@0,026,025,AND SATO SBPL CODE',
    '\x1B' + 'Q1',
    '\x1B' + 'Z'
-];
+   ];
+qz.print(config, data).catch(function(e) { console.error(e); });
+```
+
+### PGL
+
+Example for sending raw PGL (Printronix Graphics Language) commands to a compatible printer (e.g.: T-series Printronix)
+
+```js
+var config = qz.configs.create("T8204");
+
+var data = [
+    '~CREATE;DATAMATRIX;288',
+    'SCALE;DOT;300;300',
+    'ALPHA',
+    'POINT;50;100;16;9;*Printed using QZ Tray*',
+    'STOP',
+    'BARCODE',
+    'DATAMATRIX;XD16;C20;R20;ECC200;ID5;150;150',
+    '*https://qz.io*',
+    'STOP',
+    'END',
+    '~EXECUTE;DATAMATRIX;1',
+
+    '~NORMAL',
+    ];
 qz.print(config, data).catch(function(e) { console.error(e); });
 ```
 
