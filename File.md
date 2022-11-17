@@ -8,7 +8,7 @@ Provide an interface for two-way file communication between QZ Tray and the loca
 
 ### Prerequisites
 
-File Communication will only work if messages are [signed](signing).  To disable this behavior, set the property `security.file.strict` to false in `prefs.properties` or `qz-tray.properties`.
+For security reasons, File Communication will only work if messages are [signed](signing).  To disable this behavior, set the property `security.file.strict` to false in `prefs.properties` or `qz-tray.properties`.
 
 ### File Operations
 * [`READ`](#read-data), [`WRITE`](#write-data), [`APPEND`](#append-data), [`DELETE`](#delete-file), [`LIST`](#list-files), [`LISTEN`](#listen-for-changes)
