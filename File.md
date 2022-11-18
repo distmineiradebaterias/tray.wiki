@@ -59,6 +59,7 @@ Read data via [`qz.file.read(...)`](https://qz.io/api/qz.file#.read) from a shar
 * Parameter [`path`](https://qz.io/api/qz.file#.read) can be absolute or relative file
 * Parameter [`sandbox: false`](https://qz.io/api/qz.file#.read) will prevent appending `sandbox/<CN>` to file names; an optional security measure to avoid other trusted sites from reading from each other's folders.
 * Parameter [`shared: true`](https://qz.io/api/qz.file#.read) will use a [shared location](#local-storage) accessible to all computer users
+* Parameter [`flavor: plain|base64|hex`](https://qz.io/api/qz.file#.read) Since 2.2.2 will affect the return format of the data
 </details>
 
 ```js
