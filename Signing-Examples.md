@@ -67,6 +67,7 @@ In the folder `demo\assets\signing` you will find examples for various languages
    * Make sure the URL in the `fetch()` is correct!
 
 ```js
+   qz.security.setSignatureAlgorithm("SHA512"); // Since 2.1
    qz.security.setSignaturePromise(function(toSign) {
       return function(resolve, reject) {
          fetch("/demo/assets/signing/sign-message.php?request=" + toSign, {cache: 'no-store', headers: {'Content-Type': 'text/plain'}})
