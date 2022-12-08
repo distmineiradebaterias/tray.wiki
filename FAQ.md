@@ -335,7 +335,6 @@ By default, QZ Tray suppresses verbose websocket information from the console, h
    		Response.Write(Convert.ToBase64String(cspStrong.SignHash(hash, CryptoConfig.MapNameToOID("SHA512"))));
    +      }
    ```
-3. These Azure steps will need to be reproduced each time the certificate is replaced or renewed.
 
 ### Cloudfront Cache Settings
 * In some instances, Amazon CloudFront will cache the query-strings sent to a signing controller. The symptom of this is intermittent popups as some signing requests will show "invalid" signature, others will show as valid.
