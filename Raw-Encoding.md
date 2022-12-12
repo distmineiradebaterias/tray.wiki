@@ -6,10 +6,10 @@
 
 The following guide is to help understand the techniques available for sending a specialized character encoding to a printer device which does not recognize UTF-8.  This is for [raw printing](what-is-raw-printing) only.
 
-| Language | French | Spanish | Italian | Portuguese | German | Czech | Greek | Vietnamese | Chinese | Korean | Arabic | Russian |
-|----------|--------|---------|---------|------------|--------|-------|-------|------------|---------|--------|--------|---------|
-| [ESCPOS](#escpos) | [French](#escpos-western-european) | [Spanish](#escpos-western-european) | [Italian](#escpos-western-european) | [Portuguese](#escpos-western-european) | [German](#escpos-western-european) | [Czech](#escpos-czech) | [Greek](#escpos-greek) | [Vietnamese](#escpos-vietnamese) | [Simplified](#escpos-simplified-chinese), [Traditional](#escpos-traditional-chinese) | [Korean](#escpos-korean) | [Arabic](#escpos-arabic) | [Russian](#escpos-russian) |
-| [ZPL](#zpl)    |     |         |         |            |        |       |     |            | [Simplified](#zpl-simplified-chinese)         |        |         |
+| Language | French | Spanish | Italian | Portuguese | German | Czech | Greek | Vietnamese | Chinese | Japanese | Korean | Arabic | Russian |
+|----------|--------|---------|---------|------------|--------|-------|-------|------------|---------|----------|--------|--------|---------|
+| [ESCPOS](#escpos) | [French](#escpos-western-european) | [Spanish](#escpos-western-european) | [Italian](#escpos-western-european) | [Portuguese](#escpos-western-european) | [German](#escpos-western-european) | [Czech](#escpos-czech) | [Greek](#escpos-greek) | [Vietnamese](#escpos-vietnamese) | [Simplified](#escpos-simplified-chinese), [Traditional](#escpos-traditional-chinese) | [Japanese](#escpos-japanese) | [Korean](#escpos-korean) | [Arabic](#escpos-arabic) | [Russian](#escpos-russian) |
+| [ZPL](#zpl)    |     |         |         |            |        |       |     |            | [Simplified](#zpl-simplified-chinese)         |        |         |           |
 
 
 ### Background
@@ -181,6 +181,52 @@ var printData = [
 qz.print(config, printData);
 ```
 > \*Epson TM-T88VI and higher has board capable of firmware update.  TM-T88V and lower require special model printer.  Please contact official Epson reseller for firmware; incorrect firmware may damage printer. Printer status will read `Resident Character: Alphanumeric, Traditional Chinese`
+
+#### ESCPOS Japanese
+##### ESCPOS Japanese UTF8
+
+:warning: UTF8 is limited to certain model printers.  See [Shift-JIS](#escpos-japanese-shift-jis) for older models.
+
+```js
+var config = qz.configs.create("Printer Name", {encoding: 'UTF8'});  // Epson models which support Unicode encoding
+
+var printData = [
+   '\x1B' + '\x40',          // ESC @ - init command, necessary for proper byte interpretation
+   '\x1C' + '\x28' + '\x43' + '\x02' + '\x00' + '\x30' + '\x02', // FS ( C <Function 48> - Select character encoding (unicode/UTF8) system
+
+   'こんにちは',               // "Konnichiwa"
+
+   '\n\n\n\n\n\n\n',         // several line feeds
+   '\n\n\n\n\n\n\n',         // more line feeds
+
+   '\x1B' + '\x69'           // cut paper
+];
+
+qz.print(config, printData);
+```
+
+##### ESCPOS Japanese Shift-JIS
+:warning: Printer must first be set to "Japanese" mode using button-press method or "EPSON Printer Model Setting Utility".  For non-Japanese models, Shift-JIS support may require obtaining and installing a font file from EPSON. 
+
+```js
+var config = qz.configs.create("Printer Name", {encoding: 'UTF8'});  // Epson models which support Unicode encoding
+
+var printData = [
+   '\x1B' + '\x40',          // ESC @ - init command, necessary for proper byte interpretation
+
+   '\x1C' + '\x26',          // FS & - select kanji character mode, use FS . to revert to ANK mode (ANK is default on startup for many printers)
+   '\x1C' + '\x43' + '\x02', // FS C - select a character kanji code system - \x02 = Shift_JIS-2004
+
+   'こんにちは',               // "Konnichiwa"
+
+   '\n\n\n\n\n\n\n',         // several line feeds
+   '\n\n\n\n\n\n\n',         // more line feeds
+
+   '\x1B' + '\x69'           // cut paper
+];
+
+qz.print(config, printData);
+```
 
 #### ESCPOS Arabic
 Since `2.0.8`
