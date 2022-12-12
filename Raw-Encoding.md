@@ -209,7 +209,7 @@ qz.print(config, printData);
 :warning: Printer must first be set to "Japanese" mode using button-press method or "EPSON Printer Model Setting Utility".  For non-Japanese models, Shift-JIS support may require obtaining and installing a font file from EPSON. 
 
 ```js
-var config = qz.configs.create("Printer Name", {encoding: 'UTF8'});  // Epson models which support Unicode encoding
+var config = qz.configs.create("Printer Name", {encoding: 'SJIS'});  // Instruct Java to use Shift-JIS encoding
 
 var printData = [
    '\x1B' + '\x40',          // ESC @ - init command, necessary for proper byte interpretation
