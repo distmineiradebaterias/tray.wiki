@@ -816,7 +816,8 @@ qz.print(config, data).catch(function(e) { console.error(e); });
 Spools jobs between specified [`end`](https://qz.io/api/qz.configs#.setDefaults) parameter.  Useful for avoiding buffer overflows on unusually large quantity print jobs by spooling each raw job individually.  Defaults to `1` job per spool, but can be overridden using [`size`](https://qz.io/api/qz.configs#.setDefaults) option.
 
 ```js
-var config = qz.configs.create("Printer Name", { spool: { size: 1 , end: '\n' } }`); // Change end to '^XZ' for ZPL, 'P1\n' for EPL, etc
+// Change end to '^XZ' for ZPL, 'P1\n' for EPL, etc
+var config = qz.configs.create("Printer Name", { spool: { size: 1 , end: '\n' } }`);
 var data = [
    'First\n',
    'Second\n',
