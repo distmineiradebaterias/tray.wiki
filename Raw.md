@@ -813,10 +813,10 @@ qz.print(config, data).catch(function(e) { console.error(e); });
 ***
 
 ### Advanced Print Spooling
-Spools jobs between specified [`endOfDoc`](https://qz.io/api/qz.configs#.setDefaults) delimiter.  Useful for avoiding buffer overflows on unusually large quantity print jobs by spooling each raw job individually.  Defaults to `1` job per spool, but can be overridden using [`perSpool`](https://qz.io/api/qz.configs#.setDefaults) option.
+Spools jobs between specified [`end`](https://qz.io/api/qz.configs#.setDefaults) parameter.  Useful for avoiding buffer overflows on unusually large quantity print jobs by spooling each raw job individually.  Defaults to `1` job per spool, but can be overridden using [`size`](https://qz.io/api/qz.configs#.setDefaults) option.
 
 ```js
-var config = qz.configs.create("Printer Name", { endOfDoc : '\n' });
+var config = qz.configs.create("Printer Name", { spool: { size: 1 , end: '\n' } }`);
 var data = [
    'First\n',
    'Second\n',
@@ -827,7 +827,7 @@ qz.print(config, data).catch(function(e) { console.error(e); });
 }
 ```
 
-> **Note:** Since qz-tray.js `2.1.3`, this has been replaced with `{ spool: { size: ... , end: ... } }`.  This [API will handle downgrading this to the old syntax automatically](https://github.com/qzind/tray/pull/728).
+> **Note:** Prior to qz-tray.js `2.1.3`, this was `{ endOfDoc : '\n', perSpool: 1 }` however the [API will handle downgrading this to the old syntax automatically](https://github.com/qzind/tray/pull/728).
 
 ### Special Characters
 #### Hex
