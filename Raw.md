@@ -817,7 +817,7 @@ Spools jobs between specified [`end`](https://qz.io/api/qz.configs#.setDefaults)
 
 ```js
 // Change end to '^XZ' for ZPL, 'P1\n' for EPL, etc
-var config = qz.configs.create("Printer Name", { spool: { size: 1 , end: '\n' } }`);
+var config = qz.configs.create("Printer Name", { spool: { end: '\n',  size: 1 } }`);
 var data = [
    'First\n',
    'Second\n',
