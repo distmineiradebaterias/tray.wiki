@@ -93,9 +93,9 @@ function getPrintersStatus () {
 #### Printer Contents Monitoring
 
 Since 2.2.2, QZ Tray has the ability to [receive raw job data](https://github.com/qzind/tray/issues/923) (e.g. `.PRN` file), but has the following requirements:
-* Windows only (this feature is not yet supported on macOS, Linux)
+* This feature is Windows only (this feature is not yet supported on macOS, Linux)
 * User must be able to [read the spool file location](https://superuser.com/q/1740212/443147)
-* `qz-tray.properties` must be modified to toggle this feature on.
+* `qz-tray.properties` must be modified to toggle this feature on or you will receive the error `Job data listeners are currently disabled`.
 
    ```properties
    #Wed Dec 14 16:16:09 EST 2022
