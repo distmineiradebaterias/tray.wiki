@@ -112,7 +112,7 @@ Since 2.2.2, QZ Tray has the ability to [receive raw job data](https://github.co
    qz.printers.startListening(null /* all printers */, options);
    ```
 
-* The format and size of the data can be manipulated using `flavor` and `maxJobData`, respectively.
+* The format and size of the data can be manipulated using [`flavor`](https://qz.io/api/qz.printers#.startListening) and [`maxJobData`](https://qz.io/api/qz.printers#.startListening), respectively.
 
    ```js
    var options = {
