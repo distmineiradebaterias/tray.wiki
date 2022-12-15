@@ -118,7 +118,7 @@ Since 2.2.2, QZ Tray has the ability to [receive raw job data](https://github.co
    var options = {
        jobData: true,      // toggle job data
        flavor: 'base64',   // return spool file content as 'base64' (default is 'plain')
-       maxJobData: 64      // 64 bytes (default is -1)
+       maxJobData: 64      // only return data less than or equal to 64 bytes (default is -1)
    };
 
    qz.printers.startListening(null /* all printers */, options);
