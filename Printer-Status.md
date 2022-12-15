@@ -13,6 +13,8 @@
 * [Sample Event](#sample-event)
 * [Get Status](#get-status)
 * [Full Example](#full-example)
+* [Advanced](#advanced)
+   * [Printer Contents Monitoring](#printer-contents-monitoring)
 
 ### Listen for Printer Status
 Select the printers to get statuses on using [`qz.printers.startListening(...)`](https://qz.io/api/qz.printers#.startListening)
@@ -83,4 +85,42 @@ function getPrintersStatus () {
 };
 ```
 
+
 ![image](https://user-images.githubusercontent.com/12505463/54481694-5f78b900-480e-11e9-8b1f-400b2601aba0.png)
+
+### Advanced
+
+#### Printer Contents Monitoring
+
+Since 2.2.2, QZ Tray has the ability to [receive raw job data](https://github.com/qzind/tray/issues/923) (e.g. `.PRN` file), but has the following requirements:
+* Windows only (this feature is not yet supported on macOS, Linux)
+* User must be able to [read the spool file location](https://superuser.com/q/1740212/443147)
+* `qz-tray.properties` must be modified to toggle this feature on.
+
+   ```properties
+   #Wed Dec 14 16:16:09 EST 2022
+   printer.status.jobdata=true
+   ```
+* An additional parameter `jobData` must be provided to [startListening(...)](https://qz.io/api/qz.printers#.startListening).
+
+
+   ```js
+   var options = {
+       jobData: true,      // toggle job data
+   };
+
+   qz.printers.startListening(null /* all printers */, options);
+   ```
+
+* The format and size of the data can be manipulated using `flavor` and `maxJobData`, respectively.
+
+   ```js
+   var options = {
+       jobData: true,      // toggle job data
+       flavor: 'base64',   // return spool file content as 'base64' (default is 'plain')
+       maxJobData: 64      // 64 bytes (default is -1)
+   };
+
+   qz.printers.startListening(null /* all printers */, options);
+   ```
+   
