@@ -69,6 +69,7 @@ Because of this change, we have switched all development and testing to [Eclipse
      # WARNING: Don't type the <> symbols, change it for your jdk version!
      sudo rm -rf /Library/Java/JavaVirtualMachines/jdk<version>.jdk
      sudo rm -rf /Library/Java/JavaVirtualMachines/adopt<version>.jdk
+     sudo rm -rf /Library/Java/JavaVirtualMachines/temurin<version>.jdk
      ```
 
 1. Download OpenJDK 11 64-bit (HotSpot JVM) [from adoptium.net](https://adoptium.net/releases.html?variant=openjdk11&jvmVariant=hotspot)
