@@ -5,6 +5,9 @@
 Learn the recommended way to install, remove, or upgrade Java
 
 ### Background
+
+**Note:** QZ Tray 2.2.0 and higher have Java bundled and this procedure is no longer required.
+
 Oracle [drastically changed their licensing model](https://blogs.oracle.com/java-platform-group/extension-of-oracle-java-se-8-public-updates-and-java-web-start-support) and has stopped providing public updates for Java. The last free Oracle Java update was January 2019.
 
 Because of this change, we have switched all development and testing to [Eclipse Adoptium](https://adoptium.net/).
