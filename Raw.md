@@ -20,7 +20,7 @@ The following code can be used for raw printing only.  If you are unsure what ra
    * Raw printing output may be tested without hardware via a [printer emulator](Printer-Emulators#raw)
 
 ### Languages
- * [Generic](#generic)
+ * [Plain](#plain)
  * [ZPL](#zpl)
  * [EPL](#epl)
  * [ESC/POS](#escpos)
@@ -79,10 +79,13 @@ For compatibility with popular languages, often printer manufacturer run languag
  * [Chaining Print Requests](#chaining-requests)
  * [Queuing Print Requests](#promise-loop)
 
-### Generic
+### Plain
+#### Generic
 Boilerplate code to send [raw commands](https://qz.io/api/qz#.print) to any printer.  See also [ZPL](#zpl), [EPL](#epl), [ESC/POS](#escpos) for specific examples.  If your raw language is missing, please contact [support](https://qz.io/support).
 
 **Note:** Reminder to supply `<meta content="text/html;charset=utf-8" http-equiv="Content-Type">` if printing Unicode.
+
+##### Plain Shorthand
 
 ```js
 var config = qz.configs.create("Printer Name");
@@ -92,6 +95,24 @@ var data = [
    'More Raw Data\n',
    'Even More Raw Data\n'
    ];
+
+qz.print(config, data).catch(function(e) { console.error(e); });
+```
+
+##### Plain
+```js
+var config = qz.configs.create("Printer Name");
+
+var data = [{
+     type: 'raw',
+     format: 'command',
+     flavor: 'plain',
+     data: [
+        'Raw Data\n',
+        'More Raw Data\n',
+        'Even More Raw Data\n'
+     ]
+}];
 
 qz.print(config, data).catch(function(e) { console.error(e); });
 ```
