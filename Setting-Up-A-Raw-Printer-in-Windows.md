@@ -41,7 +41,7 @@ These steps will allow a USB, Network, Serial or Parallel attached printer to re
 
 1. For printer driver, select **Generic > Generic/Text Only > Next.**
 
-    ![image](https://cloud.githubusercontent.com/assets/12505463/7741718/279f327a-ff51-11e4-87cc-8bc918a46fd7.png)
+    <img width="584" alt="image" src="https://user-images.githubusercontent.com/6345473/213119763-4b1c2549-0124-4871-a398-5df60b448282.png">
 
     > **Note:** Some print drivers, such as Zebra ZDesigner or CUPS Zebra driver have dual-mode drivers capable of accepting Raw commands as well as PostScript commands.  If Raw printing works with the vendor supplied driver, chose that over the Generic/Raw driver.
 
