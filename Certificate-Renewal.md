@@ -1,6 +1,6 @@
 ### Compatibility 
 
-* :white_check_mark: 2.1 | :white_check_mark: 2.0 | :white_check_mark: 1.9 | [...](Roadmap)
+* :white_check_mark: 2.2 | :white_check_mark: 2.1 | :white_check_mark: 2.0 | :white_check_mark: 1.9 | [...](Roadmap)
 
 ### Background
 
@@ -40,47 +40,16 @@
 
 1. Select QZ Tray
  
-   ![image](https://cloud.githubusercontent.com/assets/12505463/22176739/b2535e5e-dfde-11e6-8759-b38c671e8c55.png)
+   <img width="361" alt="image" src="https://user-images.githubusercontent.com/6345473/213088981-37c3ca6f-38be-43ce-8bde-3e447d8a03b2.png">
 
-1.  If you do not need to change any of the information on the certificate from the previous year (e.g. Company Name), it is recommended to click the "Renew certificate" button at the top of the page. This is the easiest option, as only 1 file (digital-certificate.txt) needs to be replaced on the server.
+1.  If you do not need to change any of the information on the certificate from the previous year (e.g. Company Name), it is recommended to click the "Renew certificate" button at the top of the page. This is the recommended option, only `digital-certificate.txt` needs to be replaced on the server.
 
-      ![image](https://user-images.githubusercontent.com/12505463/53462309-64b5c580-3a11-11e9-8ebe-e733c5baa421.png)
+    <img width="1120" alt="image" src="https://user-images.githubusercontent.com/6345473/213090836-33e3b765-3233-4ab0-a945-c36f9512403b.png">
 
-1. Alternately, if you need to change the information and **still have the `public-key.txt`**, follow these steps:
-    #### Change Certificate Information Using Public Key
-    <details>
-    <summary>Click <ins>here</ins> to expand steps</summary>
+1. Alternately, if you need to change the information, click "Show other options" and take the default settings.
 
-    * **These steps should ONLY be required if you wish to change information on the certificate.**
-    * Click "Please generate the CSR for me"
-    * Click "I already have a public/private key pair that I want to use for signing."
-    * Copy and paste the contents of the `public-key.txt` into the box.
-        * **⚠️ WARNING:** Do **NOT** paste your `private-key.pem`, it will result in a bad certificate!
-    * Fill out the required information, then hit **Submit request**
-        ![image](https://cloud.githubusercontent.com/assets/12505463/22178472/21705096-e005-11e6-862b-425e731a68ad.png)
-    * After a few seconds a new field will appear at the bottom of the page.  Download the public key, private key, and certificate
-        * **Note:** PKCS#12 format is required for .NET, while PEM format is required by most other environments
-        ![image](https://user-images.githubusercontent.com/12505463/39555640-cec7468e-4e48-11e8-867b-c1daf2febede.png)
+    <img width="1119" alt="image" src="https://user-images.githubusercontent.com/6345473/213091467-b85219ba-4eef-4750-82a7-c1bc21b00b07.png">
 
-    </details>
-
-1. Alternately, if you need to change the information and **do NOT have the `public-key.txt`**, follow these steps:
-
-    #### Change Certificate Information Without Public Key
-    <details>
-    <summary>Click <ins>here</ins> to expand steps</summary>
-
-    * **These steps should ONLY be required if the `public-key.txt` is lost AND you wish to change information on the certificate.**
-    * Click "Please generate the CSR for me."
-    * Click "I don't have a key pair yet. Please generate one for me."
-        ![image](https://cloud.githubusercontent.com/assets/12505463/22178497/f17ba772-e005-11e6-9212-151250ed9e5f.png)
-    * Fill out the required information, then hit **Submit request**
-        ![image](https://cloud.githubusercontent.com/assets/12505463/22178472/21705096-e005-11e6-862b-425e731a68ad.png)
-    * After a few seconds a new field will appear at the bottom of the page.  Download the public key, private key, and certificate
-        * **Note:** PKCS#12 format is required for .NET, while PEM format is required by most other environments
-        ![image](https://user-images.githubusercontent.com/12505463/39555640-cec7468e-4e48-11e8-867b-c1daf2febede.png)
-
-    </details>
 
 ### Replacing Certificate
 
@@ -120,9 +89,5 @@ Most renewals will re-use the old `private-key.pem` or `private-key.pfx`.  These
    * The private key is generally located in a non-public directory, used by a [signing mechanism](https://qz.io/wiki/signing-messages).  This is generally referenced in a file named `sign-message.php` or [similar](https://github.com/qzind/tray/tree/master/assets/signing).
    * If the contents of the private key were instead pasted directly into code, search project for `-----BEGIN PRIVATE KEY-----`.
     </details>
-
-
-### Public Key
-   * The `public-key.txt` does not need to be replaced as it is not needed for signing or licensing.  Hang onto this file for [edge-case reissuance](#change-certificate-information-using-public-key).
 
 Questions, comments or concerns, please contact support@qz.io.
