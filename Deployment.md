@@ -1,5 +1,5 @@
 ### Compatibility
-* :white_check_mark: 2.1 | :white_check_mark: 2.0 | :white_check_mark: 1.9 | [...](Roadmap)
+* :white_check_mark: 2.2 | :white_check_mark: 2.1 | :white_check_mark: 2.0 | :white_check_mark: 1.9 | [...](Roadmap)
 
 ### Objective
 Perform a silent, unattended or slipstream installation of QZ Tray, such as in a corporate environment.
