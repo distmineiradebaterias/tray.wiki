@@ -1,6 +1,6 @@
 ### Compatibility
 
-* :white_check_mark: 2.1 | :white_check_mark: 2.0 | :white_check_mark: 1.9 | [...](Roadmap)
+* :white_check_mark: 2.2 | :white_check_mark: 2.1 | :white_check_mark: 2.0 | :white_check_mark: 1.9 | [...](Roadmap)
 
 ### Objective
 
@@ -16,11 +16,12 @@ The screenshots may look different depending on your operating system and the ve
 
 1. Download the appropriate version of QZ Tray for your operating system
 
-   [![image](https://cloud.githubusercontent.com/assets/12505463/22177838/629ca378-dff4-11e6-995a-bd66e06addf4.png)](https://qz.io/download/)
+   <a href="https://qz.io/download"><img width="294" alt="image" src="https://user-images.githubusercontent.com/6345473/213087687-3f82debd-f42e-4728-8410-cdbbc46fb0ea.png"></a>
 
 1. Install, taking the defaults.
 
-   ![image](https://cloud.githubusercontent.com/assets/12505463/22177885/a84267e0-dff5-11e6-9a5a-8109349f92eb.png)
+   <img width="447" alt="Screenshot 2023-01-17 at 11 58 45 PM" src="https://user-images.githubusercontent.com/6345473/213088123-a04af54a-0cce-4ee9-a4f5-9a2433acb706.png">
+
 
 ### Firefox steps
 
@@ -56,10 +57,10 @@ The screenshots may look different depending on your operating system and the ve
 Now that QZ Tray is properly running, you can start integrating the code into your environment!
 
 1. Learn how to sign your messages to suppress all dialogue warnings:
-   * [Signing messages in QZ Tray](Signing-Messages)
+   * [Signing messages in QZ Tray](signing)
 
 1. Learn the minimal code needed to print from your browser to your printer:
-   * [Bare-bone example in QZ Tray](2.0-getting-started)
+   * [Bare-bone example in QZ Tray](getting-started)
 
 1. Learn how to run QZ Tray as a dedicated service (print server):
    * [Create a print server in QZ Tray](print-server)
