@@ -1,5 +1,5 @@
 ### Compatibility
-* ✅  2.1 | ✅  2.0 | ⛔️ 1.9 | [...](Roadmap)
+* ✅ 2.2 | ✅ 2.1 | ✅ 2.0 | ⛔️ 1.9 | [...](Roadmap)
 
 ### Objective
 * Create a custom build with your company's logo and information
