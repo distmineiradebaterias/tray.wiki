@@ -10,9 +10,10 @@ These steps will allow a USB, Network, Serial or Parallel attached printer to re
 
 ### Steps
 
-1. Open **System Settings > Printers**
+1. Open **Settings > Printers > Additional Printer Settings** 
 
-    ![image](https://cloud.githubusercontent.com/assets/12505463/7784990/d323b306-0149-11e5-99bf-67fbe120a276.png)
+   <img width="874" alt="Screenshot 2023-01-18 at 2 03 22 AM" src="https://user-images.githubusercontent.com/6345473/213106136-aecb3fbd-cf43-411e-a0d0-3055c66808fe.png">
+
 
 1. Click **+Add**
 1. Set up the printer/port settings:
@@ -53,22 +54,15 @@ These steps will allow a USB, Network, Serial or Parallel attached printer to re
 1. **Models:** Raw Queue
 
    **Drivers:** Generic Raw Queue > **Forward**
+    
+   <img width="708" alt="image" src="https://user-images.githubusercontent.com/6345473/213106474-1dab8efa-3182-4207-91e0-6659b216b59d.png">
 
-    ![image](https://cloud.githubusercontent.com/assets/12505463/7791063/32841444-0267-11e5-9bd6-edb0bf938ab7.png)
+1. **Printer Name:** (ie: `my_raw_printer`)
 
-    > **Note:** Some print drivers, such as Zebra ZDesigner or CUPS Zebra driver have dual-mode drivers capable of accepting Raw commands as well as PostScript commands.  If Raw printing works with the vendor supplied driver, chose that over the Generic/Raw driver.
+   **Description:** My Raw Printer
 
-1. **Printer Name:** (ie: zebra)
-
-   **Description:** Raw Zebra Printer
-
-   **Location:** Ubuntu PC
-
-You may now print to your printer.
-
-   > **Note:** If you receive a message "Printer 'zebra' not found", completely close and restart your web browser so that Java can see the newly added printer.
+You may now print to your printer as a raw device.
 
 ***
 
-To learn how to print from a webpage continue to:
- * [2.0 Getting Started](2.0-Getting-Started)
+To learn how to print from a webpage continue to [Getting Started](getting-started)
