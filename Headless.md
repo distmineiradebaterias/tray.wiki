@@ -1,6 +1,6 @@
 ### Compatibility
 
-* :white_check_mark: 2.1 | :no_entry: 2.0 | :no_entry: 1.9 | [...](Roadmap)
+* :white_check_mark: 2.2 | :white_check_mark: 2.1 | :no_entry: 2.0 | :no_entry: 1.9 | [...](Roadmap)
 
 ### Objective
 
@@ -25,19 +25,27 @@
 
      |OS |Command |
      |---|--------|
-     |Windows| `java -jar "%PROGRAMFILES%\QZ Tray\qz-tray.jar" --whitelist "path\to\digital-certificate.txt"`<br>... and optionally `copy "%appdata%\qz\allowed.dat" "%programdata%\qz\allowed.dat"` see also [`#749`](https://github.com/qzind/tray/issues/749). |
-     |Linux| `java -jar /opt/qz-tray/qz-tray.jar --whitelist "path/to/digital-certificate.txt"`|
-     |macOS|` java -jar /Applications/QZ\ Tray.app/qz-tray.jar --whitelist "path/to/digital-certificate.txt"`|
+     |Windows| `"%PROGRAMFILES%\QZ Tray\qz-tray-console.exe" --whitelist "path\to\digital-certificate.txt"`<br>... and optionally `copy "%appdata%\qz\allowed.dat" "%programdata%\qz\allowed.dat"` see also [`#749`](https://github.com/qzind/tray/issues/749). |
+     |Linux| `/opt/qz-tray/qz-tray --whitelist "path/to/digital-certificate.txt"`|
+     |macOS| `"/Applications/QZ Tray.app/Contents/MacOS/QZ Tray" --whitelist "path/to/digital-certificate.txt"`|
 
    * Verify the entry `Successfully added YOUR COMPANY to allowed list` in the log displayed in the command prompt
 
    * An `allowed.dat` file is created with the finger print of the Intermediate Certificate (`digital-certificate.txt`).
 
+     #### User Scope
      |OS |Location |
      |---|-----------------------|
      |Windows |`%APPDATA%\qz\allowed.dat` |
      |Linux |`~/.qz/allowed.dat`|
-     |macOS|`~/Library/Application\ Support/qz/allowed.dat` |
+     |macOS|`"~/Library/Application Support/qz/allowed.dat"` |
+
+     #### System Wide
+     |OS |Location |
+     |---|-----------------------|
+     |Windows |`%PROGRAMDATA%\qz\allowed.dat` |
+     |Linux |`/srv/qz/allowed.dat`|
+     |macOS|`"/Library/Application Support/qz/allowed.dat"` |
 
 1. Launch QZ Tray in headless mode
 
@@ -45,6 +53,6 @@
 
      |OS |Command |
      |---|--------|
-     |Windows|`java -Xms512m -jar "%PROGRAMFILES%\QZ Tray\qz-tray.jar" --headless` |
-     |Linux|`java -Xms512m -jar /opt/qz-tray/qz-tray.jar --headless` |
-     |macOS|`java -Xms512m -jar /Applications/QZ\ Tray.app/qz-tray.jar --headless` |
+     |Windows|`"%PROGRAMFILES%\QZ Tray\qz-tray-console.exe" --headless` |
+     |Linux|`/opt/qz-tray/qz-tray --headless` |
+     |macOS|`"/Applications/QZ Tray.app/Contents/MacOS/QZ Tray" --headless` |
