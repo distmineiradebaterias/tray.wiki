@@ -1,5 +1,5 @@
 ### Compatibility
-* :white_check_mark: 2.1 | :white_check_mark: 2.0 | :white_check_mark: 1.9 | [...](Roadmap)
+* :white_check_mark: 2.2 | :white_check_mark: 2.1 | :white_check_mark: 2.0 | :white_check_mark: 1.9 | [...](Roadmap)
 
 ### Objective
 * Generate a public certificate and a public/private key pair for signing messages.
@@ -17,7 +17,8 @@ If you have purchased Premium Support, you can follow the steps below to generat
 
 1. Once signed in, select **QZ Tray**.
 
-   ![image](https://cloud.githubusercontent.com/assets/12505463/22176739/b2535e5e-dfde-11e6-8759-b38c671e8c55.png)
+   <img width="361" alt="image" src="https://user-images.githubusercontent.com/6345473/213088981-37c3ca6f-38be-43ce-8bde-3e447d8a03b2.png">
+
 
 1. At the next screen you have the ability to generate a CSR (Certificate Signing Request) and a public/private key pair.
 
@@ -25,9 +26,10 @@ If you have purchased Premium Support, you can follow the steps below to generat
  If you do not upload anything, a public key, private key, and a certificate will be generated.
 
 1. Fill in the required fields and hit **Submit request**
-   > **NOTE:** Currently, you cannot generate the certificate/keys in Safari or Internet Explorer. Please use Opera, Chrome, Firefox, or Microsoft Edge.
+   > **NOTE:** Currently, you cannot generate the certificate/keys in Safari.  Other major browsers are all supported.
+   
+   <img width="1123" alt="image" src="https://user-images.githubusercontent.com/6345473/213089378-d4b12dba-5038-4ccc-aa5d-a34764038707.png">
 
-   ![image](https://cloud.githubusercontent.com/assets/12505463/22178472/21705096-e005-11e6-862b-425e731a68ad.png)
 
 1. After a few seconds a new field will appear at the bottom of the page.  Download the public key, private key, and certificate.
 
@@ -37,8 +39,9 @@ If you have purchased Premium Support, you can follow the steps below to generat
 
    * This key chain will be used by QZ Tray to verify the authenticity of signed messages and to suppress the print warnings.
 
-   ![image](https://user-images.githubusercontent.com/12505463/39555640-cec7468e-4e48-11e8-867b-c1daf2febede.png)
+   <img width="1121" alt="image" src="https://user-images.githubusercontent.com/6345473/213089862-6008325d-db6a-4b8f-ac0c-cb434250fa73.png">
 
+   * **Encrypt Private Key:** Optional.  Note, encrypted keys will not work with JavaScript signing examples.
    * **Private Key:** `private-key.pem` PKCS#8, `private-key.pfx` PKCS#12; needed for signing messages. This allows silent printing.
    * **Public Key:** `public-key.txt` x509; Not needed for printing, but is used to request new certificates.
    * **Digital Certificate (Trusted Certificate):** `digital-certificate.txt` Used on page load for silent printing.
@@ -53,5 +56,5 @@ If you have purchased Premium Support, you can follow the steps below to generat
 
 1. Now at that you have these keys, navigate to the appropriate link below for instructions on how to securely sign messages.
 
-   * [QZ Tray 2.x Signing Messages](2.0-signing-messages)
+   * [QZ Tray 2.x Signing Messages](signing-messages)
    * [QZ Tray 1.9 Signing Messages](1.9-signing-messages)
