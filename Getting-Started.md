@@ -1,6 +1,6 @@
 ### Compatibility
 
-* :white_check_mark: 2.1 | :white_check_mark: 2.0 | :no_entry: 1.9 | [...](Roadmap)
+* :white_check_mark: 2.2 | :white_check_mark: 2.1 | :white_check_mark: 2.0 | :no_entry: 1.9 | [...](Roadmap)
 
 Video tutorials:
 
@@ -12,7 +12,8 @@ Video tutorials:
  * QZ Tray ships with a `sample.html` page to demonstrate its features.
  * The `sample.html` is bundled with the desktop software located in:
     * Windows: `C:\Program Files\QZ Tray\demo`
-    * MacOS: `/Applications/QZ Tray.app/demo`
+    * MacOS: `/Applications/QZ Tray.app/Contents/Resources/demo`
+       * 2.1 and older is located at `/Applications/QZ Tray.app/`
     * Linux: `/opt/qz-tray/demo`
  * Need to test HTTPS support?  Visit https://demo.qz.io.
  * For raw printing, some systems may require the [Linux](setting-up-a-raw-printer-in-ubuntu-linux), [Windows](setting-up-a-raw-printer-in-windows) or [Mac](setting-up-a-raw-printer-in-osx) raw printer setup guide.
