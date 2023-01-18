@@ -1,12 +1,13 @@
 ### Compatibility
 
-* :white_check_mark: 2.1 | :white_check_mark: 2.0 | :no_entry: 1.9 | [...](Roadmap)
+* :white_check_mark: 2.2 | :white_check_mark: 2.1 | :white_check_mark: 2.0 | :no_entry: 1.9 | [...](Roadmap)
 
 ### Background
 
+QZ Tray 2.1+ uses native promises and an internal sha256 hashing and require no additional dependencies.
+
 QZ Tray 2.0 is bundled with RSVP to provide [ECMAScript 6 Promise](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Promise) support. If RSVP is not desired, it can be overridden using [`qz.api.setPromiseType(...)`](https://qz.io/api/qz.api#.setPromiseType) to avoid `ReferenceError: RSVP is not defined` or `Uncaught TypeError: Cannot read property 'promise' of null`.  Override examples are provided below.
 
-QZ Tray 2.1 will use native promises and an internal sha256 hashing and require no additional dependencies.
 
 ### Native Promises
 1. Override RSVP with native Promises using [`qz.api.setPromiseType(...)`](https://qz.io/api/qz.api#.setPromiseType).
