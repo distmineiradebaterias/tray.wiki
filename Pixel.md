@@ -1,6 +1,6 @@
 ### Compatibility
 
-* :white_check_mark: 2.1 | :white_check_mark: 2.0[*](Pixel-Legacy#deprecation-notice) | :no_entry: 1.9 | [...](Roadmap)
+* :white_check_mark: 2.2 | :white_check_mark: 2.1 | :white_check_mark: 2.0[*](Pixel-Legacy#deprecation-notice) | :no_entry: 1.9 | [...](Roadmap)
 
 ### Background
 
@@ -186,7 +186,7 @@ The following code can be used for Pixel Printing (formerly Postscript Printing)
    ```javascript
    var config = qz.configs.create("Printer Name");
    var data = [{ 
-      type: 'Pixel', 
+      type: 'pixel', 
       format: 'image',
       flavor: 'base64',
       data: 'AAAA...==' 
