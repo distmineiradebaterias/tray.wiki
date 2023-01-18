@@ -6,7 +6,7 @@
 This tutorial is for raw printers _only_. If unsure please see [What is Raw Printing?](What-is-Raw-Printing)
 
 ### Background
-These steps will allow a USB, Network, Serial or Parallel attached printer to receive raw commands through Java on Windows.
+These steps will allow a USB, Network, Serial or Parallel attached printer to receive raw commands on Windows.  Note:  Many printer drivers do NOT need these additional steps and will work fine with both raw and pixel API calls.
 
 > **Note:** This tutorial also applies to Windows XP, Vista, Windows 8, and Windows 10, but some steps will differ slightly.
 
