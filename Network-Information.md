@@ -1,6 +1,6 @@
 ### Compatibility
 
-* :white_check_mark: 2.1 | :warning:  2.0 | :no_entry: 1.9 | [...](Roadmap)
+* :white_check_mark: 2.2 | :white_check_mark: 2.1 | :warning:  2.0 | :no_entry: 1.9 | [...](Roadmap)
 
 ### Background
 
