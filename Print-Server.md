@@ -1,5 +1,5 @@
 ### Compatibility
-* :white_check_mark: 2.1 | :white_check_mark: 2.0 | :white_check_mark: 1.9 | [...](Roadmap)
+* :white_check_mark: 2.2 | :white_check_mark: 2.1 | :white_check_mark: 2.0 | :white_check_mark: 1.9 | [...](Roadmap)
 
 ### Objective
  * Run QZ Tray as a dedicated service, useful for machines that cannot have QZ Tray installed (such as a Terminal Services/Citrix environment and mobile/sandboxed devices such as iOS, Android, ChromeOS).<br><br>
@@ -78,6 +78,15 @@ For secure websockets support (HTTPS), QZ Tray generates a certificate for `loca
    #### Windows
    Open a command prompt **as an administrator** and run the following commands:
 
+   #### Windows (QZ Tray 2.2+)
+   ```cmd
+   REM Regenerate the certificate
+   cd "%PROGRAMFILES%\QZ Tray\"
+   qz-tray-console.exe certgen --host "192.168.1.5"
+   REM -- OR --
+   qz-tray-console.exe certgen --hosts "domain1;domain2;..."
+   ```
+
    #### Windows (QZ Tray 2.1)*
    ```cmd
    REM Regenerate the certificate
@@ -98,6 +107,14 @@ For secure websockets support (HTTPS), QZ Tray generates a certificate for `loca
 
    #### Linux
 
+   #### Linux (QZ Tray 2.2+)
+   ```bash
+   # Regenerate the certificate
+   sudo /opt/qz-tray/qz-tray certgen --host "192.168.1.5"
+   # -- OR --
+   sudo /opt/qz-tray/qz-tray certgen --hosts "domain1;domain2;..."
+   ```
+
    #### Linux (QZ Tray 2.1)*
    ```bash
    # Regenerate the certificate
@@ -115,10 +132,18 @@ For secure websockets support (HTTPS), QZ Tray generates a certificate for `loca
 
    #### macOS
 
+   #### macOS (QZ Tray 2.2+)
+   ```bash
+   # Regenerate the certificate
+   sudo "/Applications/QZ Tray.app/Contents/MacOS/QZ Tray" certgen --host "192.168.1.5"
+   # -- OR --
+   sudo "/Applications/QZ Tray.app/Contents/MacOS/QZ Tray" certgen --hosts "domain1;domain2;..."
+   ```
+
    #### macOS (QZ Tray 2.1)*
    ```bash
    # Regenerate the certificate
-   cd /Applications/QZ Tray.app/
+   cd "/Applications/QZ Tray.app/"
    sudo java -jar qz-tray.jar certgen --host "192.168.1.5"
    # -- OR --
    sudo java -jar qz-tray.jar certgen --hosts "domain1;domain2;..."
