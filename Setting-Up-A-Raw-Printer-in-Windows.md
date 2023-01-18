@@ -8,14 +8,14 @@ This tutorial is for raw printers _only_. If unsure please see [What is Raw Prin
 ### Background
 These steps will allow a USB, Network, Serial or Parallel attached printer to receive raw commands on Windows.  Note:  Many printer drivers do NOT need these additional steps and will work fine with both raw and pixel API calls.
 
-> **Note:** This tutorial also applies to Windows XP, Vista, Windows 8, and Windows 10, but some steps will differ slightly.
+> **Note:** This tutorial also applies broadly to all versions of Windows, but some steps may vary slightly.
 
 ### Steps
 
 1. Open **Control Panel > View Devices and Printers > Add Printer.**  
-   > **Note:** _On Windows 8 use "Advanced Printer Setup"_
+   > **Note:** Also available under **Settings > Bluetooth and Devices > Printers and Scanners > Add device > Add manually**
 
-   ![image](https://cloud.githubusercontent.com/assets/12505463/7741529/bdc20d3a-ff4d-11e4-9a2e-15acd60f02d9.png)
+   <img width="595" alt="image" src="https://user-images.githubusercontent.com/6345473/213093901-726b72ce-93d6-447f-8ae6-da37ff613fde.png">
 
 1. Click "**Add a local printer**." Ignore the USB message.
    #### For Network Printer:
@@ -49,8 +49,7 @@ These steps will allow a USB, Network, Serial or Parallel attached printer to re
 
 1. **Name** the printer (ie. "zebra") **> Next**.
 
-1. Uncheck **"Set as Default Printer"**
-   _Recommended as to not override default printer settings._
+1. Uncheck **"Set as Default Printer"** unless instructed otherwise.
 
 ***
 
