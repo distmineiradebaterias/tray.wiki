@@ -76,44 +76,21 @@
     Note, if the Parent Directory doesn't exist, create it.
 
  1. Open the project
- 1. Switch to project view using `ALT + 1`
+ 1. Switch to project view using `ALT + 1` (or `Command + 1` on Mac)
  1. Click **File, Project Structure**
-    * Verify Project SDK is correct.  This must be 1.7 or higher (QZ Tray 2.1 requires 1.8 or higher).
-    * If `<No SDK>`, click New, JDK and browse to the appropriate install location, e.g. `C:\Program Files\Java\jdk1.8.0_XX`
+    * If you don't have a JDK installed, IntelliJ will offer to download this automatically.
+    * If you do have a JDK installed, check that the Project SDK is correct.  We recommend Java 11 LTS however newer versions will also work.
+    * If `<No SDK>`, click New, JDK and browse to the appropriate install location, e.g. `C:\Program Files\<vendor>\openjdk 11.x.x`
  1. From the Project Explorer, Navigate to:
-    * `tray`, `src`, `qz`, `ws`, `PrintSocketServer`
+    * `tray`, `src`, `qz`, `App.java`
     * Right Click, Run
     * On Windows, a firewall prompt may appear, click Run
- 1. Exit PrintSocketServer by locating it in the System Tray, Right Click, Exit
+ 1. If you receive JavaFX errors, close and reopen the project. This startup jobs needs the JDK to run, so catch-22. :)
+ 1. Exit App.java by locating it in the System Tray, Right Click, Exit
     * Alternately, you can click **Stop** within IntelliJ from bottom left "Run" tab
- 1. **NOTE:** for version 1.9 only
-    * Click **File, Project Structure** and Navigate to **Modules, Dependencies Tab**
-    * If `plugin.jar` shows an error, remove it and re-add it:
-      * Click plugin.jar, Click `-` to remove
-      * Click `+` to add, JARs or Directories
-      * Browse to the SDK location, e.g. `C:\Program Files\Java\jdk1.8.0_XX\jre\lib\plugin.jar`
-      * Make sure `plugin.jar` is at the top of the Dependencies listing, use arrows if needed, OK
- 1. **Optional** to enable HTTPS support in IntelliJ (<=2.0 only)
-    * If a version of QZ Tray is NOT installed, generate a `qz-tray.jks` and `qz-tray.properties` manually
-       * Create a 2048 bit RSA java keystore with an alias `qz-tray`
-         * See also [ssl.properties#L21](https://github.com/qzind/tray/blob/2.0/ant/ssl.properties#L21)
-       * Create a properties file with the following lines in it:
  
-        ```properties
-        wss.alias=qz-tray
-        wss.keystore=<path-to>/private-key.jks
-        wss.keypass=<password>
-        wss.storepass=<password>
-        ```
-    * If QZ Tray is installed, you may use the `qz-tray.properties` located in the installation folder.
-    * Click on `PrintSocketServer.java` in the Projects Navigator
-    * From the file menu click **Run, Edit Configurations...**
-    * In the VM Options add `-DsslPropertiesFile=<path-to>/qz-tray.properties`
-      * **Windows:** `-DsslPropertiesFile="C:\\Program Files\\QZ Tray\\qz-tray.properties"`
-
 #### Troubleshooting
 
-* If you're having issues building using AdoptOpenJDK 11 / Java 11, [see bug report #456 for workaround](https://github.com/qzind/tray/issues/456)
    *  `Error:(3, 24) java: cannot access javafx.animation.PauseTransition`
 * If IntelliJ complains `package sun.awt does not exist`, [see the workaround here]( https://stackoverflow.com/a/56388149/3196753)
 ```
