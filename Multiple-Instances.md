@@ -29,7 +29,7 @@ Since QZ Tray will start automatically with the computer, this singleton limitat
 ### Stealing Instance
 
 Since 2.1.4, QZ Tray supports [stealing another instance](https://github.com/qzind/tray/issues/596), which can be helpful on shared workstations.  There are several ways to toggle this behavior on:
-* Administrators can set an [environment variable](https://user-images.githubusercontent.com/6345473/128921894-4e25e825-d4b0-4f77-9e03-472cde20891f.png) called `QZ_OPTS` to `stealWebsocket=true`.
+* Administrators can set an [environment variable](https://user-images.githubusercontent.com/6345473/128921894-4e25e825-d4b0-4f77-9e03-472cde20891f.png) called `QZ_OPTS` to `-DstealWebsocket=true`.
 * Administrators can edit `qz-tray.properties` and add a line `websocket.steal=true`.  This file can be found by clicking QZ Tray, Advanced, Diagnostic, Browse App folder (secure environments may store this file in the User or Shared folder)
    ```properties
    #Sat Jan 1 00:00:00 BOT 2022
