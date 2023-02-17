@@ -41,7 +41,7 @@ For compatibility with popular languages, often printer manufacturer run languag
 
 | Manufacturer :arrow_right:<br>Language :arrow_down: | Zebra | Epson     | Datamax<br>(Honeywell)| Intermec   | Boca  | Godex       | OKI Data     | TSC      | Avery / Monarch | Citizen | SATO | Toshiba |
 |---------------------------------|----------------|----------------------|-------------------|----------------|-------|-------------|--------------|----------|-----|----|----------|-------|
-| Zebra Printing Language         | ✅ [ZPL](#zpl) | -                    | PL-Z              | ZSim           | -     | ~EZPL~/GZPL | ZEBRA ZPL     | TSPL-EZ | MLI | -   | SZPL    |-      |
+| Zebra Printing Language         | ✅ [ZPL](#zpl) | -                    | PL-Z              | ZSim           | -     | ~EZPL~/GZPL | ZEBRA ZPL     | TSPL-EZ | MLI | -   | SZPL    | Z-MODE |
 | Comtec Printer Control Language | ✅ CPCL        | -                    | PL-C/CPCL         | CSim           | -     | -           | -             | CPCL    | -   | -   | -       |-      |
 | Eltron Printing Language        | ✅ [EPL](#epl) | -                    | PL-E              | -              | -     | GEPL        | -             | TSPL-EZ | -   | -   | SEPL    |-      |
 | Epson Standard Code/POS Edition | -              | ✅ [ESCPOS](#escpos) | ESCP              | -              | -     | -           | OKI POS       | ESC-POS | -   | -   | -       |-      |
