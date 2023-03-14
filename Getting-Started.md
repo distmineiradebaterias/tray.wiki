@@ -24,14 +24,14 @@ Illustrate how to print from a web browser or web app with QZ Tray.
 
 ## The Code
 
-1. In the `demo` folder of QZ Tray (`QZ Tray/demo/js`) there are several JavaScript files.  Three of these are essential for QZ Tray 2.0.
+1. In the `demo` folder of QZ Tray (`QZ Tray/demo/js`) there are several JavaScript files.  Only one is essential for QZ Tray.
 
 
    | File                                | Description                 | Required |
    |-------------------------------------|-----------------------------|----------|
    | `js/qz-tray.js`                     | QZ Tray websocket wrapper | :white_check_mark: Yes |
    
-   > **Note:** Optionally, you may [`npm install qz-tray sha ws`](https://www.npmjs.com/package/qz-tray)
+   > **Note:** Optionally, you may [`npm install qz-tray`](https://www.npmjs.com/package/qz-tray)
    ```html
      <script type="text/javascript" src="js/qz-tray.js"></script>
    ```
