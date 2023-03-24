@@ -17,6 +17,7 @@
 1. Known Issues
    * [What apps might conflict with QZ Tray?](#conflicting-applications)
 1. Troubleshooting
+   * [Sorry, this version of QZ Tray cannot be installed on this system](#installation-issues)
    * [How do I debug QZ Tray?](#debugging-qz-tray)
    * [Why does QZ Tray keep crashing?](#crash-during-printing) 
    * [Why won't QZ Tray load?](#cannot-launch-software) 
@@ -131,6 +132,13 @@ The following applications may cause issues with QZ Tray installation.
    * **Other issues:** QZ Industries does not provide support for issues created by third party antivirus applications.  Built-in features (such as Windows Defender) are supported and may be escalated to the various [support](https://qz.io/support/) channels.
 
 ### Troubleshooting
+
+#### Installation Issues
+ * If QZ Tray fails to install with the error "Sorry, this version of QZ Tray cannot be installed on this system"
+    * This could be caused by mismatched architecture.  QZ Tray is only supported on 64-bit Intel and 64-bit ARM/Apple Silicon.  Please ensure the version you are installing matches your architecture. 
+    * This could be caused on Windows if the username has not ANSI-characters in the username.  For example, `Sørina` may cause the installer to fail, whereas `Sorina` will succeed.  This is a limitation of Java, but a workaround is available in [issue #1095](https://github.com/qzind/tray/issues/1095#issuecomment-1478917097).
+    * This could be caused on Windows if the username has an exclamation mark in it.   For example, `Lenovo!` may cause the installer to fail, whereas `Lenovo` will succeed.  This is a limitation of Java.  No workaround is available, the software must be installed using a different user account without the exclamation mark.
+    * This could be caused on a computer running a 32-bit operating system.  No workaround is available.  Older 2.1 versions may work with 32-bit Java runtimes, but this configuration is not officially supported.
 
 #### Debugging QZ Tray
 
