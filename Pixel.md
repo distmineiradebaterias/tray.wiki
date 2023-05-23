@@ -164,6 +164,22 @@ The following code can be used for Pixel Printing (formerly Postscript Printing)
    qz.print(config, data).catch(function(e) { console.error(e); });
    ```
 
+#### PDF Page Range
+
+1. Since 2.2.2, a `data` options.[`pageRanges`](https://qz.io/api/qz#.print) parameter can be provided which prints a specific page, select pages or a page range.
+
+   ```js
+   var config = qz.configs.create("Printer Name");
+   var data = [{ 
+      type: 'pixel',
+      format: 'pdf',
+      flavor: 'file'
+      data: 'assets/multi_page_pdf.pdf',
+      options: { pageRanges: "1-3" }
+   }];
+   qz.print(config, data).catch(function(e) { console.error(e); });
+   ```
+
 ### Image Printing
 
 1. How to print an image
