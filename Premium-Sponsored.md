@@ -1,13 +1,13 @@
-# Description
-
-QZ Industries offers way to receive a [certificate](wiki/generate-certificate) and [support](https://qz.io/support/) through our "Premium Sponsored" program.
-
 <img width="500px" alt="Premium Sponsored" src="https://github.com/qzind/tray/assets/6345473/c6e3c6d7-49a4-43d7-b58d-d8f75bc4f8c4"/>
 
+## Description
 
-# Qualifications
+"Premium Sponsored" is a special program offered by QZ Industries which offers a premium [certificate](wiki/generate-certificate) and [support](https://qz.io/support/) through our "Premium Sponsored" program at no monetary cost.
 
-QZ Industries will accept applications through sponsorship@qz.io, the following qualifications are required:
+
+## Qualifications
+
+QZ Industries will accept applications through <a href="sponsorship@qz.io?subject=Sponsorship Request" target="_blank">sponsorship@qz.io</a>, the following qualifications are required:
 
 > ### QZ Tray sponsorship application
 > * Name of the company, institution or organization<br><br>________________________________________________________________
