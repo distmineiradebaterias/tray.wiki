@@ -26,4 +26,4 @@ In order to quality for a "Premium Sponsored" subscription:
 
    </summary>
 
-* Upon receipt of the Sponsorship application, a representation from QZ Industries will review and respond.  If approved, applicant will gain the ability to receive the ["Premium Sponsored" product from the buy page](https://buy.qz.io), which includes a one-year trusted certificate and premium product support.
+* Upon receipt of the Sponsorship application, a representation from QZ Industries will review and respond.  If approved, applicant will gain the ability to select the ["Premium Sponsored" product from the buy page](https://buy.qz.io), which includes a one-year trusted certificate and premium product support.
