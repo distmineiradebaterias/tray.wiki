@@ -7,7 +7,7 @@
 
 ## Qualifications
 
-QZ Industries will accept applications through <a href="sponsorship@qz.io?subject=Sponsorship Request" target="_blank">sponsorship@qz.io</a>, the following qualifications are required:
+QZ Industries will accept applications through <a href="sponsorship@qz.io?subject=Sponsorship%20Request" target="_blank">sponsorship@qz.io</a>, the following qualifications are required:
 
 > ### QZ Tray sponsorship application
 > * Name of the company, institution or organization<br><br>________________________________________________________________
