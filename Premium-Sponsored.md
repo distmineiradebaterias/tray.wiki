@@ -20,12 +20,12 @@ In order to quality for a "Premium Sponsored" subscription:
    <summary>Click here to show the sponsorship application</summary>
 
    > ### QZ Tray sponsorship application
-   > * Email of a [registered account](https://buy.qz.io/register.asp).
+   > * Email of a [registered account](https://buy.qz.io/register.asp):<br><br><hr>
    > * Name of the company, institution or organization:<br><br><hr>
    > * Number of initial anticipated **users** which will run a QZ-branded product:<br><br><hr>
    > * Number of initial anticipated **servers** which will run a QZ-branded product:<br><br><hr>
    > * Specify the **humanitarian, volunteer, public service or philanthropic** effort or cause that sponsored entity represents:<br><br><hr>
 
-   </summary><br><br>
+   </details>
 
 * Upon receipt of the Sponsorship application, a representation from QZ Industries will review and respond.  If approved, applicant will gain the ability to select the ["Premium Sponsored" product from the buy page](https://buy.qz.io), which includes a one-year trusted certificate and premium product support.
