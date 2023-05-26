@@ -17,7 +17,7 @@ In order to quality for a "Premium Sponsored" subscription:
 
 * QZ Industries will accept applications through email at <a href="sponsorship@qz.io?subject=Sponsorship%20Request" target="_blank">sponsorship@qz.io</a>.  Please answer the all questions in the application.
    <details>
-   <summary>Show sponsorship application</summary>
+   <summary>Click here to show the sponsorship application</summary>
 
    > ### QZ Tray sponsorship application
    > * Email of a [registered account](https://buy.qz.io/register.asp).
