@@ -7,12 +7,23 @@
 
 ## Qualifications
 
-QZ Industries will accept applications through <a href="sponsorship@qz.io?subject=Sponsorship%20Request" target="_blank">sponsorship@qz.io</a>, the following qualifications are required:
+In order to quality for a "Premium Sponsored" subscription:
+* An organization's main purpose must be **humanitarian, volunteer, public service or philanthropic** in nature.
+* A sponsorship application must be completed.
+* Each year, when the subscription expires, the organization must manually renew the sponsorship.
 
-> ### QZ Tray sponsorship application
-> * Name of the company, institution or organization<br><br>________________________________________________________________
-> * Number of initial anticipated **users** which will run a QZ-branded product<br><br>________________________________________________________________
-> * Number of initial anticipated **servers** which will run a QZ-branded product<br><br>________________________________________________________________
-> * Specifically, the humanitarian, volunteer, public service or philanthropic effort or cause that sponsored entity represents<br><br>________________________________________________________________
+## How to apply
 
-Upon receipt of the Sponsorship application, a representation from QZ Industries will review and respond.  If approved, applicant will gain the ability to receive the ["Premium Sponsored" product from the buy page](https://buy.qz.io), which includes a one-year trusted certificate and premium product support.
+* QZ Industries will accept applications through email at <a href="sponsorship@qz.io?subject=Sponsorship%20Request" target="_blank">sponsorship@qz.io</a>.  Please answer the all questions in the application.
+   <details>
+   <summary>Show sponsorship application</summary>
+
+   > ### QZ Tray sponsorship application
+   > * Name of the company, institution or organization:<br><br><hr>
+   > * Number of initial anticipated **users** which will run a QZ-branded product:<br><br><hr>
+   > * Number of initial anticipated **servers** which will run a QZ-branded product:<br><br><hr>
+   > * Specify the **humanitarian, volunteer, public service or philanthropic** effort or cause that sponsored entity represents:<br><br><hr>
+
+   </summary>
+
+* Upon receipt of the Sponsorship application, a representation from QZ Industries will review and respond.  If approved, applicant will gain the ability to receive the ["Premium Sponsored" product from the buy page](https://buy.qz.io), which includes a one-year trusted certificate and premium product support.
