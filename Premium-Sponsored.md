@@ -9,6 +9,7 @@
 
 In order to quality for a "Premium Sponsored" subscription:
 * An organization's main purpose must be **humanitarian, volunteer, public service or philanthropic** in nature.
+* An account must be created [here](https://buy.qz.io/register.asp).
 * A sponsorship application must be completed.
 * Each year, when the subscription expires, the organization must manually renew the sponsorship.
 
@@ -19,6 +20,7 @@ In order to quality for a "Premium Sponsored" subscription:
    <summary>Show sponsorship application</summary>
 
    > ### QZ Tray sponsorship application
+   > * Email of a [registered account](https://buy.qz.io/register.asp).
    > * Name of the company, institution or organization:<br><br><hr>
    > * Number of initial anticipated **users** which will run a QZ-branded product:<br><br><hr>
    > * Number of initial anticipated **servers** which will run a QZ-branded product:<br><br><hr>
