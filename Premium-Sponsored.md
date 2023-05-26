@@ -21,11 +21,11 @@ In order to quality for a "Premium Sponsored" subscription:
 
    > <br>
    > <h3>QZ Tray sponsorship application</h3>
-   > * Email of a [registered account](https://buy.qz.io/register.asp):<br><br><hr>
+   > * Email of a <a href="https://buy.qz.io/register.asp">registered account</a><br><br><hr>
    > * Name of the company, institution or organization:<br><br><hr>
-   > * Number of initial anticipated **users** which will run a QZ-branded product:<br><br><hr>
-   > * Number of initial anticipated **servers** which will run a QZ-branded product:<br><br><hr>
-   > * Specify the **humanitarian, volunteer, public service or philanthropic** effort or cause that sponsored entity represents:<br><br><hr>
+   > * Number of initial anticipated <b>users</b> which will run a QZ-branded product:<br><br><hr>
+   > * Number of initial anticipated <b>servers</b> which will run a QZ-branded product:<br><br><hr>
+   > * Specify the <b>humanitarian, volunteer, public service or philanthropic</b> effort or cause that sponsored entity represents:<br><br><hr>
 
    </details><br>
 
