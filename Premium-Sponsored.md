@@ -19,7 +19,8 @@ In order to quality for a "Premium Sponsored" subscription:
    <details>
    <summary>Click here to show the sponsorship application</summary>
 
-   > ### QZ Tray sponsorship application
+   > <br>
+   > <h3>QZ Tray sponsorship application</h3>
    > * Email of a [registered account](https://buy.qz.io/register.asp):<br><br><hr>
    > * Name of the company, institution or organization:<br><br><hr>
    > * Number of initial anticipated **users** which will run a QZ-branded product:<br><br><hr>
