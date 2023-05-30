@@ -2,7 +2,7 @@
 
 ## Description
 
-"Premium Sponsored" is a special program offered by QZ Industries which offers a premium [certificate](wiki/generate-certificate) and [support](https://qz.io/support/) through our "Premium Sponsored" program at no monetary cost.
+"Premium Sponsored" is a special program offered by QZ Industries which offers a premium [certificate](generate-certificate) and [support](https://qz.io/support/) through our "Premium Sponsored" program at no monetary cost.
 
 
 ## Qualifications
