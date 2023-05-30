@@ -9,7 +9,7 @@ Premium Sponsored is a special program offered by QZ Industries which offers a p
 
 In order to quality for a Premium Sponsored subscription:
 * An organization's main purpose must be **humanitarian, volunteer, public service or philanthropic** in nature.
-* An account must be created [here](https://buy.qz.io/register.asp).
+* Sign up for a new account [here](https://buy.qz.io/register.asp).
 * The sponsorship application below must be completed.
 * Each year, when the subscription expires, the organization must manually renew the sponsorship.  (We'll send a reminder).
 
