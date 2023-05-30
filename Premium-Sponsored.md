@@ -2,12 +2,12 @@
 
 ## Description
 
-"Premium Sponsored" is a special program offered by QZ Industries which offers a premium [certificate](generate-certificate) and [support](https://qz.io/support/) through our "Premium Sponsored" program at no monetary cost.
+Premium Sponsored is a special program offered by QZ Industries which offers a premium [certificate](generate-certificate) and [support](https://qz.io/support/) through our Premium Sponsored program at no monetary cost.
 
 
 ## Qualifications
 
-In order to quality for a "Premium Sponsored" subscription:
+In order to quality for a Premium Sponsored subscription:
 * An organization's main purpose must be **humanitarian, volunteer, public service or philanthropic** in nature.
 * An account must be created [here](https://buy.qz.io/register.asp).
 * A sponsorship application must be completed.
@@ -29,4 +29,4 @@ In order to quality for a "Premium Sponsored" subscription:
 
    </details><br>
 
-* Upon receipt of the Sponsorship application, a representation from QZ Industries will review and respond.  If approved, applicant will gain the ability to select the ["Premium Sponsored" product from the buy page](https://buy.qz.io), which includes a one-year trusted certificate and premium product support.
+* Upon receipt of the Sponsorship application, a representation from QZ Industries will review and respond.  If approved, applicant will gain the ability to select the [Premium Sponsored product from the buy page](https://buy.qz.io), which includes a one-year trusted certificate and premium product support.
