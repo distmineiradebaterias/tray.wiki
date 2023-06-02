@@ -29,7 +29,7 @@ We have several tutorials/videos that walk you through using the `demo` and `sam
    * [Key Requirements](#key-requirements)
 
 ## Generate Signing Keys
-In order to remove the dialogue warnings, a certificate and private trusted by the root certificate in QZ Tray must be generated. "Premium Support" and "Company Branded" customers may generate a `digital-certificate.txt` and a `private-key` in `pem` and `pfx` formats [through our portal following these steps](generate-certificate)
+In order to remove the dialogue warnings, a certificate and private trusted by the root certificate in QZ Tray must be generated. "Premium Support", "Company Branded" and "Premium Sponsored" customers may generate a `digital-certificate.txt` and a `private-key` in `pem` and `pfx` formats [through our portal following these steps](generate-certificate)
 
 Once you've downloaded these, copy them to your webserver.
 
