@@ -159,6 +159,7 @@ A demo key pair can that is trusted by QZ Tray can be generated for development.
 | `digital-certificate.txt` | `x509`   |:lock: Trusted certificate                                    |
 
 ### To override the Trusted Root certificate:
+* Provide a file called `override.crt` (e.g. `C:\Program Files\QZ Tray\override.crt`) (since 2.1) <br><br>-- OR --
 * Launch QZ Tray using manually specified certificate (since 1.9.7)
 
    ```bash
@@ -167,10 +168,10 @@ A demo key pair can that is trusted by QZ Tray can be generated for development.
 
    * For more command-line options, see [Command Line Usage](Command-Line#command-line-usage)
 
-* Or alternately via `qz-tray.properties` (since 2.0.2)
+   <br>-- OR --
+
+* Add an entry to `qz-tray.properties` (since 2.0.2)
 
    ```properties
-   authcert.override=override.crt
+   authcert.override=/path/to/override.crt
    ```
-
-* Or since 2.1, just provide a file called `override.crt` (e.g. `C:\Program Files\QZ Tray\override.crt`)
