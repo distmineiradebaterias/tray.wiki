@@ -146,6 +146,25 @@ The following code can be used for Pixel Printing (formerly Postscript Printing)
    qz.print(config, data).catch(function(e) { console.error(e); });
    ```
 
+#### PDF Text Quality
+
+* For systems running Windows and printing to low-dpi printers (e.g. 180 DPI, 203 DPI), fonts can become hard to read due to how Java draws vector fonts on these systems (See issue [`#503`](https://github.com/qzind/tray/issues/503))
+
+* A workaround for this is to allow QZ Tray to revert to the PDFBOX 1.8 font rendering using the `altFontRendering` data [`print` parameter](https://qz.io/api/qz#.print).
+
+   ```js
+   var config = qz.configs.create("Printer Name");
+   );
+   var data = [{ 
+      type: 'pixel',
+      format: 'pdf',
+      flavor: 'file'
+      data: 'assets/pdf_sample.pdf',
+      options: { altFontRendering: true } // use PDFBOX 1.8 font rendering to fix low-dpi fonts
+   }];
+   qz.print(config, data).catch(function(e) { console.error(e); });
+   ```
+
 
 #### PDF Cropbox
 
