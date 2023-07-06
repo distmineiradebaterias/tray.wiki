@@ -164,7 +164,8 @@ The following applications may cause issues with QZ Tray installation.
    **Windows** (after closing all instances of QZ Tray)
 
    ```cmd
-   java -Xms512M --add-exports java.desktop/sun.swing=ALL-UNNAMED -jar "%PROGRAMFILES%\QZ Tray\qz-tray.jar"
+   "%PROGRAMFILES%\QZ Tray\qz-tray-console.exe"
+   REM or for 2.1 and older: java -Xms512M --add-exports java.desktop/sun.swing=ALL-UNNAMED -jar "%PROGRAMFILES%\QZ Tray\qz-tray.jar"
    ```
 
    **Mac OS X** (after closing all instances of QZ Tray)
