@@ -80,5 +80,5 @@ By default, QZ Tray makes a socket connection to `google.com` to resolve the def
 
 ```js
 // use 'yahoo.com' to identify the default network adapter
-qz.networking.device({ hostname: 'yahoo.com', port: 443 }).then(device => console.log(device));
+qz.networking.device('yahoo.com', 443}).then(device => console.log(device));
 ```
