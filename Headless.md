@@ -21,7 +21,7 @@
 
 
    * Open a terminal or `cmd` prompt and execute the appropriate command for your OS:
-     > **Note:** the `--whitelist` flag can be substituted withed `--allow` or `-a`
+     > **Note:** the `--whitelist` flag can be substituted with `--allow` or `-a`
 
      |OS |Command |
      |---|--------|
