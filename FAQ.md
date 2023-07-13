@@ -143,9 +143,9 @@ The following applications may cause issues with QZ Tray installation.
 #### Debugging QZ Tray
 
 ##### Logs
- * To automatically zip logs and place on your desktop:
-   * QZ Tray Icon, Advanced, Troubleshooting, Zip Logs (To Desktop)
- * QZ Tray places log files in the following locations:
+ * To automatically retrieve the logs:
+   * From the QZ Tray Icon:<br>**Advanced, Troubleshooting, Zip Logs (To Desktop)**<br>(They will be placed on the `Desktop` in a ZIP file)<br><br>
+ * To manually retrieve the logs:<br>QZ Tray places log files in the following locations:
    * Windows:  `%APPDATA%\qz`
    * Mac: `~/Library/Application Support/qz`
    * Linux: `~/.qz`
