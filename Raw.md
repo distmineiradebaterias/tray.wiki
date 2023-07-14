@@ -896,7 +896,15 @@ fetch("https://demo.qz.io/assets/pdf_sample.pdf").then((response) => {
       return response.arrayBuffer();
 }).then(buffer => {
     var config = qz.configs.create("PDF");
-    return qz.print(config, [{ type: 'pixel', format: 'pdf', flavor: 'base64', data: new Uint8Array(buffer) }]);
+
+    var data = [{
+      type: 'pixel',
+      format: 'pdf',
+      flavor: 'base64',
+      data: new Uint8Array(buffer)
+    }];
+
+    return qz.print(config, data);
 });
 ```
 
