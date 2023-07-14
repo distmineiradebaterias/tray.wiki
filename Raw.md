@@ -880,6 +880,62 @@ qz.print(config, data).catch(function(e) { console.error(e); });
 }
 ```
 
+#### Uint8Array
+
+QZ Tray can automatically convert `Uint8Array` data to `BASE64` or `HEX` formats:
+
+##### Uint8Array with fetch
+```js
+# Uint8Array support available since 2.2.3
+var config = qz.configs.create("Printer Name");
+
+fetch("https://demo.qz.io/assets/pdf_sample.pdf").then((response) => {
+      if (!response.ok) {
+        throw new Error(`HTTP error, status = ${response.status}`);
+      }
+      return response.arrayBuffer();
+}).then(buffer => {
+    var config = qz.configs.create("PDF");
+    return qz.print(config, [{ type: 'pixel', format: 'pdf', flavor: 'base64', data: new Uint8Array(buffer) }]);
+});
+```
+
+##### Uint8Array with Thermal-Printer-Encoder with Node.js
+
+```js
+# Uint8Array available since 2.2.3
+let tpe = require('thermal-printer-encoder');
+let ws = require('ws');
+let qz = require('qz-tray');
+
+let encoder = new tpe({
+    language: 'esc-pos'
+});
+
+let result = encoder
+    .initialize()
+    .text('The quick brown fox jumps over the lazy dog')
+    .newline()
+    .qrcode('https://nielsleenheer.com')
+    .encode();
+
+let config = qz.configs.create("Epson TM-T88VI");
+let data = [{
+    type: 'raw',
+    format: 'command',
+    flavor: 'hex',
+    data: result
+}];
+
+qz.api.setWebSocketType(ws);
+
+qz.websocket.connect().then(() => {
+    return qz.print(config, data);
+}).catch((err) => {
+    console.error(err);
+});
+```
+
 #### Code Page
 Force Java to use a [specific code-page](https://docs.oracle.com/javase/8/docs/technotes/guides/intl/encoding.doc.html) and [Raw-Encoding](raw-encoding) for options.  
 ```js
