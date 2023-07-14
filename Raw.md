@@ -886,7 +886,7 @@ QZ Tray can automatically convert `Uint8Array` data to `BASE64` or `HEX` formats
 
 ##### Uint8Array with fetch
 ```js
-# Uint8Array support available since 2.2.3
+// Uint8Array support available since 2.2.3
 var config = qz.configs.create("Printer Name");
 
 fetch("https://demo.qz.io/assets/pdf_sample.pdf").then((response) => {
@@ -903,7 +903,7 @@ fetch("https://demo.qz.io/assets/pdf_sample.pdf").then((response) => {
 ##### Uint8Array with Thermal-Printer-Encoder with Node.js
 
 ```js
-# Uint8Array available since 2.2.3
+// Uint8Array available since 2.2.3
 let tpe = require('thermal-printer-encoder');
 let ws = require('ws');
 let qz = require('qz-tray');
