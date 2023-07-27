@@ -84,7 +84,7 @@
 ### Verifying Certificate
 
 To ensure that the certificate has been replaced properly, you must visit a webpage which uses QZ Tray.
-1. Visit a webpage which uses QZ Tray **AND the recently deployed certificate.**
+1. Visit a webpage which uses QZ Tray **AND uses the recently deployed certificate.**
 2. Ensure QZ Tray is functioning properly by **listing printers** or **doing a test print**.<br>(You may also use serial, USB or file communication as a test.)
 3. **:warning: IMPORTANT:** From the QZ Tray menu:
    1. Click **Advanced** > **Site Manager**
