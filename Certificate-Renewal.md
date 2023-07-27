@@ -24,7 +24,7 @@
 1. Enter in the desired years you wish to purchase and select **PROCEED TO CHECKOUT**.
 
    > <img src="https://user-images.githubusercontent.com/6345473/98277656-995b7d80-1f65-11eb-9d9c-1450f587b698.png" width="700px"/><br>
-   > **Note:**  Price should be discounted for renewals, reach out to support@qz.io if a discount does not display.
+   > **Note:**  Price should be discounted for renewals, [reach out to support](/support/) if a discount does not display.
 
 1. **IMPORTANT**: Towards to bottom of the page, there will be a section to add in your current product key.  After putting in your product key, along with all of the other required information, select **CHECKOUT**
 
@@ -89,7 +89,7 @@ To ensure that the certificate has been replaced properly, you must visit a webp
 3. **:warning: IMPORTANT:** From the QZ Tray menu:
    1. Click **Advanced** > **Site Manager**
    2. Ensure the **"Valid To"** date is correctly updated<br><img width="460" alt="Screenshot 2023-07-27 at 12 57 52 PM" src="https://github.com/qzind/tray/assets/6345473/c03ba844-f402-4789-bddd-6df10976bdf1">
-   3. If the certificate was replaced properly there will be **no warnings** when printing.  If you receive a message **Expired certificate** or **Invalid signature**, please reach out to [support@qz.io](mailto:support@qz.io) immediately for assistance.
+   3. If the certificate was replaced properly there will be **no warnings** when printing.  If you receive a message **Expired certificate** or **Invalid signature**, please reach out to [support](/support/) immediately for assistance.
 
 
 ### Replacing Private Key
@@ -101,4 +101,4 @@ Most renewals will re-use the old `private-key.pem` or `private-key.pfx`.  These
    * If the contents of the private key were instead pasted directly into code, search project for `-----BEGIN PRIVATE KEY-----`.
     </details>
 
-Questions, comments or concerns, please contact support@qz.io.
+Questions, comments or concerns, please contact [support](/support/)
