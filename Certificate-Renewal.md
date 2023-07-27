@@ -89,7 +89,7 @@ To ensure that the certificate has been replaced properly, you must visit a webp
 3. **:warning: IMPORTANT:** From the QZ Tray menu:
    1. Click **Advanced** > **Site Manager**
    2. Ensure the **"Valid To"** date is correctly updated<br><img width="460" alt="Screenshot 2023-07-27 at 12 57 52 PM" src="https://github.com/qzind/tray/assets/6345473/c03ba844-f402-4789-bddd-6df10976bdf1">
-   3. If the certificate was replaced properly there will be **no warnings** when printing.  If you receive a message **Invalid signature**, please reach out to [support@qz.io](mailto:support@qz.io) immediately for assistance.
+   3. If the certificate was replaced properly there will be **no warnings** when printing.  If you receive a message **Expired certificate** or **Invalid signature**, please reach out to [support@qz.io](mailto:support@qz.io) immediately for assistance.
 
 
 ### Replacing Private Key
