@@ -85,7 +85,7 @@
 
 To ensure that the certificate has been replaced properly, you must visit a webpage which uses QZ Tray.
 1. Visit a webpage which uses QZ Tray **AND the recently deployed certificate.**
-2. Ensure QZ Tray is functioning properly
+2. Ensure QZ Tray is functioning properly by **listing printers** or **doing a test print**.  You may also use serial, USB or file communication as a test.
 3. **:warning: IMPORTANT:** From the QZ Tray menu:
    1. Click **Advanced** > **Site Manager**
    2. Ensure the **"Valid To"** date is correctly updated<br><img width="460" alt="Screenshot 2023-07-27 at 12 57 52 PM" src="https://github.com/qzind/tray/assets/6345473/c03ba844-f402-4789-bddd-6df10976bdf1">
