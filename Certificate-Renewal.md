@@ -81,6 +81,16 @@
 
     </details>
 
+### Verifying Certificate
+
+To ensure that the certificate has been replaced properly, you must visit a webpage which uses QZ Tray.
+1. Visit a webpage which uses QZ Tray **AND the recently deployed certificate.**
+2. Ensure QZ Tray is functioning properly
+3. **:warning: IMPORTANT:** From the QZ Tray menu:
+   1. Click **Advanced** > **Site Manager**
+   2. Ensure the **"Valid To"** date is correctly updated<br><img width="460" alt="Screenshot 2023-07-27 at 12 57 52 PM" src="https://github.com/qzind/tray/assets/6345473/c03ba844-f402-4789-bddd-6df10976bdf1">
+
+
 ### Replacing Private Key
 Most renewals will re-use the old `private-key.pem` or `private-key.pfx`.  These steps are provided ONLY in the event that the `private-key.pem` or `private-key.pfx` was replaced as part of the renewal process.  Do NOT perform these steps unless you explicitly generated a new private key above.
 <details><summary>Click <ins>here</ins> to expand steps</summary>
