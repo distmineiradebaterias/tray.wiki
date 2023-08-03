@@ -106,5 +106,8 @@ QZ Tray will honor Java system properties via command-line override.
 | Property          | Description  | Example        |
 |-------------------|--------------|----------------|
 | `trustedRootCert` | Overrides the internal licensing certificate by reading the path provided. | `java -DtrustedRootCert=custom_cert.pem -jar qz-tray.jar ...` |
+| `log.disable` | Disables logging. (Since 2.2.3) | `java -Dlog.disable=true -jar qz-tray.jar ...` |
+| `log.size` | Modify the log file size before rotating to a new file (Since 2.2.3) | `java -Dlog.size=2097152 -jar qz-tray.jar ...` |
+| `log.rotate` | Modifies the number of rotated log files. (Since 2.2.3) | `java -Dlog.rotate=9 -jar qz-tray.jar ...` |
 
 
