@@ -106,9 +106,27 @@ QZ Tray will honor Java system properties via command-line override.
 | Property          | Description  | Example        |
 |-------------------|--------------|----------------|
 | `trustedRootCert` | Overrides the internal licensing certificate by reading the path provided. | `java -DtrustedRootCert=custom_cert.pem -jar qz-tray.jar ...` |
+| `tray.notifications` | Show verbose connect/disconnect notifications in the tray area. | `java -Dtray.notifications=true -jar qz-tray.jar ...` |
+| `tray.headless` | Force QZ Tray into headless mode | `java -Dtray.headless=true -jar qz-tray.jar ...` |
+| `tray.monocle` | Enable/disable monocle JavaFX rendering engine | `java -Dtray.monocle=false -jar qz-tray.jar ...` |
+| `tray.strictmode` | Use strict certificate mode | `java -Dtray.strictmode=true -jar qz-tray.jar ...` |
+| `tray.idle.printers` | When idle, fetch printers in the background | `java -Dtray.idle.printers=false -jar qz-tray.jar ...` |
+| `tray.idle.javafx` |  When idle, startup Java FX in the background | `java -Dtray.javafx=true -jar qz-tray.jar ...` |
+| `tray.file.enabled` | Enable/disable File IO | `java -Dtray.file.enabled=false -jar qz-tray.jar ...` |
+| `tray.file.strict` | Enable/disable valid signatures for File IO | `java -Dtray.file.strict=false -jar qz-tray.jar ...` |
 | `printer.status.jobdata` | Returns binary job data with printer job events (Since 2.2.2) | `java -Dprinter.status.jobdata=true -jar qz-tray.jar ...` |
 | `log.disable` | Disables logging. (Since 2.2.3) | `java -Dlog.disable=true -jar qz-tray.jar ...` |
 | `log.size` | Modify the log file size before rotating to a new file (Since 2.2.3) | `java -Dlog.size=2097152 -jar qz-tray.jar ...` |
 | `log.rotate` | Modifies the number of rotated log files. (Since 2.2.3) | `java -Dlog.rotate=9 -jar qz-tray.jar ...` |
+
+    public static final String PREFS_NOTIFICATIONS = "";
+    public static final String PREFS_HEADLESS = "tray.headless";
+    public static final String PREFS_MONOCLE = "tray.monocle";
+    public static final String PREFS_STRICT_MODE = "tray.strictmode";
+    public static final String PREFS_IDLE_PRINTERS = "tray.idle.printers";
+    public static final String PREFS_IDLE_JFX = "tray.idle.javafx";
+
+    public static final String PREFS_FILEIO_ENABLED = "security.file.enabled";
+    public static final String PREFS_FILEIO_STRICT = "security.file.strict";
 
 
