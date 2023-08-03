@@ -118,15 +118,3 @@ QZ Tray will honor Java system properties via command-line override.
 | `log.disable` | Disables logging. (Since 2.2.3) | `java -Dlog.disable=true -jar qz-tray.jar ...` |
 | `log.size` | Modify the log file size before rotating to a new file (Since 2.2.3) | `java -Dlog.size=2097152 -jar qz-tray.jar ...` |
 | `log.rotate` | Modifies the number of rotated log files. (Since 2.2.3) | `java -Dlog.rotate=9 -jar qz-tray.jar ...` |
-
-    public static final String PREFS_NOTIFICATIONS = "";
-    public static final String PREFS_HEADLESS = "tray.headless";
-    public static final String PREFS_MONOCLE = "tray.monocle";
-    public static final String PREFS_STRICT_MODE = "tray.strictmode";
-    public static final String PREFS_IDLE_PRINTERS = "tray.idle.printers";
-    public static final String PREFS_IDLE_JFX = "tray.idle.javafx";
-
-    public static final String PREFS_FILEIO_ENABLED = "security.file.enabled";
-    public static final String PREFS_FILEIO_STRICT = "security.file.strict";
-
-
