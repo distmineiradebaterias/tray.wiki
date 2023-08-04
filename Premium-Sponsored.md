@@ -30,3 +30,12 @@ In order to quality for a Premium Sponsored subscription:
    </details><br>
 
 * Upon receipt of the Sponsorship application, a representation from QZ Industries will review and respond.  If approved, applicant will gain the ability to select the [Premium Sponsored product from the buy page](https://buy.qz.io), which includes a one-year trusted certificate and premium product support.
+
+## Proudly Sponsoring
+
+QZ Industries, LLC sponsors the following organizations:
+<table>
+   <tr>
+      <td><a href="https://markhampubliclibrary.ca/"><img src="https://github.com/qzind/tray/assets/6345473/e2a8d292-e686-498d-817a-2445f1f07a07" width="100px"</img></a></td>
+   </tr>
+</table>
