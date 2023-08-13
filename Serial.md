@@ -105,7 +105,7 @@ Since 2.1.1
 
  #### Mettler Toledo
 
- The default settings need to be changed for serial communication to work with Mettler Toledo scales.
+ The default settings need to be changed for serial communication to work with Mettler Toledo scales.  For other scale types, see [issue `#1158`](https://github.com/qzind/tray/issues/1158#issue-1814369173).
 
    ```js
    var data = 'W\n';   // <--- Weight command - Also works with 'W\r'
