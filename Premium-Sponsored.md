@@ -37,5 +37,6 @@ In order to quality for a Premium Sponsored subscription:
    <table>
       <tr>
          <td><a href="https://markhampubliclibrary.ca/"><img src="https://github.com/qzind/tray/assets/6345473/e2a8d292-e686-498d-817a-2445f1f07a07" width="100px"</img></a></td>
+         <td><a href="https://www.marietta-city.org/mpac/"><img src="https://github.com/qzind/tray/assets/6345473/5bf7048e-bca5-4398-a8fc-51d3177bb849" width="100px"</img></a></td>
       </tr>
    </table>
