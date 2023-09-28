@@ -1,7 +1,7 @@
 Company Branded Service Terms Of Use
 --------------------------------
 
-**Version [1.5](https://github.com/qzind/tray/wiki/Company-Branded-Service-Terms-Of-Use/_history) - May 25, 2023**
+**Version [1.6](https://github.com/qzind/tray/wiki/Company-Branded-Service-Terms-Of-Use/_history) - Sept 28, 2023**
 
 QZ Industries (‘Company’ or ‘we’ or ‘us’), a limited liability company operating https://www.qz.io, is registered at 328 N. Peterboro St., Canastota, NY 13032, USA. The Company offers the Service Portal under these Terms of Use to the purchasing entity or developer (an ‘Organization’). Individuals with the authority to act on behalf of the Organization will be referred to as ‘you’ and are also individually bound to this agreement. By purchasing access to the Portal, you shall be deemed to have entered into this Agreement with us. If you do not agree with any part of this Agreement, please do not use the Portal. Do not hesitate to contact us at support@qz.io with any questions or concerns regarding this Agreement.
 
@@ -41,4 +41,4 @@ hosting and distribution of its branded executable software.
 
    4.3. The Organization may distribute the Executable Software to any Third Party without restriction.
 
-   4.4. Any modifiable portions or the Software (i.e. Logos, artwork), are the responsibility and intellectual property of the Organization.
+   4.4. Any modifiable portions of the Software (i.e. Logos, artwork), are the responsibility and intellectual property of the Organization.
