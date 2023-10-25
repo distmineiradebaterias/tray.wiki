@@ -50,7 +50,19 @@ defaults delete io.qz.qz-tray QZ_OPTS
 See [deployment](deployment) steps.
 
 ### Command Line Usage
-Since 2.1.3
+Since 2.2.0
+
+```bash
+# Windows
+"C:\Program Files\QZ Tray\qz-tray-console.exe" [options]
+
+# Mac
+"/Applications/QZ Tray/Contents/MacOS/QZ Tray" [options]
+
+# Linux
+"/opt/qz-tray/qz-tray" [options]
+
+```
 
 ```
 USAGE
