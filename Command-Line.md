@@ -57,7 +57,7 @@ Since 2.2.0
 "C:\Program Files\QZ Tray\qz-tray-console.exe" [options]
 
 # Mac
-"/Applications/QZ Tray/Contents/MacOS/QZ Tray" [options]
+"/Applications/QZ Tray.app/Contents/MacOS/QZ Tray" [options]
 
 # Linux
 "/opt/qz-tray/qz-tray" [options]
