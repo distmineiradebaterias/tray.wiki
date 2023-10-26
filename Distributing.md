@@ -30,13 +30,15 @@ Sign the `.exe` using DigiCert EV cert on Windows.  Note, if you're on a High DP
 * Send the package to Apple for [notarization](https://github.com/qzind/tray/issues/372):
 
    ```bash
-   xcrun altool --eval-app --primary-bundle-id io.qz.qz-tray -u <developer-id>@qz.io -f out/qz-tray-2.x.x.pkg
+      xcrun notarytool submit --wait qz-tray-x.x.x-arm64.pkg --wait --apple-id <developer-id>@qz.io --password <the-secure-password> --team-id <team-id>
    ```
 
 * After a few minutes, it returns:
 
-   ```properties
-   RequestUUID = a1b2c3d4e5-a1b2-a1b2-a1b2-a1b2c3d4e5f6
+   ```diff
+   Processing complete
+      id: abcdefgh-abcd-1234-abcd-abcdefghij
+   +  status: Accepted
    ```
 
 * Which then can be monitored remotely using:
@@ -51,7 +53,13 @@ Sign the `.exe` using DigiCert EV cert on Windows.  Note, if you're on a High DP
 
 * Finally, staple the installer:
    ```bash
-   xcrun stapler staple out/dist/qz-tray-2.x.x.pkg
+   xcrun stapler staple qz-tray-x.x.x-arm64.pkg
+   ```
+
+   ```diff
+   Processing: qz-tray-x.x.x-arm64.pkg
+   Processing: qz-tray-x.x.x-arm64.pkg
+   + The staple and validate action worked!
    ```
 
 # Publish
