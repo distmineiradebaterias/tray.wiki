@@ -33,6 +33,10 @@ Sign the `.exe` using DigiCert EV cert on Windows.  Note, if you're on a High DP
       xcrun notarytool submit --wait qz-tray-x.x.x-arm64.pkg --wait --apple-id <developer-id>@qz.io --password <the-secure-password> --team-id <team-id>
    ```
 
+   * `apple-id`: The email of the apple developer account 
+   * `password`: The application-specific password (NOT the Apple developer password!)
+   * `team-id`: The signing ID, e.g. `P5DMU6659X`
+
 * After a few minutes, it returns:
 
    ```diff
