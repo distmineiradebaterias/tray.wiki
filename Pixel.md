@@ -332,13 +332,30 @@ var config = qz.configs.create("Printer Name", { copies: 4 });
 
 var data = [{ 
    type: 'pixel',
-   format: 'image', //'pdf'
+   format: 'pdf'
    flavor: 'file',
    data: 'assets/pdf_sample.pdf'
 }];;
 
 qz.print(config, data).catch(function(e) { console.error(e); });
 ```
+
+#### Color
+A [`config`](https://qz.io/api/qz.configs#.setDefaults) parameter `colorType` can be provided to specify if a document is requested to print in black & white or color.  The default is `color`, [regardless of what the OS is set to](https://github.com/qzind/tray/issues/1179).
+
+```js
+var config = qz.configs.create("Printer Name", { colorType: "grayscale" }); // or "color", "blackwhite"
+
+var data = [{ 
+   type: 'pixel',
+   format: 'pdf',
+   flavor: 'file',
+   data: 'assets/pdf_sample.pdf'
+}];;
+
+qz.print(config, data).catch(function(e) { console.error(e); });
+```
+
 
 #### Custom Job Name
 A [`config`](https://qz.io/api/qz.configs#.setDefaults) parameter `jobName` can be provided to change the name listed in the print queue.
