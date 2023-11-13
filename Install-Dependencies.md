@@ -52,7 +52,7 @@
 1. Install **brew dependencies** via:
 
    ```bash
-   brew install ant makeself nsis
+   brew install git ant makeself nsis
    ```
 
 1. If you prefer to use a system-installed version of Java, you can use `brew install ant --ignore-dependencies`
