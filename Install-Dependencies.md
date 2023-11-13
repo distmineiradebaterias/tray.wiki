@@ -3,6 +3,7 @@
 * :white_check_mark: 2.1 | :white_check_mark: 2.0 | :white_check_mark: 1.9 | [...](Roadmap)
 
 ### JDK
+ * QZ Tray 2.2 - JDK11 or higher (Liberica OpenJDK11 HotSpot recommended)
  * QZ Tray 2.1 - JDK8 or higher (AdoptOpenJDK11 HotSpot recommended)
  * QZ Tray 2.0 - JDK7 or higher (AdoptOpenJDK11 HotSpot recommended)
 
