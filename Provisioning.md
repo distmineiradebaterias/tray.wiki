@@ -70,19 +70,46 @@ Properties are installed during [`"phase": "startup"`](#phase) and write a [prop
 ```
 
 ### Script
-Script are run during [`"phase": "install"`](#phase) and allow granular customizations.  The script will be automatically copied into the installer.
+Script are run during [`"phase": "install"`](#phase) or [`"phase": "startup"`](#phase) and allow granular customizations.  The script will be automatically copied into the installer.
 * `data` Must point to a valid script file and may be relative or absolute in respect to the location of `provision.json`.
 * `os` is recommended and never inferred.
+* The script may reference custom [environment variables](#script-variables) provided by the installer.
 
 ```json
 [
    {
-      "description": "Shell script",
+      "description": "Python script",
       "os": "linux|mac",
       "type": "script",
-      "data": "my_script.sh"
+      "data": "my_script.py"
    }
 ]
+```
+
+#### Script Variables
+
+| Name          | Example       | | Name                | Example                              |
+|---------------|---------------|-|---------------------|--------------------------------------|
+| `APP_TITLE`   |  QZ Tray      | | `APP_VENDOR_ABBREV` | qz                                   |
+| `APP_ABBREV`  | qz-tray       | | `APP_VENDOR`        | QZ Industries, LLC                   |    
+| `APP_VERSION` | 2.2.4         | | `APP_SHARED_DIR`    | C:\ProgramData\qz                    |
+| `APP_OS`      |  windows      | | `APP_DIR`           | C:\Program Files\QZ Tray             |
+| `APP_ARCH`    | `x86_64`      | | `APP_USER_DIR`      | C:\Users\USERNAME\AppData\Roaming\qz |
+
+
+```python
+#!/usr/bin/env python3
+
+import os
+
+title=os.getenv('APP_TITLE')
+version=os.getenv('APP_VERSION')
+
+def notify(title, message):
+  os.system(f"notify-send '{title}' '{message}'")
+
+notify(title, "Hello from {} {}".format(title, version))
+
 ```
 
 ### Software
