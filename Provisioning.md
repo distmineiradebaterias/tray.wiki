@@ -94,7 +94,7 @@ Script are run during [`"phase": "install"`](#phase) or [`"phase": "startup"`](#
 | `APP_ABBREV`  | qz-tray       | | `APP_VENDOR`        | QZ Industries, LLC                   |    
 | `APP_VERSION` | 2.2.4         | | `APP_SHARED_DIR`    | C:\ProgramData\qz                    |
 | `APP_OS`      |  windows      | | `APP_DIR`           | C:\Program Files\QZ Tray             |
-| `APP_ARCH`    | `x86_64`      | | `APP_USER_DIR`      | C:\Users\USERNAME\AppData\Roaming\qz |
+| `APP_ARCH`    | x86_64        | | `APP_USER_DIR`      | C:\Users\USERNAME\AppData\Roaming\qz |
 
 
 ```python
