@@ -3,6 +3,7 @@
 * :white_check_mark: 2.2 | :white_check_mark: 2.1 | :white_check_mark: 2.0 | :no_entry: 1.9 | [...](Roadmap)
 
 ## Objective
+Since 2.2.4
 
 Provide custom deployment options with QZ Tray
 
@@ -128,23 +129,13 @@ Remover is a task to uninstall other QZ Tray installations, which is especially 
 
 ## Phases
 
-[Install](#install) | [Certgen](#certgen) | [Startup](#startup) | [Uninstall](#uninstall)
+| Phase | Description |
+|-------|-------------|
+| `"phase": "install"` | Runs as a privileged account during QZ Tray installation, but **before** QZ Tray has been fully deployed to the system. |
+| `"phase": "certgen"` | Runs as a privileged account during QZ Tray installation, but **after** QZ Tray has been fully deployed to the system. |
+| `"phase": "startup"` | Runs as user account during the startup of QZ Tray. |
+| `"phase": "uninstall"` | Runs as as a privileged account during uninstallation of QZ Tray.|
 
-### Install
-
-* The `"phase": "install"` will run run as a privileged account during QZ Tray installation, but **before** QZ Tray has been fully deployed to the system.
-
-### Certgen
-
-* The `"phase": "certgen"` will run as a privileged account during QZ Tray installation, but **after** QZ Tray has been fully deployed to the system.
-
-### Startup
-
-* The `"phase": "startup"` will run as ordinary user during the startup of QZ Tray.
-
-### Uninstall
-
-* The `"phase": "uninstall"` will run as as a privileged account during uninstallation of QZ Tray.
 
 ## Arch
 
@@ -152,10 +143,13 @@ Arch will designate which architecture to perform the step.
 * If not provided, `arch` will default to `"arch": "*"` and run on all systems.
 * Multiple values may be provided: `"arch": "aarch64|riscv64"`
 
-Supported values:
-* Intel: `"arch": "x86_64"`
-* ARM64: `"arch": "aarch64"`
-* RISCV: `"arch": "riscv64"`
+| Arch | Description | Supported |
+|------|-------------|-----------|
+| `"arch": "x86_64"` | Intel 64-bit systems | :white_check_mark: |
+| `"arch": "aarch64"` | Apple Silicon or ARM64 systems | :white_check_mark: |
+| `"arch": "riscv64"` | RISC-V 64-bit systems | :white_check_mark: |
+| `"arch": "arm"` | ARM 32-bit systems | :warning: |
+| `"arch": "x86"` | Intel 32-bit systems | :warning: |
 
 ## OS
 
@@ -164,9 +158,11 @@ OS will designate which platform to perform the step.
    * Except [`software`](#software) installers, which will try to choose a sane value.
 * Multiple values may be provided: `"os": "mac|linux"`
 
-Supported values:
-* Windows: `"os": "windows"`
-* macOS: `"os": "mac"`
-* Linux: `"os": "linux"`
+| OS | Description | Supported |
+|------|-------------|-----------|
+| `"os": "windows"` | Windows Operating System | :white_check_mark: |
+|  `"os": "mac"` | macOS Operating System | :white_check_mark: |
+| `"os": "linux"` | Linux Operating System | :white_check_mark: |
+
 
 
