@@ -92,10 +92,12 @@ Software is run during [`"phase": "install"`](#phase) and will execute with the 
 * `args` will automatically be split up on whitespace for convenience
    * ... if whitespace is needed, use `"arg1": "first arg"`, `"arg2": "second arg"`
 
-Supported file types:
-* Windows: `.exe`, `.msi`
-* macOS: `.pkg`
-* Linux: `.run`
+| Extension | Platform | Supported |
+|-----------|----------|-----------|
+| `.exe`, `.msi` | [Windows](#os) | :white_check_mark: |
+| `.pkg`         | [macOS](#os) | :white_check_mark: |
+| `.dmg`         | [macOS](#os) | :warning: |
+| `.run`         | [Linux](#os) | :white_check_mark: |
 
 
 ```json
