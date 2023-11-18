@@ -9,7 +9,7 @@ Provide custom deployment options with QZ Tray
 
 ## Quick Start
 
-1. Prepare environment for [[compiling]]
+1. Prepare environment for [compiling](compiling)
 2. Prepare `provision.json` file
    ```json
    [
