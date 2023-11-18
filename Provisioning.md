@@ -62,9 +62,9 @@ Properties are installed during [`"phase": "startup"`](#phase) and write a [prop
 ```json
 [
    {
-      "description": "Disable logs",
-      "type": "property",
-      "data": "log.disable=true"
+      "description": "Show all notifications",
+      "type": "preference",
+      "data": "tray.notifications=true"
    }
 ]
 ```
