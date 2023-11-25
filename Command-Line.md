@@ -124,6 +124,13 @@ QZ Tray will honor Java system properties via command-line override or via `qz-t
 | `tray.strictmode` | Use strict certificate mode | `java -Dtray.strictmode=true -jar qz-tray.jar ...` |
 | `tray.idle.printers` | When idle, fetch printers in the background | `java -Dtray.idle.printers=false -jar qz-tray.jar ...` |
 | `tray.idle.javafx` |  When idle, startup Java FX in the background | `java -Dtray.javafx=true -jar qz-tray.jar ...` |
+| `security.file.enabled` | Enable/disable all File Communications features [true] | `java -Dsecurity.file.enabled=false -jar qz-tray.jar ...` |
+| `security.file.strict` | Enable/disable signing requirements for File Communications features [true] | `java -Dsecurity.file.strict=false -jar qz-tray.jar ...` |
+| `security.data.protocols` | URL protocols allowed for print, serial, hid, etc [http,https] (Since 2.2.4) | `java -Dsecurity.data.protocols="ftp" -jar qz-tray.jar ...` |
+| `security.print.tofile` | Enable/disable printing directly to file paths [false] (Since 2.2.4) |  `java -Dsecurity.print.tofile=true -jar qz-tray.jar ...` |
+| `security.wss.snistrict` | Enables strict http/websocket SNI checks [false] (Since 2.2.4) |  `java -Dsecurity.wss.snistrict=true -jar qz-tray.jar ...` |
+| `security.wss.httpsonly` | Disables insecure http/websocket ports (e.g. '8182') [false] (Since 2.2.4) | `java -Dsecurity.wss.httpsonly=true -jar qz-tray.jar ...` |
+| `security.wss.host` | Influences which physical adapter to bind to by setting the host parameter for http/websocket listening [0.0.0.0] (Since 2.2.4) |  `java -Dsecurity.wss.host="192.168.1.2" -jar qz-tray.jar ...` |
 | `tray.file.enabled` | Enable/disable File IO | `java -Dtray.file.enabled=false -jar qz-tray.jar ...` |
 | `tray.file.strict` | Enable/disable valid signatures for File IO | `java -Dtray.file.strict=false -jar qz-tray.jar ...` |
 | `printer.status.jobdata` | Returns binary job data with printer job events (Since 2.2.2) | `java -Dprinter.status.jobdata=true -jar qz-tray.jar ...` |
