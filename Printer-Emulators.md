@@ -25,6 +25,7 @@ Printer emulation is a critical part of reducing the overhead associated with a 
 ### Raw
 | OS      | Name                         | [Raw](raw) | Comments                               |
 |---------|------------------------------|---------|--------------------------------------------------------|
+| All     | esc2html                     | ✔️ ESC/POS | See [GitHub project](https://github.com/receipt-print-hq/escpos-tools) |
 | Windows |QPCPrint                 | ✔️ ESC/P2 | Windows 7 or lower, disable UAC. [Download](https://www.kilgus.net/qpcprint/)     |
 | Windows |Bematech                 | ✔️ ESC/Bema | [Download](http://partners.bematech.com.br/suporte-e-recursos/paginas/DetalhesDownload.aspx?ID=100) (Portugese language) |
 | Windows |`FILE:`                  | ✔️ Raw | [Configure](Setting-Up-A-Raw-Printer-in-Windows#for-virtual-printer-file), Inspect output using [XVI32](http://www.chmaas.handshake.de/delphi/freeware/xvi32/xvi32.htm) hex editor |
