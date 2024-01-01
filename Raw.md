@@ -180,9 +180,9 @@ var data = [
    { type: 'raw', format: 'image', flavor: 'file', data: 'assets/img/image_sample_bw.png', options: { language: "ESCPOS", dotDensity: 'double' } },
    '\x1B' + '\x40',          // init
    '\x1B' + '\x61' + '\x31', // center align
-   'Beverly Hills, CA  90210' + '\x0A',
+   'Canastota, NY  13032' + '\x0A',
    '\x0A',                   // line break
-   'www.qz.io' + '\x0A',     // text and line break
+   'http://qz.io' + '\x0A',     // text and line break
    '\x0A',                   // line break
    '\x0A',                   // line break
    'May 18, 2016 10:30 AM' + '\x0A',
