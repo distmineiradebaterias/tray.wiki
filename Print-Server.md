@@ -167,10 +167,8 @@ For secure websockets support (HTTPS), QZ Tray generates a certificate for `loca
 
 1. **Optional:** Copy the `demo` folder for testing (located in `QZ Tray\demo`) from QZ Tray to the client.
 
-1. Optionally, if Firefox support is needed, copy the following files from the Firefox installation directory:
-   * These may be located in `C:\Program Files (x86)\Mozilla Firefox\`
-     * `defaults/pref/firefox-prefs.js`
-     * `firefox-config.cfg`
+1. Optionally, if Firefox support is needed, enable the [Enterprise Roots policy](https://support.mozilla.org/en-US/kb/setting-certificate-authorities-firefox)
+
 
    > **Note:** If unsure of the location of these files on your system install QZ Tray on a test system and search for them by name.  They are both created by QZ Tray and can safely be overwritten.
 
