@@ -247,9 +247,9 @@ If your thermal or label printer has undesired results, it may be improperly con
 
 By default, QZ Tray suppresses verbose websocket information from the console, however occasionally this information may be useful for debugging/troubleshooting connectivity issues.
 
-##### Debugging WebSockets in 2.0
+##### Debugging WebSockets in 2.x
 
-* **2.0 Only** - Using the [`qz.api.showDebug(...)`](https://qz.io/api/qz.api#.showDebug) API option, verbose connection details will logged to the browser's console.
+* **2.x** - Using the [`qz.api.showDebug(...)`](https://qz.io/api/qz.api#.showDebug) API option, verbose connection details will logged to the browser's console.
 
    ```javascript
    qz.api.showDebug(true);  // must be called prior to calling qz.websocket.connect()
