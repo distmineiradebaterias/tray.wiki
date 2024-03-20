@@ -3,7 +3,7 @@
 
 ### Objective
 Perform a silent, unattended or slipstream installation of QZ Tray, such as in a corporate environment.
-* **Note** For continuous-integration (CI/CD) or quick-installation to a developer's machine, you may be interested in utilizing utilizing [`qz.sh`](#qzsh) instead, which will automatically connect to the download page and fetch the latest `stable` release.
+* **Note** For continuous-integration (CI/CD) or quick-installation to a developer's machine, you may be interested in utilizing [`qz.sh`](#qzsh) instead, which will automatically connect to the download page and fetch the latest `stable` release.
    * :bulb: CI/CD consideration: Due to environment differences,  knowledge of [[starting QZ Tray manually|command-line]] and handling [[headless operation|headless]] is a prerequisite.
 
 ### Steps
