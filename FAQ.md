@@ -181,7 +181,7 @@ The following applications may cause issues with QZ Tray installation.
    ```
 
 ##### Proxy configuration
-Organization utilizing a proxy for network access may experience connectivity issues with QZ Tray.
+Organizations utilizing a proxy for network access may experience connectivity issues with QZ Tray.
    * QZ recommends adding proxy exceptions to network resources required by QZ Tray
    * Alternatively, QZ Tray's Java instance may be coerced to use the system proxy by setting `java.net.useSystemProxies=true` in `<APP DIR>/runtime/conf/net.properties`.
 
