@@ -180,6 +180,11 @@ The following applications may cause issues with QZ Tray installation.
    /opt/qz-tray/qz-tray
    ```
 
+##### Proxy configuration
+Organization utilizing a proxy for network access may experience connectivity issues with QZ Tray.
+   * QZ recommends adding proxy exceptions to network resources required by QZ Tray
+   * Alternatively, QZ Tray's Java instance may be coerced to use the system proxy by setting `java.net.useSystemProxies=true` in `<APP DIR>/runtime/conf/net.properties`.
+
 ##### PKIX Build Path Failed
 
 Sometimes a message `java.lang.UnsupportedOperationException: Cannot parse (FILE)` will appear.  This is often a failure by Java to download the specific resource and it will be followed by `Caused by: javax.net.ssl.SSLHandshakeException: sun.security.validator.ValidatorException: PKIX path building failed`
