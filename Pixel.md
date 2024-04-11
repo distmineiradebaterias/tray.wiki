@@ -341,7 +341,7 @@ qz.print(config, data).catch(function(e) { console.error(e); });
 ```
 
 #### Color
-A [`config`](https://qz.io/api/qz.configs#.setDefaults) parameter `colorType` can be provided to specify if a document is requested to print in black & white or color.  The default is `color`, [regardless of what the OS is set to](https://github.com/qzind/tray/issues/1179).
+A [`config`](https://qz.io/api/qz.configs#.setDefaults) parameter `colorType` can be provided to specify if a document is requested to print in black & white or color.  The default is `color`, [regardless of what the OS is set to](https://github.com/qzind/tray/issues/1179). If the OS preference is preferred, provide `default` instead. (Since 2.2.4).
 
 ```js
 var config = qz.configs.create("Printer Name", { colorType: "grayscale" }); // or "color", "blackwhite"
