@@ -27,6 +27,19 @@
     ```
     > **Note:**  The installer will be placed in `./out/qz-tray-x.x.x.x`, (i.e. `.exe`, `.run`, `.pkg`)
 
+
+ 1. Build for another architecture:
+    ```bash
+    # Intel 64-bit
+    ant -Dtarget.arch=x86_64  # ... nsis, pkgbuild, makeself
+
+    # ARM 64-bit
+    ant -Dtarget.arch=arm64   # ... nsis, pkgbuild, makeself
+
+    # RISC-V 64-bit
+    ant -Dtarget.arch=riscv64 # ... nsis, pkgbuild, makeself
+    ```
+    
 ---
 
 ### Advanced
