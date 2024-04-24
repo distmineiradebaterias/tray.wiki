@@ -30,20 +30,41 @@ Basic usage is as follows:
 
    ```
    [DEBUG] 2024-04-24T14:26:42,669 @ qz.ws.substitutions.Substitutions:76
-	Matched JSON substitution rule: for: {"params":{"options":{"size":{"width":"4","height":"6"}}}}, use: {"params":{"options":{"size":{"width":"100","height":"150"},"units":"mm"}}}
+       Matched JSON substitution rule: for: {"params":{"options":{"size":{"width":"4","height":"6"}}}}, use: {"params":{"options":{"size":{"width":"100","height":"150"},"units":"mm"}}}
    ```
 
 The above example substitutes all print commands for the paper size 4x6 inches to 100x150 millimeters.
 
+#### Printer Substitution
+
+To instruct QZ Tray to send a print job to a different printer, use the `"config": { "printer": ... }` directive:
+
+   ```json
+   [
+     {
+       "use": {
+          "printer": "XPS Document Writer"
+       },
+       "for": {
+          "printer": "PDFwriter"
+       }
+     }
+   ]
+   ```
+
+   ```
+   [DEBUG] 2024-04-24T14:26:42,672 @ qz.ws.substitutions.Substitutions:76
+       Matched JSON substitution rule: for: {"params":{"printer":{"name":"PDFwriter"}}}, use: {"params":{"printer":{"name":"XPS Document Writer"}}}
+   ```
 
 #### Restricted Keywords
 * By default, certain keywords cannot be modified such as `"copies": ` or nested `"data": { "data": ... }` elements.  This is to ensure that the content and quantity being printed matches that intended by the website.
    ```
    [WARN] 2024-04-24T14:26:42,672 @ qz.ws.substitutions.Substitutions:132
-	Use of { "options": { "copies": ... } } is restricted, removing
+       Use of { "options": { "copies": ... } } is restricted, removing
    ...
    [WARN] 2024-04-24T14:26:42,672 @ qz.ws.substitutions.Substitutions:148
-	Use of { "data": { "data": ... } } is restricted, removing
+       Use of { "data": { "data": ... } } is restricted, removing
    ```
 
 #### Sanitization
