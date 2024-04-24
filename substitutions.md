@@ -13,8 +13,8 @@ For resiliency purposes, the JSON substitution is limited to trivial traits of a
 #### Basic Usage
 
 Basic usage is as follows:
-* Create a file called `substitutions.json` and place it in the QZ shared directory (**QZ Menu -> Advanced -> Diagnostic -> Browse Shared Folder**)
-* Use the keywords `use` and `for` to instruct QZ how to perform JSON substitution **replace** and **search**, respectively.
+1. Create a file called `substitutions.json` and place it in the QZ shared directory (**QZ Menu -> Advanced -> Diagnostic -> Browse Shared Folder**)
+2. Use the keywords `use` and `for` to instruct QZ how to perform JSON substitution **replace** and **search**, respectively.
    ```json
    [
      {
@@ -27,12 +27,11 @@ Basic usage is as follows:
      }
    ]
    ```
-
+3. Restart QZ Tray for the new settings to take effect.
    ```
    [DEBUG] 2024-04-24T14:26:42,669 @ qz.ws.substitutions.Substitutions:76
        Matched JSON substitution rule: for: {"params":{"options":{"size":{"width":"4","height":"6"}}}}, use: {"params":{"options":{"size":{"width":"100","height":"150"},"units":"mm"}}}
    ```
-* Restart QZ Tray for the new settings to take effect.
 
 The above example substitutes all print commands for the paper size 4x6 inches to 100x150 millimeters.
 
