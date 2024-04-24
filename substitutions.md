@@ -1,0 +1,38 @@
+### Compatibility
+
+* :white_check_mark: 2.2 | :no_entry: 2.1 | :no_entry: 2.0 | :no_entry: 1.9 | [...](Roadmap)
+
+### Contents
+
+Since QZ Tray 2.2.4, clients have the ability to make advanced client-side overrides to the JSON websocket data.  This low-level control for clients is in a [direct response to lack of flexibility by website developers](https://github.com/qzind/tray/issues/1256).
+
+For resiliency purposes, the JSON substitution is limited to trivial traits of a print job, such as **page size**, **printer name**, although this behavior can be altered slightly by adjusting [[system properties|command-line#system-properties]]. 
+
+### Usage
+
+#### Basic Usage
+
+Basic usage is as follows:
+* Create a file called `substitutions.json` and place it in the QZ shared directory (**QZ Menu -> Advanced -> Diagnostic -> Browse Shared Folder**)
+* Use the keywords `use` and `for` to instruct QZ how to perform JSON substitution **replace** and **search**, respectively.
+   ```json
+   [
+     {
+       "use": {
+         "config": { "size": { "width": "100", "height": "150" }, "units": "mm" }
+       },
+       "for": {
+         "config": { "size": { "width": "4", "height": "6" } }
+       }
+     }
+   ]
+   ```
+The above example substitutes all print commands for the paper size 4x6 inches to 100x150 millimeters.
+
+#### Restricted Keywords
+* By default, certain keywords cannot be modified such as `"copies": ` or nested `"data": { "data": ... }` elements.  This is to ensure that the content and quantity being printed matches that intended by the website.
+
+#### Sanitization
+
+* Since the [QZ Tray API](https://qz.io/api/qz) uses keywords such as `config`, `printer`, `data`, these are provided over their raw JSON counterparts (e.g. `"params": { "options": { ... }`, etc).
+* To make the JSON slightly more human-readable and human-writable, `"data": { "options": ... }` will be automatically converted to an array before matching as a convenience (e.g. `"data": [{ "options": ... }]`)
