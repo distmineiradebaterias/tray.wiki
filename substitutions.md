@@ -37,7 +37,7 @@ The above example substitutes all print commands for the paper size 4x6 inches t
 
 #### Printer Substitution
 
-To instruct QZ Tray to send a print job to a different printer, use the `"config": { "printer": ... }` directive:
+To instruct QZ Tray to send a print job to a different printer, use the `"printer": { ... }` directive:
 
    ```json
    [
