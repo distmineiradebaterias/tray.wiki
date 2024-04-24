@@ -42,6 +42,7 @@
    * [Headless Operation](headless)
    * [Unattended Deployment](deployment)
    * [Custom Provisioning](provisioning)
+   * [Client Side Substitutions](substitutions)
 * Configure Raw Printer
     * [Windows](setting-up-a-raw-printer-in-windows)
     * [Ubuntu Linux](setting-up-a-raw-printer-in-ubuntu-linux)
