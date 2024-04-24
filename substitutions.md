@@ -32,6 +32,7 @@ Basic usage is as follows:
    [DEBUG] 2024-04-24T14:26:42,669 @ qz.ws.substitutions.Substitutions:76
        Matched JSON substitution rule: for: {"params":{"options":{"size":{"width":"4","height":"6"}}}}, use: {"params":{"options":{"size":{"width":"100","height":"150"},"units":"mm"}}}
    ```
+* Restart QZ Tray for the new settings to take effect.
 
 The above example substitutes all print commands for the paper size 4x6 inches to 100x150 millimeters.
 
