@@ -130,5 +130,25 @@ To instruct QZ Tray to send a print job to a different printer, use the `"printe
    | keyword           | sanitized/expanded                                |
    |-------------------|---------------------------------------------------|
    | `"printer": ...`  | `"params": {"printer": {"name": ... } }`          |
-   | `"config": ...`   | `"params": {"options": ... }`          |
-   | `"data": {"options": ... }`     | `"params": {"data": [ { "options": ... } ] }`          |
+   | `"config": ...`   | `"params": {"options": ... }`                     |
+   | `"data": {"options": ... }`     | `"params": {"data": [ { "options": ... } ] }` |
+
+#### Advanced
+
+##### Case-Sensitivity
+
+* Case-sensitivity can be influenced by setting the property `"for": { "caseSensitive": true }`.
+
+   ```json
+   [
+     {
+       "use": {
+         "printer": "PDFwriter"
+       },
+       "for": {
+         "caseSensitive": true,
+         "printer": "XPS Document Writer"
+       }
+     }
+   ]
+   ```
