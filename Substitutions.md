@@ -67,7 +67,6 @@ To instruct QZ Tray to send a print job to a different printer, use the `"printe
    ```diff
    [WARN] 2024-04-24T14:26:42,672 @ qz.ws.substitutions.Substitutions:132
    -    Use of { "options": { "copies": ... } } is restricted, removing
-   ...
    [WARN] 2024-04-24T14:26:42,672 @ qz.ws.substitutions.Substitutions:148
    -    Use of { "data": { "data": ... } } is restricted, removing
    ```
