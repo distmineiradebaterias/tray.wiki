@@ -83,7 +83,7 @@ To instruct QZ Tray to send a print job to a different printer, use the `"printe
 
 * Justification for these default restrictions:
    * Due to the wide adoption of QZ Tray for strictly monitored items such as ticket sales, `"copies": ...` is considered to be a risk and is disabled by default.
-   * Modifying data blobs (such as URLs, base64, raw content), materially changes the print job and would otherwise default the purpose of [digitally signing](signing) the content.
+   * Modifying data blobs (such as URLs, base64, raw content), materially changes the print job and would otherwise defeat the purpose of [digitally signing](signing) the content.
 
 #### Sanitization
 
