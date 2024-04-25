@@ -30,9 +30,9 @@ Basic usage is as follows:
 3. Drag and drop the file into the **About** dialog (**QZ Menu -> About**)<br>
    <img width="500" alt="Screenshot 2024-04-24 at 5 24 14 PM" src="https://github.com/qzind/tray/assets/6345473/95b16eeb-e0eb-415e-801c-92db62fc9a23">
 4. Submit a print job and check the logs to confirm (**QZ Menu -> Advanced -> Diagnostics -> View Logs**)
-   ```
+   ```diff
    [DEBUG] 2024-04-24T14:26:42,669 @ qz.ws.substitutions.Substitutions:76
-       Matched JSON substitution rule: for: {"params":{"options":{"size":{"width":"4","height":"6"}}}}, use: {"params":{"options":{"size":{"width":"100","height":"150"},"units":"mm"}}}
+   +    Matched JSON substitution rule: for: {"params":{"options":{"size":{"width":"4","height":"6"}}}}, use: {"params":{"options":{"size":{"width":"100","height":"150"},"units":"mm"}}}
    ```
 
 5. The above example substitutes all print commands for the paper size `4x6 (in)` to `100x150 (mm)`.
@@ -54,22 +54,29 @@ To instruct QZ Tray to send a print job to a different printer, use the `"printe
    ]
    ```
 
-   ```
+   ```diff
    [DEBUG] 2024-04-24T14:26:42,672 @ qz.ws.substitutions.Substitutions:76
-       Matched JSON substitution rule: for: {"params":{"printer":{"name":"PDFwriter"}}}, use: {"params":{"printer":{"name":"XPS Document Writer"}}}
+   +    Matched JSON substitution rule: for: {"params":{"printer":{"name":"PDFwriter"}}}, use: {"params":{"printer":{"name":"XPS Document Writer"}}}
    ```
 
 #### Restricted Keywords
 * By default, certain keywords cannot be modified such as `"copies": ` or nested `"data": { "data": ... }` elements.  This is to ensure that the content and quantity being printed matches that intended by the website.
-   ```
+
+   ```diff
    [WARN] 2024-04-24T14:26:42,672 @ qz.ws.substitutions.Substitutions:132
-       Use of { "options": { "copies": ... } } is restricted, removing
+   -    Use of { "options": { "copies": ... } } is restricted, removing
    ...
    [WARN] 2024-04-24T14:26:42,672 @ qz.ws.substitutions.Substitutions:148
-       Use of { "data": { "data": ... } } is restricted, removing
+   -    Use of { "data": { "data": ... } } is restricted, removing
    ```
 
 #### Sanitization
 
 * Since the [QZ Tray API](https://qz.io/api/qz) uses keywords such as `config`, `printer`, `data`, these are provided over their raw JSON counterparts (e.g. `"params": { "options": { ... }`, etc).
 * To make the JSON slightly more human-readable and human-writable, `"data": { "options": ... }` will be automatically converted to an array before matching as a convenience (e.g. `"data": [{ "options": ... }]`)
+
+   | keyword           | sanitized                                         |
+   |-------------------|---------------------------------------------------|
+   | `"printer": ...`  | `"params": {"printer": {"name": ... } }`          |
+   | `"config": ...`   | `"params": {"options": ... }`          |
+   | `"data": {"options": ... }`     | `"params": {"data": [ { "options": ... } ] }`          |
