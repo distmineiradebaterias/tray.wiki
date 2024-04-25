@@ -73,10 +73,11 @@ To instruct QZ Tray to send a print job to a different printer, use the `"printe
 
 #### Sanitization
 
-* Since the [QZ Tray API](https://qz.io/api/qz) uses keywords such as `config`, `printer`, `data`, these are provided over their raw JSON counterparts (e.g. `"params": { "options": { ... }`, etc).
-* To make the JSON slightly more human-readable and human-writable, `"data": { "options": ... }` will be automatically converted to an array before matching as a convenience (e.g. `"data": [{ "options": ... }]`)
+* For convenience and consistency with the [api](https://qz.io/api/qz), keywords such as `config`, `printer`, `data`, are offered over their raw JSON counterparts (e.g. `"config": { ... }` versus `"params": { "options": { ... }`)
+* To make the JSON slightly more human-readable/human-writable implied arrays, such as `data` will be automatically converted to an array before matching (e.g. `"data": { "options": ... }` versus `"data": [{ "options": ... }]`)
+* Sanitization applies automatically, but is not required; the expanded/verbatim versions are always supported.
 
-   | keyword           | sanitized                                         |
+   | keyword           | sanitized/expanded                                |
    |-------------------|---------------------------------------------------|
    | `"printer": ...`  | `"params": {"printer": {"name": ... } }`          |
    | `"config": ...`   | `"params": {"options": ... }`          |
