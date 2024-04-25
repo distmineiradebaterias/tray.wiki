@@ -62,6 +62,7 @@ To instruct QZ Tray to send a print job to a different printer, use the `"printe
 #### Restricted Keywords
 * By default, certain keywords cannot be modified such as `"copies": ` or nested `"data": { "data": ... }` elements.  This is to ensure that the content and quantity being printed matches that intended by the website.
 * This behavior can be disabled by setting property [`security.substitutions.restrict`](command-line#system-properties) to `false`.
+   ##### Restrict (`true`)
 
    ```diff
    [WARN] 2024-04-24T14:26:42,672 @ qz.ws.substitutions.Substitutions:132
@@ -70,6 +71,19 @@ To instruct QZ Tray to send a print job to a different printer, use the `"printe
    [WARN] 2024-04-24T14:26:42,672 @ qz.ws.substitutions.Substitutions:148
    -    Use of { "data": { "data": ... } } is restricted, removing
    ```
+
+   ##### Restrict (`false`)
+
+   ```diff
+   [DEBUG] 2024-04-25T13:27:23,844 @ qz.ws.substitutions.Substitutions:79
+   +    Matched JSON substitution rule: for: {"params":{"options":{"copies":1}}}, use: {"params":{"options":{"copies":3}}}
+   [DEBUG] 2024-04-25T13:27:23,844 @ qz.ws.substitutions.Substitutions:79
+   +    Matched JSON substitution rule: for: {"params":{"data":[{"data":"https://google.com"}]}}, use: {"params":{"data":[{"data":"https://yahoo.com"}]}}
+   ```
+
+* Justification for these default restrictions:
+   * Due to the wide adoption of QZ Tray for strictly monitored items such as ticket sales, `"copies": ...` is considered to be a risk and is disabled by default.
+   * Modifying data blobs (such as URLs, base64, raw content), materially changes the print job and would otherwise default the purpose of [digitally signing](signing) the content.
 
 #### Sanitization
 
