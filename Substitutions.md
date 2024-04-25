@@ -59,6 +59,21 @@ To instruct QZ Tray to send a print job to a different printer, use the `"printe
    +    Matched JSON substitution rule: for: {"params":{"printer":{"name":"PDFwriter"}}}, use: {"params":{"printer":{"name":"XPS Document Writer"}}}
    ```
 
+#### Size Substitution
+
+* The most common reason for JSON substitutions is unwillness of a website provider to modify their application for custom paper sizes.  Although justifications for this are generally warranted (e.g. strict shipping regulations), the resulting impact to the end-users can crippling.  Examples are provided with and without quotations for convenience.
+
+   ##### US Letter vs. A4
+
+   ```json
+   [
+     {
+       "use": { "config": {"size": {"width": 210, "height": 297}, "units": "mm"} },
+       "for": { "config": {"size": {"width": 8.5, "height": 11}, "units": "in"} }
+     }
+   ]
+   ```
+
 #### Restricted Keywords
 * By default, certain keywords cannot be modified such as `"copies": ` or nested `"data": { "data": ... }` elements.  This is to ensure that the content and quantity being printed matches that intended by the website.
 * This behavior can be disabled by setting property [`security.substitutions.restrict`](command-line#system-properties) to `false`.
