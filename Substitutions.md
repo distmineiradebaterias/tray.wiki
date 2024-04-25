@@ -61,7 +61,7 @@ To instruct QZ Tray to send a print job to a different printer, use the `"printe
 
 #### Size Substitution
 
-* The most common reason for JSON substitutions is unwillness of a website provider to modify their application for custom paper sizes.  Although justifications for this are generally warranted (e.g. strict shipping regulations), the resulting impact to the end-users can crippling.  Examples are provided with and without quotations for convenience.
+* The most common reason for JSON substitutions is unwillness of a website provider to modify their application for custom paper sizes.  Although justifications for this are generally warranted (e.g. strict shipping regulations), the resulting impact to the end-users can crippling.
 
    ##### US Letter vs. A4
 
@@ -70,6 +70,28 @@ To instruct QZ Tray to send a print job to a different printer, use the `"printe
      {
        "use": { "config": {"size": {"width": 210, "height": 297}, "units": "mm"} },
        "for": { "config": {"size": {"width": 8.5, "height": 11}, "units": "in"} }
+     }
+   ]
+   ```
+
+   ##### Rollo
+
+   ```json
+   [
+     {
+       "use": { "config": {"size": {"width": 100, "height": 150}, "units": "mm"} },
+       "for": { "config": {"size": {"width": 4, "height": 6}, "units": "in"} }
+     }
+   ]
+   ```
+
+   ##### Brother DK-1247
+
+   ```json
+   [
+     {
+       "use": { "config": {"size": {"width": 4.08, "height": 6.47}, "units": "in"} },
+       "for": { "config": {"size": {"width": 4, "height": 6}, "units": "in"} }
      }
    ]
    ```
