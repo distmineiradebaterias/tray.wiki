@@ -19,10 +19,10 @@ Basic usage is as follows:
    [
      {
        "use": {
-         "config": { "size": { "width": "100", "height": "150" }, "units": "mm" }
+         "config": {"size": {"width": "100", "height": "150"}, "units": "mm"}
        },
        "for": {
-         "config": { "size": { "width": "4", "height": "6" } }
+         "config": {"size": {"width": "4", "height": "6"}}
        }
      }
    ]
