@@ -137,7 +137,7 @@ To instruct QZ Tray to send a print job to a different printer, use the `"printe
 
 ##### Case-Sensitivity
 
-* Case-sensitivity can be influenced by setting the property `"for": { "caseSensitive": true }`.
+* Case-sensitive searching can be influenced by setting the property `"for": { "caseSensitive": true }`.  By default all searches will ignore case when comparing.
 
    ```json
    [
