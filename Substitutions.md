@@ -4,9 +4,9 @@
 
 ### Contents
 
-Since QZ Tray [2.2.4](https://github.com/qzind/tray/releases/tag/v2.2.4), clients have the ability to make advanced client-side overrides to the JSON websocket data.  This low-level control for clients is in a [direct response to lack of flexibility by website developers](https://github.com/qzind/tray/issues/1256).
+Since QZ Tray [2.2.4](https://github.com/qzind/tray/releases/tag/v2.2.4), clients have the ability to make advanced client-side overrides to the JSON websocket data.  This low-level control for clients is in [direct response to lack of flexibility by website developers](https://github.com/qzind/tray/issues/1256).
 
-For resiliency purposes, the JSON substitution is limited **only to trivial traits of a print job**, such as **page size**, **printer name**, although this behavior can be altered slightly by loosening the security of certain [restricted keywords](#restricted-keywords).
+For resiliency, the JSON substitution is limited **only to trivial traits of a print job**, such as **page size** and **printer name**, although this behavior can be altered slightly by loosening the security of certain [restricted keywords](#restricted-keywords).
 
 ### Usage
 
@@ -61,7 +61,7 @@ To instruct QZ Tray to send a print job to a different printer, use the `"printe
 
 #### Size Substitution
 
-* The most common reason for JSON substitutions is unwillness of a website provider to modify their application for custom paper sizes.  Although justifications for this are generally warranted (e.g. strict shipping regulations), the resulting impact to the end-users can crippling.
+* The most common reason for JSON substitutions is the unwillness of website providers to modify their application for custom paper sizes.  Although justifications for this are generally warranted (e.g. strict shipping regulations), the resulting impact to the end-users can be crippling.
 
    ##### US Letter vs. A4
 
@@ -124,8 +124,8 @@ To instruct QZ Tray to send a print job to a different printer, use the `"printe
 #### Sanitization
 
 * For convenience and consistency with the [api](https://qz.io/api/qz), keywords such as `config`, `printer`, `data`, are offered over their verbatim JSON counterparts (See table).
-* To make the JSON slightly more human-readable/human-writable implied arrays, such as `data` will be automatically converted to an array before matching (See table).
-* Sanitization applies automatically, but is not required; the expanded/verbatim versions are always supported.
+* To make the JSON slightly more human-readable/human-writable, implied arrays such as `data` will be automatically converted to an array before matching (See table).
+* If desired, the sanitized/expanded versions may be used verbatim instead.
 
    | keyword           | sanitized/expanded                                |
    |-------------------|---------------------------------------------------|
@@ -137,7 +137,7 @@ To instruct QZ Tray to send a print job to a different printer, use the `"printe
 
 ##### Case-Sensitivity
 
-* Case-sensitive searching can be influenced by setting the property `"for": { "caseSensitive": true }`.  By default all searches will ignore case when comparing.
+* Case-sensitive searching can be configured by setting the property `"for": { "caseSensitive": true }`.  By default all searches will ignore case when comparing.
 
    ```json
    [
