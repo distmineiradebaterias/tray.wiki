@@ -29,6 +29,7 @@ Basic usage is as follows:
    ```
 3. Drag and drop the file into the **About** dialog (**QZ Menu -> About**)<br>
    <img width="500" alt="Screenshot 2024-04-24 at 5 24 14 PM" src="https://github.com/qzind/tray/assets/6345473/95b16eeb-e0eb-415e-801c-92db62fc9a23">
+   * Alternately, you may copy this file to `<SHARED_DIR>/substitutions.json` (**QZ Tray -> Advanced -> Diagnostics -> Browse Shared Folder**) and restart QZ Tray.
 4. Submit a print job and check the logs to confirm (**QZ Menu -> Advanced -> Diagnostics -> View Logs**)
    ```diff
    [DEBUG] 2024-04-24T14:26:42,669 @ qz.ws.substitutions.Substitutions:76
