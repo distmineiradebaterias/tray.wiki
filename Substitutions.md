@@ -6,7 +6,7 @@
 
 Since QZ Tray [2.2.4](https://github.com/qzind/tray/releases/tag/v2.2.4), clients have the ability to make advanced client-side overrides to the JSON websocket data.  This low-level control for clients is in [direct response to lack of flexibility by website developers](https://github.com/qzind/tray/issues/1256).
 
-For resiliency, the JSON substitution is limited **only to trivial traits of a print job**, such as **page size** and **printer name**, although this behavior can be altered slightly by loosening the security of certain [restricted keywords](#restricted-keywords).
+For resiliency, the JSON substitution is limited **only to trivial traits of a print job**, such as [**page size**](#size-substitution) and [**printer name**](#printer-substitution), although this behavior can be altered slightly by loosening the security of certain [restricted keywords](#restricted-keywords).
 
 ### Usage
 
