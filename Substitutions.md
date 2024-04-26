@@ -147,6 +147,7 @@ To instruct QZ Tray to send a print job to a different printer, use the `"printe
    | keyword           | sanitized/expanded                                |
    |-------------------|---------------------------------------------------|
    | `"printer": ...`  | `"params": {"printer": {"name": ... } }`          |
+   | `"query": ...`    | `"params": {"query": ... }`          |
    | `"config": ...`   | `"params": {"options": ... }`                     |
    | `"data": {"options": ... }`     | `"params": {"data": [ { "options": ... } ] }` |
 
