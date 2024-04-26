@@ -115,7 +115,7 @@ To instruct QZ Tray to send a print job to a different printer, use the `"printe
 
 #### Restricted Keywords
 * By default, certain keywords cannot be modified such as `"copies": ` or nested `"data": { "data": ... }` elements.  This is to ensure that the content and quantity being printed matches that intended by the website.
-* This behavior can be disabled by setting property [`security.substitutions.restrict`](command-line#system-properties) to `false`.
+* This behavior can be disabled by setting property [`security.substitutions.strict`](command-line#system-properties) to `false`.
    ##### Restrict (`true`)
 
    ```diff
@@ -152,6 +152,10 @@ To instruct QZ Tray to send a print job to a different printer, use the `"printe
    | `"data": {"options": ... }`     | `"params": {"data": [ { "options": ... } ] }` |
 
 #### Advanced
+
+##### Disable Subtitutions
+
+* Substitutions are enabled by default for all QZ Tray installation.  If needed, this feature can be disabled by setting property [`security.substitutions.enable`](command-line#system-properties) to `false`.
 
 ##### Case-Sensitivity
 
