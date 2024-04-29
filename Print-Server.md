@@ -68,8 +68,6 @@ That's it! At this point, an HTTP connection can be made from a client to the se
  
 For secure websockets support (HTTPS), QZ Tray generates a certificate for `localhost` traffic at install time called `root-ca.crt`.  In order for QZ Tray to run on a separate machine, the `hostname` (usually "localhost") must exist in the certificate.  This is an override which is done by running a custom script.
 
-> **Note:** Alternately, you may provide an custom `.properties` file directly to Java using `-DsslPropertiesFile=path/to/my.properties`.
-
 1. Re-run the certificate generation (`"foo.bar"` is the hostname that QZ Tray will run on). If you require Firefox HTTPS support, Firefox needs to be installed prior to this step.
    * This will re-generate the `qz-tray.properties`, `root-ca.crt` and `qz-tray.jks`
 
@@ -157,6 +155,8 @@ For secure websockets support (HTTPS), QZ Tray generates a certificate for `loca
    ```
 
 4. Relaunch QZ Tray. ***This must be done every time you regenerate a certificate.***
+
+> **Note:** Alternatively, you may provide an custom `.properties` file directly to Java using `-DsslPropertiesFile=path/to/my.properties`.
 
 ### Copy Files to Client
 
