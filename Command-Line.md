@@ -65,48 +65,47 @@ Since 2.2.0
 ```
 
 ```
-USAGE
-   java -jar qz-tray.jar [options]
+Usage: java -jar qz-tray.jar (command)
 
 INFORMATION
-  --help, -h, /?              Display help information and exit.
-  --version, -v               Display version information and exit.
-  --bundleid, -i              Display Apple bundle identifier and exit.
-  --libinfo, -l               Display detailed library version information and exit.
+  --help, -h, /?                   Display help information and exit.
+  --version, -v                    Display version information and exit.
+  --bundleid, -i                   Display Apple bundle identifier and exit.
+  --libinfo, -l                    Display detailed library version information and exit.
 
 ACTION
-  --allow, --whitelist, -a    Add the specified certificate to allowed.dat.
-                                java -jar qz-tray.jar --allow cert.pem
-  --block, --blacklist, -b    Add the specified certificate to blocked.dat.
-                                java -jar qz-tray.jar --block cert.pem
-  --file-allow                Add the specified file.allow entry to qz-tray.properties for FileIO operations
-                              sandboxed to a specified certificate if provided
-                                java -jar qz-tray.jar --file-allow /my/file/path [--sandbox "Company Name"]
-  --file-remove               Removes the specified file.allow entry from qz-tray.properties for FileIO operations
-                                java -jar qz-tray.jar --file-remove /my/file/path
+  --allow, --whitelist, -a         Add the specified certificate to allowed.dat.
+                                     java -jar qz-tray.jar --allow cert.pem
+  --block, --blacklist, -b         Add the specified certificate to blocked.dat.
+                                     java -jar qz-tray.jar --block cert.pem
+  --file-allow                     Add the specified file.allow entry to qz-tray.properties for FileIO operations, sandboxed to a specified certificate if provided
+                                     java -jar qz-tray.jar --file-allow /my/file/path [--sandbox "Company Name"]
+  --file-remove                    Removes the specified file.allow entry from qz-tray.properties for FileIO operations
+                                     java -jar qz-tray.jar --file-remove /my/file/path
 
 OPTION
-  --honorautostart, -A        Read and honor any autostart preferences before launching.
-  --steal, qz:steal           Ask other running instance to stop so that this instance can take precedence.
-  --headless                  Force startup "headless" without graphical interface or interactive components.
+  --honorautostart, -A             Read and honor any autostart preferences before launching. [true]
+  --steal, qz:steal                Ask other running instance to stop so that this instance can take precedence. [false]
+  --headless                       Force startup "headless" without graphical interface or interactive components. [false]
 
 INSTALLER
-  preinstall                  Perform critical pre-installation steps: Stop instances, all other special considerations.
-  install                     Copy to the specified destination and preforms platform-specific registration.
-                                java -jar qz-tray.jar install --dest /my/install/location [--silent]
-  certgen                     Performs certificate generation and registration for proper HTTPS support.
-                                java -jar qz-tray.jar certgen [--key key.pem --cert cert.pem] [--pfx cert.pfx --pass 12345] [--host "list;of;hosts"]
-  uninstall                   Perform all uninstall tasks: Stop instances, delete files, unregister settings.
-  spawn                       Spawn an instance of the specified program as the logged-in user, avoiding starting as the root user if possible.
-                                java -jar qz-tray.jar spawn [program params ...]
+  preinstall                       Perform critical pre-installation steps: Stop instances, all other special considerations.
+  install                          Copy to the specified destination and preforms platform-specific registration.
+                                     java -jar qz-tray.jar install --dest /my/install/location [--silent]
+  certgen                          Performs certificate generation and registration for proper HTTPS support.
+                                     java -jar qz-tray.jar certgen [--key key.pem --cert cert.pem] [--pfx cert.pfx --pass 12345] [--host "list;of;hosts"]
+  uninstall                        Perform all uninstall tasks: Stop instances, delete files, unregister settings.
+  spawn                            Spawn an instance of the specified program as the logged-in user, avoiding starting as the root user if possible.
+                                     java -jar qz-tray.jar spawn [program params ...]
 
 BUILD
-  jlink                       Download, compress and bundle a Java Runtime
-                                java -jar qz-tray.jar jlink [--platform mac|windows|linux] [--arch x64|aarch64]
-                                  [--gc hotspot|j9]
-
+  jlink                            Download, compress and bundle a Java Runtime
+                                     java -jar qz-tray.jar jlink [--platform mac|windows|linux] [--arch x64|aarch64] [--vendor bellsoft|eclipse|...] [--version ...] [--gc hotspot|openj9] [--gcversion ...]
+  provision                        Provision/bundle addition settings or resources into this installer
+                                     java -jar qz-tray.jar provision --json file.json [--target-os windows --target-arch x86_64]
 For help on a specific command:
   Usage: java -jar qz-tray.jar --help (command)
+    --help --file-allow
     --help install
     --help certgen
 ```
@@ -126,6 +125,8 @@ QZ Tray will honor Java system properties via command-line override [`QZ_OPTS`](
 | `tray.idle.javafx` |  When idle, startup Java FX in the background | `java -Dtray.javafx=true -jar qz-tray.jar ...` |
 | `security.file.enabled` | Enable/disable all File Communications features [true] | `java -Dsecurity.file.enabled=false -jar qz-tray.jar ...` |
 | `security.file.strict` | Enable/disable signing requirements for File Communications features [true] | `java -Dsecurity.file.strict=false -jar qz-tray.jar ...` |
+| `security.substitutions.enable` | Enable/disable client-side JSON data substitutions via "substitutions.json" file [true] (Since 2.2.4) | `java -Dsecurity.substitutions.enable=false -jar qz-tray.jar ...` |
+| `security.substitutions.strict` | Enable/disable restrictions for materially changing JSON substitutions such as "copies":, "data": { "data": ... } blobs [true] (Since 2.2.4) | `java -Dsecurity.substitutions.strict=false -jar qz-tray.jar ...` |
 | `security.data.protocols` | URL protocols allowed for print, serial, hid, etc [http,https] (Since 2.2.4) | `java -Dsecurity.data.protocols="ftp" -jar qz-tray.jar ...` |
 | `security.print.tofile` | Enable/disable printing directly to file paths [false] (Since 2.2.4) |  `java -Dsecurity.print.tofile=true -jar qz-tray.jar ...` |
 | `security.wss.snistrict` | Enables strict http/websocket SNI checks [false] (Since 2.2.4) |  `java -Dsecurity.wss.snistrict=true -jar qz-tray.jar ...` |
@@ -134,6 +135,8 @@ QZ Tray will honor Java system properties via command-line override [`QZ_OPTS`](
 | `tray.file.enabled` | Enable/disable File IO | `java -Dtray.file.enabled=false -jar qz-tray.jar ...` |
 | `tray.file.strict` | Enable/disable valid signatures for File IO | `java -Dtray.file.strict=false -jar qz-tray.jar ...` |
 | `printer.status.jobdata` | Returns binary job data with printer job events (Since 2.2.2) | `java -Dprinter.status.jobdata=true -jar qz-tray.jar ...` |
+| `websocket.secure.ports` | Comma separated list of secure websocket (wss://) ports to use [8181,8282,8383,8484] (Since 2.2.4) |  `java -Dwebsocket.secure.ports=9191,9292 -jar qz-tray.jar ...` |
+| `websocket.insecure.ports` | Comma separated list of insecure websocket (ws://) ports to use [8182,8283,8384,8485] (Since 2.2.4) |  `java -Dwebsocket.insecure.ports=9192,9293 -jar qz-tray.jar ...` |
 | `log.disable` | Disables logging. (Since 2.2.3) | `java -Dlog.disable=true -jar qz-tray.jar ...` |
 | `log.size` | Modify the log file size before rotating to a new file (Since 2.2.3) | `java -Dlog.size=2097152 -jar qz-tray.jar ...` |
 | `log.rotate` | Modifies the number of rotated log files. (Since 2.2.3) | `java -Dlog.rotate=9 -jar qz-tray.jar ...` |
