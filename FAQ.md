@@ -189,6 +189,7 @@ Sometimes a message `java.lang.UnsupportedOperationException: Cannot parse (FILE
      * **Broken certificate chain** Remedy: Check validity sslshopper.com, fix chain per CA instructions.
      * **Self-signed certificate**  Remedy: Add an exception to Proxy or Firewall for this address -- OR -- Install certificate into Java.
      * **Newly-trusted CA**  Remedy: Update Java.  This is fairly common for LetsEncrypt certificates.
+   * Possible remedy: Add `-Djavax.net.ssl.trustStoreType=WINDOWS-ROOT` to the [command line options](command-line#contents).
 
 #### Crash During Printing
 #### Cannot Launch Software
