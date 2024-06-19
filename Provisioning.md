@@ -44,9 +44,7 @@ Certificates are installed during the [`"phase": "startup"`](#phase) and write a
 ```
 
 ### Property
-Properties are installed during [`"phase": "certgen"`](#phase) (during install) and writes a [properties entry](command-line#system-properties) to `qz-tray.properties` located in the installation directory. (e.g. `%PROGRAMFILES%\QZ Tray`)
-
-* Note: `websocket.secure.ports` and `websocket.insecure.ports` are an exception and must be provided during [`"phase": "install"`](#phase) to be available to the desktop installer.
+Properties are installed during [`"phase": "certgen"`](#phase)‡ (post-install) and writes a [properties entry](command-line#system-properties) to `qz-tray.properties` located in the installation directory. (e.g. `%PROGRAMFILES%\QZ Tray`)
 
 ```json
 [
@@ -57,6 +55,8 @@ Properties are installed during [`"phase": "certgen"`](#phase) (during install) 
    }
 ]
 ```
+
+* ‡ `websocket.secure.ports` and `websocket.insecure.ports` are an exception and must be provided during [`"phase": "install"`](#phase) to be available earlier to the desktop installer.
 
 ### Preference
 Properties are installed during [`"phase": "startup"`](#phase) and write a [properties entry](command-line#system-properties) to `prefs.properties` located in the user data directory (e.g. `%APPDATA%\qz`)
