@@ -155,7 +155,7 @@ To instruct QZ Tray to send a print job to a different printer, use the `"printe
 
 ##### Disable Subtitutions
 
-* Substitutions are enabled by default for all QZ Tray installation.  If needed, this feature can be disabled by setting property [`security.substitutions.enable`](command-line#system-properties) to `false`.
+* Substitutions are **enabled** by default for all QZ Tray installations.  If needed, this feature can be **disabled** by setting property [`security.substitutions.enable`](command-line#system-properties) to `false`.
 
 ##### Case-Sensitivity
 
