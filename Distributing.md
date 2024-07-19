@@ -48,12 +48,8 @@ Sign the `.exe` using DigiCert EV cert on Windows.  Note, if you're on a High DP
 * Which then can be monitored remotely using:
 
    ```bash
-   xcrun altool --eval-info a1b2c3d4e5-a1b2-a1b2-a1b2-a1b2c3d4e5f6 -u <developer-id>@qz.io
+   xcrun notarytool log abcdefgh-abcd-1234-abcd-abcdefghij --apple-id <developer-id>@qz.io --password <the-secure-password> --team-id <team-id>
    ```
-* If approved, Apple will send an email:
-
-   > **Subject:** Your Mac software was notarized.<br>
-   > **Body:** The Mac software that you uploaded (bundle identifier `io.qz.qz-tray`) was successfully notarized.
 
 * Finally, staple the installer:
    ```bash
