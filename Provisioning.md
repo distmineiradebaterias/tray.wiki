@@ -28,16 +28,16 @@ Provide custom deployment options with QZ Tray
 
 ## Provision Types
 
-[Certificate](#certificate) | [Property](#property) | [Preference](#preference) | [Script](#script) | [Software](#software) | [Remover](#remover)
+[Cert](#cert) | [Property](#property) | [Preference](#preference) | [Script](#script) | [Software](#software) | [Remover](#remover)
 
-### Certificate
+### Cert
 Certificates are installed during the [`"phase": "startup"`](#phase) and write an entry to `allowed.dat` (e.g. `%APPDATA%\qz`) to avoid clicking "Remember this decision".
 
 ```json
 [
    {
       "description": "Trusts a certificate",
-      "type": "certificate",
+      "type": "cert",
       "data": "digital-certificate.txt"
    }
 ]
