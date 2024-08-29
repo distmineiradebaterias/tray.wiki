@@ -112,7 +112,18 @@ For help on a specific command:
 
 ### System Properties
 
-QZ Tray will honor Java system properties via command-line override [`QZ_OPTS`](#environmental-variables) or via `qz-tray.properties`.  Some may also be honored via the user's `prefs.properties`.
+QZ Tray will honor Java system properties via:
+* Command-line override: [`-Doption=value`](#command-line-usage)
+* Environmental variables: [`QZ_OPTS`](#environmental-variables)
+* Properties file: `qz-tray.properties` (**Advanced** --> **Diagnostic** --> **Browse App Folder**)
+* Preferences file: `prefs.properties`* (**Advanced** --> **Diagnostic** --> **Browse User Folder**)<br>\*for those that support it
+
+e.g.
+
+```properties
+websocket.secure.ports=9191,9292
+websocket.insecure.ports=9192,9293
+```
 
 | Property          | Description  | Example        |
 |-------------------|--------------|----------------|
