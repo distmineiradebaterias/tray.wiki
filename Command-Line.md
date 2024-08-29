@@ -121,6 +121,7 @@ QZ Tray will honor Java system properties via:
 e.g.
 
 ```properties
+# custom websocket port example
 websocket.secure.ports=9191,9292
 websocket.insecure.ports=9192,9293
 ```
