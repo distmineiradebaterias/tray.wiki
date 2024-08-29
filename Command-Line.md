@@ -116,7 +116,7 @@ QZ Tray will honor Java system properties via:
 * Command-line override: [`-Doption=value`](#command-line-usage)
 * Environmental variables: [`QZ_OPTS`](#environmental-variables)
 * Properties file: `qz-tray.properties` (**Advanced** --> **Diagnostic** --> **Browse App Folder**)
-* Preferences file: `prefs.properties`* (**Advanced** --> **Diagnostic** --> **Browse User Folder**)<br>\*for those that support it
+* Preferences file: `prefs.properties`* (**Advanced** --> **Diagnostic** --> **Browse User Folder**)<br>\*for properties which support user-scoped overrides
 
 e.g.
 
