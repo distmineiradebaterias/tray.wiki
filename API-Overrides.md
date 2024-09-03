@@ -9,12 +9,7 @@ QZ Tray 2.1+ uses native promises and an internal sha256 hashing and require no 
 QZ Tray 2.0 is bundled with RSVP to provide [ECMAScript 6 Promise](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Promise) support. If RSVP is not desired, it can be overridden using [`qz.api.setPromiseType(...)`](https://qz.io/api/qz.api#.setPromiseType) to avoid `ReferenceError: RSVP is not defined` or `Uncaught TypeError: Cannot read property 'promise' of null`.  Override examples are provided below.
 
 
-### Native Promises
-1. Override RSVP with native Promises using [`qz.api.setPromiseType(...)`](https://qz.io/api/qz.api#.setPromiseType).
-
- ```javascript
-qz.api.setPromiseType(function promise(resolver) { return new Promise(resolver); });
- ```
+### Promises
 
 ### BlueBird
 
@@ -26,7 +21,7 @@ qz.api.setPromiseType(function promise(resolver) { return new Promise(resolver);
  > or via npm : `npm install bluebird`
 
 
-2. Override RSVP with Bluebird using [`qz.api.setPromiseType(...)`](https://qz.io/api/qz.api#.setPromiseType).
+2. Override Promise with Bluebird using [`qz.api.setPromiseType(...)`](https://qz.io/api/qz.api#.setPromiseType).
 
  ```javascript
  // var Promise = require('bluebird');
@@ -43,7 +38,7 @@ qz.api.setPromiseType(function promise(resolver) { return new Promise(resolver);
  > or via npm : `npm install q`
 
 
-2. Override RSVP with Q using [`qz.api.setPromiseType(...)`](https://qz.io/api/qz.api#.setPromiseType).
+2. Override Promise with Q using [`qz.api.setPromiseType(...)`](https://qz.io/api/qz.api#.setPromiseType).
 
  ```javascript
  var Q = require('q');
@@ -51,7 +46,7 @@ qz.api.setPromiseType(function promise(resolver) { return new Promise(resolver);
  ```
 
 ### RSVP
-Keep RSVP, but use it through a framework that doesn't pollute the global namespace:
+Override Promise with RSVP, but use it through a framework that doesn't pollute the global namespace:
 
  ```javascript
  var RSVP = require('rsvp');
@@ -66,44 +61,6 @@ var WebSocket = require('ws'); // require('websocket').w3cwebsocket
 qz.api.setWebSocketType(WebSocket);
 ```
 
-### Override SHA256
-A hashing algorithm is required for signature validation.  Use [`qz.api.setSha256Type(...)`](https://qz.io/api/qz.api#.setSha256Type) to override the default hashing library and avoid `TypeError: _qz.tools.hash is not a function`.
-
-#### Native
-
-Since QZ Tray 2.0.5, the [native browser `crypto` can be used](https://github.com/qzind/tray/pull/247#issuecomment-336617879).  This will [only work with HTTPS](https://bugs.chromium.org/p/chromium/issues/detail?id=373032) pages.
-
-#### Node 6.5
-
-```javascript
-qz.api.setSha256Type(function(data) {
-   return crypto.createHash('sha256').update(data).digest('hex');
-});
-```
- * `2.0.1` and older only.  Newer versions include this logic by default.
-
-#### Node 4.5
-
- * Requires `sha.js`
-
-```js
-var createHash = require('sha.js');
-qz.api.setSha256Type(function(data) {
-    return createHash('sha256').update(data).digest('hex');
-});
-```
-
-#### AngularJS
-
-```js
-// qz-tray.js 2.1.0 and older
-import * as sha256 from 'js-sha256';
-qz.api.setSha256Type(function(data) { return sha256(data); });
-
-// qz-tray.js 2.1.1 and higher: sha256 is bundled
-```
-
-
 ### Node Quickstart
 Install dependencies:
 ```bash
@@ -113,7 +70,7 @@ npm install qz-tray ws q
 Provide API overrides and start talking to QZ Tray:
 ```js
 var qz = require('qz-tray');
-qz.api.setPromiseType(require('q').Promise);
+// qz.api.setPromiseType(require('q').Promise);
 qz.api.setWebSocketType(require('ws'));
 
 qz.websocket.connect()
@@ -174,6 +131,40 @@ declare module 'qz-tray';
 
 <details>
 <summary>QZ Tray 2.0</summary>
+
+### Native Promises
+1. Override RSVP with native Promises using [`qz.api.setPromiseType(...)`](https://qz.io/api/qz.api#.setPromiseType).
+
+ ```javascript
+qz.api.setPromiseType(function promise(resolver) { return new Promise(resolver); });
+ ```
+
+### Override SHA256
+A hashing algorithm is required for signature validation.  Use [`qz.api.setSha256Type(...)`](https://qz.io/api/qz.api#.setSha256Type) to override the default hashing library and avoid `TypeError: _qz.tools.hash is not a function`.
+
+#### Native
+
+Since QZ Tray 2.0.5, the [native browser `crypto` can be used](https://github.com/qzind/tray/pull/247#issuecomment-336617879).  This will [only work with HTTPS](https://bugs.chromium.org/p/chromium/issues/detail?id=373032) pages.
+
+#### Node 6.5
+
+```javascript
+qz.api.setSha256Type(function(data) {
+   return crypto.createHash('sha256').update(data).digest('hex');
+});
+```
+ * `2.0.1` and older only.  Newer versions include this logic by default.
+
+#### Node 4.5
+
+ * Requires `sha.js`
+
+```js
+var createHash = require('sha.js');
+qz.api.setSha256Type(function(data) {
+    return createHash('sha256').update(data).digest('hex');
+});
+```
 
 ```bash
 npm install js-sha256
