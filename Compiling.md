@@ -22,7 +22,7 @@
  1. Package
     ```bash
     ant nsis       # <-- Windows installer
-    ant pkgbuild   # <-- Apple installer
+    ant pkgbuild   # <-- Apple installer (macOS only)
     ant makeself   # <-- Linux installer
     ```
     > **Note:**  The installer will be placed in `./out/qz-tray-x.x.x.x`, (i.e. `.exe`, `.run`, `.pkg`)
