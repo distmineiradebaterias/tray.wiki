@@ -48,5 +48,8 @@ Since 2.1.4, QZ Tray supports [stealing another instance](https://github.com/qzi
 * Administrators can start QZ Tray with the [command-line](command-line) flag `--steal`<br>-- OR --
 * Web developers can start QZ Tray with the hyperlink `qz:steal` (instead of `qz:launch`)
    * **Note:** `qz:steal` is NOT currently supported on Mac, please use the properties or environmental technique instead.
+* In a multi-user environment, client environments can choose to detect the user login event and steal the QZ instance. Examples provided here:
+   * Batch: [`start_if_active.bat`](https://gist.github.com/tresf/ff91bd29f1f6846c13bf6f8bc255ab55)
+   * PowerShell: [`start_if_active.bat.ps1`](https://gist.github.com/tresf/4e19e15ad38354af6732ee701c990102)
 
 
