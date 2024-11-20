@@ -11,7 +11,8 @@
 
 ### Steps
 
-#### Renew License
+#### Renew Support
+###### Renew License
 
 1. Navigate to https://buy.qz.io/myaccount.asp (alternatively, https://buy.qz.io and click "My Account" at the top of the screen)
 
