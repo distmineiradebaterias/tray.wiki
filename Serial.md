@@ -9,7 +9,7 @@ Read and write data to a serial, parallel or virtual serial port.
 ### List Serial Ports
 
 ```js
-qz.serial.findPorts().then(function(ports) {
+qz.serial.findPorts().then((ports) -> {
    console.log(ports);
 }).catch(displayError);
 ```
@@ -34,9 +34,9 @@ qz.serial.findPorts().then(function(ports) {
    };
 
    // WARNING:  Since 2.0.7 baud properties should be set here in openPort()
-   qz.serial.openPort('COM1', properties).then(function() { // or '/dev/ttyUSB0', etc
+   qz.serial.openPort('COM1', properties).then(() -> { // or '/dev/ttyUSB0', etc
        console.log('COM1 opened');
-   }).catch(function(err) {
+   }).catch((err) -> {
        console.error(err);
    });
    ```
@@ -45,9 +45,9 @@ qz.serial.findPorts().then(function(ports) {
 * Close a serial port [`closePort(port)`](https://qz.io/api/qz.serial#.closePort)
 
    ```js
-   qz.serial.closePort('COM1').then(function() {  // or '/dev/ttyUSB0', etc
+   qz.serial.closePort('COM1').then(() -> {  // or '/dev/ttyUSB0', etc
        console.log('COM1 closed');
-   }).catch(function(err) {
+   }).catch((err) -> {
        console.error(err);
    });
    ```
@@ -124,12 +124,52 @@ Since 2.1.1
    qz.serial.sendData('COM1', data, properties).catch(displayError);
    ```
 
+### Optima
+
+Optima scale requires the scale configured for "Command request method", which is often stored in setting `C18` -> `3`.  A key combination (e.g. <kbd>↵ PRINT</kbd> + <kbd>↱ HOLD</kbd>) will enter settings mode.  <kbd>⍐ ACCUM</kbd> will save and exit.
+
+   | Command | Name | Function    |
+   |---------|------|-------------|
+   | T | Tare    | Save and clear tare                   |
+   | Z | Zero    | Zero gross weight                     |
+   | P | Print   | Print the weight                      |
+   | R | G.W/N.W | Read gross weight or net weight       |
+   | C | Kg/lb   | Kg/lb conversion                      |
+   | G | G.W     | Check gross weight at net weight mode |
+
+
+   ```js
+   var data = 'R\n';   // <--- Read gross weight or net weight
+
+   var properties = {
+      rx: {
+         start: '\x02',
+         end: '\x0D',
+         width: null
+      },
+
+      baudRate: 9600,
+      dataBits: 8,
+      stopBits: 1,
+      parity: 'NONE',
+      flowControl: 'NONE'
+   };
+
+   qz.serial.openPort('COM1', properties).then(() -> { // or '/dev/ttyUSB0', etc
+       console.log('COM1 opened');
+   }).then(() -> {
+       return qz.serial.sendData('COM1', data);
+   }).catch((err) -> {
+       console.error(err);
+   });
+   ```
+
 ### Process Results
 
 1. Use a callback for processing the data returned from the serial port.
 
    ```js
-   qz.serial.setSerialCallbacks(function(evt) {
+   qz.serial.setSerialCallbacks((evt) -> {
       if (evt.type !== 'ERROR') {
          console.log('Serial', evt.portName, 'received output', evt.output);
       } else {
