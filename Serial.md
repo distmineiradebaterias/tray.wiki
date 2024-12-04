@@ -9,7 +9,7 @@ Read and write data to a serial, parallel or virtual serial port.
 ### List Serial Ports
 
 ```js
-qz.serial.findPorts().then((ports) -> {
+qz.serial.findPorts().then((ports) => {
    console.log(ports);
 }).catch(displayError);
 ```
@@ -34,9 +34,9 @@ qz.serial.findPorts().then((ports) -> {
    };
 
    // WARNING:  Since 2.0.7 baud properties should be set here in openPort()
-   qz.serial.openPort('COM1', properties).then(() -> { // or '/dev/ttyUSB0', etc
+   qz.serial.openPort('COM1', properties).then(() => { // or '/dev/ttyUSB0', etc
        console.log('COM1 opened');
-   }).catch((err) -> {
+   }).catch((err) => {
        console.error(err);
    });
    ```
@@ -45,9 +45,9 @@ qz.serial.findPorts().then((ports) -> {
 * Close a serial port [`closePort(port)`](https://qz.io/api/qz.serial#.closePort)
 
    ```js
-   qz.serial.closePort('COM1').then(() -> {  // or '/dev/ttyUSB0', etc
+   qz.serial.closePort('COM1').then(() => {  // or '/dev/ttyUSB0', etc
        console.log('COM1 closed');
-   }).catch((err) -> {
+   }).catch((err) => {
        console.error(err);
    });
    ```
@@ -155,11 +155,11 @@ Optima scale requires the scale configured for "Command request method", which i
       flowControl: 'NONE'
    };
 
-   qz.serial.openPort('COM1', properties).then(() -> { // or '/dev/ttyUSB0', etc
+   qz.serial.openPort('COM1', properties).then(() => { // or '/dev/ttyUSB0', etc
        console.log('COM1 opened');
-   }).then(() -> {
+   }).then(() => {
        return qz.serial.sendData('COM1', data);
-   }).catch((err) -> {
+   }).catch((err) => {
        console.error(err);
    });
    ```
@@ -169,7 +169,7 @@ Optima scale requires the scale configured for "Command request method", which i
 1. Use a callback for processing the data returned from the serial port.
 
    ```js
-   qz.serial.setSerialCallbacks((evt) -> {
+   qz.serial.setSerialCallbacks((evt) => {
       if (evt.type !== 'ERROR') {
          console.log('Serial', evt.portName, 'received output', evt.output);
       } else {
