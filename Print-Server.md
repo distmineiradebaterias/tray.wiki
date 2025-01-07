@@ -25,11 +25,15 @@ The steps will be the same for each platform, however, the way you regenerate th
 Install QZ Tray onto the server via the desktop installer.  Refer to [this guide](using-qz-tray) if unsure how to do this.
 
 ### Connect to QZ Tray
-By default, the `qz.websocket.connect();` functions are bound to `localhost`.  This can be overridden.   
+By default, the `qz.websocket.connect();` functions are bound to `localhost`.  This can be overridden using the demo page or by using code.
 
  > **Note:**`foo.bar` is the hostname of the server.
 
-* Replace all calls to `qz.websocket.connect();` with `qz.websocket.connect({host: "foo.bar"});`
+* If using the demo page, expand the area under the connect button
+   
+   <img width="384" alt="image" src="https://github.com/user-attachments/assets/78dd88e4-95f1-4fec-95f6-7a080b0e4523" />
+
+* If using code, replace all calls to `qz.websocket.connect();` with `qz.websocket.connect({host: "foo.bar"});`
  
    ```js
    //qz.websocket.connect();
