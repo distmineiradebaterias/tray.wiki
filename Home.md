@@ -30,7 +30,7 @@
    * [Command Line Usage](command-line)
 * Licensing/Renewing
      * [Generate Certificate](generate-certificate)
-     * [Certificate Renewal](certificate-renewal)
+     * [Certificate Renewal](renewal)
      * [Company Branded](company-branded)
      * [Signing Messages](signing)
      * [General Licensing Information](licensing)
