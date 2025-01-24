@@ -167,7 +167,7 @@ As mentioned previously, this method is less preferred than server side signing.
    <script type="text/javascript" src="js/qz-tray.js"></script>
    
    + <!-- jsrsasign library required for JavaScript signing. In production, download and reference a local copy!!-->
-   + <script src="https://cdn.rawgit.com/kjur/jsrsasign/c057d3447b194fa0a3fdcea110579454898e093d/jsrsasign-all-min.js"></script>
+   + <script src="https://cdnjs.cloudflare.com/ajax/libs/jsrsasign/11.1.0/jsrsasign-all-min.js"></script>
    + <script src="assets/signing/sign-message.js"></script>
    ```
 
