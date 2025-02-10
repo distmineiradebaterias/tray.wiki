@@ -33,7 +33,7 @@ Provide custom deployment options with QZ Tray
 [CA](#ca) | [Cert](#cert) | [Property](#property) | [Preference](#preference) | [Script](#script) | [Software](#software) | [Remover](#remover)
 
 ### CA
-Custom trusted root certificate is installed during the [`"phase": "certgen"`](#phase) and write an `authcert.override=custom-cert.crt` entry to `qz-tray.properties` to allow deployment with 3rd-party CA or self-signed certificates.  For trusting certificates issued by QZ Industries, see [`cert`](#cert) provisioning instead.
+Custom trusted root certificate is installed during the [`"phase": "certgen"`](#phase) and write an `authcert.override=self-signed.crt` entry to `qz-tray.properties` to allow deployment with 3rd-party CA or self-signed certificates.  For trusting certificates issued by QZ Industries, see [`cert`](#cert) provisioning instead.
 
 Since 2.2.5
 
