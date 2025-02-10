@@ -28,10 +28,27 @@ Provide custom deployment options with QZ Tray
 
 ## Provision Types
 
-[Cert](#cert) | [Property](#property) | [Preference](#preference) | [Script](#script) | [Software](#software) | [Remover](#remover)
+
+
+[CA](#ca) | [Cert](#cert) | [Property](#property) | [Preference](#preference) | [Script](#script) | [Software](#software) | [Remover](#remover)
+
+### CA
+Custom trusted root certificate is installed during the [`"phase": "certgen"`](#phase) and write an `authcert.override=custom-cert.crt` entry to `qz-tray.properties` to allow deployment with 3rd-party CA or self-signed certificates.  For trusting certificates issued by QZ Industries, see [`cert`](#cert) provisioning instead.
+
+Since 2.2.5
+
+```json
+[
+   {
+      "description": "Trusts a self-signed certificate",
+      "type": "ca",
+      "data": "self-signed.crt"
+   }
+]
+```
 
 ### Cert
-Certificates are installed during the [`"phase": "startup"`](#phase) and write an entry to `allowed.dat` (e.g. `%APPDATA%\qz`) to avoid clicking "Remember this decision".
+Certificates are installed during the [`"phase": "startup"`](#phase) and write an entry to `allowed.dat` (e.g. `%APPDATA%\qz`) to avoid clicking "Remember this decision".  For trusting self-signed certificates, see [`ca`](#ca) provisioning instead.
 
 ```json
 [
