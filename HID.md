@@ -54,8 +54,8 @@ qz.hid.sendData('0x0EB8', '0xF000', data).catch(function(e) { console.error(e); 
 var device = {
    vendorId: '0x0c2e',     // Honeywell barcode scanner
    productId: '0x0b87',
-   readSize: 8,            // in bytes, adjust as needed
-   usagePage: '0x008c',    // optional for HID devices with duplicate endpoints
+   readSize: 20,            // in bytes, adjust as needed
+   usagePage: '0x008c',    // Mandatory for HID devices with duplicate endpoints
                            // Note:  usagePage is not yet available for Linux
 };
 
