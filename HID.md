@@ -67,8 +67,14 @@ qz.websocket.connect().then(function () {
    console.error(e);
 });
 
-qz.hid.setHidCallbacks(function (streamEvent) {
-   streamEvent.type === 'RECEIVE' ? console.log(streamEvent.output) : console.error(streamEvent.exception);
+qz.hid.setHidCallbacks(streamEvent => {
+    if(streamEvent.type === 'RECEIVE') {
+        let barcode = '';
+        streamEvent.output.forEach((item) => barcode += String.fromCharCode(parseInt(item, 16)));
+        console.log(barcode);
+    } else {
+        console.error(streamEvent.exception);
+    }
 });
 ```
 
