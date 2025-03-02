@@ -13,6 +13,7 @@
 * [Sample Event](#sample-event)
 * [Get Status](#get-status)
 * [Full Example](#full-example)
+* [Printer and Job Statuses](#printer-and-job-statuses)
 * [Advanced](#advanced)
    * [Printer Contents Monitoring](#printer-contents-monitoring)
 
@@ -67,6 +68,67 @@ Stop listening to all printers
 qz.printers.stopListening().then(() => console.log("Stopped listening"))
    .catch(err => console.error(err));
 ```
+
+### Printer and Job Statuses
+
+Job Statuses and Printer Statuses are captured by CUPS or Winspool and mapped to generic statuses.  See also: [`src/qz/printer/status/job`](https://github.com/qzind/tray/tree/master/src/qz/printer/status/job), [`src/qz/printer/status/printer`](https://github.com/qzind/tray/tree/master/src/qz/printer/status/printer).
+* `eventType: "JOB"`
+
+    | `severity` | `statusText` |
+    |----------|------------|
+    | ❌ `ERROR` | `ABORTED`|
+    | ❌ `ERROR` | `ERROR` |
+    | ❌ `ERROR` | `OFFLINE` |
+    | ⚠️ `WARN` | `CANCELED` |
+    | ⚠️ `WARN` | `PAPEROUT` |
+    | ⚠️ `WARN` | `RESTART` |
+    | ⚠️ `WARN` | `USER_INTERVENTION` |
+    | ✅ `INFO` | `COMPLETE` |
+    | ✅ `INFO` | `DELETED` |
+    | ✅ `INFO` | `DELETING` |
+    | ✅ `INFO` | `PRINTING` |
+    | ✅ `INFO` | `SPOOLING` |
+    | ✅ `INFO` | `SCHEDULED` |
+    | ✅ `INFO` | `RETAINED` |
+    | ✅ `INFO` | `PAUSED` |
+    | ✅ `INFO` | `SENT` |
+    | ✅ `INFO` | `RENDERING_LOCALLY` |
+    | ✅ `INFO` | `UNKNOWN` |
+    | 💀 `FATAL` | `UNMAPPED` |
+
+* `eventType: "PRINTER"`
+
+    | `severity` | `statusText` |
+    |----------|------------|
+    | 💀 `FATAL` | `ERROR` |
+    | 💀 `FATAL` | `PAPER_JAM` |
+    | 💀 `FATAL` | `OFFLINE` |
+    | 💀 `FATAL` | `NOT_AVAILABLE` |
+    | 💀 `FATAL` | `NO_TONER` |
+    | 💀 `FATAL` | `PAGE_PUNT` |
+    | 💀 `FATAL` | `OUT_OF_MEMORY` |
+    | 💀 `FATAL` | `UNMAPPED` |
+    | ⚠️ `WARN` | `PAUSED` |
+    | ⚠️ `WARN` | `PAPER_OUT` |
+    | ⚠️ `WARN` | `PAPER_PROBLEM` |
+    | ⚠️ `WARN` | `PENDING_DELETION` |
+    | ⚠️ `WARN` | `OUTPUT_BIN_FULL` |
+    | ⚠️ `WARN` | `TONER_LOW` |
+    | ⚠️ `WARN` | `USER_INTERVENTION` |
+    | ⚠️ `WARN` | `DOOR_OPEN` |
+    | ⚠️ `WARN` | `SERVER_UNKNOWN` |
+    | ✅ `INFO` | `OK` |
+    | ✅ `INFO` | `MANUAL_FEED` |
+    | ✅ `INFO` | `IO_ACTIVE` |
+    | ✅ `INFO` | `BUSY` |
+    | ✅ `INFO` | `PRINTING` |
+    | ✅ `INFO` | `WAITING` |
+    | ✅ `INFO` | `PROCESSING` |
+    | ✅ `INFO` | `INITIALIZING` |
+    | ✅ `INFO` | `WARMING_UP` |
+    | ✅ `INFO` | `POWER_SAVE` |
+    | ✅ `INFO` | `UNKNOWN` |
+
 
 ### Full example
 
