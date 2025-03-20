@@ -27,7 +27,7 @@ Install QZ Tray onto the server via the desktop installer.  Refer to [this guide
 ### Connect to QZ Tray
 By default, the `qz.websocket.connect();` functions are bound to `localhost`.  This can be overridden using the demo page or by using code.
 
- > **Note:**`foo.bar` is the hostname of the server.
+ > **Note:** `foo.bar` is the hostname of the server.
 
 * If using the demo page, expand the area under the connect button
    
