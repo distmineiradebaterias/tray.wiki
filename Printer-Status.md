@@ -11,11 +11,12 @@
 * [Listen for printer status](#listen-for-printer-status)
 * [Setup Callback](#setup-callback)
 * [Sample Event](#sample-event)
-* [Get Status](#get-status)
 * [Full Example](#full-example)
 * [Printer and Job Statuses](#printer-and-job-statuses)
 * [Advanced](#advanced)
    * [Printer Contents Monitoring](#printer-contents-monitoring)
+
+<!-- FIXME: "* [Get Status](#get-status)" was listed above, but that section doesn't exist. -->
 
 ### Listen for Printer Status
 Select the printers to get statuses on using [`qz.printers.startListening(...)`](https://qz.io/api/qz.printers#.startListening)
