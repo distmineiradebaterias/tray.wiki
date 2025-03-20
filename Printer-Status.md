@@ -8,7 +8,7 @@
 
 ### Outline
 
-* [Listen for printer status](#listen-for-printers)
+* [Listen for printer status](#listen-for-printer-status)
 * [Setup Callback](#setup-callback)
 * [Sample Event](#sample-event)
 * [Get Status](#get-status)
