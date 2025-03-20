@@ -10,13 +10,12 @@
 
 * [Listen for printer status](#listen-for-printer-status)
 * [Setup Callback](#setup-callback)
+* [Get Status](#get-status)
 * [Sample Event](#sample-event)
 * [Full Example](#full-example)
 * [Printer and Job Statuses](#printer-and-job-statuses)
 * [Advanced](#advanced)
    * [Printer Contents Monitoring](#printer-contents-monitoring)
-
-<!-- FIXME: "* [Get Status](#get-status)" was listed above, but that section doesn't exist. -->
 
 ### Listen for Printer Status
 Select the printers to get statuses on using [`qz.printers.startListening(...)`](https://qz.io/api/qz.printers#.startListening)
@@ -59,6 +58,15 @@ qz.printers.getStatus().then(() => console.log("Listening on printer status"));
    statusCode: "media-empty", // (or for Windows, 0x00000040) /* since 2.1.3 */
    message: ...
 }
+```
+
+### Get Status
+Gets the most recent status of all printers that are currently being listened to using [`qz.printers.getStatus(...)`](https://qz.io/api/qz.printers#.getStatus).  Assumes a listener has already been added.  This is helpful for when a status arrived prior to listening, the most recently stored status should be delivered.
+
+```js
+// Request the current status of all printers
+qz.printers.getStatus().then(() => console.log("Requesting all printer statuses for listened printers"))
+   .catch(err => console.error(err));
 ```
 
 ### Stop listening
