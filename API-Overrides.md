@@ -17,22 +17,22 @@ QZ Tray 2.0 is bundled with RSVP to provide [ECMAScript 6 Promise](https://devel
 
 1. Include the new promise library:
 
- ```html
- <script type="text/javascript" src="https://rawgit.com/kriskowal/q/v1/q.js"></script>
- ```
- > or via npm : `npm install q`
+   ```html
+   <script type="text/javascript" src="https://rawgit.com/kriskowal/q/v1/q.js"></script>
+   ```
+    > or via npm : `npm install q`
 
 
 2. Override Promise with Q using [`qz.api.setPromiseType(...)`](https://qz.io/api/qz.api#.setPromiseType).
 
- ```javascript
- // Q
- qz.api.setPromiseType(require('q').Promise);
- // RSVP
- qz.api.setPromiseType(require('rsvp').Promise);
- // Bluebird
- qz.api.setPromiseType(resolver => new Promise(resolver));
- ```
+   ```javascript
+   // Q
+   qz.api.setPromiseType(require('q').Promise);
+   // RSVP
+   qz.api.setPromiseType(require('rsvp').Promise);
+   // Bluebird
+   qz.api.setPromiseType(resolver => new Promise(resolver));
+   ```
 
 <hr>
 </details>
