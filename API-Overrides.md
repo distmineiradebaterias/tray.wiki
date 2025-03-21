@@ -4,31 +4,16 @@
 
 ### Background
 
-QZ Tray 2.1+ uses native promises and an internal sha256 hashing and require no additional dependencies.
+QZ Tray 2.1+ uses native promises and an internal sha256 hashing and requires only WebSocket dependency.
+
+<details>
+<summary>Click to expand QZ Tray 2.0 overrides</summary>
+<hr>
 
 QZ Tray 2.0 is bundled with RSVP to provide [ECMAScript 6 Promise](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Promise) support. If RSVP is not desired, it can be overridden using [`qz.api.setPromiseType(...)`](https://qz.io/api/qz.api#.setPromiseType) to avoid `ReferenceError: RSVP is not defined` or `Uncaught TypeError: Cannot read property 'promise' of null`.  Override examples are provided below.
 
 
 ### Promises
-
-### BlueBird
-
-1. Include the new promise library:
-
- ```html
- <script type="text/javascript" src="https://cdn.jsdelivr.net/bluebird/latest/bluebird.js"></script>
- ```
- > or via npm : `npm install bluebird`
-
-
-2. Override Promise with Bluebird using [`qz.api.setPromiseType(...)`](https://qz.io/api/qz.api#.setPromiseType).
-
- ```javascript
- // var Promise = require('bluebird');
-qz.api.setPromiseType(function promise(resolver) { return new Promise(resolver); });
- ```
-
-### Q
 
 1. Include the new promise library:
 
@@ -41,36 +26,34 @@ qz.api.setPromiseType(function promise(resolver) { return new Promise(resolver);
 2. Override Promise with Q using [`qz.api.setPromiseType(...)`](https://qz.io/api/qz.api#.setPromiseType).
 
  ```javascript
- var Q = require('q');
- qz.api.setPromiseType(Q.Promise);
+ // Q
+ qz.api.setPromiseType(require('q').Promise);
+ // RSVP
+ qz.api.setPromiseType(require('rsvp').Promise);
+ // Bluebird
+ qz.api.setPromiseType(resolver => new Promise(resolver));
  ```
 
-### RSVP
-Override Promise with RSVP, but use it through a framework that doesn't pollute the global namespace:
+<hr>
+</details>
 
- ```javascript
- var RSVP = require('rsvp');
- qz.api.setPromiseType(function promise(resolver) { return new RSVP.Promise(resolver); });
- ```
 
 ### WebSocket
 As of Node 6.5, WebSockets are only available through 3rd party libraries causing `Error: WebSocket not supported by this browser`.
 
 ```js
-var WebSocket = require('ws'); // require('websocket').w3cwebsocket
-qz.api.setWebSocketType(WebSocket);
+qz.api.setWebSocketType(require('ws')); // require('websocket').w3cwebsocket
 ```
 
 ### Node Quickstart
 Install dependencies:
 ```bash
-npm install qz-tray ws q
+npm install qz-tray ws
 ```
 
 Provide API overrides and start talking to QZ Tray:
 ```js
 var qz = require('qz-tray');
-// qz.api.setPromiseType(require('q').Promise);
 qz.api.setWebSocketType(require('ws'));
 
 qz.websocket.connect()
