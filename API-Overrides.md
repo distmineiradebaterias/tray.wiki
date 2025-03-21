@@ -113,7 +113,7 @@ declare module 'qz-tray';
 ```
 
 <details>
-<summary>QZ Tray 2.0</summary>
+<summary>QZ Tray 2.0 (continued)</summary>
 
 ### Native Promises
 1. Override RSVP with native Promises using [`qz.api.setPromiseType(...)`](https://qz.io/api/qz.api#.setPromiseType).
