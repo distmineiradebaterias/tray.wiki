@@ -4,7 +4,7 @@
 
 ### Background
 
-QZ Tray 2.1+ uses native promises and an internal sha256 hashing and requires only WebSocket dependency.
+QZ Tray 2.1+ uses native promises and an internal sha256 hashing and requires only WebSocket dependency for connection and [`crypto` dependency for signing](signing).
 
 <details>
 <summary>Click to expand QZ Tray 2.0 overrides</summary>
