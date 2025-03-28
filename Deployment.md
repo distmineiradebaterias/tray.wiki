@@ -171,3 +171,26 @@ wget -O - qz.sh |bash -s -- "2.2.1"  # tagged "v2.2.1" release
 & ([scriptblock]::Create((irm pwsh.sh))) beta   # latest beta release
 & ([scriptblock]::Create((irm pwsh.sh))) 2.2.1  # tagged "v2.2.1" release
 ```
+
+## Troubleshooting
+
+### MacOS
+
+```bash
+cat /tmp/qz-installer.log
+# company branded:
+# cat /tmp/<vendor_abbreviation>-install.log
+```
+
+### Linux
+
+```bash
+sudo bash # or su
+export DEBUG=true
+./qz-tray-x.x.x.run
+# Detailed logs should appear in the console
+```
+
+### Windows
+
+* Run the installation interactively and copy/paste the installation logs to a text editor such as Visual Studio Code.
