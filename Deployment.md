@@ -199,9 +199,8 @@ Steps for gathering additional logs from a failed installation.
 
 ### Windows
 
-Windows does not have a dedicated logging location other than the NSIS installation Window.
-
-* Run the installation interactively and copy/paste the installation logs to a text editor such as Visual Studio Code.  If you believe your error may occur during the startup process, you may run `qz-tray-console.exe` from `C:\Program Files\QZ Tray` for a live,m interactive log.
+* Windows does not have a dedicated logging location other than the NSIS installation Window.
+* To obtain logs from the NSIS installation Window, start the installation interactively, click the <kbd>Show details</kbd> button and copy/paste the installation logs to a text editor such as Visual Studio Code.  If you believe your error may occur during the startup process, you may run `qz-tray-console.exe` from `C:\Program Files\QZ Tray` for a live,m interactive log.
 
 ### Additional Troubleshooting
 
