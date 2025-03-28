@@ -118,7 +118,7 @@ For quick installation of the latest version, qz offers an online scripted insta
 
 <img width="550" alt="Screen Shot 2022-04-19 at 1 30 32 PM" src="https://user-images.githubusercontent.com/6345473/164061886-7f9fac10-3f40-483c-9f1f-031bd88acea1.png">
 
-## MacOS
+## macOS
 
 ```bash
 # Download and install the latest stable release of QZ Tray
@@ -172,25 +172,48 @@ wget -O - qz.sh |bash -s -- "2.2.1"  # tagged "v2.2.1" release
 & ([scriptblock]::Create((irm pwsh.sh))) 2.2.1  # tagged "v2.2.1" release
 ```
 
+---
+
 ## Troubleshooting
 
-### MacOS
+Steps for gathering additional logs from a failed installation.
 
-```bash
-cat /tmp/qz-installer.log
-# company branded:
-# cat /tmp/<vendor_abbreviation>-install.log
-```
+### macOS
+
+* macOS will write the debug installation logs to `/tmp`.
+    ```bash
+    cat /tmp/qz-installer.log
+    # company branded:
+    # cat /tmp/<vendor_abbreviation>-install.log
+    ```
 
 ### Linux
 
-```bash
-sudo bash # or su
-export DEBUG=true
-./qz-tray-x.x.x.run
-# Detailed logs should appear in the console
-```
+* Linux will write the debug installation logs to the terminal if environment variable `DEBUG` is set.
+    ```bash
+    sudo bash # or su
+    export DEBUG=true
+    ./qz-tray-x.x.x.run
+    # Detailed logs should appear in the console
+    ```
 
 ### Windows
 
-* Run the installation interactively and copy/paste the installation logs to a text editor such as Visual Studio Code.
+Windows does not have a dedicated logging location other than the NSIS installation Window.
+
+* Run the installation interactively and copy/paste the installation logs to a text editor such as Visual Studio Code.  If you believe your error may occur during the startup process, you may run `qz-tray-console.exe` from `C:\Program Files\QZ Tray` for a live,m interactive log.
+
+### Additional Troubleshooting
+
+* If the issue with installation is suspected to be certificate-related, you may re-run the [`certgen`](print-server#remove-localhost-bindings) step interactively.
+    ```bash
+    # macOS
+    sudo "/Applications/QZ Tray.app/Contents/MacOS/QZ Tray" certgen
+
+    # Windows (CMD as Administrator)
+    cd "%PROGRAMFILES%\QZ Tray"
+    qz-tray-console.exe certgen
+    
+    # Linux
+    sudo /opt/qz-tray/qz-tray certgen
+    ```
