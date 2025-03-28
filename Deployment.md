@@ -183,7 +183,7 @@ Steps for gathering additional logs from a failed installation.
 * macOS will write the debug installation logs to `/tmp`.
     ```bash
     cat /tmp/qz-installer.log
-    # company branded:
+    # For Company Branded versions:
     # cat /tmp/<vendor_abbreviation>-install.log
     ```
 
