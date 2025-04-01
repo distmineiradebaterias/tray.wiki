@@ -30,7 +30,7 @@ Provide custom deployment options with QZ Tray
 
 
 
-[CA](#ca) | [Cert](#cert) | [Property](#property) | [Preference](#preference) | [Script](#script) | [Software](#software) | [Remover](#remover)
+[CA](#ca) | [Cert](#cert) | [Conf](#conf) | [Property](#property) | [Preference](#preference) | [Script](#script) | [Software](#software) | [Remover](#remover)
 
 ### CA
 Custom trusted root certificate is installed during the [`"phase": "certgen"`](#phase) and write an `authcert.override=self-signed.crt` entry to `qz-tray.properties` to allow deployment with 3rd-party CA or self-signed certificates.  For trusting certificates issued by QZ Industries, see [`cert`](#cert) provisioning instead.
@@ -56,6 +56,23 @@ Certificates are installed during the [`"phase": "startup"`](#phase) and write a
       "description": "Trusts a certificate",
       "type": "cert",
       "data": "digital-certificate.txt"
+   }
+]
+```
+
+### Conf
+
+Conf settings are installed during [`"phase": "certgen"`](#phase) (post-install) and writes a [properties entry](command-line#system-properties) to `runtime/conf/<path>` located in the installation directory.  This is useful for configuring the proxy or changing local Java security policy, e.g. `net.properties`, `logging.properties`, etc.
+
+Since 2.2.5
+
+```json
+[
+   {
+      "description": "Configure proxy",
+      "type": "conf",
+      "data": "java.net.useSystemProxies=true",
+      "path": "net.properties"
    }
 ]
 ```
