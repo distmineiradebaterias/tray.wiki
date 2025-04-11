@@ -33,7 +33,7 @@ Provide custom deployment options with QZ Tray
 [CA](#ca) | [Cert](#cert) | [Conf](#conf) | [Property](#property) | [Preference](#preference) | [Script](#script) | [Software](#software) | [Remover](#remover)
 
 ### CA
-Custom trusted root certificate is installed during the [`"phase": "certgen"`](#phase) and write an `authcert.override=self-signed.crt` entry to `qz-tray.properties` to allow deployment with 3rd-party CA or self-signed certificates.  For trusting certificates issued by QZ Industries, see [`cert`](#cert) provisioning instead.
+Custom trusted root certificate is installed during the [`"phase": "certgen"`](#phases) and write an `authcert.override=self-signed.crt` entry to `qz-tray.properties` to allow deployment with 3rd-party CA or self-signed certificates.  For trusting certificates issued by QZ Industries, see [`cert`](#cert) provisioning instead.
 
 Since 2.2.5
 
@@ -48,7 +48,7 @@ Since 2.2.5
 ```
 
 ### Cert
-Certificates are installed during the [`"phase": "startup"`](#phase) and write an entry to `allowed.dat` (e.g. `%APPDATA%\qz`) to avoid clicking "Remember this decision".  For trusting self-signed certificates, see [`ca`](#ca) provisioning instead.
+Certificates are installed during the [`"phase": "startup"`](#phases) and write an entry to `allowed.dat` (e.g. `%APPDATA%\qz`) to avoid clicking "Remember this decision".  For trusting self-signed certificates, see [`ca`](#ca) provisioning instead.
 
 ```json
 [
@@ -62,7 +62,7 @@ Certificates are installed during the [`"phase": "startup"`](#phase) and write a
 
 ### Conf
 
-Conf settings are installed during [`"phase": "certgen"`](#phase) (post-install) and writes a [properties entry](command-line#system-properties) to `runtime/conf/<path>` located in the installation directory.  This is useful for configuring the proxy or changing local Java security policy, e.g. `net.properties`, `logging.properties`, etc.
+Conf settings are installed during [`"phase": "certgen"`](#phases) (post-install) and writes a [properties entry](command-line#system-properties) to `runtime/conf/<path>` located in the installation directory.  This is useful for configuring the proxy or changing local Java security policy, e.g. `net.properties`, `logging.properties`, etc.
 
 Since 2.2.5
 
@@ -78,7 +78,7 @@ Since 2.2.5
 ```
 
 ### Property
-Properties are installed during [`"phase": "certgen"`](#phase)‡ (post-install) and writes a [properties entry](command-line#system-properties) to `qz-tray.properties` located in the installation directory. (e.g. `%PROGRAMFILES%\QZ Tray`)
+Properties are installed during [`"phase": "certgen"`](#phases) (post-install) and writes a [properties entry](command-line#system-properties) to `qz-tray.properties` located in the installation directory. (e.g. `%PROGRAMFILES%\QZ Tray`)
 
 ```json
 [
@@ -90,10 +90,10 @@ Properties are installed during [`"phase": "certgen"`](#phase)‡ (post-install)
 ]
 ```
 
-* ‡ `websocket.secure.ports` and `websocket.insecure.ports` are an exception and must also be provided during [`"phase": "install"`](#phase) for Windows installers to set firewall rules.
+* ‡ `websocket.secure.ports` and `websocket.insecure.ports` are an exception and must also be provided during [`"phase": "install"`](#phases) for Windows installers to set firewall rules.
 
 ### Preference
-Properties are installed during [`"phase": "startup"`](#phase) and write a [properties entry](command-line#system-properties) to `prefs.properties` located in the user data directory (e.g. `%APPDATA%\qz`)
+Properties are installed during [`"phase": "startup"`](#phases) and write a [properties entry](command-line#system-properties) to `prefs.properties` located in the user data directory (e.g. `%APPDATA%\qz`)
 
 ```json
 [
@@ -106,7 +106,7 @@ Properties are installed during [`"phase": "startup"`](#phase) and write a [prop
 ```
 
 ### Script
-Script are run during [`"phase": "install"`](#phase) or [`"phase": "startup"`](#phase) and allow granular customizations.  The script will be automatically copied into the installer.
+Script are run during [`"phase": "install"`](#phases) or [`"phase": "startup"`](#phases) and allow granular customizations.  The script will be automatically copied into the installer.
 * `data` Must point to a valid script file and may be relative or absolute in respect to the location of `provision.json`.
 * `os` is recommended and never inferred.
 * The script may reference custom [environment variables](#script-variables) provided by the installer.
@@ -149,7 +149,7 @@ notify(title, "Hello from {} {}".format(title, version))
 ```
 
 ### Software
-Software is run during [`"phase": "install"`](#phase) and will execute with the provided deployment arguments.
+Software is run during [`"phase": "install"`](#phases) and will execute with the provided deployment arguments.
 * `os` optional but will be assumed based on file extension
 * `arch` is optional but strongly recommended
 * `args` will automatically be split up on whitespace for convenience
@@ -179,7 +179,7 @@ Software is run during [`"phase": "install"`](#phase) and will execute with the 
 ### Remover
 Remover is a task to uninstall other QZ Tray installations, which is especially helpful for [Company Branded](https://qz.io/docs/company-branded#build-qz-tray) builds to remove known-conflicting installs.
 * `data` may be `qz`, or the application identifiers from the [Company Branded](https://qz.io/docs/company-branded#build-qz-tray) portal.
-  * Example: `"data": "qz"` Shorthand for QZ branded installers)
+  * Example: `"data": "qz"` Shorthand for QZ branded installers.
   * Example: `"data": "Cherry Connect,cc-util,cc"` Long format, required for Company Branded builds.
 
 ```json
@@ -228,6 +228,3 @@ OS will designate which platform to perform the step.
 | `"os": "windows"` | Windows Operating System | :white_check_mark: |
 |  `"os": "mac"` | macOS Operating System | :white_check_mark: |
 | `"os": "linux"` | Linux Operating System | :white_check_mark: |
-
-
-
