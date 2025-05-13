@@ -47,7 +47,7 @@
 
 
 #### Suppressing Warnings
- * In order to suppress print warning dialogues, all print requests must be signed using the Intermediate Certificate and private key.  An in-depth tutorial explaining how to do this can be [found here](https://qz.io/wiki/2.0-signing-messages).
+ * In order to suppress print warning dialogues, all print requests must be signed using the Intermediate Certificate and private key.  An in-depth tutorial explaining how to do this can be [found here](signing).
 
 #### QZ Tray Cost
  * QZ Tray is free.  Organizations wishing to print silently are required to purchase a certificate from QZ Industries, LLC or implement their [own root certificate](signing#to-override-the-trusted-root-certificate).  Pricing options can be found on QZ's homepage at https://qz.io.
