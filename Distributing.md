@@ -11,14 +11,14 @@ Before [publishing](#publish) make sure to commit the above version changes.  We
 
 # Create the builds
 Chain all three builds on macOS, following [compiling](https://github.com/qzind/tray/wiki/Compiling) tutorial.
-```
-ant nsis && cp out/*.exe ~/Desktop/ && \
+
+```bash
 ant pkgbuild && cp out/*.pkg ~/Desktop/ && \
 ant makeself && cp out/*.run ~/Desktop/ && \
 ant -Dtarget.arch=x86_64 nsis && cp out/*.exe ~/Desktop/ && \
 ant -Dtarget.arch=x86_64 pkgbuild && cp out/*.pkg ~/Desktop/ && \
 ant -Dtarget.arch=x86_64 makeself && cp out/*.run ~/Desktop/ && \
-ant -Dtarget.arch=riscv64 makeself && cp out/*.run ~/Desktop && \
+ant -Djlink.java.version=21.0.7+9 -Dtarget.arch=riscv64 makeself && cp out/*.run ~/Desktop && \ 
 echo "Done"
 ```
 
