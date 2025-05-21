@@ -144,6 +144,7 @@ websocket.insecure.ports=9192,9293
 | `security.wss.snistrict` | Enables strict http/websocket SNI checks [false] (Since 2.2.4) |  `java -Dsecurity.wss.snistrict=true -jar qz-tray.jar ...` |
 | `security.wss.httpsonly` | Disables insecure http/websocket ports (e.g. '8182') [false] (Since 2.2.4) | `java -Dsecurity.wss.httpsonly=true -jar qz-tray.jar ...` |
 | `security.wss.host` | Influences which physical adapter to bind to by setting the host parameter for http/websocket listening [0.0.0.0] (Since 2.2.4) |  `java -Dsecurity.wss.host="192.168.1.2" -jar qz-tray.jar ...` |
+| `security.wss.alloworigin` | Override `Access-Control-Allow-Origin: *` HTTP response header for fine-grained control of incoming HTTP connections [*] (Since 2.2.5) | `java -Dsecurity.wss.alloworigin=https://demo.qz.io -jar qz-tray.jar ...`|
 | `tray.file.enabled` | Enable/disable File IO | `java -Dtray.file.enabled=false -jar qz-tray.jar ...` |
 | `tray.file.strict` | Enable/disable valid signatures for File IO | `java -Dtray.file.strict=false -jar qz-tray.jar ...` |
 | `printer.status.jobdata` | Returns binary job data with printer job events (Since 2.2.2) | `java -Dprinter.status.jobdata=true -jar qz-tray.jar ...` |
