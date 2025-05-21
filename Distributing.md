@@ -14,7 +14,12 @@ Chain all three builds on macOS, following [compiling](https://github.com/qzind/
 ```
 ant nsis && cp out/*.exe ~/Desktop/ && \
 ant pkgbuild && cp out/*.pkg ~/Desktop/ && \
-ant makeself && cp out/*.run ~/Desktop/
+ant makeself && cp out/*.run ~/Desktop/ && \
+ant -Dtarget.arch=x86_64 nsis && cp out/*.exe ~/Desktop/ && \
+ant -Dtarget.arch=x86_64 pkgbuild && cp out/*.pkg ~/Desktop/ && \
+ant -Dtarget.arch=x86_64 makeself && cp out/*.run ~/Desktop/ && \
+ant -Dtarget.arch=riscv64 makeself && cp out/*.run ~/Desktop && \
+echo "Done"
 ```
 
 # Sign Windows Release
