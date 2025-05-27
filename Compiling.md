@@ -46,20 +46,6 @@
  
  1. Download and install IntelliJ Community Edition from https://www.jetbrains.com/idea/download/
  1. Launch IntelliJ
- 1. When prompted, click **Check out from Version Control (GitHub)**
- 
-    **Host:** `github.com`<br>
-    **Auth type:** `password`<br>
-    **Login:** `<github username>`<br>
-    **Password:** `<github password>`<br>
-
- 1. Clone Repository
- 
-    **Git Repository URL:** `https://github.com/qzind/tray`<br>
-    **Parent Directory:** `<leave default, usually "C:\Users\username\IdeaProjects">`<br>
-    **Directory Name:** `<leave default, "tray">`<br>
-    Note, if the Parent Directory doesn't exist, create it.
-
  1. Open the project
  1. Switch to project view using `ALT + 1` (or `Command + 1` on Mac)
  1. Click **File, Project Structure**
@@ -77,6 +63,22 @@
 ---
 
 ### Advanced
+
+#### Clone the project directly from IntelliJ
+ 1. When prompted, click **Check out from Version Control (GitHub)**
+ 
+    **Host:** `github.com`<br>
+    **Auth type:** `password`<br>
+    **Login:** `<github username>`<br>
+    **Password:** `<github password>`<br>
+
+ 1. Clone Repository
+ 
+    **Git Repository URL:** `https://github.com/qzind/tray`<br>
+    **Parent Directory:** `<leave default, usually "C:\Users\username\IdeaProjects">`<br>
+    **Directory Name:** `<leave default, "tray">`<br>
+    Note, if the Parent Directory doesn't exist, create it.
+
 #### ANT Command Line
    * Override internal certificate used for signature validation*
 
