@@ -39,7 +39,41 @@
     # RISC-V 64-bit
     ant -Dtarget.arch=riscv64 # nsis|pkgbuild|makeself
     ```
-    
+
+---
+ 
+### IntelliJ
+ 
+ 1. Download and install IntelliJ Community Edition from https://www.jetbrains.com/idea/download/
+ 1. Launch IntelliJ
+ 1. When prompted, click **Check out from Version Control (GitHub)**
+ 
+    **Host:** `github.com`<br>
+    **Auth type:** `password`<br>
+    **Login:** `<github username>`<br>
+    **Password:** `<github password>`<br>
+
+ 1. Clone Repository
+ 
+    **Git Repository URL:** `https://github.com/qzind/tray`<br>
+    **Parent Directory:** `<leave default, usually "C:\Users\username\IdeaProjects">`<br>
+    **Directory Name:** `<leave default, "tray">`<br>
+    Note, if the Parent Directory doesn't exist, create it.
+
+ 1. Open the project
+ 1. Switch to project view using `ALT + 1` (or `Command + 1` on Mac)
+ 1. Click **File, Project Structure**
+    * If you don't have a JDK installed, IntelliJ will offer to download this automatically.  QZ Tray bundles the BellSoft Liberica SDK (The "standard" version, NOT the "full" version).
+    * If you do have a JDK installed, check that the Project SDK is correct.  We recommend Java 11 LTS however newer versions will also work.
+    * If `<No SDK>`, click New, JDK and browse to the appropriate install location, e.g. `C:\Program Files\<vendor>\openjdk 11.x.x`
+ 1. From the Project Explorer, Navigate to:
+    * `tray`, `src`, `qz`, `App.java`
+    * Right Click, Run
+    * On Windows, a firewall prompt may appear, click Run
+ 1. If you receive JavaFX errors, close and reopen the project. This startup jobs needs the JDK to run, so catch-22. :)
+ 1. Exit App.java by locating it in the System Tray, Right Click, Exit
+    * Alternately, you can click **Stop** within IntelliJ from bottom left "Run" tab
+
 ---
 
 ### Advanced
@@ -59,49 +93,17 @@
    * Create `tray/.../private/private.properties`
 
       ```properties
-      signing.alias=#keystore alias
-      signing.tsaurl=#timestamp url
-      signing.keypass=#key password
-      signing.storepass=#store password
-      signing.keystore=#path to jks file
+      hsm.storetype=AWS
+      hsm.keystore=us-east-1
+      hsm.alias=my-signing-alias
+      # Must be formatted accesskey|secretaccesskey
+      hsm.storepass=MY_ACCESS_KEY|MY_SECRET_KEY
+      hsm.certfile=../private/full-chain.pem
+      hsm.tsaurl=http://my.timestamp.authority
+      hsm.algorithm=SHA-256
       #authcert.use=#path to signing auth cert
       ```
 
----
- 
-### IntelliJ
- 
- 1. Download and install JDK 1.7 or higher.  (AdoptOpenJDK 11 is recommended)
- 1. Download and install IntelliJ from https://www.jetbrains.com/idea/
- 1. Launch IntelliJ
- 1. When prompted, click **Check out from Version Control (GitHub)**
- 
-    **Host:** `github.com`<br>
-    **Auth type:** `password`<br>
-    **Login:** `<github username>`<br>
-    **Password:** `<github password>`<br>
-
- 1. Clone Repository
- 
-    **Git Repository URL:** `https://github.com/qzind/tray`<br>
-    **Parent Directory:** `<leave default, usually "C:\Users\username\IdeaProjects">`<br>
-    **Directory Name:** `<leave default, "tray">`<br>
-    Note, if the Parent Directory doesn't exist, create it.
-
- 1. Open the project
- 1. Switch to project view using `ALT + 1` (or `Command + 1` on Mac)
- 1. Click **File, Project Structure**
-    * If you don't have a JDK installed, IntelliJ will offer to download this automatically.
-    * If you do have a JDK installed, check that the Project SDK is correct.  We recommend Java 11 LTS however newer versions will also work.
-    * If `<No SDK>`, click New, JDK and browse to the appropriate install location, e.g. `C:\Program Files\<vendor>\openjdk 11.x.x`
- 1. From the Project Explorer, Navigate to:
-    * `tray`, `src`, `qz`, `App.java`
-    * Right Click, Run
-    * On Windows, a firewall prompt may appear, click Run
- 1. If you receive JavaFX errors, close and reopen the project. This startup jobs needs the JDK to run, so catch-22. :)
- 1. Exit App.java by locating it in the System Tray, Right Click, Exit
-    * Alternately, you can click **Stop** within IntelliJ from bottom left "Run" tab
- 
 #### Troubleshooting
 
    *  `Error:(3, 24) java: cannot access javafx.animation.PauseTransition`
