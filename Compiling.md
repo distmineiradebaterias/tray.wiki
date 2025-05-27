@@ -49,7 +49,7 @@
  1. Open the project
  1. Switch to project view using `ALT + 1` (or `Command + 1` on Mac)
  1. Click **File, Project Structure**
-    * If you don't have a JDK installed, IntelliJ will offer to download this automatically.  QZ Tray bundles the BellSoft Liberica SDK (The "standard" version, NOT the "full" version).
+    * If you don't have a JDK installed, IntelliJ will offer to download this automatically.  QZ Tray recommends the BellSoft Liberica SDK (The "standard" version, NOT the "full" version).
     * If you do have a JDK installed, check that the Project SDK is correct.  We recommend Java 11 LTS however newer versions will also work.
     * If `<No SDK>`, click New, JDK and browse to the appropriate install location, e.g. `C:\Program Files\<vendor>\openjdk 11.x.x`
  1. From the Project Explorer, Navigate to:
@@ -108,6 +108,5 @@
 
 #### Troubleshooting
 
-   *  `Error:(3, 24) java: cannot access javafx.animation.PauseTransition`
-* If IntelliJ complains `package sun.awt does not exist`, [see the workaround here]( https://stackoverflow.com/a/56388149/3196753)
-```
+   * `Error:(3, 24) java: cannot access javafx.animation.PauseTransition`
+   * If IntelliJ complains `package sun.awt does not exist`, [see the workaround here]( https://stackoverflow.com/a/56388149/3196753)
