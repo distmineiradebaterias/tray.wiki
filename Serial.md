@@ -111,7 +111,11 @@ Since 2.1.1
    var data = 'W\n';   // <--- Weight command - Also works with 'W\r'
 
    var properties = {
-      // ...
+      rx: {
+         start: '\x02',
+         end: '\x0D',
+         width: null
+      },
 
       baudRate: 9600,
       dataBits: 7,     // <--- Changed from 8
