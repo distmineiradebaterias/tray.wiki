@@ -23,6 +23,12 @@ echo "Done"
 ```
 
 # Sign Windows Release
+
+As of QZ Tray 2.2.5, this is done automatically by the build system using Amazon KMS
+
+<details>
+<summary>Click to expand old steps</summary>
+
 Sign the `.exe` using DigiCert EV cert on Windows.  Note, if you're on a High DPI screen, the app might look weird.  Use [this regkey and manifest to fix it](https://github.com/qzind/tray/files/2517135/PreferExternalManifest.zip).
 * Insert the USB hardware key (if it's not ready, read [this](https://www.digicert.com/code-signing/ev-code-signing-dual-signing-sha256-sha1.htm) first)
 * Download the [`DigiCertUtil.exe`](https://www.digicert.com/util/)
@@ -30,6 +36,7 @@ Sign the `.exe` using DigiCert EV cert on Windows.  Note, if you're on a High DP
 * If it's the first time using the key on this computer, click "Repair cert"
 * Sign using SHA1, then SHA2
    * When prompted for a password, Windows 10 may ask for a `PIN`, but actually use the full hardware password.
+</details>
 
 # Notarize macOS Release
 * Send the package to Apple for [notarization](https://github.com/qzind/tray/issues/372):
