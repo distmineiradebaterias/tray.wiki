@@ -45,10 +45,8 @@ In order to quality for a Premium Sponsored subscription:
       <tr>
          <td><a href="https://amenfreeclinic.org"><img width="100px" alt="image" src="https://github.com/qzind/tray/assets/6345473/52b03550-d944-40e2-91d0-102253a5c841"></a></td>
          <td><a href="https://www.facebook.com/AMPA9deOctubre"><img width="100px" alt="image" src="https://github.com/user-attachments/assets/e1d4007b-029d-4a29-81ed-b92bf47dc68e"></a></td>
+         <td><a href="https://www.instagram.com/institutojso/"><img width="100px" alt="image" src="https://github.com/user-attachments/assets/cbb3ce67-5919-4428-ac53-84c4acd05cf2"></a></td>
       </tr>
-
-
-
    </table>
 
 
