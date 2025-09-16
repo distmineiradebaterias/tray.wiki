@@ -490,3 +490,15 @@ qz.print(config, data)
 ### Promise Loop
 
 Looping multiple configs and multiple data objects is now built-in to the 2.1 API.  More information [here](https://github.com/qzind/tray/issues/161#issuecomment-314610362).
+
+```js
+var config1 = qz.configs.create("printer1");
+var config2 = qz.configs.create("printer2");
+var config3 = qz.configs.create("printer3");
+
+var data1 = [{ type: 'pixel', format: 'pdf', flavor: 'file', data: 'assets/pdf_sample.pdf' }];
+var data2 = [{ type: 'pixel', format: 'html', flavor: 'file', data: 'https://google.com' }];
+var data3 = [{ type: 'pixel', format: 'image', flavor: 'file', data: 'assets/img/image_sample.png' }];
+
+qz.print([config1, config2, config3], [data1, data2, data3]);
+```
