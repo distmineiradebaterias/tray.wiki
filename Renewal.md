@@ -60,7 +60,7 @@
     * Find and replace `digital-certificate.txt` on your web server.
        * If the contents of this file were instead pasted directly into code, search project for `-----BEGIN CERTIFICATE-----`.
     * Since QZ Tray 2.0.8, [simply replacing `digital-certificate.txt` is all that is needed](https://github.com/qzind/tray/commit/b048ff49e3bfe655688dd064bf7e0fbff0cdc73c).
-    * **Note:** Ensure `cache: true` or `cache: 'no-cache'` is set in the fetch request.
+    * **Note:** Ensure `cache: false` or `cache: 'no-cache'` is set in the fetch request.
 
     #### Replacing Certificate (Deprecated)
     Websites that were integrated prior to QZ Tray 2.0.8 may need to manually clear the cache. 
