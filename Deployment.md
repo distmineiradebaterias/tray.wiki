@@ -24,7 +24,7 @@ We use [NSIS](http://nsis.sourceforge.net/Docs/Chapter3.html) (Nullsoft Scriptab
 
 #### Linux
 
-We use [Makeself](http://stephanepeter.com/makeself/) for Linux.
+We use [Makeself](https://makeself.io/) for Linux.
  * Install silently to the default location
 
    ```bash
