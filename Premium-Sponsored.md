@@ -36,19 +36,21 @@ In order to quality for a Premium Sponsored subscription:
 * QZ Industries, LLC sponsors the following organizations:<br/><br/>
    <table>
       <tr>
-         <td><a href="https://www.helloasso.com/associations/sebulba/"><img width="100px" alt="image" src="https://github.com/user-attachments/assets/b3dc3327-fd62-44e9-9e8b-589447cdd23c"></a></td>
-         <td><a href="https://hackclub.com"><img width="100px" alt="image" src="https://github.com/user-attachments/assets/f0e1abfd-9829-49e8-aef5-bff51d23f7ae"</img></a></td>
-         <td><a href="https://markhampubliclibrary.ca"><img src="https://github.com/qzind/tray/assets/6345473/e2a8d292-e686-498d-817a-2445f1f07a07" width="100px"</img></a></td>
-         <td><a href="https://www.marietta-city.org/mpac"><img src="https://github.com/qzind/tray/assets/6345473/5bf7048e-bca5-4398-a8fc-51d3177bb849" width="100px"</img></a></td>
-         <td><a href="https://institutoneurologicodeguatemala.org"><img src="https://github.com/qzind/tray/assets/6345473/8b0a7e60-cb91-4089-92f6-33fa440c22c4" width="100px"</img></a></td>
+         <td><a href="https://www.helloasso.com/associations/sebulba/"><img width="100px" alt="helloasso" src="https://github.com/user-attachments/assets/b3dc3327-fd62-44e9-9e8b-589447cdd23c"></a></td>
+         <td><a href="https://hackclub.com"><img width="100px" alt="hackclub" src="https://github.com/user-attachments/assets/f0e1abfd-9829-49e8-aef5-bff51d23f7ae"</img></a></td>
+         <td><a href="https://markhampubliclibrary.ca"><img width="100px" alt="markhampubliclibrary" src="https://github.com/qzind/tray/assets/6345473/e2a8d292-e686-498d-817a-2445f1f07a07"</img></a></td>
+         <td><a href="https://www.marietta-city.org/mpac"><img width="100px" alt="marietta-city" src="https://github.com/qzind/tray/assets/6345473/5bf7048e-bca5-4398-a8fc-51d3177bb849" </img></a></td>
+         <td><a href="https://institutoneurologicodeguatemala.org"><img  width="100px" alt="institutoneurologicodeguatemala" src="https://github.com/qzind/tray/assets/6345473/8b0a7e60-cb91-4089-92f6-33fa440c22c4"</img></a></td>
       </tr>
       <tr>
-         <td><a href="https://amenfreeclinic.org"><img width="100px" alt="image" src="https://github.com/qzind/tray/assets/6345473/52b03550-d944-40e2-91d0-102253a5c841"></a></td>
-         <td><a href="https://www.facebook.com/AMPA9deOctubre"><img width="100px" alt="image" src="https://github.com/user-attachments/assets/e1d4007b-029d-4a29-81ed-b92bf47dc68e"></a></td>
-         <td><a href="https://www.instagram.com/institutojso/"><img width="100px" alt="image" src="https://github.com/user-attachments/assets/cbb3ce67-5919-4428-ac53-84c4acd05cf2"></a></td>
-         <td><a href="https://www.uth.hn/"><img width="100px" alt="image" src="https://github.com/user-attachments/assets/99084299-f40c-4ef3-9321-50dee21b3a7f"/></a></td>
+         <td><a href="https://amenfreeclinic.org"><img width="100px" alt="amenfreeclinic" src="https://github.com/qzind/tray/assets/6345473/52b03550-d944-40e2-91d0-102253a5c841"></a></td>
+         <td><a href="https://www.facebook.com/AMPA9deOctubre"><img width="100px" alt="AMPA Escuela 9 de Octubre" src="https://github.com/user-attachments/assets/e1d4007b-029d-4a29-81ed-b92bf47dc68e"></a></td>
+         <td><a href="https://www.instagram.com/institutojso/"><img width="100px" alt="institutojso" src="https://github.com/user-attachments/assets/cbb3ce67-5919-4428-ac53-84c4acd05cf2"></a></td>
+         <td><a href="https://www.uth.hn/"><img width="100px" alt="uth.hn" src="https://github.com/user-attachments/assets/99084299-f40c-4ef3-9321-50dee21b3a7f"/></a></td>
+         <td><a href="https://logisticgreenlabel.org/"><img width="100px" alt="logisticgreenlabel" src="https://github.com/user-attachments/assets/186e1e99-bf3a-414a-97f6-25203bd295ef" /></a></td>
       </tr>
    </table>
+
 
 
 
