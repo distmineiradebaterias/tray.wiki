@@ -49,8 +49,8 @@ In order to quality for a Premium Sponsored subscription:
          <td><a href="https://www.uth.hn/"><img width="100px" alt="uth.hn" src="https://github.com/user-attachments/assets/99084299-f40c-4ef3-9321-50dee21b3a7f"/></a></td>
          <td><a href="https://logisticgreenlabel.org/"><img width="100px" alt="logisticgreenlabel" src="https://github.com/user-attachments/assets/186e1e99-bf3a-414a-97f6-25203bd295ef" /></a></td>
       </tr>
+      <tr>
+         <td><a href="https://tadeland.cz/"><img width="100px" alt="tadeland.cz" src="https://github.com/user-attachments/assets/ee96aad8-75df-4307-b864-09b5c7469127"/></a></td>
+      </tr>
    </table>
-
-
-
 
