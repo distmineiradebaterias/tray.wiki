@@ -108,3 +108,39 @@ Assumes `npm` is installed (e.g. `brew install npm`)
        * User: `qzind`
        * Public Email: `support@qz.io`
    * Finally, call `npm publish`
+
+# Advanced
+## Custom Provisioning
+For custom provisioning options (such as bundling software, scripts, properties, etc), see [provisioning](provisioning)
+
+## Bundling a custom Java Runtime
+In some cases, a custom Java Runtime (JRE/JDK) is desired.  QZ Tray can be built against the following Java Runtimes:
+* BellSoft Liberica (default)
+* Eclipse Adoptium
+* IBM Semeru
+* Microsoft OpenJDK
+* Amazon Coretto
+* Azul Zulu
+
+To specify a runtime, provide it at build-time as `jlink.java.vendor`
+```bash
+ant -Djlink.java.vendor=Eclipse # Use Eclipse Adoptium
+```
+(Note:  `jlink.java.gc` and/or `jlink.java.gc.version` may be needed for IBM Semeru)
+
+## Bundling a local Java Runtime
+When testing a patched JDK, a one-off, local runtime is often needed.
+1. Download the custom runtime image (usually in `.zip` format)
+2. Extract the runtime (e.g. `~/Downloads/jdk-25.0.1.jdk`)
+   * If on macOS, ensure to remove the quarantine flags from the runtime
+      ```bash
+      sudo xattr -d -r com.apple.quarantine ~/Downloads/jdk-*
+      ```
+
+3. Provide this runtime image to ant/jlink:
+   ```bash
+   ant -Djlink.java.target=$HOME/Downloads/jdk-25.0.1.jdk
+   ```
+
+4. If major versions differ (e.g. `11` vs `25`), you may also provide `-Djlink.java.version=25`
+ 
