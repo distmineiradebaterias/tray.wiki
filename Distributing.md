@@ -124,7 +124,7 @@ In some cases, a custom Java Runtime (JRE/JDK) is desired.  QZ Tray can be built
 
 To specify a runtime, provide it at build-time as `jlink.java.vendor`
 ```bash
-ant -Djlink.java.vendor=Eclipse # Use Eclipse Adoptium
+ant -Djlink.java.vendor=Eclipse makeself # Use Eclipse Adoptium
 ```
 (Note:  `jlink.java.gc` and/or `jlink.java.gc.version` may be needed for IBM Semeru)
 
@@ -139,7 +139,7 @@ When testing a patched JDK, a one-off, local runtime is often needed.
 
 3. Provide this runtime image to ant/jlink:
    ```bash
-   ant -Djlink.java.target=$HOME/Downloads/jdk-25.0.1.jdk
+   ant -Djlink.java.target=$HOME/Downloads/jdk-25.0.1.jdk makeself # ... or pkgbuild, nsis, etc
    ```
 
 4. If major versions differ (e.g. `11` vs `25`), you may also provide `-Djlink.java.version=25`
