@@ -27,7 +27,7 @@
    > <img src="https://user-images.githubusercontent.com/6345473/98277656-995b7d80-1f65-11eb-9d9c-1450f587b698.png" width="700px"/><br>
    > **Note:**  Price should be discounted for renewals, [reach out to support](/support/) if a discount does not display.
 
-1. **IMPORTANT**: Towards to bottom of the page, there will be a section to add in your current product key.  After putting in your product key, along with all of the other required information, select **CHECKOUT**
+1. **IMPORTANT**: Towards the bottom of the page, there will be a section to add in your current product key.  After putting in your product key, along with all of the other required information, select **CHECKOUT**
 
    > <img src="https://user-images.githubusercontent.com/6345473/98278136-2e5e7680-1f66-11eb-9340-37e18586c4f9.png" width="700px"/>
 
