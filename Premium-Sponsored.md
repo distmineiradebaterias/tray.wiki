@@ -26,6 +26,7 @@ In order to quality for a Premium Sponsored subscription:
    > * Number of initial anticipated <b>users</b> which will run a QZ-branded product:<br><br><hr>
    > * Number of initial anticipated <b>servers</b> which will run a QZ-branded product:<br><br><hr>
    > * Specify the <b>humanitarian, volunteer, public service or philanthropic</b> effort or cause that sponsored entity represents:<br><br><hr>
+   > * <b>Proof</b> that the organization and a real-life human-contact actually exists including but not limited to: Published Articles, Company Documentation, Human Officers, Real Photos of activities, etc. (strictly validated and screened):<br><br><hr>
 
    </details><br>
 
