@@ -31,6 +31,12 @@ We use [Makeself](https://makeself.io/) for Linux.
    sudo bash qz-tray-2.x.x.run -- -y
    ```
 
+   * Install as non-root (non-sudo) user (Since 2.2.6):
+
+   ```bash
+   bash qz-tray-2.x.x.run -- --user
+   ```
+
 #### Mac
 
 We can use the `installer` command on Mac to silently install QZ Tray via the command line.  Type [(or click here): `man installer`](https://developer.apple.com/library/mac/documentation/Darwin/Reference/ManPages/man8/installer.8.html) on the command line for more examples.
