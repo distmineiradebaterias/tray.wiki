@@ -30,7 +30,7 @@ Provide custom deployment options with QZ Tray
 
 
 
-[CA](#ca) | [Cert](#cert) | [Conf](#conf) | [Property](#property) | [Preference](#preference) | [Script](#script) | [Software](#software) | [Remover](#remover)
+[CA](#ca) | [Cert](#cert) | [Conf](#conf) | [Policy](#policy) | [Property](#property) | [Preference](#preference) | [Script](#script) | [Software](#software) | [Remover](#remover)
 
 ### CA
 Custom trusted root certificate is installed during the [`"phase": "certgen"`](#phase) and write an `authcert.override=self-signed.crt` entry to `qz-tray.properties` to allow deployment with 3rd-party CA or self-signed certificates.  For trusting certificates issued by QZ Industries, see [`cert`](#cert) provisioning instead.
@@ -74,6 +74,48 @@ Since 2.2.5
       "data": "java.net.useSystemProxies=true",
       "path": "net.properties"
    }
+]
+```
+
+### Policy
+Policies are installed during [`"phase": "certgen"`](#phase), [`"phase": "install"`](#phase) or [`"phase": "uninstall"`](#phase) will deploy (or remove) a custom application policy to 3rd-party apps such as Google Chrome and Firefox.  Due to parity issues on Linux, some app types may not be available.  For each `install` section, it's recommended to add a matching `uninstall` section.
+
+Since 2.2.6
+
+#### App Types
+
+| Name          | Description          |
+|---------------|------------------|
+| `CHROMIUM`   | Google Chrome, Brave, Chromium, etc. |
+| `FIREFOX`  | Firefox, LibreWolf, etc.  |  
+
+#### Format Types
+
+| Name          | Example          | Notes |
+|---------------|------------------|-------|
+| `VALUE`   |  `1`, `"foo"`, true | The default `format` if none is provided |
+| `ARRAY`  | `"foo"`, `[ "foo", "bar" ]` | Will automatically remove duplicate entries.  Certain limitations may occur when nesting. |
+| `MAP` | `{ "foo": 1 }`, `{ "bar": [ 1, 2, 3 ] }` | Certain limitations may occur when nesting. |
+
+
+```json
+[
+   {
+      "description": "Chrome: Disable LNA for qz.io and subdomains",
+      "type": "policy",
+      "app": "chromium",
+      "name": "LocalNetworkAccessAllowedForUrls",
+      "format": "array",
+      "data": "[*.]qz.io"
+   },
+   {
+      "description": "Chrome: Disable LNA for qz.io and subdomains",
+      "type": "policy",
+      "app": "firefox",
+      "name": "LocalNetworkAccess",
+      "format": "map",
+      "data": "{\"SkipDomains\": [\"*.qz.io\"] }"
+   },
 ]
 ```
 
