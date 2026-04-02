@@ -80,10 +80,15 @@ Since 2.2.5
 ### Policy
 Policies are installed during [`"phase": "certgen" | "install" | "uninstall"`](#phase) will deploy (or remove) a custom application policy to 3rd-party apps such as Google Chrome and Firefox.  For each `install` section, it's recommended to add a matching `uninstall` section to cleanly remove the policy when the application is removed.
 
-> [!NOTE]
-> On Linux there may be slight disparities between how policies are handled for `flatpak`, `snap` and `appimage`.  Please inquire with [support](https://qz.io/support) if you encounter any issues.
+Policies are installed by leveraging the designated platform mechanism at install-time:
+* **Windows:** Policies installed at `HKLM\SOFTWARE\Policies` using the Windows registry
+* **macOS:** Policies installed at `/Library/Preferences/` using the macOS preferences system
+* **Linux:** Policies installed at `/etc/` or `/var/app` using JSON files
 
-Since 2.2.6
+> [!NOTE]
+> On Linux there may be slight disparities between where policies are installed `flatpak`, `snap` and `appimage`.  User-mode policies are not yet supported by the provisioning process.  Please inquire with [support](https://qz.io/support) if you have any questions or concerns.
+
+
 
 #### App Types
 
@@ -100,7 +105,7 @@ Since 2.2.6
 | `ARRAY`  | `"foo"`, `[ "foo", "bar" ]` | Will automatically remove duplicate entries.  Certain limitations may occur when nesting. |
 | `MAP` | `{ "foo": 1 }`, `{ "bar": [ 1, 2, 3 ] }` | Certain limitations may occur when nesting. |
 
-
+Since 2.2.6
 ```json
 [
    {
