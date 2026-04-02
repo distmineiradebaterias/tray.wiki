@@ -16,7 +16,7 @@ Portable, sandboxed devices (such as iPads, iPhones, Android Tablets, Android Ph
 ## Features
 
 * QZ Surf has a small-footprint, yet runs a full-blown instance of QZ Tray, offering 100% feature-parity with the Desktop version.
-* To connect to a QZ Surf box, please ask your app team to add a new `connect` option.  Your box will have a name, such as `orca`.  You'll need this to connect to it.
+* To connect to a QZ Surf box, please ask your app team to add a new `connect` option.  Your box has a name, such as `orca` printed on the top of the box.  You'll need this name to connect to it.
 * For most devices, QZ Surf is plug-and-play.  If your device doesn't show up, scan the QR code on the top of the QZ Surf box and click the "Add CUPS Queue" link.
 
 <img with="100%" alt="QZ Surf Configuration Page" src="https://github.com/user-attachments/assets/94c5e10c-3359-4457-9308-a5b101efd9c2" />
@@ -44,10 +44,24 @@ QZ Surf is powered by a Raspberry Pi 5 8GB model running Raspbian (Debian) OS on
 ## Infrastructure 
 
 QZ Surf works by binding an address (e.g `orca.qz.surf`) to your local network and receiving a certificate for secure communications.  This requires:
-* Connectivity the certificate authority servers
-* Connectivity to the DNS registrars
+* Connectivity to a certificate authority server (e.g. LetsEncrypt)
+* Connectivity to a DNS registrars (e.g. Cloudflare)
+
+## Integration
+
+Integration is as simple as providing your users a name field to connect to.
+
+<img width="387" height="272" alt="image" src="https://github.com/user-attachments/assets/74b42d85-d057-423c-bee5-db503988f1c5" />
+
+```diff
+// Each QZ Surf box has its own unique name
+- qz.websocket.connect();
++ qz.websocket.connect({ host: "orca" });
+```
 
 ## Availability and Pricing
 
 QZ Surf is available in limited quantities during a beta rollout in the second quarter of 2026.  Please inquire at [sales@qz.io](https://qz.io/contact) for more pricing and availability.
+
+Compatibility with websites will depend on cooperation from your website maintainer.
 
