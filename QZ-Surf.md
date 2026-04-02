@@ -1,5 +1,8 @@
 <img width="100%" alt="QZ Surf Logo" src="https://github.com/user-attachments/assets/860b44ae-a3fb-4ff3-9f3e-20e14a687b3e" />
 
+### Compatibility
+* :white_check_mark: 2.3 | :white_check_mark: 2.2.6+ [...](Roadmap)
+
 
 ## Description
 
