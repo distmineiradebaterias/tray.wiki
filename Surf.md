@@ -6,8 +6,7 @@
 
 ## Description
 
-[QZ Surf](https://qz.io/surf) is a stand-alone [print-server](print-server) for [QZ Tray](getting-started) that simplifies the configuration for secure communication to a print-server instance.
-
+[QZ Surf](https://qz.io/surf) is a stand-alone [print-server](print-server) hardware for [QZ Tray](getting-started) that simplifies the configuration for secure communication to a print-server instance.
 
 
 ## Purpose
@@ -42,4 +41,13 @@ QZ Surf is powered by a Raspberry Pi 5 8GB model running Raspbian (Debian) OS on
 
 <img with="100%" alt="QZ Surf 3D Render" src="https://github.com/user-attachments/assets/07d1c942-df6c-4697-9b54-9a3c4946788c" />
 
+## Infrastructure 
+
+QZ Surf works by binding an address (e.g `orca.qz.surf`) to your local network and receiving a certificate for secure communications.  This requires:
+* Connectivity the certificate authority servers
+* Connectivity to the DNS registrars
+
+## Availability and Pricing
+
+QZ Surf is available in limited quantities during a beta rollout in the second quarter of 2026.  Please inquire at [sales@qz.io](https://qz.io/contact) for more pricing and availability.
 
