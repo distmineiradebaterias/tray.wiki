@@ -93,7 +93,7 @@ Since 2.2.6
 
 | Name          | Example          | Notes |
 |---------------|------------------|-------|
-| `VALUE`   |  `1`, `"foo"`, true | The default `format` if none is provided |
+| `VALUE`   |  `1`, `"foo"`, `true` | The default `format` if none is provided |
 | `ARRAY`  | `"foo"`, `[ "foo", "bar" ]` | Will automatically remove duplicate entries.  Certain limitations may occur when nesting. |
 | `MAP` | `{ "foo": 1 }`, `{ "bar": [ 1, 2, 3 ] }` | Certain limitations may occur when nesting. |
 
