@@ -78,7 +78,10 @@ Since 2.2.5
 ```
 
 ### Policy
-Policies are installed during [`"phase": "certgen"`](#phase), [`"phase": "install"`](#phase) or [`"phase": "uninstall"`](#phase) will deploy (or remove) a custom application policy to 3rd-party apps such as Google Chrome and Firefox.  Due to parity issues on Linux, some app types may not be available.  For each `install` section, it's recommended to add a matching `uninstall` section.
+Policies are installed during [`"phase": "certgen" | "install" | "uninstall"`](#phase) will deploy (or remove) a custom application policy to 3rd-party apps such as Google Chrome and Firefox.  For each `install` section, it's recommended to add a matching `uninstall` section to cleanly remove the policy when the application is removed.
+
+> [!NOTE]
+> On Linux there may be slight disparities between how policies are handled for `flatpak`, `snap` and `appimage`.  Please inquire with [support](https://qz.io/support) if you encounter any issues.
 
 Since 2.2.6
 
