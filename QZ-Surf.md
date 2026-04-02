@@ -1,0 +1,42 @@
+<img width="100%" alt="QZ Surf Logo" src="https://github.com/user-attachments/assets/860b44ae-a3fb-4ff3-9f3e-20e14a687b3e" />
+
+
+## Description
+
+[QZ Surf](https://qz.io/surf) is a stand-alone [print-server](print-server) for [QZ Tray](getting-started) that simplifies the configuration for secure communication to a print-server instance.
+
+
+
+## Purpose
+
+Portable, sandboxed devices (such as iPads, iPhones, Android Tablets, Android Phones and Chromebooks) historically have **strict requirements for secure-communication** to QZ Tray, but this has been [historically challenging](print-server#https-support) to support in the field.
+
+## Features
+
+* QZ Surf has a small-footprint, yet runs a full-blown instance of QZ Tray, offering 100% feature-parity with the Desktop version.
+* To connect to a QZ Surf box, please ask your app team to add a new `connect` option.  Your box will have a name, such as `orca`.  You'll need this to connect to it.
+* For most devices, QZ Surf is plug-and-play.  If your device doesn't show up, scan the QR code on the top of the QZ Surf box and click the "Add CUPS Queue" link.
+
+<img with="100%" alt="QZ Surf Configuration Page" src="https://github.com/user-attachments/assets/94c5e10c-3359-4457-9308-a5b101efd9c2" />
+
+## Hardware
+
+QZ Surf is powered by a Raspberry Pi 5 8GB model running Raspbian (Debian) OS on ARM64 architecture.
+
+### Specification
+| Hardware            | Details/Specification                                    |
+|-------------------|----------------------------------------------------------------|
+| **Processor** | Broadcom BCM2712 2.4GHz quad-core 64-bit Arm Cortex-A76         |
+| **RAM** | 8GB LPDDR4X-4267 SDRAM                       |
+| **Storage** | MicroSD card slot             |
+| **Wireless** | Dual-band 802.11ac Wi-Fi® & Bluetooth 5.0 / BLE                 |
+| **USB Ports** | 2 × USB 3.0 (5Gbps simultaneous) & 2 × USB 2.0                  |
+| **Ethernet** | Gigabit Ethernet |
+| **Power** | 5V/5A DC via USB-C (Power Delivery supported)                   |
+
+> [!NOTE]
+> Hardware specifications are subject to change
+
+<img with="100%" alt="QZ Surf 3D Render" src="https://github.com/user-attachments/assets/07d1c942-df6c-4697-9b54-9a3c4946788c" />
+
+
