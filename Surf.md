@@ -37,7 +37,7 @@ QZ Surf is powered by a Raspberry Pi 5 8GB model running Raspbian (Debian) OS on
 | **Ethernet** | Gigabit Ethernet |
 | **Power** | 5V/5A DC via USB-C (Power Delivery supported)                   |
 
-> [!NOTE]
+> 💡 NOTE:
 > Hardware specifications are subject to change
 
 <img with="100%" alt="QZ Surf 3D Render" src="https://github.com/user-attachments/assets/07d1c942-df6c-4697-9b54-9a3c4946788c" />
