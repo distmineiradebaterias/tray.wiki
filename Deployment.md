@@ -28,7 +28,7 @@ We use [Makeself](https://makeself.io/) for Linux.
  * Install silently to the default location
 
    ```bash
-   sudo bash qz-tray-2.x.x.run -- -y
+   sudo bash qz-tray-2.x.x.run
    ```
 
    * Install as non-root (non-sudo) user (Since 2.2.6):
