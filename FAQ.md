@@ -15,6 +15,7 @@
    * [OS](#operating-systems)
    * [Browser](#web-browsers)
 1. Known Issues
+   * [Unable to establish a connection with QZ Tray](lna)
    * [What apps might conflict with QZ Tray?](#conflicting-applications)
 1. Troubleshooting
    * [Sorry, this version of QZ Tray cannot be installed on this system](#installation-issues)
