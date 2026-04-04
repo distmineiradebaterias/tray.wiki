@@ -4,6 +4,8 @@ In 2025-2026, the [WICG](https://wicg.io/) drafted and implemented [a new browse
 
 Although the WICG provided an [open forum](https://github.com/WICG/local-network-access) for plugin authors -- such as QZ Industries, LLC -- little effort has been made by the WICG group to offer [graceful suppression](https://github.com/WICG/local-network-access/issues/38), [manual triggering](https://github.com/WICG/local-network-access/issues/44) or [detection](https://github.com/WICG/local-network-access/issues/69) in a usable form.
 
+Starting on [April 7th](https://chromiumdash.appspot.com/schedule), nearly every copy of Chrome will roll out with a pop-up that blocks QZ Tray from connecting.
+
 # Summary
 
 The implementation of Local Network Access (LNA) by browser vendors significantly changes how web applications interact with locally installed applications like QZ Tray.
