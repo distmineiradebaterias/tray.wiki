@@ -47,6 +47,9 @@ For ordinary end-devices, please consider adding an explainer message.
    });
    ```
 
+> [!NOTE]
+> There are no LNA-specific changes to `qz-tray@2.2.6`.  Any future API changes as they pertain to LNA can be tracked here: [#1382](https://github.com/qzind/tray/issues/1382).
+
 ## Detection
 
 Although it's **technically** possible to detect the state of this permission prompt, it's proven a [challenging task](https://github.com/qzind/tray/issues/1382) and the browsers [haven't been very sympathetic](https://github.com/WICG/local-network-access/issues/69).
