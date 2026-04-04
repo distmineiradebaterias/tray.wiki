@@ -23,7 +23,9 @@ Portable, sandboxed devices (such as iPads, iPhones, Android Tablets, Android Ph
 
 # The Interface
 
-The interface is a familiar configuration screen with the details that matter most such as uptime, resource usage, network information, printers scales, USB devices and QZ Tray status.
+The interface is a familiar configuration screen with the details that matter most such as uptime, resource usage, network information, printer info, USB devices and QZ Tray status.
+
+Wi-Fi setup is as simple as selecting your network and typing your password.
 
 <img with="100%" alt="QZ Surf Configuration Page" src="https://github.com/user-attachments/assets/94c5e10c-3359-4457-9308-a5b101efd9c2" />
 
