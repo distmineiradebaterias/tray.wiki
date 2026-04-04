@@ -86,4 +86,4 @@ QZ Industries, LLC has a philosophy that no matter how big or small a company is
 
 Thanks for trusting in us and our product and for the understanding during this transition.
 
--Tres Finocchiaro / Owner / Lead Develpoer
+-Tres Finocchiaro / Owner / Lead Developer
