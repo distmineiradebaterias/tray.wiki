@@ -71,7 +71,7 @@ QZ Industries will continue to monitor the WICG for any mechanism to "whitelist"
 
 If you have any questions about this please reach out to support@qz.io.
 
-### A Personal Note
+# A Personal Note
 
 Although this change falls under the WICG umbrella, it's been predominantly spearheaded by one organization: The Google Chrome team.  Although I have found interactions with this team to be professional, I feel very strongly that they've NOT been responsible.  I've provided [use-case for WebSockets](https://github.com/WICG/local-network-access/issues/16) after being asked to as an attempt to explain (and for the WICG to understand) the impact this LNA change makes... but hardly any useful mitigation at large.  By that I mean nearly every sane requests to make this rollout developer-friendly has gone dismissed, unanswered, or unresolved and that hurts the ecosystem that's helped the browser flourish.
 
