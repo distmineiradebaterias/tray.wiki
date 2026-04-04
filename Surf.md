@@ -21,6 +21,10 @@ Portable, sandboxed devices (such as iPads, iPhones, Android Tablets, Android Ph
 * To connect to a QZ Surf box, please ask your app team to add a new `connect` option.  Your box has a name, such as `orca` printed on the top of the box.  You'll need this name to connect to it.
 * For most devices, QZ Surf is plug-and-play.  If your device doesn't show up, scan the QR code on the top of the QZ Surf box and click the "Add CUPS Queue" link.
 
+# The Interface
+
+The interface is a familiar configuration screen with the details that matter most such as uptime, resource usage, network information, printers scales, USB devices and QZ Tray status.
+
 <img with="100%" alt="QZ Surf Configuration Page" src="https://github.com/user-attachments/assets/94c5e10c-3359-4457-9308-a5b101efd9c2" />
 
 ## Hardware
