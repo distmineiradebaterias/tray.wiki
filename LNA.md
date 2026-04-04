@@ -1,0 +1,81 @@
+# Background
+
+In 2025-2026, the [WICG](https://wicg.io/) drafted and implemented [a new browser restriction called "Local Network Access"](https://wicg.github.io/local-network-access/) which impacts the way plugins like QZ Tray work with the browser.
+
+Although the WICG provided an [open forum](https://github.com/WICG/local-network-access) to plugin authors -- such as QZ Industries, LLC -- little effort has been made by the WICG group to offer [graceful suppression](https://github.com/WICG/local-network-access/issues/38), [manual triggering](https://github.com/WICG/local-network-access/issues/44) or [detection](https://github.com/WICG/local-network-access/issues/69) in a usable form.
+
+# Summary
+
+The implementation of Local Network Access (LNA) by browser vendors significantly changes how web applications interact with locally installed applications like QZ Tray.
+
+Previously, a website could silently open a WebSocket connection to localhost, however, starting with Chrome 147 (April 2026), modern security policies now treat these connections as a security risk and will prompt the user.
+
+<img width="693" height="426" alt="image" src="https://github.com/user-attachments/assets/c1759af5-9ddd-4f18-bc7d-91354c583f44" />
+
+Blocked connections will need to explicitely grant permission for connections to succeed:
+
+<img width="306" height="104" alt="image" src="https://github.com/user-attachments/assets/838588e2-54d6-4cb4-8dbd-ff736f8966e8" />
+
+> [!WARNING]
+> Ignoring this pop-up three time is equivalent to clicking "block"!
+
+
+# Impact on QZ Tray Connections
+
+1. Chrome (and Chromium-based browsers) have been the most aggressive in rolling out LNA restrictions.  Start with Chrome 147, Chrome no longer allows "public" websites to silently connect to "private" addresses (like QZ Tray on localhost).
+   * Chrome explainer: https://developer.chrome.com/blog/local-network-access
+1. Firefox has a similar permission prompt, but with a checkbox to "remember this decision".
+   * Firefox explainer: https://support.mozilla.org/en-US/kb/control-personal-device-local-network-permissions-firefox
+1. Safari has not made any official announcement however Apple [already imposes Local Network restrictions](https://support.apple.com/guide/mac-help/control-access-to-your-local-network-on-mac-mchla4f49138/mac) at the OS-level.
+
+Due to [lack of flexibility by the WICG](#background), mitigation is challenging.
+* Exceptions can **ONLY** be made at the domain level
+* **NO** viable mechanism to "whitelist" QZ Tray at install time
+
+# Mitigation
+
+For ordinary end-devices, please consider adding an explainer message. 
+   ```js
+   // example only
+   qz.websocket.connect()
+   .catch(err => {
+       if(err.message.indexOf("Unable to establish connection") !== -1) {
+           alert(err.message + "\nEnsure your browser has 'Apps on this device' toggled on.");
+       }
+   });
+   ```
+
+## Detection
+
+Although it's **technically** possible to detect the state of this permission prompt, it's proven a [challenging task](https://github.com/qzind/tray/issues/1382) and the browsers [haven't been very sympathetic](https://github.com/WICG/local-network-access/issues/69).
+
+## Corporate Environments
+For corporate environments, administrators can bypass these prompts using the `LocalNetworkAccessAllowedForUrls` (or similar) administrative policy to whitelist your specific domain.
+
+1. Enterprise policy for Chrome: https://chromeenterprise.google/intl/en_ca/policies/local-network-access-allowed-for-urls/
+1. Enterprise policy for Firefox: https://mozilla.github.io/policy-templates/#localnetworkaccess (WIP, see [here](https://github.com/mozilla/policy-templates/issues/1259))
+1. Safari: Unannounced/unknown. Please reachout to your MDM provider.
+
+## Company Branded Installers
+
+Starting with QZ Tray 2.2.6, [Company Branded versions](https://qz.io/docs/company-branded) can influence these through ['policy' provisions](https://qz.io/docs/provisioning#policy), however due to domain-only values, this feature is limited only to Company Branded builds.
+
+> [!NOTE]
+> This feature is available starting with QZ Tray 2.2.6 (April 2026) and all future QZ Tray 2.3.0+ versions.  Portal availability will lag slightly behind.  Please email support@qz.io for more information.
+
+# Moving Forward
+
+QZ Industries will continue to monitor the WICG for any mechanism to "whitelist" these connections.  Due to initial [pushback from the Chromium](https://github.com/WICG/local-network-access/issues/38#issuecomment-3215671660) team, the future is uncertain.
+
+If you have any questions about this please reach out to support@qz.io.
+
+### A Personal Note
+
+Although this change falls under the WICG umbrella, it's been predominantly spearheaded by one organization: The Google Chrome team.  Although I have found interactions with this team to be professional, I feel very strongly that they've NOT been responsible.  I've provided [use-case for WebSockets](https://github.com/WICG/local-network-access/issues/16) after being asked to as an attempt to explain (and for the WICG to understand) the impact this LNA change makes... but hardly any useful mitigation at large.  By that I mean nearly every sane requests to make this rollout developer-friendly has gone dismissed, unanswered, or unresolved and that hurts the ecosystem that's helped the browser flourish.
+
+Perhaps put best by Chris Edgington [WICG/local-network-access/issues/96(comment)](https://github.com/WICG/local-network-access/issues/96#issuecomment-3863365713):
+> A remote server in another country that responds to a CORS preflight is trusted without a prompt. A device 10 feet away on the user's own network that responds to CORS preflight + serves a publicly-trusted cert requires a prompt.
+
+QZ Industries, LLC has a philosophy that no matter how big or small a company is, no matter where a customer is that's using our product, they deserve to be heard.  We're a small, two person company yet we read and respond to every single email and we always to consider the perspective of our customers and end-users, paid or free.   I feel strongly that the WIGC grossly underestimates the perspective of their customers here and I'm truly sorry that we couldn't do more to ease this transition.
+
+-Tres Finocchiaro
