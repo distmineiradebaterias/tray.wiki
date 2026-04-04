@@ -76,10 +76,11 @@ If you have any questions about this please reach out to support@qz.io.
 Although this change falls under the WICG umbrella, it's been predominantly spearheaded by one organization: The Google Chrome team.  Although I have found interactions with this team to be professional, I feel very strongly that they've NOT been responsible.  I've provided [use-case for WebSockets](https://github.com/WICG/local-network-access/issues/16) after being asked to as an attempt to explain (and for the WICG to understand) the impact this LNA change makes... but the WICG team has provided hardly any useful mitigation at large.  Dozens of bug reports, hundreds of messages.  By that I mean: Nearly every sane requests to make this rollout developer-friendly has gone dismissed, unanswered, or unresolved and that hurts the very ecosystems that've helped the browser flourish as the gateway to productivity.
 
 Perhaps put best by Chris Edgington [WICG/local-network-access/issues/96(comment)](https://github.com/WICG/local-network-access/issues/96#issuecomment-3863365713):
-> A remote server in another country that responds to a CORS preflight is trusted without a prompt. A device 10 feet away on the user's own network that responds to CORS preflight + serves a publicly-trusted cert requires a prompt.
+
+<blockquote>"A remote server in another country that responds to a CORS preflight is trusted without a prompt. A device 10 feet away on the user's own network that responds to CORS preflight + serves a publicly-trusted cert requires a prompt."</blockquote>
 
 QZ Industries, LLC has a philosophy that no matter how big or small a company is, no what a customer's background or reason to use our product -- They deserve to be heard.  Here at QZ we're a small, two person company -- yet we read and respond to **every single email** and we **always consider the perspective of our customers and end-users**, paid or free.   I feel strongly that the WIGC is knowingly dismissing the perspective of their "customers" here and I'm truly sorry that we couldn't do more to ease this transition for ours.
 
 Thanks for trusting in us and our product and for the understanding during this transition.
 
--Tres Finocchiaro
+-Tres Finocchiaro / Owner / Lead Develpoer
