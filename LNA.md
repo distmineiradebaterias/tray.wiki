@@ -8,7 +8,7 @@ Starting on [April 7th, 2026](https://chromiumdash.appspot.com/schedule), nearly
 
 # Summary
 
-The implementation of Local Network Access (LNA) by browser vendors significantly changes how web applications interact with locally installed applications like QZ Tray.
+The implementation of Local Network Access (LNA) in Chrome 147 and higher changes how web applications interact with locally installed applications like QZ Tray.
 
 Previously, a website could silently open a WebSocket connection to localhost, however, starting with [Chrome 147 (April 2026)](https://chromiumdash.appspot.com/releases), modern security policies now treat these connections as a security risk and will prompt the user.
 
