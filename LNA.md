@@ -18,7 +18,7 @@ Blocked connections will need to explicitely grant permission for connections to
 
 <img width="306" height="104" alt="image" src="https://github.com/user-attachments/assets/838588e2-54d6-4cb4-8dbd-ff736f8966e8" />
 
-* ⚠️ WARNING: Ignoring this pop-up three time is equivalent to clicking "block"!
+* ⚠️ **WARNING**: Ignoring this pop-up three time is equivalent to clicking "block"!
 
 
 # Impact on QZ Tray Connections
@@ -47,7 +47,7 @@ For ordinary end-devices, please consider adding an explainer message.
    ```
 
 
- * 💡 NOTE: There are no LNA-specific changes to `qz-tray@2.2.6`.  Any future API changes as they pertain to LNA can be tracked here: [#1382](https://github.com/qzind/tray/issues/1382).
+ * 💡 **NOTE**: There are no LNA-specific changes to `qz-tray@2.2.6`.  Any future API changes as they pertain to LNA can be tracked here: [#1382](https://github.com/qzind/tray/issues/1382).
 
 ## Detection
 
