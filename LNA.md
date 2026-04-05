@@ -64,8 +64,7 @@ For corporate environments, administrators can bypass these prompts using the `L
 
 Starting with QZ Tray 2.2.6, [Company Branded versions](https://qz.io/docs/company-branded) can influence these through ['policy' provisions](https://qz.io/docs/provisioning#policy), however due to domain-only values, this feature is limited only to Company Branded builds.
 
-> [!NOTE]
-> This feature is available starting with QZ Tray 2.2.6 (April 2026) and all future QZ Tray 2.3.0+ versions.  Portal availability will lag slightly behind.  Please email support@qz.io for more information.
+ * 💡 **NOTE**: This feature is available starting with QZ Tray 2.2.6 (April 2026) and all future QZ Tray 2.3.0+ versions.  Portal availability will lag slightly behind.  Please email support@qz.io for more information.
 
 # Moving Forward
 
