@@ -69,7 +69,7 @@ Integration is as simple as providing your users a name field to connect to.
 
 ## Availability and Pricing
 
-QZ Surf is available in limited quantities during a beta rollout in the second quarter of 2026.  Please inquire at [sales@qz.io](https://qz.io/contact) for more pricing and availability.
+QZ Surf is available in limited quantities during a beta rollout in the second quarter of 2026.  Please inquire at [sales@qz.io](mailto:sales@qz.io?subject=QZ%20Surf&cc=support@qz.io) for pricing and availability.
 
 Compatibility with websites will depend on cooperation from your website maintainer.
 
