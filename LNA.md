@@ -12,7 +12,7 @@ The implementation of Local Network Access (LNA) in Chrome 147 and higher change
 
 Previously, a website could silently open a WebSocket connection to localhost, however, starting with [Chrome 147 (April 2026)](https://chromiumdash.appspot.com/releases), modern security policies now treat these connections as a security risk and will prompt the user.
 
-<img width="693" height="426" alt="image" src="https://github.com/user-attachments/assets/c1759af5-9ddd-4f18-bc7d-91354c583f44" />
+<img width="693" height="426" alt="LNA Request" src="https://github.com/user-attachments/assets/c1759af5-9ddd-4f18-bc7d-91354c583f44" />
 
 Blocked connections will need to explicitly grant permission for connections to succeed:
 
@@ -64,7 +64,7 @@ For corporate environments, administrators can bypass these prompts using the `L
 
 Starting with QZ Tray 2.2.6, [Company Branded versions](https://qz.io/docs/company-branded) can influence these through ['policy' provisions](https://qz.io/docs/provisioning#policy), however due to domain-only values, this feature is limited only to Company Branded builds.
 
-<img height="200" alt="Company Branded Portal" src="https://github.com/user-attachments/assets/ba948eb1-caec-461b-bf54-4e953f7f6714" />
+> <img height="200" alt="Company Branded Portal" src="https://github.com/user-attachments/assets/ba948eb1-caec-461b-bf54-4e953f7f6714" />
 
 
  * 💡 **NOTE**: This feature is available starting with QZ Tray 2.2.6 (April 2026) and all future QZ Tray 2.3.0+ versions.
