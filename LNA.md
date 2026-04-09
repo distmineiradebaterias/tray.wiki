@@ -14,9 +14,9 @@ Previously, a website could silently open a WebSocket connection to localhost, h
 
 <img width="693" height="426" alt="image" src="https://github.com/user-attachments/assets/c1759af5-9ddd-4f18-bc7d-91354c583f44" />
 
-Blocked connections will need to explicitely grant permission for connections to succeed:
+Blocked connections will need to explicitly grant permission for connections to succeed:
 
-<img width="621" height="517" alt="Screenshot 2026-04-09 at 12 45 43 PM" src="https://github.com/user-attachments/assets/f02a539e-4db4-4c19-87f2-1c4e6116bcfe" />
+<img width="621" height="517" alt="Blocked connection" src="https://github.com/user-attachments/assets/f02a539e-4db4-4c19-87f2-1c4e6116bcfe" />
 
 * ⚠️ **WARNING**: Ignoring this pop-up three time is equivalent to clicking "block"!
 
@@ -64,7 +64,7 @@ For corporate environments, administrators can bypass these prompts using the `L
 
 Starting with QZ Tray 2.2.6, [Company Branded versions](https://qz.io/docs/company-branded) can influence these through ['policy' provisions](https://qz.io/docs/provisioning#policy), however due to domain-only values, this feature is limited only to Company Branded builds.
 
-<img width="1105" height="235" alt="image" src="https://github.com/user-attachments/assets/ba948eb1-caec-461b-bf54-4e953f7f6714" />
+<img height="235" alt="Company Branded Portal" src="https://github.com/user-attachments/assets/ba948eb1-caec-461b-bf54-4e953f7f6714" />
 
 
  * 💡 **NOTE**: This feature is available starting with QZ Tray 2.2.6 (April 2026) and all future QZ Tray 2.3.0+ versions.
