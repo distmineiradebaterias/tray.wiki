@@ -16,8 +16,7 @@ Previously, a website could silently open a WebSocket connection to localhost, h
 
 Blocked connections will need to explicitely grant permission for connections to succeed:
 
-<img width="544" height="508" alt="image" src="https://github.com/user-attachments/assets/eb3fa6c3-dbc7-4ba2-a472-492813d1599b" />
-
+<img width="621" height="517" alt="Screenshot 2026-04-09 at 12 45 43 PM" src="https://github.com/user-attachments/assets/f02a539e-4db4-4c19-87f2-1c4e6116bcfe" />
 
 * ⚠️ **WARNING**: Ignoring this pop-up three time is equivalent to clicking "block"!
 
