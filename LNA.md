@@ -2,9 +2,9 @@
 
 In 2025-2026, the [WICG](https://wicg.io/) drafted and implemented [a new browser restriction called "Local Network Access"](https://wicg.github.io/local-network-access/) which impacts the way plugins like QZ Tray work with the browser.
 
-> 🗨️ "example.com wants to..."
+> 🗨️ *"example.com wants to..."*
 >
-> 🖥️ "Access apps and services on this device"
+> 🖥️ *"Access apps and services on this device"*
 
 Although the WICG provided an [open forum](https://github.com/WICG/local-network-access) for plugin authors -- such as QZ Industries, LLC -- little effort has been made by the WICG group to offer [graceful suppression](https://github.com/WICG/local-network-access/issues/38), [manual triggering](https://github.com/WICG/local-network-access/issues/44) or [detection](https://github.com/WICG/local-network-access/issues/69) in a usable form.
 
