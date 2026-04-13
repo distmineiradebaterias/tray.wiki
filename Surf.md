@@ -57,17 +57,19 @@ QZ Surf works by binding an address (e.g `orca.qz.surf`) to your local network a
 
 ## Integration
 
-Integration is as simple as providing your users a name field to connect to.  If you already have a QZ Surf box, you can can test your connection right now by visiting demo.qz.io.
+Integration is as simple as providing your users a name field to connect to. 
 
-<img width="387" height="272" alt="image" src="https://github.com/user-attachments/assets/74b42d85-d057-423c-bee5-db503988f1c5" />
+> <img width="387" height="272" alt="image" src="https://github.com/user-attachments/assets/74b42d85-d057-423c-bee5-db503988f1c5" />
+> 💡 **Note:**  If you already have a QZ Surf box, you can can test your connection right now by visiting https://demo.qz.io and clicking the down arrow on the "Connect" button.
 
-If you're a developer, the code is very simple too, it looks like this:
 
-```diff
-// Each QZ Surf box has its own unique name
-- qz.websocket.connect();
-+ qz.websocket.connect({ host: "orca" }); // qz-tray@2.2.6+
-```
+Are you the app developer?  That's simple too!
+> ```diff
+> // Each QZ Surf box has its own unique name
+> - qz.websocket.connect();
+> + qz.websocket.connect({ host: "orca" }); // qz-tray@2.2.6+
+> ```
+> 💡 **Note**: If you're a developer, the code is as simple as adding the `host` parameter to your `qz.websocket.connect()` call.
 
 ## Availability and Pricing
 
