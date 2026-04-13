@@ -61,7 +61,7 @@ Integration is as simple as providing your users a name field to connect to.
 
 > <img width="387" height="272" alt="image" src="https://github.com/user-attachments/assets/74b42d85-d057-423c-bee5-db503988f1c5" />
 >
-> 💡 **Note:**  If you already have a QZ Surf box, you can can test your connection right now by visiting https://demo.qz.io and clicking the down arrow on the "Connect" button.
+> 💡 **Note:**  If you already have a QZ Surf box, you can test your connection right now by visiting https://demo.qz.io and clicking the down arrow on the "Connect" button.
 
 
 Are you the app developer?  That's simple too!
