@@ -147,6 +147,7 @@ websocket.insecure.ports=9192,9293
 | `security.wss.alloworigin` | Override `Access-Control-Allow-Origin: *` HTTP response header for fine-grained control of incoming HTTP connections [*] (Since 2.2.5) | `java -Dsecurity.wss.alloworigin=https://demo.qz.io -jar qz-tray.jar ...`|
 | `tray.file.enabled` | Enable/disable File IO | `java -Dtray.file.enabled=false -jar qz-tray.jar ...` |
 | `tray.file.strict` | Enable/disable valid signatures for File IO | `java -Dtray.file.strict=false -jar qz-tray.jar ...` |
+| `printer.details.debug` | Debug printer details to the logs as they're crawled.  Helpful for debugging driver-related hard-crashes (Since 2.3.0) | `java -Dprinter.details.debug=true -jar qz-tray.jar ...` |
 | `printer.status.jobdata` | Returns binary job data with printer job events (Since 2.2.2) | `java -Dprinter.status.jobdata=true -jar qz-tray.jar ...` |
 | `websocket.secure.ports` | Comma separated list of secure websocket (wss://) ports to use [8181,8282,8383,8484] (Since 2.2.4) |  `java -Dwebsocket.secure.ports=9191,9292 -jar qz-tray.jar ...` |
 | `websocket.insecure.ports` | Comma separated list of insecure websocket (ws://) ports to use [8182,8283,8384,8485] (Since 2.2.4) |  `java -Dwebsocket.insecure.ports=9192,9293 -jar qz-tray.jar ...` |
