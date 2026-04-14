@@ -55,6 +55,16 @@ For ordinary end-devices, please consider adding an explainer message.
 
  * 💡 **NOTE**: There are no LNA-specific changes to `qz-tray@2.2.6`.  Any future API changes as they pertain to LNA can be tracked here: [#1382](https://github.com/qzind/tray/issues/1382).
 
+### iframes
+
+Only for webpages that use iframes, please see [this explainer](https://docs.google.com/document/d/1QQkqehw8umtAgz5z0um7THx-aoU251p705FbIQjDuGs/edit?pli=1&tab=t.0#heading=h.denb9idl4lm0).  If your website does not use iframes, this will not help.
+
+Example:
+
+```html
+<iframe src="domainB.example" allow="loopback-network domainB.example domainC.example"></iframe>
+```
+
 ## Detection
 
 Although it's **technically** possible to detect the state of this permission prompt, it's proven a [challenging task](https://github.com/qzind/tray/issues/1382) and the browsers [haven't been very sympathetic](https://github.com/WICG/local-network-access/issues/69).
