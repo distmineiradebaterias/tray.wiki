@@ -65,8 +65,8 @@ Starting with Chrome 147, **Chrome blocks WebSocket connections to private netwo
   <img width="558" height="439" alt="image" src="https://github.com/user-attachments/assets/836c5cb2-b49d-42e2-bb98-0d0a7de65a96" />
 
 #### Why would QZ Tray run on another machine?
-* QZ Tray is most commonly run on the **same** PC, but some environments choose to run QZ Tray in a dedicated (centralized) fashion.  Due to [certificate complexities](print-server#copy-files-to-client), some organizations choose to avoid mixed content restrictions by running the page as HTTP instead of HTTPS.
-* Since WebSockets are blocked from insecure origins starting with Chrome 147, QZ Tray will stop working.
+* QZ Tray is most commonly run on the **same** PC using `https://`, but some environments choose to run QZ Tray in a dedicated (centralized) fashion.  Due to [certificate complexities](print-server#copy-files-to-client), some organizations choose to avoid mixed content restrictions by running the page as HTTP instead of HTTPS.
+* Starting with Chrome 147, Chrome blocks these insecure connections.  QZ Tray will stop working as a result.
 
 #### What can be done?
 * **RECOMMENDED**: Well, if your website **CAN** switch to HTTPS, Chrome 147 and higher has **FINALLY** relaxed the mixed content restrictions.  This means QZ Tray on another machine will work with HTTPS.  This requires a code change, but is a permanent, supported change by the Chrome team.
