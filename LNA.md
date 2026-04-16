@@ -29,7 +29,7 @@ Blocked connections will need to explicitly grant permission for connections to 
 
 # Impact on QZ Tray Connections
 
-1. Chrome (and Chromium-based browsers) have been the most aggressive in rolling out LNA restrictions.  Start with Chrome 147, Chrome no longer allows "public" websites to silently connect to "private" addresses (like QZ Tray on localhost).
+1. Chrome (and Chromium-based browsers) have been the most aggressive in rolling out LNA restrictions.  Starting with Chrome 147, Chrome no longer allows "public" websites to silently connect to "private" addresses (like QZ Tray on localhost).
    * Chrome explainer: https://developer.chrome.com/blog/local-network-access
 1. Firefox has a similar permission prompt, but with a checkbox to "remember this decision".
    * Firefox explainer: https://support.mozilla.org/en-US/kb/control-personal-device-local-network-permissions-firefox
