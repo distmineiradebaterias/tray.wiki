@@ -76,7 +76,8 @@ Starting with Chrome 147, **Chrome blocks WebSocket connections to private netwo
    * ⚠️ **WARNING:** This will only work in Chrome 147 or higher (or Edge, Brave, or equivalent).  Older browsers as well as Firefox and Safari may still require the old, insecure page.  See **WORKAROUND** below if you need to support both.
 * **WORKAROUND**: If your website CANNOT switch to HTTPS, that's OK... You may continue using QZ Tray by adding your website to the `chrome://flags/#unsafely-treat-insecure-origin-as-secure` exception listing.  This is a workaround and may be lost between browser updates.
    <img width="683" height="436" alt="image" src="https://github.com/user-attachments/assets/75bfc41f-3f8e-4ad5-9dfc-11760251d505" />
-   * Google also offers an [opt-out](https://developer.chrome.com/origintrials/#/view_trial/3826370833404657665), but this will expire in September 2026.
+  
+   * 💡 **NOTE**:Google also offers an [opt-out](https://developer.chrome.com/origintrials/#/view_trial/3826370833404657665), but this temporary option will expire in September 2026.
 
 ### iframes
 
