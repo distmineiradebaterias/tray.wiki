@@ -55,6 +55,29 @@ For ordinary end-devices, please consider adding an explainer message.
 
  * 💡 **NOTE**: There are no LNA-specific changes to `qz-tray@2.2.6`.  Any future API changes as they pertain to LNA can be tracked here: [#1382](https://github.com/qzind/tray/issues/1382).
 
+### Insecure Pages
+
+Starting with Chrome 147, **Chrome blocks WebSocket connections to private network addresses for insecure web pages**.  This is rare but happens occasionally especially when QZ Tray is running on another machine.
+
+#### What's an insecure web page?
+* Any website that does NOT use `https://`
+* Any website that shows **"Not Secure"** in the address bar<br>
+  <img width="558" height="439" alt="image" src="https://github.com/user-attachments/assets/836c5cb2-b49d-42e2-bb98-0d0a7de65a96" />
+
+#### Why would QZ Tray run on another machine?
+* QZ Tray is most commonly run on the PC, but some environments run QZ Tray in a centralized or dedicated fashion.  Due to certificate complexities, some organizations choose to avoid mixed content restrictions by running the page as HTTP instead of HTTPS.
+* HTTP WebSockets are blocked starting with Chrome 147
+
+#### What can be done?
+* **RECOMMENDED**: Well, if your website **CAN** switch to HTTPS, Chrome 147 and higher has **FINALLY** relaxed the mixed content restrictions.  This means QZ Tray on another machine will work with HTTPS.  This requires a code change, but is a permanent, supported change by the Chrome team.
+   ```js
+   qz.websocket.connect({ usingSecure: false });
+   ```
+   * ⚠️ **WARNING:** This will only work in Chrome 147 or higher (or Edge, Brave, or equivalent).  Older browsers as well as Firefox and Safari may still require the old, insecure page.  See **WORKAROUND** below if you need to support both.
+* **WORKAROUND**: If your website CANNOT switch to HTTPS, that's OK... You may continue using QZ Tray by adding your website to the `chrome://flags/#unsafely-treat-insecure-origin-as-secure` exception listing.  This is a workaround and may be lost between browser updates.
+   <img width="683" height="436" alt="image" src="https://github.com/user-attachments/assets/75bfc41f-3f8e-4ad5-9dfc-11760251d505" />
+
+
 ### iframes
 
 Only for webpages that use iframes, please see [this explainer](https://docs.google.com/document/d/1QQkqehw8umtAgz5z0um7THx-aoU251p705FbIQjDuGs/edit?pli=1&tab=t.0#heading=h.denb9idl4lm0).  If your website does not use iframes, this will not help.
