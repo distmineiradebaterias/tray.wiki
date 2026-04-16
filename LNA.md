@@ -71,7 +71,7 @@ Starting with Chrome 147, **Chrome blocks WebSocket connections to private netwo
 #### What can be done?
 * **RECOMMENDED**: Well, if your website **CAN** switch to `https://`, Chrome 147 and higher has **FINALLY** [relaxes the mixed content restrictions](https://chromestatus.com/feature/5152728072060928).  This means QZ Tray on another machine will work with `https://`...  but requires a code change before this will work... This is a supported change by the Chrome team.
    ```js
-   qz.websocket.connect({ usingSecure: false });
+   qz.websocket.connect({ usingSecure: false }); // since 2.0.0
    ```
    * ⚠️ **WARNING:** This will only work in Chrome 147 or higher (or Edge, Brave, or equivalent).  Older browsers as well as Firefox and Safari may still require the old, insecure page.  See **WORKAROUND** below if you need to support both.
 * **WORKAROUND**: If your website CANNOT switch to HTTPS, that's OK... You may continue using QZ Tray by adding your website to the `chrome://flags/#unsafely-treat-insecure-origin-as-secure` exception listing.  This is a workaround and may be lost between browser updates.
