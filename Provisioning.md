@@ -278,3 +278,47 @@ OS will designate which platform to perform the step.
 | `"os": "windows"` | Windows Operating System | :white_check_mark: |
 |  `"os": "mac"` | macOS Operating System | :white_check_mark: |
 | `"os": "linux"` | Linux Operating System | :white_check_mark: |
+
+# Sideloading
+
+Provisioning is intended to be bundled directly into the QZ Tray application, however if you're already leveraging custom install steps (such as manually invoking [`certgen`](command-line#command-line-usage)) you may side-load the `provisioning.json` file by placing it into the expected location.
+
+> ⚠️ **NOTE**:  Please use [`"phase": "certgen"`](#phase) for all post-install tasks.  You may also use phases [`uninstall` and `startup`](#phase), for their respective phases, however phase `install` should not be used for sideloading purposes.
+
+1. Create a directory called `provision` that's inside the app directory.
+   * **Windows:** `C:\Program Files\QZ Tray\provision`
+   * **macOS:** `/Applications/QZ Tray.app/Contents/Resources/provision`
+   * **Linux:** `/opt/qz-tray/provision`
+
+2. Create a file called `provision.json`:
+   ```json
+   [
+       {
+           "description": "Chromium LNA Policy",
+           "type": "policy",
+           "phase": "certgen",
+           "os": "*",
+           "app": "chromium",
+           "name": "LocalNetworkAccessAllowedForUrls",
+           "format": "array",
+           "data": "[*.]example.com"
+       },
+       {
+           "description": "Firefox LNA Policy",
+           "type": "policy",
+           "phase": "certgen",
+           "os": "*",
+           "app": "firefox",
+           "name": "LocalNetworkAccess",
+           "format": "map",
+           "data": "{\"SkipDomains\":[\"*.example.com\"]}"
+       }
+   ]
+   ```
+3. Re-run the task that would invokes the phase.
+
+4. Check the terminal or log files for invocation:
+   ```
+   [INFO] 2026-04-17T15:35:15,053 @ qz.installer.provision.ProvisionInstaller:100
+	[PROVISION] Invoking step 'Step { description='Firefox LNA Policy', ... }'
+   ```
