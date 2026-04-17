@@ -5,7 +5,7 @@
 ## Objective
 Since 2.2.4
 
-Provide custom deployment options with QZ Tray
+Provide custom deployment options with QZ Tray that are packaged with the desktop installer.  If you'd like to sideload a provisioning without modifying the desktop installer, see [sideloading](#sideloading) section.
 
 ## Quick Start
 
@@ -279,7 +279,9 @@ OS will designate which platform to perform the step.
 |  `"os": "mac"` | macOS Operating System | :white_check_mark: |
 | `"os": "linux"` | Linux Operating System | :white_check_mark: |
 
-# Sideloading
+---
+
+## Sideloading
 
 Provisioning is intended to be bundled directly into the QZ Tray application, however if you're already leveraging custom install steps (such as manually invoking [`certgen`](command-line#command-line-usage)) you may side-load the `provisioning.json` file by placing it into the expected location.
 
