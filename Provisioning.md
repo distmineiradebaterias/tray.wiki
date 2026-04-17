@@ -285,7 +285,7 @@ OS will designate which platform to perform the step.
 
 Provisioning is intended to be bundled directly into the QZ Tray application, however if you're already leveraging custom install steps (such as manually invoking [`certgen`](command-line#command-line-usage)) you may side-load the `provisioning.json` file by placing it into the expected location.
 
-> ⚠️ **NOTE**:  Please use [`"phase": "certgen"`](#phase) for all post-install tasks.  You may also use phases [`uninstall` and `startup`](#phase), for their respective phases, however phase `install` should not be used for sideloading purposes.
+> ⚠️ **NOTE**:  Please use [`"phase": "certgen"`](#phase) for all post-install tasks.  You may also use phases [`uninstall` and `startup`](#phase), for their respective phases, however phase `install` should not be used for sideloading purposes as this phase normally occurs prior to the app directory being created.
 
 1. Create a directory called `provision` that's inside the app directory.
    * **Windows:** `C:\Program Files\QZ Tray\provision`
