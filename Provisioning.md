@@ -322,5 +322,5 @@ Provisioning is intended to be bundled directly into the QZ Tray application, ho
 4. Check the terminal or log files for invocation:
    ```log
    [INFO] 2026-04-17T15:35:15,053 @ qz.installer.provision.ProvisionInstaller:100
-	[PROVISION] Invoking step 'Step { description='Firefox LNA Policy', ... }'
+	[PROVISION] Invoking step 'Step { description='Chromium LNA Policy', ... }'
    ```
