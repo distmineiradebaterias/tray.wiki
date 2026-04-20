@@ -73,6 +73,14 @@ Starting with Chrome 147, **Chrome blocks WebSocket connections to private netwo
    ```js
    qz.websocket.connect({ usingSecure: false }); // since 2.0.0
    ```
+   * 💡 **NOTE:** To test if this will work for your environment:
+      1. Visit https://demo.qz.io
+      2. Use the dropdown menu on the Connect button "Connect to QZ Tray running on a Print Server"
+      3. Uncheck the <kbd>☐ Secure</kbd> checkbox
+      4.  Type in the IP address or hostname of the Print Server
+      5. Click <kbd>Connect</kbd><br><img width="331" height="96" alt="image" src="https://github.com/user-attachments/assets/f7d7e42e-c460-4f58-81c2-6a64f87d226d" />
+      6.  If this works, contact your app developer and ask them to add support for Chrome 147 and higher (link them directly to this article)
+
    * ⚠️ **WARNING:** This will only work in Chrome 147 or higher (or Edge, Brave, or equivalent).  Older browsers as well as Firefox and Safari may still require the old, insecure page.  See **WORKAROUND** below if you need to support both.
 * **WORKAROUND**: If your website CANNOT switch to HTTPS, that's OK... You may continue using QZ Tray by adding your website to the `chrome://flags/#unsafely-treat-insecure-origin-as-secure` exception listing.  This is a workaround and may be lost between browser updates.
    <img width="683" height="436" alt="image" src="https://github.com/user-attachments/assets/75bfc41f-3f8e-4ad5-9dfc-11760251d505" />
