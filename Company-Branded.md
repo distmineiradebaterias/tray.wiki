@@ -68,3 +68,28 @@ Log in to the Company Branded section of the website
     * All builds will be stored in this portal and can be downloaded at any time
 
        <img width="726" alt="image" src="https://user-images.githubusercontent.com/6345473/188791830-9bc63a1d-20d3-492b-a97a-8dd7d04d50eb.png">
+
+
+### Advanced
+
+#### Bleeding Edge Version
+
+For a feature of QZ Tray that HAS landed on master branch but has not yet been [tagged and published in a dedicated release](https://github.com/qzind/tray/releases), perform the following steps:
+1. Navigate to the Company Branded section of the portal
+2. Click the version dropdown, scroll to the very top ⬆️ <br>
+   <img width="821" height="169" alt="image" src="https://github.com/user-attachments/assets/faa20264-3ad5-4618-9929-5099602cee6d" />
+3. Locate the "+NN" build.  For example, if `2.3.0` is the current release, select `2.3.0+7` or similar.
+4. Configure any remaining options and click "Request the build"
+
+#### Experimental Version
+
+For a feature of QZ Tray that has NOT YET landed on master branch but has a dedicated branch that is still pending approval (waiting on peer review, code quality, testing or other QA items), you may still build a branded version by performing the following steps:
+1. Ensure the fork exists at the the `qzind/tray` repo: https://github.com/qzind/tray/branches/all (if it doesn't, please ask the QZ team to clone it there)
+2. Locate the commit hash of the latest commit to this fork.  e.g. (`https://github.com/qzind/tray/commits/<branch_name>/`)
+3. Click the version dropdown, scroll to the very bottom ⬇️<br>
+   <img width="1137" height="214" alt="image" src="https://github.com/user-attachments/assets/d379748b-a1c2-4dcb-9bed-b140cd283fcc" />
+4. Paste the commit hash (e.g. `a1b2c3d`) into the Custom Version field.
+
+#### Local Branded Builds
+
+By request only, on occasion QZ Support staff may build a local copy of a Company Branded using a custom Java Runtime (a custom BellSoft Liberica OpenJDK).  This requires elevated access to the QZ Portal and an API key into the BellSoft downloads (#1425).  Please contact [support@qz.io](mailto:support@qz.io) to request this.  Note that not all [provisioning](provisioning) options are available with local branded builds.
