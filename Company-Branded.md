@@ -88,8 +88,16 @@ For a feature of QZ Tray that has NOT YET landed on master branch but has a dedi
 2. Locate the commit hash of the latest commit to this fork.  e.g. (`https://github.com/qzind/tray/commits/<branch_name>/`)
 3. Click the version dropdown, scroll to the very bottom ⬇️<br>
    <img width="1137" height="214" alt="image" src="https://github.com/user-attachments/assets/d379748b-a1c2-4dcb-9bed-b140cd283fcc" />
-4. Paste the commit hash (e.g. `a1b2c3d`) into the Custom Version field.
+4. Paste the commit hash (e.g. `a1b2c3d`) into the Custom Version field.<br>
+   <img width="1132" height="204" alt="image" src="https://github.com/user-attachments/assets/b62da3f4-1bd1-49cc-ae0e-9f3ad5b31de7" />
+
 
 #### Local Branded Builds
 
-By request only, on occasion QZ Support staff may build a local copy of a Company Branded using a custom Java Runtime (a custom BellSoft Liberica OpenJDK).  This requires elevated access to the QZ Portal and an API key into the BellSoft downloads (#1425).  Please contact [support@qz.io](mailto:support@qz.io) to request this.  Note that not all [provisioning](provisioning) options are available with local branded builds.
+By request only.  On occasion, QZ Support staff may build a local copy of a Company Branded using a custom Java Runtime (a custom BellSoft Liberica OpenJDK).  This may happen if a particular Java fix or feature has not yet landed in Java's public general availability downloads.
+
+Requirements by QZ Support Staff:
+* Elevated access to the QZ Portal
+* An API key into the BellSoft downloads (#1425)
+
+Please contact [support@qz.io](mailto:support@qz.io) to request a locally branded build.  Note that not all [provisioning](provisioning) options are available with local branded builds.
