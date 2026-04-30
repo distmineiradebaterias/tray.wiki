@@ -10,13 +10,15 @@ The box, from QZ.
 
 [QZ Surf](https://qz.io/surf) is a stand-alone [print-server](print-server) hardware for [QZ Tray](getting-started) that simplifies the configuration for secure communication to a print-server instance.
 
-<img height="334" alt="device in shipping box" src="https://github.com/user-attachments/assets/6eb6c5ed-dce3-400f-8dd6-b830ad3a8a9c" />
-
-<img height="334" alt="device connected to router" src="https://github.com/user-attachments/assets/d92cd0d5-5599-42ab-a5d4-adbca18c1ae0" />
-
+<table>
+<tr>
+<td><img height="334" alt="device in shipping box" src="https://github.com/user-attachments/assets/6eb6c5ed-dce3-400f-8dd6-b830ad3a8a9c" /></td>
+<td><img height="334" alt="device connected to router" src="https://github.com/user-attachments/assets/d92cd0d5-5599-42ab-a5d4-adbca18c1ae0" /></td>
+</tr>
+<tr><td colspan=2>
 <img width="890" alt="device with phone in warehouse" src="https://github.com/user-attachments/assets/f585c464-218c-4aee-a588-164eb096ccdf" />
-
-
+</td>
+</table>
 
 
 ## Purpose
