@@ -101,7 +101,15 @@ Example:
 
 Although it's **technically** possible to detect the state of this permission prompt, it's proven a [challenging task](https://github.com/qzind/tray/issues/1382) and the browsers [haven't been very sympathetic](https://github.com/WICG/local-network-access/issues/69).
 
-Starting with qz-tray.js@2.3.0, we will automatically detect and use [`qz-lna.js` module](https://www.npmjs.com/package/qz-lna) if found to help improve the messaging to the user when LNA is the cause of a failed connection.
+Starting with `qz-tray.js@2.3.0`, we will automatically detect and use [`qz-lna.js` module](https://www.npmjs.com/package/qz-lna) if found to help improve the messaging to the user when LNA is the cause of a failed connection.
+
+An example of this integration can be found [here](https://github.com/qzind/tray/blob/6740e69bfc70f94e00f9df71e116e546a44876f2/sample.html#L11-L12).
+
+```html
+<!-- LNA Detection -->
+<script type="text/javascript" src="js/sample/lna.bundle.min.js"></script>
+```
+
 
 ## Corporate Environments
 For corporate environments, administrators can bypass these prompts using the `LocalNetworkAccessAllowedForUrls` (or similar) administrative policy to whitelist your specific domain.
