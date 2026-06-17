@@ -134,7 +134,7 @@ Since 2.2.6
 ```
 
 ### Property
-Properties are installed during [`"phase": "certgen"`](#phase) (post-install) and writes a [properties entry](command-line#system-properties) to `qz-tray.properties` located in the installation directory. (e.g. `%PROGRAMFILES%\QZ Tray`)
+Property provisioning is scoped to [documented "QZ Tray"-properties only](command-line#system-properties).  These properties are installed during [`"phase": "certgen"`](#phase) (post-install) and writes a [properties entry](command-line#system-properties) to `qz-tray.properties` located in the installation directory. (e.g. `%PROGRAMFILES%\QZ Tray`)
 
 ```json
 [
