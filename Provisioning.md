@@ -62,7 +62,13 @@ Certificates are installed during the [`"phase": "startup"`](#phase) and write a
 
 ### Conf
 
-Conf settings are installed during [`"phase": "certgen"`](#phase) (post-install) and writes a [properties entry](command-line#system-properties) to `runtime/conf/<path>` located in the installation directory.  This is useful for configuring the proxy or changing local Java security policy, e.g. `net.properties`, `logging.properties`, etc.
+OpenJDK provides `conf` files in `${JAVA_HOME}/conf` which contain default system-wide values.  For example, `conf/net.properties` is the OpenJDK-preferred way to toggling `java.net.useSystemProxies=false` to `java.net.useSystemProxies=true`.
+
+Provisioning provides a dedicated mechanism to influence these within the OpenJDK payload.
+
+In the below example, `java.net.useSystemProxies=false` is installed during [`"phase": "certgen"`](#phase) (post-install) and writes (via replacement, if needed) a [properties entry](command-line#system-properties) to `runtime/conf/<path>` located in the installation directory.  This is useful for configuring the proxy or changing local Java security policy, e.g. `net.properties`, `logging.properties`, etc.
+
+Note that OpenJDK help comments in `conf` files will be removed during this procedure.  This is a limitation of OpenJDK's property parser.
 
 Since 2.2.5
 
