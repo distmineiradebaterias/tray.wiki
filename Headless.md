@@ -49,7 +49,7 @@
 
 1. Launch QZ Tray in headless mode
 
-   * Run the software from the command line using the `--headless` or `-h` flag:
+   * Run the software from the command line using the `--headless` flag:
 
      |OS |Command |
      |---|--------|
