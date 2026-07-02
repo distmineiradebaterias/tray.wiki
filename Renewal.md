@@ -47,9 +47,13 @@
 
     <img width="1120" alt="image" src="https://user-images.githubusercontent.com/6345473/213090836-33e3b765-3233-4ab0-a945-c36f9512403b.png">
 
+<details><summary>Show other options (click to expand)</summary>
+
 1. Alternately, if you need to change the information, click "Show other options" and take the default settings.
 
     <img width="1119" alt="image" src="https://user-images.githubusercontent.com/6345473/213091467-b85219ba-4eef-4750-82a7-c1bc21b00b07.png">
+
+</details>
 
 
 ### Replacing Certificate
