@@ -5,10 +5,20 @@ The box, from QZ.
 ### Compatibility
 * :white_check_mark: 2.3 | :white_check_mark: 2.2.6+ [...](Roadmap)
 
+# Update 2026-07-26
+## Project on hold
+This project is on hold due to a cancelled partnership agreement with our firmware provider.  Thanks again to all the early beta testers! -Tres
+
 
 ## Description
 
 [QZ Surf](https://qz.io/surf) is a stand-alone [print-server](print-server) hardware for [QZ Tray](getting-started) that simplifies the configuration for secure communication to a print-server instance.
+
+<details>
+<summary>Product details (click to expand)</summary>
+
+## Project on hold
+This project is on hold due to a cancelled partnership agreement with our firmware provider.  The below is kept in the event we can create our own firmware and bring this product back to life.
 
 <table>
 <tr>
@@ -84,7 +94,10 @@ Are you the app developer?  That's simple too!
 
 ## Availability and Pricing
 
-QZ Surf is available in limited quantities during a beta rollout in the second quarter of 2026.  Please inquire at [sales@qz.io](mailto:sales@qz.io?subject=QZ%20Surf&cc=support@qz.io) for pricing and availability.
+~~QZ Surf is available in limited quantities during a beta rollout in the second quarter of 2026.  Please inquire at [sales@qz.io](mailto:sales@qz.io?subject=QZ%20Surf&cc=support@qz.io) for pricing and availability.~~
 
-Compatibility with websites will depend on cooperation from your website maintainer.
+~~Compatibility with websites will depend on cooperation from your website maintainer.~~
 
+QZ was working with a 3rd party firmware provide that's recently backed out, this project is on hold until further notice.
+
+</details>
