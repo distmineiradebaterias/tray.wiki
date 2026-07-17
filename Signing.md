@@ -4,6 +4,9 @@
 ## Background
 Removing pop-ups to achieve silent printing requires message signing for each print function. This tutorial will demonstrate the steps needed for leveraging our `digital-certificate.txt` and `private-key.pem` to sign messages.  This also applies to pop-ups for serial, usb or network communications.
 
+<img width="467" height="235" alt="image" src="https://github.com/user-attachments/assets/b6aab9c7-e8fb-45b2-9e6e-2cc23810cbf2" />
+
+
 ## Walk Through Tutorials
 
 We have several tutorials/videos that walk you through using the `demo` and `sample.html` webpage that ships with our software.
