@@ -20,11 +20,11 @@
 
 1. Select **ADD TO CART** on the appropriate product (**Premium Support** -- or -- **Company Branded + Premium Support**)
 
-   > <img src="https://user-images.githubusercontent.com/6345473/98277352-44b80280-1f65-11eb-9d43-181e513394f6.png" width="700px"/>
+   > <img src="https://github.com/user-attachments/assets/79a2f777-baaf-4ace-908f-f32784d757b4" width="700px"/>
 
 1. Enter in the desired years you wish to purchase and select **PROCEED TO CHECKOUT**.
 
-   > <img src="https://user-images.githubusercontent.com/6345473/98277656-995b7d80-1f65-11eb-9d9c-1450f587b698.png" width="700px"/><br>
+   > <img src="https://github.com/user-attachments/assets/f9c5fc15-0220-47dc-b6f8-d93590cf4859" width="700px"/><br>
    > **Note:**  Price should be discounted for renewals, [reach out to support](/support/) if a discount does not display.
 
 1. **IMPORTANT**: Towards the bottom of the page, there will be a section to add in your current product key.  After putting in your product key, along with all of the other required information, select **CHECKOUT**
