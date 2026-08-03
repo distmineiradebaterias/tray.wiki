@@ -141,6 +141,7 @@ websocket.insecure.ports=9192,9293
 | `security.substitutions.strict` | Enable/disable restrictions for materially changing JSON substitutions such as "copies":, "data": { "data": ... } blobs [true] (Since 2.2.4) | `java -Dsecurity.substitutions.strict=false -jar qz-tray.jar ...` |
 | `security.data.protocols` | URL protocols allowed for print, serial, hid, etc [http,https] (Since 2.2.4) | `java -Dsecurity.data.protocols="ftp" -jar qz-tray.jar ...` |
 | `security.print.tofile` | Enable/disable printing directly to file paths [false] (Since 2.2.4) |  `java -Dsecurity.print.tofile=true -jar qz-tray.jar ...` |
+| `security.print.demoassets` | Enable/disable file exceptions for 'demo/assets' [true] (Since 2.3.0) |  `java -Dsecurity.print.demoassets=false -jar qz-tray.jar ...` |
 | `security.wss.snistrict` | Enables strict http/websocket SNI checks [false] (Since 2.2.4) |  `java -Dsecurity.wss.snistrict=true -jar qz-tray.jar ...` |
 | `security.wss.httpsonly` | Disables insecure http/websocket ports (e.g. '8182') [false] (Since 2.2.4) | `java -Dsecurity.wss.httpsonly=true -jar qz-tray.jar ...` |
 | `security.wss.host` | Influences which physical adapter to bind to by setting the host parameter for http/websocket listening [0.0.0.0] (Since 2.2.4) |  `java -Dsecurity.wss.host="192.168.1.2" -jar qz-tray.jar ...` |
