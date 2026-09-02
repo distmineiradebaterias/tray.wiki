@@ -5,6 +5,7 @@
 ***
 
 1. General Questions
+   * [Which version should I download](#downloading) 
    * [How does the certificate licensing work?](#licensing)
    * [How do you suppress print warning dialogues?](#suppressing-warnings)
    * [How much does QZ Tray cost?](#qz-tray-cost)
@@ -35,6 +36,16 @@
 ***
 
 ### General
+
+
+#### Downloading
+ * When visiting our main downloads page, we will attempt to present the right version of QZ Tray for your PC/mac.  If the right version isn't showing, or you need to download for another system, scroll to "Need a different flavor" and click the appropriate link.
+
+#### Downloading Branded
+ * When visiting our Company Branded download page (e.g. `https://qz.io/company-branded/download/...`), you will need to select the best version for your computer.<br><br>
+     * **For PC:** The most common version is `x86_64` (Intel).  In rare circumstances -- such as special PCs with Snapdragon processors -- use `arm64` version.  The `x86_64` version will also run on Snapdragon processors through emulation.<br><br>
+     * **For macOS:**  The most common version is `arm64` (Apple Silicon).  If you have an Intel Mac, choose `x86_64` instead.<br><br>
+     * **For Linux:**  The most common version is `x86_64`.  If you have a Raspberry Pi or similar, use `arm64` instead.
 
 #### Licensing
  * When you [purchase Premium Support](http://buy.qz.io/) you are granted the ability to generate a digital certificate and a public/private key pair to suppress all warning dialogues.  This certificate has:
