@@ -53,11 +53,12 @@ Log in to the Company Branded section of the website
 1. Provide your brand's color.  This color will be applied to buttons and menu icons.
    <br><img width="253" alt="image" src="https://user-images.githubusercontent.com/6345473/188791676-3f14c731-b618-4e92-ad36-a907affce23b.png">
 
-1. ##### Provisioning: Provide any custom [provisioning](https://qz.io/docs/provisioning) options.  Provisioning options may include:
-   * Automatic trusting of [signing certificate](https://qz.io/docs/signing) ("Remember this decision")
-   * Automatic uninstall "QZ Tray" branded versions
-   * Custom Websocket Ports (e.g. change port `8181`)
-   * Additional [provisioning features](https://qz.io/docs/provisioning) will be added [as-needed/requested](https://qz.io/contact/).<br><img width="906" height="709" alt="image" src="https://github.com/user-attachments/assets/d45b8428-9261-482b-9c62-b521ee086c45" />
+1. ##### Provisioning
+    *  Provide any custom [provisioning](https://qz.io/docs/provisioning) options.  Provisioning options may include:
+        * Automatic trusting of [signing certificate](https://qz.io/docs/signing) ("Remember this decision")
+        * Automatic uninstall "QZ Tray" branded versions
+        * Custom Websocket Ports (e.g. change port `8181`)
+        * Additional [provisioning features](https://qz.io/docs/provisioning) will be added [as-needed/requested](https://qz.io/contact/).<br><img width="906" height="709" alt="image" src="https://github.com/user-attachments/assets/d45b8428-9261-482b-9c62-b521ee086c45" />
 
 
 1. Request your build.
