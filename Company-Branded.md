@@ -53,6 +53,7 @@ Log in to the Company Branded section of the website
 1. Provide your brand's color.  This color will be applied to buttons and menu icons.
    <br><img width="253" alt="image" src="https://user-images.githubusercontent.com/6345473/188791676-3f14c731-b618-4e92-ad36-a907affce23b.png">
 
+##### Provisioning
 1. Provide any custom [provisioning](https://qz.io/docs/provisioning) options.  Provisioning options may include:
    * Automatic trusting of [signing certificate](https://qz.io/docs/signing) ("Remember this decision")
    * Automatic uninstall "QZ Tray" branded versions
