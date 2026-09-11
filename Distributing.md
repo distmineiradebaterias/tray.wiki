@@ -57,19 +57,12 @@ Sign the `.exe` using DigiCert EV cert on Windows.  Note, if you're on a High DP
    +  status: Accepted
    ```
 
-* Which then can be monitored remotely using:
-
-   ```bash
-   xcrun notarytool log abcdefgh-abcd-1234-abcd-abcdefghij --apple-id <developer-id>@qz.io --password <the-secure-password> --team-id <team-id>
-   ```
-
 * Finally, staple the installer:
    ```bash
    xcrun stapler staple qz-tray-x.x.x-arm64.pkg
    ```
 
    ```diff
-   Processing: qz-tray-x.x.x-arm64.pkg
    Processing: qz-tray-x.x.x-arm64.pkg
    + The staple and validate action worked!
    ```
