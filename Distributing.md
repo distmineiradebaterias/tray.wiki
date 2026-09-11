@@ -44,7 +44,7 @@ Sign the `.exe` using DigiCert EV cert on Windows.  Note, if you're on a High DP
 * Send the package to Apple for [notarization](https://github.com/qzind/tray/issues/372):
 
    ```bash
-      xcrun notarytool submit --wait qz-tray-x.x.x-arm64.pkg --wait --apple-id <developer-id>@qz.io --password <the-secure-password> --team-id <team-id>
+      xcrun notarytool submit --wait qz-tray-x.x.x-arm64.pkg --apple-id <developer-id>@qz.io --password <the-secure-password> --team-id <team-id>
    ```
 
    * `apple-id`: The email of the apple developer account 
