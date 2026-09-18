@@ -57,7 +57,7 @@ We can use the `installer` command on Mac to silently install QZ Tray via the co
 
 #### Windows Uninstall
 
-We use [NSIS](http://nsis.sourceforge.net/Docs/Chapter3.html) (Nullsoft Scriptable Installer System) for Windows.
+We use [NSIS](http://nsis.sourceforge.net/Docs/Chapter3.html) (Nullsoft Scriptable Installer System) for Windows.  Warning, the exit code for `uninstall.exe` will always be [non-zero](https://github.com/qzind/tray/issues/1466).
 
  * Uninstall silently
    ```bat
@@ -83,6 +83,27 @@ We use [NSIS](http://nsis.sourceforge.net/Docs/Chapter3.html) (Nullsoft Scriptab
   sudo /Applications/QZ\ Tray.app/Contents/uninstall
   ```
 
+### Whitelist Certificate
+
+To whitelist a certificate, you will need to place an `allowed.dat` file and place it in the correct directory.
+* Per-user: `%appdata%\qz\allowed.dat`
+* Per-machine: `%programdata%\qz\allowed.dat`
+
+
+> 💡 **NOTE**: `%programdata%\qz` MUST be world-writable for graceful certificate renewals.  
+
+To create `allowed.dat` silently:
+
+```bash
+# Windows
+"C:\Program Files\QZ Tray\qz-tray-console.exe" --allow %userprofile%/Downloads/digital-certificate.txt && type "%appdata%/qz/allowed.dat"
+
+# Linux
+/opt/qz-tray/qz-tray --allow ~/Downloads/digital-certificate.txt && cat ~/qz/qz/allowed.dat
+
+# macOS
+"/Applications/QZ Tray.app/Contents/MacOS/QZ Tray" --allow ~/Downloads/digital-certificate.txt && cat ~/qz/qz/allowed.dat
+```
 
 ### Automatic Start
 
