@@ -87,7 +87,7 @@ We use [NSIS](http://nsis.sourceforge.net/Docs/Chapter3.html) (Nullsoft Scriptab
 
 To whitelist a certificate, you will need to place an `allowed.dat` file and place it in the correct directory.
 * Per-user: `<USER_DIR>/allowed.dat`
-* Per-machine: `<SHARED_DIR>/`allowed.dat`
+* Per-machine: `<SHARED_DIR>/allowed.dat`
 
 For example, on Windows:
 * Per-user: `%appdata%\qz\allowed.dat`
