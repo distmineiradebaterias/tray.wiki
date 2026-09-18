@@ -96,13 +96,13 @@ To create `allowed.dat` silently:
 
 ```bash
 # Windows
-"C:\Program Files\QZ Tray\qz-tray-console.exe" --allow %userprofile%/Downloads/digital-certificate.txt && type "%appdata%/qz/allowed.dat"
+"C:\Program Files\QZ Tray\qz-tray-console.exe" --allow "%userprofile%/Downloads/digital-certificate.txt" && type "%appdata%/qz/allowed.dat"
 
 # Linux
 /opt/qz-tray/qz-tray --allow ~/Downloads/digital-certificate.txt && cat ~/qz/qz/allowed.dat
 
 # macOS
-"/Applications/QZ Tray.app/Contents/MacOS/QZ Tray" --allow ~/Downloads/digital-certificate.txt && cat ~/qz/qz/allowed.dat
+/Applications/QZ\ Tray.app/Contents/MacOS/QZ\ Tray --allow ~/Downloads/digital-certificate.txt && cat ~/Library/Application\ Support/qz/allowed.dat
 ```
 
 ### Automatic Start
