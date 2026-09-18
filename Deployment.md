@@ -97,7 +97,7 @@ Browse to these locations via QZ Tray menu:
 * Per user: **Advanced --> Diagnostics --> Browse User Dir**
 * Per machine: **Advanced --> Diagnostics --> Browse Shared Dir**
 
-> 💡 **NOTE**: `<SHARED_DIR>\qz` MUST be world-writable for [graceful certificate renewals](https://github.com/qzind/tray/issues/43).  
+> 💡 **NOTE**: `<SHARED_DIR>/qz` MUST be world-writable for [graceful certificate renewals](https://github.com/qzind/tray/issues/43).  
 
 To create `allowed.dat` silently:
 
