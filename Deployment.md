@@ -86,9 +86,16 @@ We use [NSIS](http://nsis.sourceforge.net/Docs/Chapter3.html) (Nullsoft Scriptab
 ### Whitelist Certificate
 
 To whitelist a certificate, you will need to place an `allowed.dat` file and place it in the correct directory.
+* Per-user: `<USER_DIR>/allowed.dat`
+* Per-machine: `<SHARED_DIR>/`allowed.dat`
+
+For example, on Windows:
 * Per-user: `%appdata%\qz\allowed.dat`
 * Per-machine: `%programdata%\qz\allowed.dat`
 
+Browse to these locations via QZ Tray menu:
+* Per user: **Advanced --> Diagnostics --> Browse User Dir**
+* Per machine: **Advanced --> Diagnostics --> Browse Shared Dir**
 
 > 💡 **NOTE**: `%programdata%\qz` MUST be world-writable for graceful certificate renewals.  
 
