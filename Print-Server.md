@@ -235,7 +235,7 @@ Certificate installation varies between browsers and platforms.  Distributing a 
       ![image](https://user-images.githubusercontent.com/12505463/51137680-1ce63080-180d-11e9-90c6-f9e186d3b5c6.png)
 
   
-   #### Android using Chrome browser (Pixel, Moto, Samsung, et cetera smart devices)
+   #### Android using Chrome browser
     
 * As of the publication of this section of the tutorial (April 2, 2021), 
 Android must have a server-side modification for the IP address of the local print-server:
