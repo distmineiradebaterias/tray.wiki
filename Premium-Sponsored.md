@@ -55,9 +55,8 @@ In order to quality for a Premium Sponsored subscription:
          <td><a href="https://www.denverlibrary.org/"><img width="100px" alt="denverlibrary.org" src="https://github.com/user-attachments/assets/6be2676b-35a0-4c60-8919-c84b3bc30e78"/></a></td>
          <td><a href="https://timmerdorpxxl.nl/"><img width="100px" alt="timmerdorpxxl.nl" src="https://github.com/user-attachments/assets/9ffc7e91-cd54-42e6-a61f-4dd607315b8c"/></a></td>
          <td><a href="https://blaueskreuz.ch/"><img width="100px" alt="Blue Cross Switzerland (Blaues Kreuz Schweiz)" src="https://github.com/user-attachments/assets/e73281a6-0aee-40df-9388-67d13bb8c76e"/></a></td>
+         <td><a href="https://en.chembank.org/"><img width="100px" alt="Korea Chemical Bank (한국화합물은행)" src="https://github.com/user-attachments/assets/c4019256-876d-4ca6-aa1d-bf85e3963fb5"/></a></td>
       </tr>
    </table>
-
-
 
 
