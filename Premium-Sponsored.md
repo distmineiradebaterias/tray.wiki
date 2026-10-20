@@ -57,6 +57,13 @@ In order to quality for a Premium Sponsored subscription:
          <td><a href="https://blaueskreuz.ch/"><img width="100px" alt="Blue Cross Switzerland (Blaues Kreuz Schweiz)" src="https://github.com/user-attachments/assets/e73281a6-0aee-40df-9388-67d13bb8c76e"/></a></td>
          <td><a href="https://en.chembank.org/"><img width="100px" alt="Korea Chemical Bank (한국화합물은행)" src="https://github.com/user-attachments/assets/c4019256-876d-4ca6-aa1d-bf85e3963fb5"/></a></td>
       </tr>
+      <tr>
+         <td><a href="https://www.eclivestock.org/"><img width="100px" alt="Eaton County Youth Livestock Organization" src="https://github.com/user-attachments/assets/dbc87082-6fe4-42fd-9f25-07561c47385b"/></a></td>
+         <td><a href=""><img width="100px" alt="" src=""/></a></td>
+         <td><a href=""><img width="100px" alt="" src=""/></a></td>
+         <td><a href=""><img width="100px" alt="" src=""/></a></td>
+         <td><a href=""><img width="100px" alt="" src=""/></a></td>
+      </tr>
    </table>
 
 
