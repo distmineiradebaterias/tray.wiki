@@ -5,6 +5,10 @@
 
 This tutorial is for raw printers _only_. If unsure please see [What is Raw Printing?](what-is-raw-printing)
 
+### Deprecation Notice
+
+This article is deprecated as macOS 27 ("Golden Gate") removed the ability to modify printer queues.   Please use [`{ forceRaw: true }`](https://qz.io/docs/raw#force-raw) instead.
+
 ### Background
 These steps will allow a USB, Network attached printer to receive raw commands through Java on Apple OS X.  Note, Serial and Parallel printers are not longer supported in macOS.
 
